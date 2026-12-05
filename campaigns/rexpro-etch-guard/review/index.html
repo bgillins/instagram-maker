@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RexPro Video Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, premium, confident; a review sheet from a stone studio
+   IDEA: a contact sheet of five phones laid on a dark stone slab
+   PICTURE: the five videos themselves, playable, in phone frames
+   COLOUR and TYPE: ink stone ground, brand gold accent, bone cards; Playfair titles, Inter body
+   LAYOUT: title, phone scroller, per-video notes, sign-off checklist, ad copy */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#14110e);--panel:light-dark(#fffdf9,#1d1915);--ink:light-dark(#1d1915,#f2ede4);--soft:light-dark(#5d544a,#b9b0a3);--line:light-dark(#e3dbcd,#332c25);--gold:#c5a059;--gold2:light-dark(#8e6c2c,#d6b77a);--warn:light-dark(#9a3f34,#e08a7e);--ok:light-dark(#3f7a4f,#8cc49a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px}h3{font-size:21px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:68ch;margin:14px 0 0;font-size:17px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:14px;color:var(--soft)}.meta b{color:var(--ink);font-weight:600}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:thin}
+.v{flex:0 0 min(300px,78vw);scroll-snap-align:start;display:flex;flex-direction:column}
+.phone{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#000;border:6px solid #0b0a08;box-shadow:0 22px 50px -18px rgba(0,0,0,.55),0 0 0 1px var(--line)}
+.phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+.v .n{font-size:13px;font-weight:700;color:var(--gold2);margin:16px 0 4px}
+.v h3{margin-bottom:6px}.v p{margin:0;color:var(--soft);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tag{font-size:12.5px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
+.verdict{display:flex;gap:8px;margin-top:12px}.verdict button{flex:1;min-height:44px;font:600 14px Inter,sans-serif;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.verdict button[aria-pressed=true].a{background:var(--ok);color:#fff;border-color:transparent}.verdict button[aria-pressed=true].c{background:var(--warn);color:#fff;border-color:transparent}
+.verdict button:focus-visible,.nav button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.nav{display:flex;gap:10px;justify-content:flex-end;margin-bottom:12px}.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:18px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card ol,.card ul{margin:0;padding-left:20px}.card li{margin:0 0 12px}.card li:last-child{margin:0}
+.card li b{font-weight:600}
+.done li::marker{color:var(--ok)}.todo li::marker{color:var(--warn);font-weight:700}
+.copy{display:grid;gap:14px}.ad{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.ad h3{font-size:19px;margin-bottom:8px}.ad .hl{font-weight:600;margin:10px 0 0}.ad p{margin:0}
+.ad .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ad button{min-height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer}
+.foot{font-size:14px;color:var(--soft)}
+.sum{font-size:14px;color:var(--soft);margin-top:6px}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>RexPro Etch Guard: five launch videos ready for review</h1>
+  <p class="lede">Vertical 9:16 videos for Reels, TikTok and Shorts. Each has narration, captions that light up word by word, a music bed, and an end card with the phone number and NV license. Watch each one and mark it approved or needing changes. Your marks stay in this browser so you can come back to them.</p>
+  <div class="meta"><span><b>Expert Stone Repair</b> · Las Vegas</span><span>1080×1920 · 30fps · −14 LUFS</span><span>Draft · Dec 2026</span><span id="tally">0 of 5 reviewed</span></div>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="nav"><button id="prev" aria-label="Previous video">←</button><button id="next" aria-label="Next video">→</button></div>
+  <div class="rail" id="rail"></div>
+</div></section>
+
+<section class="band"><div class="wrap grid">
+  <div class="card done">
+    <h2>Compliance already built in</h2>
+    <ul>
+      <li><b>No competitor named</b>, and "anti-etch" is never used. Comparisons are about product types (films, epoxies, urethanes) and say "can", not "will".</li>
+      <li><b>Left out of the ads:</b> the mold/bacteria line, "eventual degradation", films "melting", and "Finally". These are claims a competitor could challenge.</li>
+      <li><b>Labels on screen:</b> AI scenes say "Dramatization", animations say "Illustration", and the before/after is labeled as restoration, not RexPro performance.</li>
+      <li><b>The limitation is disclosed:</b> the overnight-acid rule is on every end card and spoken in videos 3 and 5. The wording is "highly etch-resistant", never "etch-proof".</li>
+      <li><b>NV license NV-0088050</b> is on every end card, and captions are burned in.</li>
+    </ul>
+  </div>
+  <div class="card todo">
+    <h2>Needs sign-off before ads run</h2>
+    <ol>
+      <li><b>Get proof from the coating maker:</b> data sheets and test results for "covalent bond" (to marble and limestone, not just quartz), "breathable", and "highly etch-resistant".</li>
+      <li><b>Film a real side-by-side test</b> (coated vs. uncoated marble, lemon and wine, then wipe) to replace the AI wipe shot. It's the strongest ad and the safest.</li>
+      <li><b>Run a trademark search</b> on "RexPro" and "Etch Guard".</li>
+      <li><b>Confirm the job photos are yours</b>, and turn on the platform's "AI-generated" label when posting videos 1, 3 and 5.</li>
+      <li><b>No warranty, lifespan or price claims</b> until written warranty language exists.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Ad copy (Meta and Instagram)</h2>
+  <p class="sum">CTA button: Send Message or Call Now. Landing page: expertstonerepair.com/services/rexpro-etch-guard. Don't use competitor hashtags.</p>
+  <div class="copy" id="copy" style="margin-top:16px"></div>
+  <p class="foot" style="margin-top:28px">Scenes marked "Dramatization" were generated with Higgsfield (Seedance 2.5). Narration and music were generated with ElevenLabs. Source and scripts: <code>bgillins/instagram-maker</code>, branch <code>claude/keen-ritchie-fvgv0i</code>, folder <code>campaigns/rexpro-etch-guard</code>.</p>
+</div></section>
+
+<script>
+{
+const V=[
+ {id:'01-not-a-stain',t:'That dull spot isn’t a stain',len:'33s',aud:'Cold audience: marble and limestone owners',job:'Explains what etching is, why sealers don’t stop it, and introduces RexPro.',tags:['Real customer photos','Illustration','Dramatization'],
+  p:'That dull ring on your marble isn’t a stain. It’s an etch, and a sealer won’t stop it. RexPro Etch Guard is a breathable, highly etch-resistant coating for marble, limestone and quartz, so wine, lemon and sauce become spills you wipe away. Text us photos for a free quote. (702) 605-6528',h:'That dull spot? It’s etching.'},
+ {id:'02-breathable-not-plastic',t:'Why we don’t wrap stone in plastic',len:'40s',aud:'Cold or warm: people comparing protection',job:'Animated cross-section: films and thick coatings vs. a breathable covalent bond. No brand names.',tags:['Illustration','Job photo'],
+  p:'Films and thick epoxy or urethane coatings sit on top of your stone, and they can trap moisture underneath. RexPro Etch Guard bonds into the surface, so your counters still breathe and still look and feel like natural stone. Matte or gloss. Free quotes in Las Vegas, Henderson & Summerlin.',h:'Etch protection without the plastic look'},
+ {id:'03-dinner-party',t:'Wipe it up. Keep the party going.',len:'27s',aud:'Cold audience: lifestyle',job:'The emotional benefit, time to wipe up spills, plus the one overnight-acid rule.',tags:['Dramatization'],
+  p:'Red wine. Lemon. Tomato sauce. On marble, that’s usually a panic moment. RexPro Etch Guard gives you time to wipe it up. One rule: don’t leave harsh acids sitting overnight. Text us photos for a free quote.',h:'Host on marble without the panic'},
+ {id:'04-restore-then-protect',t:'Restore first, then protect',len:'34s',aud:'Warm audience: site visitors and engagers',job:'Your real job photos, step by step: assess, restore, protect, cure and care.',tags:['Job photos','Before / after (restoration)'],
+  p:'We don’t coat over damage. We test your stone, hone and polish out the etch marks and stains, then apply RexPro Etch Guard in matte or gloss, and leave you a simple care card. Licensed (NV-0088050), IICRC-certified, local to Las Vegas.',h:'Restore first. Then protect.'},
+ {id:'05-one-honest-rule',t:'The honest truth about etch protection',len:'29s',aud:'Retargeting: page visitors and quote requests',job:'Sets expectations: highly etch-resistant, not etch-proof. Handles the objection up front.',tags:['Dramatization'],
+  p:'Straight talk: RexPro Etch Guard is highly etch-resistant, not etch-proof. Wipe spills when you see them and they wipe away. Leave harsh acids pooling overnight and they can reach the stone. That’s the trade for a coating that lets your stone breathe. Questions? Text us photos.',h:'Highly etch-resistant. Not etch-proof.'}
+];
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const rail=document.getElementById('rail');
+rail.innerHTML=V.map((v,i)=>`<article class="v" id="v${i}">
+  <div class="phone"><video controls playsinline preload="metadata" poster="${v.id}.jpg"><source src="${v.id}.mp4" type="video/mp4"></video></div>
+  <div class="n">Video ${i+1} · ${v.len}</div><h3>${v.t}</h3><p>${v.job}</p><p style="margin-top:6px">${v.aud}</p>
+  <div class="tags">${v.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+  <div class="verdict" data-id="${v.id}"><button class="a" aria-pressed="false">Approve</button><button class="c" aria-pressed="false">Needs changes</button></div>
+</article>`).join('');
+document.getElementById('copy').innerHTML=V.map((v,i)=>`<div class="ad"><div class="row"><h3>${i+1}. ${v.t}</h3><button data-i="${i}">Copy</button></div><p>${v.p}</p><p class="hl">Headline: ${v.h}</p></div>`).join('');
+const tally=()=>{const n=V.filter(v=>store.get('rx-'+v.id)).length;document.getElementById('tally').textContent=`${n} of 5 reviewed`};
+document.querySelectorAll('.verdict').forEach(g=>{const id=g.dataset.id,[a,c]=g.children;
+  const paint=()=>{const s=store.get('rx-'+id);a.setAttribute('aria-pressed',s==='a');c.setAttribute('aria-pressed',s==='c')};
+  a.onclick=()=>{store.set('rx-'+id,store.get('rx-'+id)==='a'?'':'a');paint();tally()};
+  c.onclick=()=>{store.set('rx-'+id,store.get('rx-'+id)==='c'?'':'c');paint();tally()};paint()});
+tally();
+document.querySelectorAll('video').forEach(vd=>vd.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==vd)o.pause()})));
+document.getElementById('copy').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=V[b.dataset.i];
+  navigator.clipboard.writeText(v.p+'\n\nHeadline: '+v.h).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)}).catch(()=>{b.textContent='Select text to copy'})});
+const step=d=>{const w=rail.querySelector('.v').offsetWidth+22;rail.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
+document.addEventListener('keydown',e=>{if(e.target.closest('video,button'))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+}
+</script>
+</body>
+</html>
