@@ -1,0 +1,109 @@
+{
+  "voice": { "id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model": "eleven_multilingual_v2" },
+  "brand": {
+    "company": "Expert Stone Repair",
+    "product": "RexPro Etch Guard",
+    "phone": "(702) 605-6528",
+    "license": "NV Lic. NV-0088050",
+    "url": "expertstonerepair.com/services/rexpro-etch-guard"
+  },
+  "videos": [
+    {
+      "id": "01-not-a-stain",
+      "title": "That dull spot isn't a stain",
+      "angle": "Education / problem awareness (cold audience)",
+      "scenes": [
+        { "type": "photo", "src": "photos/jura-limestone-counter-etch-rings-before.webp", "badge": "Real customer countertop", "kicker": "Marble & limestone owners", "headline": "That dull ring isn't a stain.",
+          "vo": "See that dull ring on your marble? That's not a stain." },
+        { "type": "etch", "kicker": "What etching is", "headline": "It's an etch.",
+          "vo": "It's an etch. Acids like lemon, wine, and tomato sauce react with the calcium in marble and limestone, and eat into the polish." },
+        { "type": "photo", "src": "photos/honed-stone-countertop-etch-marks-customer-photo.webp", "badge": "Real customer countertop", "headline": "Sealers help with stains.\nThey don't stop etching.",
+          "vo": "A sealer helps with stains, but it doesn't stop etching." },
+        { "type": "pillars", "kicker": "Introducing", "headline": "RexPro Etch Guard",
+          "vo": "RexPro Etch Guard is a breathable coating that's highly etch-resistant." },
+        { "type": "clip", "clip": "wipe", "badge": "Dramatization", "headline": "Everyday spills.\nJust wipe them away.",
+          "vo": "So everyday spills become something you simply wipe away." },
+        { "type": "end", "headline": "Text us photos for a free quote.",
+          "vo": "Text Expert Stone Repair photos of your counters for a free quote." }
+      ]
+    },
+    {
+      "id": "02-breathable-not-plastic",
+      "title": "Why we don't wrap stone in plastic",
+      "angle": "Differentiation vs. films & thick coatings (category comparison, no brand names)",
+      "scenes": [
+        { "type": "title", "kicker": "Etch protection, explained", "headline": "Why we don't wrap stone in plastic.",
+          "vo": "Why don't we wrap your stone in plastic?" },
+        { "type": "diagram", "mode": "film", "badge": "Illustration", "headline": "Films & thick coatings sit on top.",
+          "vo": "Many etch protection options rely on plastic films, or thick epoxy and urethane coatings that sit on top of the stone." },
+        { "type": "diagram", "mode": "trap", "badge": "Illustration", "headline": "They can trap moisture vapor.",
+          "vo": "That layer can trap moisture vapor underneath, which can cloud the stone." },
+        { "type": "diagram", "mode": "bond", "badge": "Illustration", "headline": "RexPro bonds into the surface.",
+          "vo": "RexPro Etch Guard forms a covalent bond with the surface. It becomes part of the stone, instead of sitting on it." },
+        { "type": "diagram", "mode": "breathe", "badge": "Illustration", "headline": "Moisture vapor can escape.",
+          "vo": "So moisture vapor can still escape." },
+        { "type": "photo", "src": "photos/carrara-marble-island.webp", "badge": "Expert Stone Repair job photo", "headline": "No film edges.\nNo plastic look.", "chips": ["Matte", "Gloss"],
+          "vo": "No film edges. No plastic look. Your counters still look and feel like natural stone, in matte or gloss." },
+        { "type": "end", "headline": "See if RexPro is right for your stone.",
+          "vo": "Text Expert Stone Repair for a free quote." }
+      ]
+    },
+    {
+      "id": "03-dinner-party",
+      "title": "Wipe it up. Keep the party going.",
+      "angle": "Lifestyle / emotional benefit (time to wipe up spills)",
+      "scenes": [
+        { "type": "clip", "clip": "wine", "badge": "Dramatization", "headline": "Red wine.",
+          "vo": "Red wine." },
+        { "type": "clip", "clip": "lemon", "badge": "Dramatization", "headline": "Lemon juice.",
+          "vo": "Lemon juice." },
+        { "type": "clip", "clip": "party", "badge": "Dramatization", "headline": "Tomato sauce.",
+          "vo": "Tomato sauce. On marble, that's usually a panic moment." },
+        { "type": "clip", "clip": "wipe", "badge": "Dramatization", "headline": "Time to wipe it up.",
+          "vo": "RexPro Etch Guard is highly etch-resistant, so you get time to wipe it up, without the panic." },
+        { "type": "rule", "headline": "One rule for daily care.",
+          "vo": "Just one rule. Don't leave harsh acids pooling overnight." },
+        { "type": "end", "headline": "Protect your marble before the next party.",
+          "vo": "Everything else? Wipe it up, and enjoy the party. Text Expert Stone Repair for a free quote." }
+      ]
+    },
+    {
+      "id": "04-restore-then-protect",
+      "title": "Restore first, then protect",
+      "angle": "Process / trust (warm audience, site visitors)",
+      "scenes": [
+        { "type": "photo", "src": "photos/jura-limestone-counter-etch-mark-before.webp", "badge": "Real customer countertop · Before", "kicker": "How RexPro goes on", "headline": "Restore first.\nThen protect.",
+          "vo": "RexPro Etch Guard locks in whatever is underneath. So we fix the stone first." },
+        { "type": "photo", "src": "photos/emperador-marble-polishing.webp", "badge": "Expert Stone Repair job photo", "step": "01 · Assess", "headline": "We test the surface.",
+          "vo": "We test the surface, and confirm what's etching, staining, or wear." },
+        { "type": "photo", "src": "photos/marble-polishing-process-las-vegas.webp", "badge": "Expert Stone Repair job photo", "step": "02 · Restore", "headline": "Hone & polish out etch marks.",
+          "vo": "We hone and polish out existing etch marks, scratches, and stains." },
+        { "type": "photo", "src": "photos/jura-limestone-counter-polished-after.webp", "badge": "Restoration result · Same countertop, after polishing", "step": "02 · Restore", "headline": "Back to a clean polish.",
+          "vo": "Back to a clean, even finish." },
+        { "type": "photo", "src": "photos/marble-mirror-finish.webp", "badge": "Expert Stone Repair job photo", "step": "03 · Protect", "headline": "Then RexPro Etch Guard.", "chips": ["Matte", "Gloss"],
+          "vo": "Then we apply RexPro Etch Guard, in matte or gloss." },
+        { "type": "photo", "src": "photos/jura-limestone-island-polished-reflection-after.webp", "badge": "Expert Stone Repair job photo", "step": "04 · Cure & care", "headline": "Ready to use, with a care card.",
+          "vo": "We tell you when it's ready to use, and leave you a simple care card." },
+        { "type": "end", "headline": "Text us photos for a free quote.",
+          "vo": "Expert Stone Repair, Las Vegas. Text us photos for a free quote." }
+      ]
+    },
+    {
+      "id": "05-one-honest-rule",
+      "title": "The honest truth about etch protection",
+      "angle": "Trust / expectation-setting (retargeting, objection handling)",
+      "scenes": [
+        { "type": "title", "kicker": "The honest truth", "headline": "Highly etch-resistant.\nNot etch-proof.",
+          "vo": "Here's the honest truth. RexPro Etch Guard is highly etch-resistant, not etch-proof." },
+        { "type": "clip", "clip": "wipe", "badge": "Dramatization", "headline": "Wipe spills when you see them.",
+          "vo": "Wipe up wine, lemon, or sauce when you see it, and it wipes away." },
+        { "type": "rule", "headline": "Don't let acids sit overnight.",
+          "vo": "But if harsh acids are left pooling overnight, they can work through the breathable layer and reach the stone." },
+        { "type": "clip", "clip": "hero", "badge": "Dramatization", "headline": "Designed for real life.",
+          "vo": "It's designed for real life. Instant damage becomes a spill you simply wipe away." },
+        { "type": "end", "headline": "Questions? Text us photos.",
+          "vo": "Text Expert Stone Repair for a free quote." }
+      ]
+    }
+  ]
+}

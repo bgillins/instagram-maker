@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Playfair'; src: url('../fonts/playfair.woff2') format('woff2'); font-weight: 400 900; }
+  @font-face { font-family: 'Playfair'; src: url('../fonts/playfair-italic.woff2') format('woff2'); font-style: italic; font-weight: 400; }
+  :root { --gold: #c5a059; --gold-lt: #d6b77a; --ink: #14110e; --ink2: #1d1915; --bone: #f4efe6; --red: #e08a7e; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ink); }
+  body { font-family: 'Inter', system-ui, sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
+  #stage { position: absolute; inset: 0; overflow: hidden; }
+  .layer { position: absolute; inset: 0; opacity: 0; overflow: hidden; }
+  .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 45%; }
+  .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(10,8,6,.82) 0%, rgba(10,8,6,.35) 26%, rgba(10,8,6,0) 42%, rgba(10,8,6,0) 58%, rgba(10,8,6,.55) 76%, rgba(10,8,6,.85) 100%); }
+  .ink { background: radial-gradient(120% 80% at 50% 30%, #2a241d 0%, var(--ink) 70%); }
+  .grain { position: absolute; inset: 0; opacity: .08; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>"); }
+
+  /* Header + type */
+  .top { position: absolute; top: 200px; left: 70px; right: 70px; }
+  .kicker { font-size: 30px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-lt); margin-bottom: 26px; }
+  .step { display: inline-block; font-size: 30px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); background: var(--gold); padding: 12px 24px; margin-bottom: 28px; }
+  .headline { font-family: 'Playfair', Georgia, serif; font-weight: 500; font-size: 88px; line-height: 1.06; letter-spacing: -.01em; white-space: pre-line; text-shadow: 0 4px 30px rgba(0,0,0,.45); }
+  .headline.center { text-align: center; }
+  .badge { position: absolute; left: 70px; top: 112px; display: flex; align-items: center; gap: 12px; font-size: 29px; font-weight: 600; letter-spacing: .04em; color: #fff;
+    background: rgba(12,10,8,.62); border: 1px solid rgba(255,255,255,.28); padding: 9px 18px; border-radius: 999px; backdrop-filter: blur(6px); }
+  .badge i { width: 11px; height: 11px; border-radius: 50%; background: var(--gold); display: inline-block; }
+  .chips { display: flex; gap: 16px; margin-top: 34px; }
+  .chip { font-size: 28px; letter-spacing: .16em; text-transform: uppercase; padding: 14px 30px; border: 1.5px solid rgba(255,255,255,.55); background: rgba(12,10,8,.4); }
+  .chip.gloss { border-color: var(--gold-lt); background: linear-gradient(135deg, rgba(214,183,122,.4), rgba(214,183,122,.08)); }
+
+  /* Captions */
+  #cap { position: absolute; left: 80px; right: 80px; top: 1330px; text-align: center; z-index: 50; }
+  #cap span.box { display: inline; font-size: 54px; line-height: 1.38; font-weight: 800; letter-spacing: -.005em;
+    background: rgba(10,8,6,.72); box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 6px 18px; border-radius: 10px; }
+  #cap b { font-weight: 800; color: #fff; transition: none; }
+  #cap b.on { color: var(--gold-lt); }
+  #cap b.done { color: #fff; }
+
+  /* Pillars */
+  .pillars { position: absolute; left: 70px; right: 70px; top: 640px; display: grid; gap: 26px; }
+  .pillar { display: grid; grid-template-columns: 96px 1fr; align-items: center; padding: 30px 34px; background: rgba(29,25,21,.82); border: 1px solid rgba(197,160,89,.35); }
+  .pillar .n { font-size: 30px; font-weight: 700; letter-spacing: .2em; color: var(--gold); }
+  .pillar h3 { font-family: 'Playfair', serif; font-weight: 500; font-size: 58px; }
+  .pillar p { font-size: 29px; color: rgba(255,255,255,.72); margin-top: 6px; }
+
+  /* Rule cards */
+  .cards { position: absolute; left: 70px; right: 70px; top: 560px; display: grid; gap: 34px; }
+  .card { padding: 48px 48px; background: var(--bone); color: #1d1915; border-left: 10px solid #3f7a4f; }
+  .card.warn { border-left-color: #a0453a; }
+  .card h4 { font-family: 'Playfair', serif; font-weight: 500; font-size: 62px; margin-bottom: 12px; }
+  .card h4 em { font-style: normal; font-family: 'Inter', sans-serif; font-weight: 800; margin-right: 14px; }
+  .card.ok h4 em { color: #3f7a4f; } .card.warn h4 em { color: #a0453a; }
+  .card p { font-size: 40px; line-height: 1.4; color: #4a4239; }
+
+  /* End card */
+  .end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 250px 80px 0; }
+  .end .logo { width: 400px; height: auto; filter: drop-shadow(0 10px 30px rgba(0,0,0,.5)); }
+  .end .prod { font-family: 'Playfair', serif; font-size: 104px; font-weight: 500; line-height: 1; margin-top: 46px; }
+  .end .prod small { display: block; font-family: 'Inter'; font-size: 30px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-lt); margin-bottom: 22px; font-weight: 600; }
+  .end .hl { font-size: 46px; line-height: 1.25; margin-top: 44px; color: rgba(255,255,255,.9); max-width: 860px; }
+  .end .cta { margin-top: 48px; background: var(--gold); color: var(--ink); font-size: 50px; font-weight: 800; padding: 28px 52px; letter-spacing: .01em; }
+  .end .area { font-size: 28px; color: rgba(255,255,255,.7); margin-top: 26px; letter-spacing: .04em; }
+  .end .fine { position: absolute; left: 80px; right: 80px; bottom: 360px; font-size: 23px; line-height: 1.5; color: rgba(255,255,255,.62); }
+
+  /* Diagram / etch */
+  svg.dg { position: absolute; left: 40px; top: 600px; width: 1000px; height: 640px; overflow: visible; }
+  .dglabel { font: 700 30px Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+  .dgnote { font: 600 34px Inter, sans-serif; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="cap"></div>
+<script>
+const T = window.TIMELINE;            // injected by render.js
+const B = window.BRAND;
+const FPS = 30, XF = 0.35;            // crossfade seconds
+const $ = (h) => { const d = document.createElement('div'); d.innerHTML = h.trim(); return d.firstChild; };
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
+const inout = (x) => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const rise = (el, u, d = 0, dist = 40) => { const k = ease((u - d) / 0.55); el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * dist}px)`; };
+const esc = (s) => (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(\S+-\S+)/g, '<span style="white-space:nowrap">$1</span>');
+
+function header(sc) {
+  return `<div class="top">
+    ${sc.kicker ? `<div class="kicker">${esc(sc.kicker)}</div>` : ''}
+    ${sc.step ? `<div class="step">${esc(sc.step)}</div>` : ''}
+    ${sc.headline ? `<div class="headline">${esc(sc.headline)}</div>` : ''}
+    ${sc.chips ? `<div class="chips">${sc.chips.map(c => `<span class="chip ${c.toLowerCase()}">${c}</span>`).join('')}</div>` : ''}
+  </div>`;
+}
+const badge = (sc) => sc.badge ? `<div class="badge"><i></i>${esc(sc.badge)}</div>` : '';
+
+/* ---------- Stone cross-section SVG pieces ---------- */
+const STONE_DEFS = `<defs>
+  <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1ede5"/><stop offset="1" stop-color="#d8d0c2"/></linearGradient>
+  <linearGradient id="plastic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4e7f2" stop-opacity=".92"/><stop offset="1" stop-color="#93b8cf" stop-opacity=".78"/></linearGradient>
+  <linearGradient id="bond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6b77a" stop-opacity=".95"/><stop offset="1" stop-color="#c5a059" stop-opacity="0"/></linearGradient>
+  <radialGradient id="haze"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>`;
+const STONE = (y) => `<rect x="0" y="${y}" width="1000" height="${640 - y}" fill="url(#stone)" rx="6"/>
+  <path d="M0 ${y + 120} C 220 ${y + 70}, 380 ${y + 230}, 620 ${y + 140} S 900 ${y + 90}, 1000 ${y + 170}" stroke="#b9ad99" stroke-width="4" fill="none"/>
+  <path d="M0 ${y + 250} C 200 ${y + 225}, 460 ${y + 300}, 700 ${y + 245} S 940 ${y + 270}, 1000 ${y + 262}" stroke="#c9bfae" stroke-width="3" fill="none"/>`;
+
+/* ---------- Scene builders: return {el, update(u, dur)} ---------- */
+const B_ = {
+  photo(sc) {
+    const el = $(`<div class="layer"><img class="bg" src="../assets/${sc.src}"><div class="shade"></div>${badge(sc)}${header(sc)}</div>`);
+    const img = el.querySelector('.bg'), top = el.querySelector('.top'), bd = el.querySelector('.badge');
+    const dir = (sc._i % 2) ? 1 : -1;
+    return { el, update(u, d) { const p = u / d;
+      img.style.transform = `scale(${1.12 - 0.08 * p}) translate(${dir * 14 * p}px, ${-10 * p}px)`;
+      rise(top, u, 0.1); if (bd) rise(bd, u, 0.35, 16); } };
+  },
+  clip(sc) {
+    const el = $(`<div class="layer"><img class="bg"><div class="shade"></div>${badge(sc)}${header(sc)}</div>`);
+    const img = el.querySelector('.bg'), top = el.querySelector('.top'), bd = el.querySelector('.badge');
+    let last = '';
+    return { el, async update(u, d) {
+      const n = 181, rate = Math.min(1, (n / FPS) / d);         // slow down if the scene outlasts the clip
+      const f = Math.min(n, 1 + Math.floor(u * FPS * rate));
+      const src = `../build/frames/${sc.clip}/${String(f).padStart(4, '0')}.jpg`;
+      if (src !== last) { img.src = src; last = src; try { await img.decode(); } catch (e) {} }
+      img.style.transform = `scale(${1.04 - 0.03 * (u / d)})`;
+      rise(top, u, 0.1); if (bd) rise(bd, u, 0.3, 16); } };
+  },
+  title(sc) {
+    const el = $(`<div class="layer ink"><img class="bg" src="../assets/photos/carrara-marble-island.webp" style="opacity:.22;filter:blur(3px)"><div class="grain"></div>
+      <div class="top" style="top:560px;text-align:center">
+        <div class="kicker">${esc(sc.kicker)}</div><div class="headline center" style="font-size:96px">${esc(sc.headline)}</div>
+        <div style="width:120px;height:3px;background:var(--gold);margin:46px auto 0" class="rule"></div></div></div>`);
+    const top = el.querySelector('.top'), bg = el.querySelector('.bg'), r = el.querySelector('.rule');
+    return { el, update(u, d) { rise(top, u, 0.1); bg.style.transform = `scale(${1.1 - .06 * u / d})`; r.style.width = `${120 * ease((u - .5) / .6)}px`; } };
+  },
+  pillars(sc) {
+    const P = [['Breathable', 'Moisture vapor can safely escape.'], ['Covalent', 'Chemically cross-links at the molecular level.'], ['Etch-Resistant', 'Time to wipe up wine, lemon & sauce.']];
+    const el = $(`<div class="layer ink"><img class="bg" src="../assets/photos/marble-mirror-finish.webp" style="opacity:.28"><div class="shade"></div><div class="grain"></div>
+      ${header(sc).replace('class="headline"', 'class="headline" style="font-size:112px"')}
+      <div class="pillars">${P.map((p, i) => `<div class="pillar"><span class="n">0${i + 1}</span><div><h3>${p[0]}</h3><p>${p[1]}</p></div></div>`).join('')}</div></div>`);
+    const top = el.querySelector('.top'), ps = [...el.querySelectorAll('.pillar')];
+    return { el, update(u, d) { rise(top, u, 0.05); ps.forEach((p, i) => rise(p, u, 0.5 + i * 0.35 * Math.min(1, d / 3.5), 50)); } };
+  },
+  rule(sc) {
+    const el = $(`<div class="layer ink"><div class="grain"></div>${header({ kicker: 'RexPro Etch Guard', headline: sc.headline })}
+      <div class="cards">
+        <div class="card ok"><h4><em>✓</em>Wiped up during dinner</h4><p>A manageable spill you simply wipe away.</p></div>
+        <div class="card warn"><h4><em>!</em>Left pooling overnight</h4><p>Harsh acids can work through the breathable layer and reach the stone.</p></div>
+      </div></div>`);
+    const top = el.querySelector('.top'), cs = [...el.querySelectorAll('.card')];
+    return { el, update(u, d) { rise(top, u, 0.05); rise(cs[0], u, 0.35, 50); rise(cs[1], u, 0.35 + d * 0.3, 50);
+      cs[0].style.opacity = Math.min(+cs[0].style.opacity, u > d * .45 ? 0.55 + 0.45 * (1 - ease((u - d * .45) / .4)) : 1); } };
+  },
+  end(sc) {
+    const disc = (T.disclosures || []).join(' ');
+    const el = $(`<div class="layer ink"><img class="bg" src="../assets/photos/carrara-marble-island.webp" style="opacity:.16"><div class="grain"></div>
+      <div class="end">
+        <img class="logo" src="../assets/brand/expert-stone-logo.png">
+        <div class="prod"><small>Now available</small>RexPro Etch Guard</div>
+        <div class="hl">${esc(sc.headline)}</div>
+        <div class="cta">Text ${B.phone}</div>
+        <div class="area">Free quotes · Las Vegas · Henderson · Summerlin · <span style="white-space:nowrap">${B.license}</span></div>
+        <div class="fine">Highly etch-resistant, not etch-proof. Wipe spills promptly; harsh acids left for extended periods (such as overnight) can reach the stone. ${disc}</div>
+      </div></div>`);
+    const parts = [...el.querySelectorAll('.end > *')];
+    return { el, update(u) { parts.forEach((p, i) => { if (!p.classList.contains('fine')) rise(p, u, 0.05 + i * 0.12, 30); else p.style.opacity = ease((u - .6) / .5); }); } };
+  },
+
+  /* Etching explainer: an acid drop lands on polished stone and dulls the surface */
+  etch(sc) {
+    const el = $(`<div class="layer ink"><div class="grain"></div>${header(sc)}
+      <svg class="dg" viewBox="0 0 1000 640">${STONE_DEFS}${STONE(260)}
+        <path id="surf" d="" fill="#14110e" stroke="#8a8072" stroke-width="7" stroke-linejoin="round"/>
+        <line x1="0" y1="260" x2="1000" y2="260" stroke="#fff" stroke-width="5" stroke-opacity=".9" id="gloss"/>
+        <g id="ions"></g>
+        <ellipse id="pool" cx="500" cy="262" rx="0" ry="0" fill="#e6c94a" fill-opacity=".75"/>
+        <path id="drop" d="M500 0 C 530 50, 540 80, 500 100 C 460 80, 470 50, 500 0 Z" fill="#e6c94a"/>
+        <text x="500" y="610" text-anchor="middle" class="dgnote" fill="#4a4239" id="lab1">Polished marble</text>
+        <text x="500" y="185" text-anchor="middle" class="dgnote" fill="#e6c94a" id="lab2">Lemon, wine, tomato sauce</text>
+        <text x="500" y="185" text-anchor="middle" class="dgnote" fill="#e08a7e" id="lab3">Acid dissolves the calcite → dull etch</text>
+        <text x="20" y="40" class="dglabel" fill="#d6b77a">Illustration</text>
+      </svg></div>`);
+    const q = (s) => el.querySelector(s), top = q('.top'), drop = q('#drop'), pool = q('#pool'), surf = q('#surf'), gloss = q('#gloss'), ions = q('#ions');
+    for (let i = 0; i < 14; i++) ions.insertAdjacentHTML('beforeend', `<circle r="7" fill="#c9bfae"/>`);
+    const ic = [...ions.children];
+    return { el, update(u, d) {
+      rise(top, u, 0.05);
+      const s = d / 8.5;                                             // scale beats to the VO length
+      const fall = clamp((u - 1.0 * s) / (0.7 * s)), spread = ease((u - 1.7 * s) / (1.2 * s)), eat = ease((u - 2.9 * s) / (3.0 * s)), clear = ease((u - 6.2 * s) / (1.2 * s));
+      drop.style.opacity = fall > 0 && fall < 1 ? 1 : 0; drop.setAttribute('transform', `translate(0 ${fall * fall * 170})`);
+      pool.setAttribute('rx', 230 * spread); pool.setAttribute('ry', 16 * spread); pool.style.opacity = 1 - clear;
+      // etched, roughened bite into the surface
+      const w = 220 * eat, dep = 15 * eat; let path = `M ${500 - w} 258`;
+      for (let x = -w; x <= w; x += 20) { const k = 1 - Math.pow(x / (w || 1), 2); path += ` L ${500 + x} ${258 + dep * k + (Math.abs(Math.round(x / 20)) % 2 ? 3 : 0) * eat}`; }
+      surf.setAttribute('d', w > 1 ? path + ` L ${500 + w} 258 Z` : '');
+      gloss.setAttribute('stroke-dasharray', w > 1 ? `${500 - w} ${2 * w} 2000` : '2000');
+      ic.forEach((c, i) => { const a = (i / 14) * Math.PI * 2, k = clamp((u - 3.2 * s - i * .08 * s) / (2.4 * s));
+        c.setAttribute('cx', 500 + Math.cos(a) * (120 + 60 * k) * (i % 3 ? 1 : .5)); c.setAttribute('cy', 250 - 120 * k * (0.6 + (i % 4) * .2));
+        c.style.opacity = k > 0 ? (1 - k) * (1 - clear) : 0; });
+      q('#lab2').style.opacity = ease((u - .6 * s) / .4) * (1 - ease((u - 2.8 * s) / .4));
+      q('#lab3').style.opacity = ease((u - 3.2 * s) / .5);
+      q('#lab1').textContent = eat > .5 ? 'Dull etch mark' : 'Polished marble';
+    } };
+  },
+
+  /* Cross-section: film/thick coating vs RexPro bond */
+  diagram(sc) {
+    const ours = sc.mode === 'bond' || sc.mode === 'breathe';
+    const el = $(`<div class="layer ink"><div class="grain"></div>${badge(sc)}${header(sc)}
+      <svg class="dg" viewBox="0 0 1000 640">${STONE_DEFS}
+        <text x="0" y="40" class="dglabel" fill="${ours ? '#d6b77a' : '#9dbfd3'}">${ours ? 'RexPro Etch Guard' : 'Plastic film / epoxy / urethane'}</text>
+        ${STONE(240)}
+        <g id="vap"></g>
+        <rect id="film" x="0" y="180" width="1000" height="60" rx="4" fill="url(#plastic)"/>
+        <path id="filmhi" d="M0 184 H1000" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+        <ellipse id="haze" cx="500" cy="262" rx="460" ry="40" fill="url(#haze)" opacity="0"/>
+        <rect id="bondl" x="0" y="240" width="1000" height="0" fill="url(#bond)"/>
+        <g id="links"></g>
+        <line id="bondtop" x1="0" y1="240" x2="1000" y2="240" stroke="#d6b77a" stroke-width="5" opacity="0"/>
+        <text id="note" x="500" y="620" text-anchor="middle" class="dgnote" fill="#4a4239"></text>
+      </svg></div>`);
+    const q = (s) => el.querySelector(s), top = q('.top'), bd = q('.badge'), film = q('#film'), filmhi = q('#filmhi'), vap = q('#vap'), haze = q('#haze'),
+      bondl = q('#bondl'), bondtop = q('#bondtop'), links = q('#links'), note = q('#note');
+    const N = 9;
+    for (let i = 0; i < N; i++) vap.insertAdjacentHTML('beforeend', `<g><circle r="10" fill="#7fa7c0"/><path d="M0 -26 l-12 14 M0 -26 l12 14 M0 -26 v40" stroke="#d6b77a" stroke-width="5" fill="none" stroke-linecap="round"/></g>`);
+    for (let x = 30; x < 1000; x += 56) links.insertAdjacentHTML('beforeend', `<path d="M${x} 240 l14 18 l14 -18 l14 18" stroke="#c5a059" stroke-width="3.5" fill="none" stroke-linecap="round"/>`);
+    const vs = [...vap.children], ls = [...links.children];
+    return { el, update(u, d) {
+      rise(top, u, 0.05); if (bd) rise(bd, u, .3, 16);
+      const showFilm = !ours;
+      film.style.display = filmhi.style.display = showFilm ? '' : 'none';
+      if (sc.mode === 'film') { const k = ease((u - .5) / 1.2); film.setAttribute('y', 60 + 120 * k); filmhi.setAttribute('transform', `translate(0 ${-120 + 120 * k})`); film.style.opacity = filmhi.style.opacity = k; note.textContent = k > .9 ? 'Sits on top of the stone' : ''; }
+      else if (showFilm) { film.setAttribute('y', 180); film.style.opacity = 1; }
+      // vapor
+      vs.forEach((g, i) => {
+        const x = 70 + i * 107, ph = ((u * 0.55 + i * 0.37) % 1);
+        if (sc.mode === 'trap') { const y = 520 - Math.min(ph * 2, 1) * 255; g.setAttribute('transform', `translate(${x} ${y})`);
+          g.querySelector('path').style.display = 'none'; g.querySelector('circle').style.display = ''; g.style.opacity = clamp(u / .6); }
+        else if (sc.mode === 'breathe') { const y = 560 - ph * 560; g.setAttribute('transform', `translate(${x} ${y})`);
+          g.querySelector('circle').style.display = 'none'; g.querySelector('path').style.display = ''; g.style.opacity = Math.sin(ph * Math.PI) * clamp(u / .5); }
+        else g.style.opacity = 0;
+      });
+      haze.setAttribute('opacity', sc.mode === 'trap' ? .9 * ease((u - 1.2) / (d * .6)) : 0);
+      if (sc.mode === 'trap') note.textContent = u > 1.4 ? 'Trapped vapor can cloud the stone' : '';
+      if (ours) {
+        const k = sc.mode === 'bond' ? ease((u - .6) / 1.6) : 1;
+        bondl.setAttribute('height', 46 * k); bondtop.setAttribute('opacity', k);
+        ls.forEach((l, i) => l.style.opacity = sc.mode === 'bond' ? ease((u - 1.2 - i * .07) / .4) : 1);
+        note.textContent = sc.mode === 'bond' ? (k > .9 ? 'Cross-links into the surface' : '') : 'Moisture vapor escapes';
+      }
+      note.setAttribute('fill', sc.mode === 'trap' ? '#a0453a' : '#4a4239');
+    } };
+  },
+};
+
+/* ---------- Build all layers once ---------- */
+const stage = document.getElementById('stage');
+const scenes = T.scenes.map((sc, i) => { sc._i = i; const s = B_[sc.type](sc); stage.appendChild(s.el); return Object.assign(s, sc); });
+
+/* ---------- Captions: chunks of ~5 words, never across scenes ---------- */
+const chunks = [];
+T.scenes.forEach((sc) => {
+  let cur = [];
+  sc.words.forEach((w, j) => { cur.push(w); const end = /[.?!,]$/.test(w.w) && cur.length >= 3; if (cur.length >= 5 || end || j === sc.words.length - 1) { chunks.push(cur); cur = []; } });
+});
+const cap = document.getElementById('cap');
+let lastChunk = -1;
+function captions(t) {
+  let ci = chunks.findIndex((c, i) => t >= c[0].s - 0.05 && t < (chunks[i + 1] ? Math.min(chunks[i + 1][0].s - 0.05, c[c.length - 1].e + 0.6) : c[c.length - 1].e + 0.6));
+  if (ci < 0) { cap.innerHTML = ''; lastChunk = -1; return; }
+  const c = chunks[ci];
+  if (ci !== lastChunk) { cap.innerHTML = `<span class="box">${c.map(w => `<b>${esc(w.w)}</b>`).join(' ')}</span>`; lastChunk = ci; }
+  [...cap.querySelectorAll('b')].forEach((b, i) => { b.className = t >= c[i].s ? (t < c[i].e + 0.05 ? 'on' : 'done') : ''; b.style.opacity = t >= c[i].s - 0.02 ? 1 : 0.45; });
+}
+
+window.renderFrame = async function (t) {
+  const jobs = [];
+  scenes.forEach((s, i) => {
+    const u = t - s.start, d = s.dur;
+    const visible = u >= 0 && u < d + XF;
+    if (!visible) { s.el.style.opacity = 0; s.el.style.zIndex = 0; return; }
+    const inA = i === 0 ? 1 : ease(u / XF);
+    s.el.style.opacity = inA; s.el.style.zIndex = 1 + i;
+    jobs.push(s.update(Math.min(u, d + XF), d));
+  });
+  await Promise.all(jobs);
+  captions(t);
+};
+window.READY = document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.decode().catch(() => {}))));
+</script>
+</body>
+</html>
