@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/anton.woff2") format("woff2"); }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+      .shot { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      .cap {
+        position: absolute; left: 120px; right: 150px; top: 400px;
+        font-family: "Anton", sans-serif; color: #fff; text-align: center;
+        font-size: 76px; line-height: 1.08; letter-spacing: 0.005em;
+        text-shadow: 0 0 2px #000, 0 3px 0 #000, 0 0 18px rgba(0,0,0,.75), 3px 3px 0 #000, -3px 3px 0 #000, 3px -3px 0 #000, -3px -3px 0 #000;
+      }
+      #me { font-size: 120px; top: 330px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="8.8" data-width="1080" data-height="1920">
+      <video id="v1" class="clip shot" src="assets/shot1.mp4" data-start="0" data-duration="6.5" data-track-index="0" muted playsinline></video>
+      <video id="v2" class="clip shot" src="assets/shot2.mp4" data-start="6.5" data-duration="2.3" data-track-index="0" muted playsinline></video>
+      <audio id="aud" src="assets/ref-audio.wav" data-start="0" data-duration="8.71" data-track-index="2"></audio>
+      <div id="hook" class="clip cap" data-start="0" data-duration="6.5" data-track-index="1">“What do you listen to when you forget your headphones?”</div>
+      <div id="me" class="clip cap" data-start="6.5" data-duration="2.3" data-track-index="1">ME:</div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#hook", { opacity: 0, y: 24, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.25, ease: "back.out(2)" }, 0);
+      tl.fromTo("#me", { scale: 1.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.14, ease: "power4.out" }, 6.5);
+      tl.fromTo("#v2", { scale: 1.06 }, { scale: 1, duration: 0.25, ease: "power3.out" }, 6.5);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
