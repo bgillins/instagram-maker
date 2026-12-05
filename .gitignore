@@ -1,3 +1,4 @@
 campaigns/*/build/
 node_modules/
 .DS_Store
+campaigns/*/review-dist/

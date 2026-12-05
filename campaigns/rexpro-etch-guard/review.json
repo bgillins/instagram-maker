@@ -1,0 +1,57 @@
+{
+  "client": "Expert Stone Repair",
+  "client_slug": "expert-stone-repair",
+  "month": "2026-12",
+  "title": "RexPro Etch Guard: five launch videos ready for your review",
+  "intro": "Watch each video, then tap Approve or Needs changes and tell us what you'd change. Your feedback is saved for our team and shapes next month's videos.",
+  "meta": ["Expert Stone Repair · Las Vegas", "December 2026", "Vertical 9:16 for Reels, TikTok & Shorts"],
+  "accent": "#c5a059",
+  "contact": "Brandon",
+  "videos": [
+    {"id": "01-not-a-stain", "title": "That dull spot isn't a stain", "length": "33s",
+     "job": "Explains what etching is, why sealers don't stop it, and introduces RexPro.", "audience": "For new audiences: marble and limestone owners",
+     "tags": ["Real customer photos", "Illustration", "Dramatization"],
+     "primary": "That dull ring on your marble isn't a stain. It's an etch, and a sealer won't stop it. RexPro Etch Guard is a breathable, highly etch-resistant coating for marble, limestone and quartz, so wine, lemon and sauce become spills you wipe away. Text us photos for a free quote. (702) 605-6528",
+     "headline": "That dull spot? It's etching."},
+    {"id": "02-breathable-not-plastic", "title": "Why we don't wrap stone in plastic", "length": "40s",
+     "job": "Animated cross-section: films and thick coatings vs. a breathable bond. No brand names.", "audience": "For people comparing protection options",
+     "tags": ["Illustration", "Job photo"],
+     "primary": "Films and thick epoxy or urethane coatings sit on top of your stone, and they can trap moisture underneath. RexPro Etch Guard bonds into the surface, so your counters still breathe and still look and feel like natural stone. Matte or gloss. Free quotes in Las Vegas, Henderson & Summerlin.",
+     "headline": "Etch protection without the plastic look"},
+    {"id": "03-dinner-party", "title": "Wipe it up. Keep the party going.", "length": "27s",
+     "job": "The everyday benefit, time to wipe up spills, plus the one overnight-acid rule.", "audience": "For new audiences: lifestyle",
+     "tags": ["Dramatization"],
+     "primary": "Red wine. Lemon. Tomato sauce. On marble, that's usually a panic moment. RexPro Etch Guard gives you time to wipe it up. One rule: don't leave harsh acids sitting overnight. Text us photos for a free quote.",
+     "headline": "Host on marble without the panic"},
+    {"id": "04-restore-then-protect", "title": "Restore first, then protect", "length": "34s",
+     "job": "Your real job photos, step by step: assess, restore, protect, cure and care.", "audience": "For people who've visited the site or engaged",
+     "tags": ["Job photos", "Before / after (restoration)"],
+     "primary": "We don't coat over damage. We test your stone, hone and polish out the etch marks and stains, then apply RexPro Etch Guard in matte or gloss, and leave you a simple care card. Licensed (NV-0088050), IICRC-certified, local to Las Vegas.",
+     "headline": "Restore first. Then protect."},
+    {"id": "05-one-honest-rule", "title": "The honest truth about etch protection", "length": "29s",
+     "job": "Sets expectations: highly etch-resistant, not etch-proof.", "audience": "For people who visited the RexPro page or asked for a quote",
+     "tags": ["Dramatization"],
+     "primary": "Straight talk: RexPro Etch Guard is highly etch-resistant, not etch-proof. Wipe spills when you see them and they wipe away. Leave harsh acids pooling overnight and they can reach the stone. That's the trade for a coating that lets your stone breathe. Questions? Text us photos.",
+     "headline": "Highly etch-resistant. Not etch-proof."}
+  ],
+  "compliance": {
+    "doneTitle": "Compliance already built in",
+    "done": [
+      "No competitor named, and \"anti-etch\" is never used. Comparisons are about product types and say \"can\", not \"will\".",
+      "Left out of the ads: the mold/bacteria line, \"eventual degradation\", films \"melting\", and \"Finally\". These are claims a competitor could challenge.",
+      "AI scenes are labeled \"Dramatization\", animations \"Illustration\", and the before/after is labeled as restoration, not RexPro performance.",
+      "The overnight-acid rule is on every end card and spoken in videos 3 and 5. The wording is \"highly etch-resistant\", never \"etch-proof\".",
+      "NV license NV-0088050 is on every end card, and captions are burned in."
+    ],
+    "todoTitle": "Needs your sign-off before ads run",
+    "todo": [
+      "Get proof from the coating maker: data sheets and test results for \"covalent bond\" (to marble and limestone), \"breathable\", and \"highly etch-resistant\".",
+      "Film a real side-by-side test (coated vs. uncoated marble, lemon and wine, then wipe) to replace the AI wipe shot.",
+      "Run a trademark search on \"RexPro\" and \"Etch Guard\".",
+      "Confirm the job photos are yours. We'll turn on the platform's \"AI-generated\" label for videos 1, 3 and 5.",
+      "No warranty, lifespan or price claims until written warranty language exists."
+    ]
+  },
+  "copyNote": "Suggested captions for paid ads. CTA button: Send Message or Call Now.",
+  "footer": "Prepared by Bowtie Effect for Expert Stone Repair. Scenes marked \"Dramatization\" were generated with Higgsfield; narration and music with ElevenLabs."
+}

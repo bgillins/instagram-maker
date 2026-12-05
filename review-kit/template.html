@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, premium, confident; a monthly review sheet from the agency to a business owner
+   IDEA: a contact sheet of phones laid out for sign-off, with a margin for notes
+   PICTURE: the month's videos themselves, playable, in phone frames
+   COLOUR and TYPE: ink ground, gold accent (per-client accent from review.json), bone cards; Playfair titles, Inter body
+   LAYOUT: title + progress, phone rail with verdict + notes under each, general feedback, compliance, ad copy */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#14110e);--panel:light-dark(#fffdf9,#1d1915);--ink:light-dark(#1d1915,#f2ede4);--soft:light-dark(#5d544a,#b9b0a3);--line:light-dark(#e3dbcd,#332c25);--gold:#c5a059;--gold2:light-dark(#8e6c2c,#d6b77a);--warn:light-dark(#9a3f34,#e08a7e);--ok:light-dark(#3f7a4f,#8cc49a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px}h3{font-size:21px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:68ch;margin:14px 0 0;font-size:17px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:14px;color:var(--soft)}.meta b{color:var(--ink);font-weight:600}
+.prog{margin-top:22px;max-width:520px}.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;display:flex}.bar i{display:block;height:100%}
+.prog p{margin:8px 0 0;font-size:14px;color:var(--soft)}
+#save{margin-top:14px;font-size:14px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);max-width:680px}
+#save.bad{border-color:var(--warn)}
+.rail{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:thin;align-items:flex-start}
+.v{flex:0 0 min(310px,80vw);scroll-snap-align:start;display:flex;flex-direction:column}
+.phone{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#000;border:6px solid #0b0a08;box-shadow:0 22px 50px -18px rgba(0,0,0,.55),0 0 0 1px var(--line)}
+.phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+.v .n{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--gold2);margin:16px 0 4px}
+.st{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;border:1px solid var(--line);color:var(--soft)}
+.st.approved{background:var(--ok);color:#fff;border-color:transparent}.st.changes{background:var(--warn);color:#fff;border-color:transparent}
+.v h3{margin-bottom:6px}.v p{margin:0;color:var(--soft);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tag{font-size:12.5px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;color:var(--soft)}
+.verdict{display:flex;gap:8px;margin-top:14px}
+button{font:600 14px Inter,sans-serif;cursor:pointer;color:var(--ink)}
+.verdict button,.send{flex:1;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel)}
+.verdict button[aria-pressed=true].a{background:var(--ok);color:#fff;border-color:transparent}.verdict button[aria-pressed=true].c{background:var(--warn);color:#fff;border-color:transparent}
+textarea{width:100%;min-height:84px;margin-top:10px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:16px/1.45 Inter,sans-serif;resize:vertical}
+.send{width:100%;margin-top:8px;background:var(--gold);color:#1d1915;border-color:transparent}
+.send:disabled{opacity:.5;cursor:default}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.thread{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+.thread li{font-size:14px;padding:10px 12px;border-radius:10px;background:var(--panel);border:1px solid var(--line)}
+.thread .who{font-size:12.5px;color:var(--soft);display:block;margin-bottom:2px}
+.thread .k{font-weight:600}.thread .k.approved{color:var(--ok)}.thread .k.changes{color:var(--warn)}
+.nav{display:flex;gap:10px;justify-content:flex-end;margin-bottom:12px}.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card ol,.card ul{margin:0;padding-left:20px}.card li{margin:0 0 12px}.card li:last-child{margin:0}
+.done li::marker{color:var(--ok)}.todo li::marker{color:var(--warn);font-weight:700}
+.copy{display:grid;gap:14px}.ad{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.ad h3{font-size:19px;margin-bottom:8px}.ad .hl{font-weight:600;margin:10px 0 0}.ad p{margin:0}
+.ad .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ad button{min-height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:transparent;font-size:13px}
+.gen{max-width:760px}.foot{font-size:14px;color:var(--soft)}
+#loading{padding:80px 20px;text-align:center;color:var(--soft)}
+</style>
+</head>
+<body>
+<div id="loading">Loading this month's videos…</div>
+<div id="app" hidden>
+<header class="band"><div class="wrap">
+  <h1 id="title"></h1>
+  <p class="lede" id="intro"></p>
+  <div class="meta" id="meta"></div>
+  <div class="prog"><div class="bar" id="bar"></div><p id="progtxt"></p></div>
+  <div id="save">Connecting so your feedback is saved…</div>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="nav"><button id="prev" aria-label="Previous video">←</button><button id="next" aria-label="Next video">→</button></div>
+  <div class="rail" id="rail"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap gen">
+  <h2>Anything else for next month?</h2>
+  <p class="foot" style="margin:0">Ideas, topics you want covered, a job worth filming, what you liked or didn't. It all shapes next month's videos.</p>
+  <textarea id="gtext" placeholder="For example: more before-and-afters, less music, mention Henderson…"></textarea>
+  <button class="send" id="gsend">Send feedback</button>
+  <button class="send cm" id="gcm" hidden>Leave a comment</button>
+  <ul class="thread" id="gthread"></ul>
+</div></section>
+
+<section class="band" id="compsec" hidden><div class="wrap grid" id="comp"></div></section>
+
+<section class="band" id="copysec" style="padding-top:0" hidden><div class="wrap">
+  <h2>Ad copy</h2>
+  <p class="foot" id="copynote"></p>
+  <div class="copy" id="copy" style="margin-top:16px"></div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap"><p class="foot" id="foot"></p></div></footer>
+</div>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ago=ms=>{const d=(Date.now()-ms)/1000;if(d<60)return'just now';if(d<3600)return Math.floor(d/60)+' min ago';if(d<86400)return Math.floor(d/3600)+' h ago';return new Date(ms).toLocaleDateString(undefined,{month:'short',day:'numeric'})};
+const local={get(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let R,db=null,user=null,me=null,cm=null,FB=[],names={};
+
+function setSave(msg,bad){const s=$('save');s.textContent=msg;s.classList.toggle('bad',!!bad)}
+
+function render(){
+  const V=R.videos;
+  const latest={};FB.filter(f=>f.kind!=='note').forEach(f=>{if(!latest[f.video]||f.at>latest[f.video].at)latest[f.video]=f});
+  const nA=V.filter(v=>latest[v.id]?.kind==='approved').length,nC=V.filter(v=>latest[v.id]?.kind==='changes').length;
+  $('bar').innerHTML=`<i style="width:${nA/V.length*100}%;background:var(--ok)"></i><i style="width:${nC/V.length*100}%;background:var(--warn)"></i>`;
+  $('progtxt').textContent=`${nA} approved · ${nC} need changes · ${V.length-nA-nC} not reviewed yet`;
+  V.forEach(v=>{
+    const card=document.getElementById('v-'+v.id),l=latest[v.id];
+    const st=card.querySelector('.st');st.className='st '+(l?l.kind:'');st.textContent=l?(l.kind==='approved'?'Approved':'Needs changes'):'Not reviewed';
+    card.querySelector('.a').setAttribute('aria-pressed',l?.kind==='approved');card.querySelector('.c').setAttribute('aria-pressed',l?.kind==='changes');
+    card.querySelector('.thread').innerHTML=thread(v.id);
+  });
+  $('gthread').innerHTML=thread('general');
+}
+function who(id){if(!id)return'Someone';if(id===me)return'You';return names[id]||'Someone'}
+function thread(vid){
+  return FB.filter(f=>f.video===vid&&(f.text||f.kind!=='note')).sort((a,b)=>b.at-a.at).slice(0,8).map(f=>{
+    const k=f.kind==='approved'?'Approved':f.kind==='changes'?'Needs changes':'';
+    return `<li><span class="who">${esc(who(f.by))} · ${esc(ago(f.at))}</span>${k?`<span class="k ${f.kind}">${k}</span>${f.text?' · ':''}`:''}${esc(f.text)}</li>`}).join('');
+}
+async function resolveNames(){if(!user)return;const ids=[...new Set(FB.map(f=>f.by).filter(Boolean))];if(!ids.length)return;
+  try{const ps=await user.profiles(ids);ids.forEach(id=>{names[id]=(ps&&ps[id]&&ps[id].name)||''})}catch(e){}render()}
+
+async function send(video,kind,text){
+  const rec={video,kind,text:(text||'').trim().slice(0,2000),at:Date.now(),by:me||null,month:R.month||''};
+  if(db){
+    try{await db.collection('feedback').doc(rec.at+'-'+Math.random().toString(36).slice(2,8)).set(rec);setSave('Saved. Thank you, your feedback goes straight to the team.');return true}
+    catch(e){setSave('That didn’t save. You may only have view access to this page. Please text your feedback instead, or ask for edit access.',true);return false}
+  }
+  const k='rv-'+(R.client||'')+'-'+(R.month||'');const all=local.get(k);all.push(rec);local.set(k,all);FB=all;render();
+  setSave('Saved on this device only. To make sure the team sees it, please also text your notes.',true);return true;
+}
+
+function build(){
+  document.title=(R.client?R.client+' · ':'')+'Video Review';
+  if(R.accent)document.documentElement.style.setProperty('--gold',R.accent);
+  $('title').textContent=R.title;$('intro').textContent=R.intro||'';
+  $('meta').innerHTML=(R.meta||[]).map(m=>`<span>${esc(m)}</span>`).join('');
+  $('rail').innerHTML=R.videos.map((v,i)=>`<article class="v" id="v-${esc(v.id)}">
+    <div class="phone"><video controls playsinline preload="metadata" poster="${esc(v.id)}.jpg"><source src="${esc(v.id)}.mp4" type="video/mp4"></video></div>
+    <div class="n"><span>Video ${i+1}${v.length?' · '+esc(v.length):''}</span><span class="st">Not reviewed</span></div>
+    <h3>${esc(v.title)}</h3>${v.job?`<p>${esc(v.job)}</p>`:''}${v.audience?`<p style="margin-top:6px">${esc(v.audience)}</p>`:''}
+    ${v.tags?`<div class="tags">${v.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>`:''}
+    <div class="verdict"><button class="a" aria-pressed="false">Approve</button><button class="c" aria-pressed="false">Needs changes</button></div>
+    <textarea placeholder="What would you change? Optional for approvals." aria-label="Notes on ${esc(v.title)}"></textarea>
+    <button class="send">Send note</button>
+    <button class="send cm" hidden>Comment on this video</button>
+    <ul class="thread"></ul></article>`).join('');
+  R.videos.forEach(v=>{const c=document.getElementById('v-'+v.id),ta=c.querySelector('textarea');
+    const go=async(kind,btn)=>{btn.disabled=true;const ok=await send(v.id,kind,ta.value);btn.disabled=false;if(ok)ta.value=''};
+    c.querySelector('.a').onclick=e=>go('approved',e.currentTarget);
+    c.querySelector('.c').onclick=e=>{if(!ta.value.trim()){ta.focus();ta.placeholder='Tell us what to change, then tap Needs changes again.';return}go('changes',e.currentTarget)};
+    c.querySelector('.send').onclick=e=>{if(ta.value.trim())go('note',e.currentTarget)};});
+  $('gsend').onclick=async e=>{const t=$('gtext').value;if(!t.trim())return;e.currentTarget.disabled=true;const ok=await send('general','note',t);e.currentTarget.disabled=false;if(ok)$('gtext').value=''};
+  if(R.compliance){$('compsec').hidden=false;$('comp').innerHTML=
+    `<div class="card done"><h2>${esc(R.compliance.doneTitle||'Already handled')}</h2><ul>${R.compliance.done.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`+
+    `<div class="card todo"><h2>${esc(R.compliance.todoTitle||'Needs your sign-off')}</h2><ol>${R.compliance.todo.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>`}
+  const ads=R.videos.filter(v=>v.primary);
+  if(ads.length){$('copysec').hidden=false;$('copynote').textContent=R.copyNote||'';
+    $('copy').innerHTML=ads.map(v=>`<div class="ad"><div class="row"><h3>${esc(v.title)}</h3><button data-id="${esc(v.id)}">Copy</button></div><p>${esc(v.primary)}</p>${v.headline?`<p class="hl">Headline: ${esc(v.headline)}</p>`:''}</div>`).join('');
+    $('copy').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=R.videos.find(x=>x.id===b.dataset.id);
+      navigator.clipboard.writeText(v.primary+(v.headline?'\n\nHeadline: '+v.headline:'')).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)}).catch(()=>{b.textContent='Select text to copy'})})}
+  $('foot').textContent=R.footer||'';
+  document.querySelectorAll('video').forEach(vd=>vd.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==vd)o.pause()})));
+  const rail=$('rail'),step=d=>rail.scrollBy({left:d*(rail.querySelector('.v').offsetWidth+24),behavior:'smooth'});
+  $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+  document.addEventListener('keydown',e=>{if(e.target.closest('video,button,textarea'))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+  $('loading').hidden=true;$('app').hidden=false;render();
+}
+
+async function connect(){
+  const timer=setTimeout(()=>{if(!db)fallback()},10000);
+  try{
+    const c=window.claude;db=c?await c.use('db'):null;user=c?await c.use('user'):null;
+    cm=c?await c.use('comments'):null;
+    if(user){try{me=await user.id()}catch(e){}}
+    let canW=null;if(user){try{canW=await user.can('data.write')}catch(e){}}
+    clearTimeout(timer);
+    if(db&&canW===false){commentMode();
+      db.collection('feedback').orderBy('at').onSnapshot(snap=>{FB=snap.docs.map(d=>d.data()).filter(f=>!R.month||f.month===R.month);render();resolveNames()},()=>{});
+      return}
+    if(!db){fallback();return}
+    setSave('Your feedback is saved and shared with the team.');
+    db.collection('feedback').orderBy('at').onSnapshot(snap=>{FB=snap.docs.map(d=>d.data()).filter(f=>!R.month||f.month===R.month);render();resolveNames()},()=>setSave('Couldn’t load earlier feedback. New notes still save.',true));
+  }catch(e){clearTimeout(timer);fallback()}
+}
+function fallback(){db=null;FB=local.get('rv-'+(R.client||'')+'-'+(R.month||''));render();
+  if(cm){commentMode();return}
+  setSave('Feedback can’t be shared from this view. Sign in to Claude to save it for the team, or text your notes'+(R.contact?' to '+R.contact:'')+'.',true)}
+function commentMode(){
+  document.querySelectorAll('.verdict,.v textarea,.v .send:not(.cm),#gtext,#gsend').forEach(e=>e.hidden=true);
+  if(!cm){setSave('This page is view-only for you. Please text your feedback'+(R.contact?' to '+R.contact:'')+'.',true);return}
+  setSave('Tap “Comment on this video” under any video to leave feedback. Say “approved” or what you’d change. Comments go straight to the team.');
+  document.querySelectorAll('.cm').forEach(b=>{b.hidden=false;b.onclick=async()=>{
+    const el=b.id==='gcm'?b.parentElement:b.closest('.v');
+    try{await cm.openComposer({element:el})}catch(e){setSave('Couldn’t open comments here. Please text your feedback'+(R.contact?' to '+R.contact:'')+'.',true)}}});
+}
+
+fetch('review.json').then(r=>r.json()).then(j=>{R=j;build();connect()}).catch(()=>{$('loading').textContent='Couldn’t load this review. Please refresh.'});
+}
+</script>
+</body>
+</html>
