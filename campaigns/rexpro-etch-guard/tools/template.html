@@ -120,8 +120,9 @@ const B_ = {
     const img = el.querySelector('.bg'), top = el.querySelector('.top'), bd = el.querySelector('.badge');
     let last = '';
     return { el, async update(u, d) {
-      const n = 181, rate = Math.min(1, (n / FPS) / d);         // slow down if the scene outlasts the clip
-      const f = Math.min(n, 1 + Math.floor(u * FPS * rate));
+      const off = Math.round((sc.clipStart || 0) * FPS), n = 181 - off;
+      const rate = Math.min(1, (n / FPS) / d);                   // slow down if the scene outlasts the clip
+      const f = Math.min(181, off + 1 + Math.floor(u * FPS * rate));
       const src = `../build/frames/${sc.clip}/${String(f).padStart(4, '0')}.jpg`;
       if (src !== last) { img.src = src; last = src; try { await img.decode(); } catch (e) {} }
       img.style.transform = `scale(${1.04 - 0.03 * (u / d)})`;

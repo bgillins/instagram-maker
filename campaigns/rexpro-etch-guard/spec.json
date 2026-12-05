@@ -57,7 +57,7 @@
           "vo": "Red wine." },
         { "type": "clip", "clip": "lemon", "badge": "Dramatization", "headline": "Lemon juice.",
           "vo": "Lemon juice." },
-        { "type": "clip", "clip": "party", "badge": "Dramatization", "headline": "Tomato sauce.",
+        { "type": "clip", "clip": "party", "clipStart": 1.9, "badge": "Dramatization", "headline": "Tomato sauce.",
           "vo": "Tomato sauce. On marble, that's usually a panic moment." },
         { "type": "clip", "clip": "wipe", "badge": "Dramatization", "headline": "Time to wipe it up.",
           "vo": "RexPro Etch Guard is highly etch-resistant, so you get time to wipe it up, without the panic." },
