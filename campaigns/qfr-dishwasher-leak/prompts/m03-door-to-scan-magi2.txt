@@ -1,0 +1,33 @@
+SYNOPSIS: daytime in a lived-in residential kitchen with dark brown wood cabinets. A restoration technician, seen only as his own right hand and forearm, has the sink cabinet door just cracked open. He slowly swings the door fully open, lowers himself to the floor and leans in. His hand comes back holding a black thermal moisture meter and reaches into the white cabinet interior, aiming it at the back corner beside the dishwasher, where a small red laser dot lands on the wall above the wet floor of the cabinet. It plays like one patient, exact move in a quiet operation: the moment the source is found.
+
+1 shot. Total 10 seconds, shot 1 0–10s. One continuous take, no cuts, no transitions, no jump in the picture at any point. Real-time throughout, every movement slow, deliberate and unhurried, no slow motion, no speed ramping, no fast motion.
+
+Style: photorealistic live-action handheld phone footage on a real job site, high dynamic range, with a restrained cinematic spy-thriller polish: slightly deepened shadows, cool steel-teal in the dark areas and warm gold on skin and wood. NOT a 3D render, NOT a game engine, NOT a cartoon. First-person and close to the work. Matte surfaces, worn materials, no digital gloss. Skin at pore level with fine arm hair, natural asymmetry, no smoothing. Real-time 24fps, true 180-degree shutter, genuine motion blur on the moving hand. No flicker, no warping, no morphing, no frame interpolation.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind added anywhere in frame at any point. No captions, no subtitles, no burned-in dialogue, no auto-captions, no karaoke text, no lower thirds, no titles, no credits, no watermarks, no logos, no timecode, no UI or social-media overlays.
+
+ONE UNBROKEN MOVE — CRITICAL: the camera travels the whole way from the first frame to the last frame in a single smooth physical move, like a person lowering themselves to the floor and leaning into the cabinet. The picture never cuts, never jumps, never dissolves, never swaps to a different view. Every object stays solid and keeps its shape as the view changes. The cabinet is dark brown wood in every frame, never white on the outside. The two cabinet door knobs are identical round silver knobs at exactly the same height.
+
+THE HAND AND THE METER — CRITICAL: only the technician's own bare RIGHT forearm and hand appear, entering from the bottom-left of frame, attached to the camera's body: light skin, light arm hair, a thin red string bracelet on the RIGHT wrist, no glove, no sleeve. Natural proportions, a normal-length forearm, the arm never stretching. From 0 to 4 seconds the RIGHT hand is empty and opens the door. It leaves the bottom of frame at second 4 and returns at second 6 holding one black handheld meter with a small glowing colour screen. No second hand, no face, no other person.
+
+THE SOUND — CRITICAL: no audio of any kind. No music, no score, no words, no humming, no ambient pad, no drone, no swell.
+
+GEOMETRY: the stainless dishwasher is built into the cabinet run on the left; the sink cabinet is immediately to its right. Its left door is hinged on its left edge, next to the dishwasher, and swings out toward the camera and to the left. Inside: a flat white floor panel, white side walls, the dark underside of the sink and black drain plumbing at upper right, a rough opening in the back-left corner toward the dishwasher. The technician starts crouched 60cm in front of the door and ends kneeling with the camera about 50cm above the floor, looking down and in through the open doorway, the open brown door with its steel hinge standing along the left edge of frame.
+
+FIRST FRAME: exactly the first frame, the hand on the knob with the door already cracked open. No empty establishing hold.
+
+SHOT 1 (0–10s, 63° / 35mm, handheld first-person, starting at knob height facing the cabinet front, then sinking and pushing forward to look down into the cabinet): the RIGHT hand slowly pulls the door all the way open until it stands wide to the left, 0–4s; the hand lets go and drops out of the bottom of frame while the view sinks and eases forward toward the open doorway, the white interior and black plumbing coming into view, 4–6s; the RIGHT hand rises back in from the bottom-left holding the meter and reaches slowly into the cabinet, aiming it at the back-left corner, a small red laser dot settling on the white wall, 6–9s; the hand holds the meter dead still on the reading, 9–10s. The move ends exactly on the last frame.
+No stabilized glide, no floaty drone; the move physical and continuous, real body weight and breath.
+
+LIGHT: soft daylight from a window above and behind the camera's right, the same direction and temperature throughout; the cabinet interior is dimmer than the room, lit by the daylight spilling through the doorway. The meter screen throws a faint coloured glow on the fingers. Every surface readable, no black silhouettes.
+COLOUR: ~70% dark brown cabinet wood and the white cabinet interior; ~20% brushed stainless steel, black plumbing and grey floor; ~10% the red laser dot, the red bracelet and the meter screen's colours.
+
+ATMOSPHERE: clean indoor air, full clarity from the lens to the back of the cabinet, blacks holding detail around the plumbing. Low macro contrast, high micro contrast: razor detail on wood grain, the steel hinge, white panel scuffs and skin.
+
+PHYSICS: the door swings on its side hinges with slight resistance and stays where the hand leaves it. The meter is a dense palm-sized tool held with real weight, the wrist steady. The laser dot is one small sharp red point that moves only when the meter moves. Nothing floats, nothing slides without traction, nothing passes through anything.
+
+ACTING: hands only, calm, exact and practiced. THE STILL HAND: once the laser dot lands, the hand freezes on it for a full beat. No fumbling, no flourish.
+
+AUDIO: none.
+
+LOCKS: the sequence runs in order — door swings fully open, hand leaves frame, view sinks and leans in, hand returns with the meter, meter reaches into the cabinet, laser dot lands, hold. Cuts: zero. Meters: one, in frame only from second 6. Laser dots: one. Hands: one, the right, red bracelet on its wrist. Doors opened: one. Faces: zero. People: one. Cabinet exterior dark brown in every frame. Skin true and matte, fine even pore texture, never plastic. No CGI, no AI smoothness, no frozen posing.
