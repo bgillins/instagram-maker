@@ -22,3 +22,7 @@
   - Manufacturer data for "covalent bond", "breathable" and "highly etch-resistant".
   - A real side-by-side demo to replace the AI wipe shot.
   - A trademark search on "RexPro" and "Etch Guard".
+
+## Other videos
+
+- 2026-12 "Another leak" meme Reel: `campaigns/esr-another-leak/` (HyperFrames). Not on the review page yet.
