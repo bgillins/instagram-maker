@@ -59,87 +59,91 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1080" data-height="1920">
-      <!-- Hold/snap timings copied from the reference reel's own rhythm (first 10s), track underneath. -->
-      <img   id="h01" class="clip shot" src="media/h01-hand.jpg"     data-start="0"    data-duration="0.1"  data-track-index="0" />
-      <video id="s01" class="clip shot" src="media/s01-setdown.mp4"  data-start="0.1"  data-duration="0.4"  data-track-index="0" muted playsinline></video>
-      <img   id="h02" class="clip shot" src="media/h02-meter.jpg"    data-start="0.5"  data-duration="1.8"  data-track-index="0" />
-      <video id="s02" class="clip shot" src="media/s02-wake.mp4"     data-start="2.3"  data-duration="0.67" data-track-index="0" muted playsinline></video>
-      <img   id="h03" class="clip shot" src="media/h03-thermal.jpg"  data-start="2.97" data-duration="0.23" data-track-index="0" />
-      <video id="s03" class="clip shot" src="media/s03-scan.mp4"     data-start="3.2"  data-duration="1"    data-track-index="0" muted playsinline></video>
-      <img   id="h04" class="clip shot" src="media/h04-scan.jpg"     data-start="4.2"  data-duration="0.5"  data-track-index="0" />
-      <video id="s04" class="clip shot" src="media/s04-plastic.mp4"  data-start="4.7"  data-duration="0.3"  data-track-index="0" muted playsinline></video>
-      <img   id="h05" class="clip shot" src="media/h05-contain.jpg"  data-start="5"    data-duration="1.13" data-track-index="0" />
-      <img   id="h06" class="clip shot" src="media/h06-counters.jpg" data-start="6.13" data-duration="2.6"  data-track-index="0" />
-      <img   id="h07" class="clip shot" src="media/h07-dry.jpg"      data-start="8.73" data-duration="1.27" data-track-index="0" />
+    <div id="root" data-composition-id="main" data-start="0" data-duration="19.5" data-width="1080" data-height="1920">
+      <!-- Rough cut v3: MAGI-2 motion clips, speed-ramped in prep-v3.sh (fast start, eases into a near-freeze). Cuts on a 0.5s grid. -->
+      <video id="v01" class="clip shot" src="media/v01-kitchen.mp4" data-start="0" data-duration="2" data-track-index="0" muted playsinline></video>
+      <video id="v02" class="clip shot" src="media/v02-pickup.mp4" data-start="2" data-duration="1" data-track-index="0" muted playsinline></video>
+      <video id="v03" class="clip shot" src="media/v03-door.mp4" data-start="3" data-duration="2" data-track-index="0" muted playsinline></video>
+      <video id="v04" class="clip shot" src="media/v04-aim.mp4" data-start="5" data-duration="1" data-track-index="0" muted playsinline></video>
+      <video id="v05" class="clip shot" src="media/v05-shot.mp4" data-start="6" data-duration="1" data-track-index="0" muted playsinline></video>
+      <video id="v06" class="clip shot" src="media/v06-whip.mp4" data-start="7" data-duration="0.5" data-track-index="0" muted playsinline></video>
+      <video id="v07" class="clip shot" src="media/v07-tape.mp4" data-start="7.5" data-duration="1.5" data-track-index="0" muted playsinline></video>
+      <video id="v08" class="clip shot" src="media/v08-wall.mp4" data-start="9" data-duration="1.5" data-track-index="0" muted playsinline></video>
+      <video id="v09" class="clip shot" src="media/v09-knife.mp4" data-start="10.5" data-duration="2" data-track-index="0" muted playsinline></video>
+      <video id="v10" class="clip shot" src="media/v10-zipper.mp4" data-start="12.5" data-duration="1.5" data-track-index="0" muted playsinline></video>
+      <video id="v11" class="clip shot" src="media/v11-zipwall.mp4" data-start="14" data-duration="1" data-track-index="0" muted playsinline></video>
+      <img id="h07" class="clip shot" src="media/h07-dry.jpg"      data-start="15" data-duration="1" data-track-index="0" />
+      <img id="h06" class="clip shot" src="media/h06-counters.jpg" data-start="16" data-duration="1" data-track-index="0" />
 
-      <div id="flash" class="clip" data-start="0" data-duration="12" data-track-index="1"></div>
+      <div id="flash" class="clip" data-start="0" data-duration="19.5" data-track-index="1"></div>
 
-      <div id="hook" class="cap clip" data-start="0" data-duration="2.3" data-track-index="2">
+      <div id="hook" class="cap clip" data-start="0" data-duration="2" data-track-index="2">
         <div class="num">DISHWASHER LEAK</div><div class="txt">Here's what it actually takes</div>
       </div>
-      <div id="c1" class="cap clip" data-start="2.3" data-duration="1.9" data-track-index="2">
-        <div class="num">STEP 1</div><div class="txt">Map the moisture</div>
+      <div id="c1" class="cap clip" data-start="2" data-duration="3" data-track-index="2">
+        <div class="num">STEP 1</div><div class="txt">Find the moisture</div>
       </div>
-      <div id="c2" class="cap clip" data-start="4.2" data-duration="0.8" data-track-index="2">
-        <div class="num">STEP 2</div><div class="txt">Trace the source</div>
+      <div id="c2" class="cap clip" data-start="5" data-duration="2.5" data-track-index="2">
+        <div class="num">STEP 2</div><div class="txt">Target the source</div>
       </div>
-      <div id="c3" class="cap clip" data-start="5" data-duration="1.13" data-track-index="2">
+      <div id="c3" class="cap clip" data-start="7.5" data-duration="3" data-track-index="2">
         <div class="num">STEP 3</div><div class="txt">Seal off the room</div>
       </div>
-      <div id="c4" class="cap clip" data-start="6.13" data-duration="2.6" data-track-index="2">
-        <div class="num">STEP 4</div><div class="txt">Open it up</div>
+      <div id="c4" class="cap clip" data-start="10.5" data-duration="4.5" data-track-index="2">
+        <div class="num">STEP 4</div><div class="txt">Build the entry</div>
       </div>
-      <div id="c5" class="cap clip" data-start="8.73" data-duration="1.27" data-track-index="2">
+      <div id="c5" class="cap clip" data-start="15" data-duration="1" data-track-index="2">
         <div class="num">STEP 5</div><div class="txt">Dry it out</div>
       </div>
+      <div id="c6" class="cap clip" data-start="16" data-duration="1" data-track-index="2">
+        <div class="num">STEP 6</div><div class="txt">Open it up</div>
+      </div>
 
-      <div class="tag clip"      data-start="0"    data-duration="2.97" data-track-index="3">Dramatization</div>
-      <div class="tag real clip" data-start="2.97" data-duration="0.23" data-track-index="3">Real job photo</div>
-      <div class="tag clip"      data-start="3.2"  data-duration="1.8"  data-track-index="3">Dramatization</div>
-      <div class="tag real clip" data-start="5"    data-duration="5"    data-track-index="3">Real job photo</div>
+      <div class="tag clip"      data-start="0"  data-duration="15" data-track-index="3">Dramatization</div>
+      <div class="tag real clip" data-start="15" data-duration="2"  data-track-index="3">Real job photo</div>
 
-      <div id="endcard" class="clip" data-start="10" data-duration="2" data-track-index="4">
+      <div id="endcard" class="clip" data-start="17" data-duration="2.5" data-track-index="4">
         <div class="logo"><img src="media/logo.png" alt="" /></div>
         <div class="line">Leak? We're on it 24/7</div>
         <div class="phone">888-453-3591</div>
         <div class="small">qualityfirstrestorations.com<br />NV Lic. 91110</div>
       </div>
 
-      <!-- REVIEW ONLY: reference track for timing. Swap for a licensed track before publishing. -->
-      <audio id="music" src="media/ref-track.m4a" data-start="0" data-duration="12" data-volume="1" data-track-index="5"></audio>
+      <!-- Original generated track (assets/music/spy-theme-original.mp3) with shot + whoosh effects mixed in. -->
+      <audio id="music" src="media/v3-audio.m4a" data-start="0" data-duration="19.5" data-volume="1" data-track-index="5"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      const step = "steps(4)"; // stop-motion feel: moves advance in visible steps
+      const step = "steps(4)";
 
-      // Holds land with a small stepped settle, then sit dead still (the "freeze").
-      // Like the reference, a "pause" isn't dead: the frame keeps a slow handheld drift.
-      [["#h02",0.5,1.8],["#h03",2.97,0.23],["#h04",4.2,0.5],["#h05",5,0.97],["#h06",6.43,2.1],["#h07",8.89,1.11]].forEach(([sel,t,d]) => {
-        tl.fromTo(sel, { scale: 1.05 }, { scale: 1.0, duration: 0.13, ease: "steps(2)", immediateRender: false }, t);
-        tl.to(sel, { scale: 1.035, x: -14, y: -10, duration: Math.max(d - 0.13, 0.05), ease: "none" }, t + 0.13);
+      // Real-photo holds: stepped settle, then a slow handheld drift.
+      [["#h07",15,1],["#h06",16,1]].forEach(([sel,t,d]) => {
+        tl.fromTo(sel, { scale: 1.16 }, { scale: 1.0, duration: 0.16, ease: step, immediateRender: false }, t);
+        tl.to(sel, { scale: 1.035, x: -14, y: -10, duration: d - 0.16, ease: "none" }, t + 0.16);
       });
-      // Photo-to-photo snaps: stepped push-ins, like the reference camera lunging at the work.
-      tl.to("#h05", { scale: 1.18, duration: 0.16, ease: step }, 5.97);
-      tl.fromTo("#h06", { scale: 1.2 }, { scale: 1.0, duration: 0.16, ease: step, immediateRender: false }, 6.27);
-      tl.to("#h06", { scale: 1.16, duration: 0.2, ease: step }, 8.53);
-      tl.fromTo("#h07", { scale: 1.16 }, { scale: 1.0, duration: 0.16, ease: step, immediateRender: false }, 8.73);
+      // The "shot": hard punch-in and shake on the recoil, then a white flash.
+      tl.fromTo("#v05", { scale: 1.0 }, { scale: 1.12, duration: 0.08, ease: "steps(2)", immediateRender: false }, 6.08);
+      tl.to("#v05", { x: 18, duration: 0.04, ease: "none" }, 6.16);
+      tl.to("#v05", { x: -14, duration: 0.04, ease: "none" }, 6.2);
+      tl.to("#v05", { x: 0, scale: 1.0, duration: 0.3, ease: "power2.out" }, 6.24);
 
-      [0.5, 2.97, 4.2, 5, 6.13, 8.73].forEach((t) => {
-        tl.fromTo("#flash", { opacity: 0.16 }, { opacity: 0, duration: 0.07, ease: "power2.out", immediateRender: false }, t);
+      const cuts = [2, 3, 5, 6, 7.5, 9, 10.5, 12.5, 14, 15, 16];
+      cuts.forEach((t) => {
+        tl.fromTo("#flash", { opacity: 0.14 }, { opacity: 0, duration: 0.07, ease: "power2.out", immediateRender: false }, t);
       });
+      tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.12, ease: "power2.out", immediateRender: false }, 6.08);
 
-      [["#hook",0],["#c1",2.3],["#c2",4.2],["#c3",5],["#c4",6.13],["#c5",8.73]].forEach(([sel,t]) => {
+      [["#hook",0],["#c1",2],["#c2",5],["#c3",7.5],["#c4",10.5],["#c5",15],["#c6",16]].forEach(([sel,t]) => {
         tl.fromTo(`${sel} .num`, { xPercent: -120, opacity: 0 }, { xPercent: 0, opacity: 1, duration: 0.12, ease: "steps(3)" }, t);
         tl.fromTo(`${sel} .txt`, { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.15, ease: "steps(3)" }, t + 0.03);
       });
 
-      tl.fromTo("#endcard", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 10);
-      tl.fromTo("#endcard .logo", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "steps(3)" }, 10);
-      tl.fromTo("#endcard .line", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.15, ease: "steps(3)" }, 10.4);
-      tl.fromTo("#endcard .phone", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.15, ease: "steps(3)" }, 10.8);
-      tl.fromTo("#endcard .small", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 10.8);
+      tl.fromTo("#endcard", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 17);
+      tl.fromTo("#endcard .logo", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "steps(3)" }, 17);
+      tl.fromTo("#endcard .line", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.15, ease: "steps(3)" }, 17.2);
+      tl.fromTo("#endcard .phone", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.15, ease: "steps(3)" }, 17.35);
+      tl.fromTo("#endcard .small", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 17.35);
 
       window.__timelines["main"] = tl;
       tl.seek(0);
