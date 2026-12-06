@@ -1,0 +1,28 @@
+SYNOPSIS: a kitchen with dark espresso-brown cabinets, the leaking stainless dishwasher pulled out onto the wet plank floor. Seen first-person in a playful 1990s action-game style, the restoration technician hoists a big blue industrial air mover up onto his right shoulder like an oversized cannon and levels it at the dishwasher. It fires one huge blast of air: a white flash, a shock ring of dust and water spray, and the dishwasher is blown straight back and away, gone. When the dust clears the floor where it stood is empty and wet, the open bay under the counter bare. A comic, over-the-top beat with no damage to the room.
+
+1 shot. Total 6 seconds, shot 1 0–6s. One continuous take, no cuts. Real-time, no slow motion.
+
+Style: photorealistic live-action first-person footage with a stylised 1990s action-thriller grade, teal shadows, warm gold highlights, punchy contrast. NOT a cartoon. Matte surfaces. 24fps, true 180-degree shutter, genuine motion blur. No flicker, no warping.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind added anywhere in frame at any point. No captions, no subtitles, no titles, no credits, no watermarks, no logos, no timecode, no crosshair, no HUD, no UI or social-media overlays.
+
+THE BLUE AIR MOVER — CRITICAL: the thing on the shoulder is a real piece of drying equipment: a chunky bright blue moulded-plastic industrial air mover with a round grille outlet about 30cm across and a carry handle. It rests on the technician's own RIGHT shoulder and fills the right edge and lower-right corner of frame, its round outlet pointing forward at the dishwasher, steadied by his bare RIGHT hand with a thin red string bracelet on the wrist. It is a blue plastic fan housing in every frame and never changes into anything else. It blows air only: no fire, no flame, no projectile, no smoke trail.
+
+THE KITCHEN SURVIVES — CRITICAL: the same kitchen and the same camera position throughout: dark espresso-brown shaker cabinets, grey speckled granite counters, granite peninsula on the right, stainless mosaic backsplash, sink and window. Nothing in the room is damaged, scorched or broken. Only the dishwasher leaves. After the blast the room is exactly the last frame: no dishwasher, wet plank floor, empty open bay under the counter.
+
+THE SOUND — CRITICAL: no audio of any kind. No music, no voices, no effects.
+
+FIRST FRAME: exactly the first frame, the dishwasher standing on the wet floor in front of its empty bay.
+
+SHOT 1 (0–6s, 84° / 24mm, handheld first-person at shoulder height, standing 2m from the dishwasher): the blue air mover swings up into the right side of frame and settles on the shoulder, outlet aimed at the dishwasher, 0–2s; a beat of dead-steady aim, 2–3s; at second 3 it fires: the camera kicks back hard, a bright white flash fills the middle of frame for a few frames, a ring of dust and water spray bursts off the floor, and the dishwasher shoots straight backward and vanishes into the burst, 3–4s; the dust and spray thin and settle, revealing the empty wet floor and the bare bay, 4–5s; the air mover lowers out of the bottom-right of frame and the view holds still exactly on the last frame, 5–6s.
+
+LIGHT: daylight from the window above the sink, steady; the white flash is the only light that changes. Every surface readable.
+COLOUR: ~70% dark brown cabinets and wet plank floor; ~20% grey granite, brushed steel; ~10% the bright blue air mover, the white flash, the red bracelet.
+
+PHYSICS: the blast is air: it flattens the water on the floor outward in a ring, lifts a short-lived cloud of fine dust and droplets that falls and clears within a second. The camera recoils once and settles. Nothing burns.
+
+ACTING: hand only, cool and exact. THE STILL HAND: dead steady before the blast.
+
+AUDIO: none.
+
+LOCKS: the sequence runs in order — air mover up on the shoulder, steady aim, one blast with one white flash, dishwasher gone, dust settles, air mover lowers, hold. Blasts: one. Dishwashers after second 4: zero. Fire: zero. Damage to the room: zero. Faces: zero. People: one. No CGI look, no AI smoothness.

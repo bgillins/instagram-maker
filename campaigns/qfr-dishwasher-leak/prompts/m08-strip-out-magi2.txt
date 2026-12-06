@@ -1,0 +1,28 @@
+SYNOPSIS: a kitchen mid-demolition, seen from one fixed spot, played as a brisk stop-motion time-lapse of a restoration crew's tear-out with nobody visible. The dark espresso-brown base cabinets under the granite counter come out one by one, each sliding forward and lifting away, and raw wood 2x4 posts appear in their place to hold the counter up. Then the wet wood-look floor planks peel up row by row from the back wall toward the camera, exposing bare grey concrete. A blue air mover and its black cord land in the foreground. It ends on the stripped room: counters floating on posts, concrete floor, drying started.
+
+1 shot. Total 10 seconds, shot 1 0–10s. One continuous locked-off take, no cuts, no dissolves. A time-lapse: objects move in quick clean steps, the room and light stay steady.
+
+Style: photorealistic live-action phone footage on a real job site, locked-off time-lapse with a stop-motion step to the movement, with a restrained cinematic polish: slightly deepened shadows, cool tone in the darks. NOT a 3D render, NOT a cartoon. Matte surfaces, worn materials, dust. No flicker in the light, no warping of the room.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind added anywhere in frame at any point. No captions, no subtitles, no titles, no credits, no watermarks, no logos, no timecode, no UI or social-media overlays.
+
+THE ROOM STAYS PUT — CRITICAL: the camera never moves. The grey speckled granite counters, the sink, the black faucet, the stainless mosaic backsplash, the upper cabinets, the window with blinds and the granite peninsula on the right stay exactly where they are in every frame and are never removed. Only three things change, in this order: the lower cabinets leave, the wood posts appear, the floor planks leave.
+
+THE ORDER — CRITICAL: cabinets first, floor second. From 0 to 5 seconds only the lower cabinets move: starting from the left, each dark brown cabinet box slides forward out from under the counter and lifts up and out of the top-left of frame, and a raw pale 2x4 wood post stands in its place under the counter edge; four posts by second 5, the white wall and plumbing under the sink visible behind them. From 5 to 9 seconds only the floor moves: the wood-look planks lift away row by row, from the back wall toward the camera, each row flipping up and leaving frame at the bottom, the bare grey concrete with pale trowel marks and dust spreading forward until no plank is left.
+
+NOBODY IS IN THE FRAME — CRITICAL: no people, no hands, no arms, no faces, no shadows of people at any point. The pieces move by themselves, time-lapse style.
+
+THE SOUND — CRITICAL: no audio of any kind. No music, no voices, no effects.
+
+FIRST FRAME: exactly the first frame: the kitchen with the dishwasher already gone, wet plank floor, lower cabinets still in.
+
+SHOT 1 (0–10s, 63° / 35mm, locked-off at chest height, the same framing as the first frame): cabinets slide out and lift away one at a time left to right, a wood post snapping into place after each, 0–5s; floor planks peel up row by row from back to front, concrete spreading toward the camera, 5–9s; a bright blue air mover with a black power cord drops into the bottom edge of frame and settles, the room holding still exactly on the last frame, 9–10s.
+
+LIGHT: daylight from the window above the sink, the same direction and brightness throughout. Every surface readable.
+COLOUR: ~70% grey concrete, white walls and granite; ~20% dark brown cabinets and plank floor, shrinking through the shot; ~10% raw pale wood posts, the blue air mover, brushed steel.
+
+PHYSICS: cabinets are heavy boxes that slide then lift; posts stand plumb and carry the counter; planks are stiff boards that flip up and go. A little dust lifts and settles with each piece. The counter never sags or moves.
+
+AUDIO: none.
+
+LOCKS: the sequence runs in order — cabinets out left to right, posts in, planks up back to front, air mover lands, hold. Cuts: zero. Camera moves: zero. People: zero. Hands: zero. Counters removed: zero. Wood posts at the end: four. No CGI look, no AI smoothness.
