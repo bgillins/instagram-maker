@@ -5,7 +5,7 @@ Footage that isn't tied to one campaign. Pull from here into `campaigns/<campaig
 | File | What it is | Length | Use for | Rights |
 |---|---|---|---|---|
 | `clips/demolition-compilation-source.mp4` | Demolition compilation, 720x1280, ~15 clips (chimneys, silos, towers, interior floor collapse). "ALWAYS SATISFYING" watermark burned in at top. | 1:46 | Source to cut reaction / meme beats from | **Third-party repost, not cleared.** Don't post on a client account until the original creator is found and licensed, or swap in licensed stock. |
-| `clips/water-tower-collapse.mp4` | Water tower tips over and crashes (source 0:27.0–0:31.35), no audio. Watermark band still at the top; crop it in the composition. | 4.35s | "That feeling when they find *another* leak" (replaced by an AI house explosion; not used) | Same as above: not cleared |
+| `clips/water-tower-collapse.mp4` | Water tower tips over and crashes (source 0:27.0–0:31.35), no audio. Watermark band still at the top; crop it in the composition. | 4.35s | "That feeling when they find *another* leak" (not used) | Same as above: not cleared |
 
 ## Shot index for the compilation (source timecodes)
 
@@ -18,3 +18,9 @@ Footage that isn't tied to one campaign. Pull from here into `campaigns/<campaig
 - 0:37.6–1:07 silos, conveyor, chimney
 - 1:07–1:24 office tower and building implosions
 - 1:24–1:46 tunnel blast, quarry blasts
+
+## Client footage
+
+| File | Client | What it is |
+|---|---|---|
+| `clips/qfr-shower-leak-copper-fitting.mp4` | Quality First Restoration | Tech pulls a shower tile and finds a corroded copper tee. 11.3s, no audio. |
