@@ -36,6 +36,12 @@ ramp v08-wall     m05-tape-to-wall.mp4     5.1  10.0 1.45
 ramp v09-knife    m06-knife-to-zipper.mp4  0.0  4.05 1.87
 ramp v10-zipper   m06-knife-to-zipper.mp4  4.12 7.95 1.36
 ramp v11-zipwall  m06-knife-to-zipper.mp4  8.05 12.0 1.19
+ramp v12-pullout  m09-pull-out.mp4         0.0  5.95 2.23
+ramp v13-freed    m09-pull-out.mp4         6.05 8.0  0.77
+ramp v14-aim      m10-blast-strip.mp4      0.0  2.8  1.61
+lin  v15-blast    m10-blast-strip.mp4      2.8  6.0  1.6
+ramp v16-setdown  m11-drying.mp4           0.0  3.95 1.59
+ramp v17-drying   m11-drying.mp4           4.05 8.0  1.49
 hold_photo h07-dry      media/newsletter/2026-11/dishwasher-air-scrubber.webp
 hold_photo h06-counters media/newsletter/2026-11/dishwasher-counter-supports.webp
 cp "$P/logo.png" media/logo.png
@@ -43,7 +49,7 @@ cp "$P/logo.png" media/logo.png
 # Set REF_VIDEO to the reference reel. Without it, falls back to the original generated track.
 REF=${REF_VIDEO:-}
 if [ -n "$REF" ]; then MUSIC="$REF"; else MUSIC=../assets/music/spy-theme-original.mp3; fi
-ffmpeg -v error -y -i "$MUSIC" -i ../assets/sfx/suppressed-shot.mp3 -i ../assets/sfx/whoosh.mp3 \
-  -filter_complex "[0:a]atrim=0:19,volume=0.9,afade=t=out:st=18.2:d=0.8[m];[1]adelay=5210:all=1,volume=1.4[s];[2]adelay=6400:all=1[w];[m][s][w]amix=3:normalize=0,atrim=0:19[o]" \
+ffmpeg -v error -y -i "$MUSIC" -i ../assets/sfx/suppressed-shot.mp3 -i ../assets/sfx/whoosh.mp3 -i ../assets/sfx/air-blast.mp3 \
+  -filter_complex "[0:a]atrim=0:26.1,volume=0.9,afade=t=out:st=25.2:d=0.9[m];[1]adelay=5210:all=1,volume=1.4[s];[2]adelay=6400:all=1[w];[3]adelay=18800:all=1,volume=1.3[b];[m][s][w][b]amix=4:normalize=0,atrim=0:26.1[o]" \
   -map "[o]" -c:a aac -b:a 192k media/v3-audio.m4a
 echo "prep v3 done"; ls media
