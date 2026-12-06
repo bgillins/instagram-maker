@@ -1,0 +1,28 @@
+SYNOPSIS: a moody kitchen graded like a 1990s spy thriller, teal shadows and gold highlights. Seen first-person, a restoration technician holds his black thermal moisture meter straight out in his right hand the way a secret agent holds a sidearm, a red laser dot resting on the stainless dishwasher. He steadies, then "fires": the meter kicks back once in his hand with a hard recoil as the laser pulses bright red on the dishwasher door. He holds the pose for a beat, then the view whips fast to the right into a streak of motion blur.
+
+1 shot. Total 5 seconds, shot 1 0–5s. One continuous take, no cuts. Real-time, no slow motion.
+
+Style: photorealistic live-action first-person footage with a stylised 1990s spy-thriller grade, deep teal shadows, warm gold practical light, strong contrast, slight vignette. NOT a 3D render, NOT a cartoon. Matte surfaces, skin at pore level with fine arm hair. 24fps, true 180-degree shutter, genuine motion blur. No flicker, no warping, no morphing.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind added anywhere in frame at any point. No captions, no subtitles, no titles, no credits, no watermarks, no logos, no timecode, no crosshair, no HUD, no UI or social-media overlays.
+
+THE HAND AND THE METER — CRITICAL: only the technician's own bare RIGHT forearm and hand, entering from the bottom-right of frame, a thin red string bracelet on the wrist, normal-length forearm, never stretching. The hand holds one black handheld thermal moisture meter with a small glowing colour screen. It is a measuring tool in every frame and never changes shape into anything else. No second hand, no face, no other person.
+
+THE KITCHEN NEVER CHANGES — CRITICAL: dark espresso-brown shaker cabinets with round silver knobs, grey speckled granite counters, stainless mosaic backsplash, stainless-steel dishwasher under the counter left of the sink, wood plank floor, granite peninsula at right. Nothing is damaged, nothing breaks, the dishwasher stays closed and unmarked.
+
+THE SOUND — CRITICAL: no audio of any kind. No music, no voices, no effects.
+
+FIRST FRAME: exactly the first frame, the meter already aimed, the laser dot on the dishwasher.
+
+SHOT 1 (0–5s, 63° / 35mm, handheld first-person at chest height): the hand holds the aim rock steady, the laser dot still, a slow breath, 0–2s; at second 2 the meter snaps upward and back about 8cm in one sharp recoil kick, the wrist absorbing it, while the red laser dot on the dishwasher flares to a bright red pulse for a few frames and throws a quick red glint across the steel, then the hand settles back on aim, 2–3s; the pose holds dead still, 3–4s; the camera whip-pans hard to the right, the whole frame smearing into horizontal motion blur, 4–5s.
+
+LIGHT: warm under-cabinet light on the backsplash and cool daylight from the window above the sink; the red pulse is the only light that changes. Every surface readable.
+COLOUR: ~70% dark teal-brown cabinets and floor; ~20% gold backsplash glow and brushed steel; ~10% the red laser, the red bracelet and the meter screen.
+
+PHYSICS: the recoil is one kick with real weight and a quick settle, forearm muscles tightening. The laser is one small sharp dot that tracks the meter. Nothing floats.
+
+ACTING: hand only, cool and exact. THE STILL HAND: dead steady before and after the kick.
+
+AUDIO: none.
+
+LOCKS: the sequence runs in order — steady aim, one recoil kick with one red pulse, settle, hold, whip-pan right. Recoil kicks: one. Laser dots: one. Hands: one. Faces: zero. Damage: zero. Skin true and matte. No CGI, no AI smoothness.

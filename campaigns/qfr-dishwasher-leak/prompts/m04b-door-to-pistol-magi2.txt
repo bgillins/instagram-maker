@@ -1,0 +1,28 @@
+SYNOPSIS: daytime in a lived-in kitchen with dark espresso-brown cabinets. Seen first-person, a restoration technician has just cracked open the sink cabinet door beside the stainless dishwasher. He lets go of the knob, and his right hand comes back up holding a black thermal moisture meter gripped the way a 1990s secret agent holds a sidearm. He levels it at the dishwasher, a red laser dot lands on the steel door, he steadies, and "fires": the meter kicks back once with a hard recoil as the laser pulses bright red. He holds the pose, cool and exact.
+
+1 shot. Total 6 seconds, shot 1 0–6s. One continuous take, no cuts, no transitions, no jump in the picture at any point. Real-time, no slow motion.
+
+Style: photorealistic live-action first-person footage that shifts over the shot into a stylised 1990s spy-thriller look: shadows deepening toward teal, highlights warming toward gold, contrast rising, a slight vignette closing in. NOT a 3D render, NOT a cartoon. Matte surfaces, skin at pore level with fine arm hair. 24fps, true 180-degree shutter, genuine motion blur. No flicker, no warping, no morphing.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind added anywhere in frame at any point. No captions, no subtitles, no titles, no credits, no watermarks, no logos, no timecode, no crosshair, no HUD, no UI or social-media overlays.
+
+THE HAND AND THE METER — CRITICAL: only the technician's own bare RIGHT forearm and hand, entering from the bottom-left of frame, a thin red string bracelet on the wrist, normal-length forearm, never stretching. From second 2 the hand holds one black handheld thermal moisture meter with a small glowing colour screen. It is a measuring tool in every frame and never changes shape into anything else. No second hand, no face, no other person.
+
+THE KITCHEN NEVER CHANGES — CRITICAL: the same view of the same cabinets throughout: stainless dishwasher on the left, dark espresso-brown sink cabinet with two doors and two identical round silver knobs at the same height, granite counter above, wood plank floor below. The camera barely moves. The left cabinet door stays cracked open exactly as in the first frame. Nothing is damaged, nothing breaks, the dishwasher stays closed and unmarked.
+
+THE SOUND — CRITICAL: no audio of any kind. No music, no voices, no effects.
+
+FIRST FRAME: exactly the first frame, the hand on the knob of the cracked-open door.
+
+SHOT 1 (0–6s, 63° / 35mm, handheld first-person at knob height, the camera easing back 20cm and turning slightly left toward the dishwasher): the RIGHT hand releases the knob and drops out of the bottom of frame, 0–1s; the hand rises back in from the bottom-left gripping the meter, arm extending and levelling it at the dishwasher door, a small red laser dot landing on the brushed steel, 1–3s; the aim holds rock steady for one beat, 3–4s; at second 4 the meter snaps upward and back about 8cm in one sharp recoil kick, the wrist absorbing it, while the red dot flares to a bright red pulse for a few frames and throws a quick red glint across the steel, then the hand settles back on aim, 4–5s; the pose holds dead still, 5–6s.
+
+LIGHT: soft daylight from the window above the sink, steady throughout; the red pulse is the only light that changes. Every surface readable.
+COLOUR: ~70% dark brown cabinets and plank floor; ~20% brushed steel and grey granite; ~10% the red laser, the red bracelet and the meter screen.
+
+PHYSICS: the recoil is one kick with real weight and a quick settle, forearm muscles tightening. The laser is one small sharp dot that tracks the meter. The cabinet door stays where it was left. Nothing floats.
+
+ACTING: hand only, cool and exact. THE STILL HAND: dead steady before and after the kick.
+
+AUDIO: none.
+
+LOCKS: the sequence runs in order — hand leaves the knob, returns with the meter, levels it at the dishwasher, laser dot lands, steady beat, one recoil kick with one red pulse, settle, hold. Cuts: zero. Recoil kicks: one. Laser dots: one. Hands: one. Faces: zero. Damage: zero. Knobs: two, identical, level. Skin true and matte. No CGI, no AI smoothness.

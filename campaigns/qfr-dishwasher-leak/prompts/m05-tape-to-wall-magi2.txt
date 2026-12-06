@@ -1,0 +1,31 @@
+SYNOPSIS: daytime inside a home, a restoration technician is sealing off a work zone. Seen first-person and very close, his right hand presses a strip of teal painter's tape flat along the edge where a white plastic containment sheet meets a painted wall. The hand slides slowly up the tape, smoothing it down inch by inch. Then he lifts the hand away and steps back, and the whole containment wall comes into view: a tall sheet of white plastic sealed on every edge with teal tape across a room opening. The job is locked down.
+
+1 shot. Total 10 seconds, shot 1 0–10s. One continuous take, no cuts, no transitions, no jump in the picture at any point. Real-time, every movement slow and deliberate, no slow motion, no speed ramping.
+
+Style: photorealistic live-action handheld phone footage on a real job site, high dynamic range, with a restrained cinematic polish: slightly deepened shadows, cool tone in the darks, warm skin. NOT a 3D render, NOT a cartoon. Matte surfaces. Skin at pore level with fine arm hair, no smoothing. 24fps, true 180-degree shutter, genuine motion blur. No flicker, no warping, no morphing.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind added anywhere in frame at any point. No captions, no subtitles, no titles, no credits, no watermarks, no logos, no timecode, no UI or social-media overlays.
+
+ONE UNBROKEN MOVE — CRITICAL: the camera travels from the first frame to the last frame in a single smooth physical move, a person stepping backward and to the left away from the wall. The picture never cuts, never jumps, never dissolves. The tape and plastic stay solid and keep their shape and colour as the view widens. The plastic sheet is plain white with no zippers, no openings, no doors and no red anywhere on it.
+
+THE HAND — CRITICAL: only the technician's own bare RIGHT hand and forearm, entering from the bottom-left of frame, a thin red string bracelet on the wrist, five fingers, normal proportions, never stretching. It presses and smooths the tape from 0 to 5 seconds, then lowers out of the bottom of frame and does not return. No second hand, no face, no other person, no tools.
+
+THE SOUND — CRITICAL: no audio of any kind. No music, no voices, no effects.
+
+GEOMETRY: the teal tape runs vertically, about 5cm wide, over the right edge of the white plastic sheet where it meets a light grey textured wall. The sheet is about 2.4m tall and spans a room opening, taped along its top, both sides and the floor. The technician stands 40cm from the tape at the start and ends about 3m back and to the left, seeing the whole sheet at an angle, dark wood floor below, grey walls around it.
+
+FIRST FRAME: exactly the first frame, the palm already flat on the tape. No empty hold.
+
+SHOT 1 (0–10s, 63° / 35mm, handheld first-person at chest height, starting 40cm from the tape then stepping slowly back and left): the RIGHT hand presses the tape and slides slowly upward along it about 30cm, fingers smoothing it flat, the plastic crinkling slightly under the palm, 0–4s; the hand gives one last firm press, lifts off and lowers out of the bottom of frame, 4–5s; the view backs away steadily, the taped edge shrinking and the full sealed sheet, the floor and the surrounding walls coming into view, 5–9s; the view settles and holds on the finished containment wall, 9–10s. The move ends exactly on the last frame.
+No stabilized glide; real footsteps and body weight.
+
+LIGHT: soft daylight from a window off to the left, glowing softly through the white plastic, the same direction throughout. Every surface readable.
+COLOUR: ~70% white plastic and light grey walls; ~20% dark wood floor and shadow; ~10% teal tape, the red bracelet.
+
+PHYSICS: the tape lies flat where pressed and stays put. The plastic is thin and taut, dimpling a little under the hand and springing back. Nothing floats, nothing passes through anything.
+
+ACTING: hand only, calm and practiced. THE LAST PRESS: one firm push of the palm before the hand leaves.
+
+AUDIO: none.
+
+LOCKS: the sequence runs in order — press, slow slide up the tape, last press, hand leaves, step back, full sealed wall, hold. Cuts: zero. Hands: one. Zippers: zero. Faces: zero. Tape teal in every frame. Skin true and matte. No CGI, no AI smoothness.
