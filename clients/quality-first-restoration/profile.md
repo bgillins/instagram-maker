@@ -8,7 +8,7 @@ Water damage and restoration. **To fill in:** owner/contact, service area, phone
 
 ## Compliance rules for this client
 
-- The shared rules in `CLAUDE.md` apply. If they're licensed in a state that requires it (Nevada: NV license number), the license goes on any end card or closing frame. **The license number isn't on file yet.**
+- The shared rules in `CLAUDE.md` apply. The work so far is organic social content, not paid ads, so no license line or end card is needed.
 
 ## Footage
 

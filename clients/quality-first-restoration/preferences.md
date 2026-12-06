@@ -10,4 +10,5 @@ Newest first.
 - Wants a **speed ramp** on the reveal (fast through the opening, slowing to land on the leak).
 - Explosion needs a real **boom sound effect**.
 - **No "Dramatization" label** on obvious hyperbole. In the client's words: "Of course it is. This is a hyperbole in itself."
+- These are **organic posts, not ads**. No license line, end card or CTA unless they ask.
 - Rule: for meme/hyperbole formats, keep text minimal and in their voice, and lead with the real job footage.

@@ -1,5 +1,7 @@
 # Quality First Restoration: "Another leak" (meme Reel)
 
+Organic social post, not a paid ad.
+
 9:16, 9.9s. Built in [HyperFrames](https://hyperframes.heygen.com) (`index.html`), not `tools/render.js`. Ends on the explosion, with no end card.
 
 - Final: `out/another-leak.mp4`
@@ -20,5 +22,4 @@ Speed curve (source-time speed): 1x for 0–0.7s, smoothstep to 4x by 1.4s, hold
 - [x] No competitor names, claims, prices or warranties.
 - [x] No "Dramatization" label: the client's call, since the explosion is obvious hyperbole.
 - [ ] Turn on the platform's AI-content label when posting. Instagram, TikTok and YouTube require it for realistic AI footage, whatever is on screen.
-- [ ] License: if Quality First's state requires the license number in ads, it needs to go on screen. It isn't on file yet (see `clients/quality-first-restoration/profile.md`).
 - [ ] Confirm the customer is fine with their shower being shown.
