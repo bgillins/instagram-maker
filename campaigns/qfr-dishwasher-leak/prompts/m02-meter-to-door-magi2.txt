@@ -1,0 +1,33 @@
+SYNOPSIS: daytime in a lived-in residential kitchen with dark espresso-brown cabinets and a wood-look plank floor. A restoration technician, seen only as his own right hand and forearm, has just found moisture: his black thermal meter lies on the wet-spotted floor, its screen glowing. He slowly picks it up, rises, and steps to the sink cabinet beside the stainless dishwasher. His now-empty hand takes the cabinet's round silver knob and begins to ease the door open, a dark gap appearing. It plays like one patient, exact move in a quiet operation.
+
+1 shot. Total 8 seconds, shot 1 0–8s. One continuous take, no cuts, no transitions. Real-time throughout, every movement slow, deliberate and unhurried, no slow motion, no speed ramping, no fast motion.
+
+Style: photorealistic live-action handheld phone footage on a real job site, high dynamic range. NOT a 3D render, NOT a game engine, NOT a cartoon. First-person and close to the work. Matte surfaces, worn materials, no digital gloss. Skin at pore level with fine arm hair, natural asymmetry, no smoothing. Real-time 24fps, true 180-degree shutter, genuine motion blur on the moving hand. No flicker, no warping, no morphing, no frame interpolation.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind added anywhere in frame at any point. No captions, no subtitles, no burned-in dialogue, no auto-captions, no karaoke text, no lower thirds, no titles, no credits, no watermarks, no logos, no timecode, no UI or social-media overlays.
+
+THE KITCHEN NEVER CHANGES — CRITICAL: one kitchen throughout: the light grey-brown wood-look plank floor of the first frame, and the dark espresso-brown shaker base cabinets with round silver knobs, grey speckled granite counter and stainless-steel dishwasher of the last frame. The cabinets are dark espresso brown in every frame, never white, never grey. The dishwasher stays closed, complete and untouched. Only one cabinet door moves: the left door of the sink cabinet, immediately right of the dishwasher.
+
+THE HAND AND THE METER — CRITICAL: only the technician's own bare RIGHT forearm and hand appear, entering from the bottom of frame, attached to the camera's body: light skin, light arm hair, a thin red string bracelet on the RIGHT wrist, no glove, no sleeve. Natural proportions, the arm never stretching. The RIGHT hand picks up the one black meter in the first three seconds and lowers it out of the bottom of frame by second 4; from then on the hand is empty. No second hand, no face, no legs, no other person. The meter never reappears.
+
+THE SOUND — CRITICAL: no audio of any kind. No music, no score, no words, no humming, no ambient pad, no drone, no swell.
+
+GEOMETRY: the meter lies on the plank floor about 50cm in front of the base cabinets. The stainless dishwasher is built into the cabinet run under the granite counter; the sink cabinet with its two doors is immediately to the dishwasher's right. The technician crouches over the meter at the start, then shifts forward and to his own right, ending crouched about 60cm in front of the sink cabinet, the dishwasher's right edge on the left third of frame, the plank floor along the bottom, the granite counter's underside edge along the top.
+
+FIRST FRAME: exactly the first frame, looking down at the meter on the floor, the hand already coming into the bottom of frame. No empty establishing hold.
+
+SHOT 1 (0–8s, 63° / 35mm, handheld first-person, starting 40cm above the floor looking down, then lifting and travelling forward and right to cabinet-knob height): the RIGHT hand closes around the meter and lifts it slowly off the planks, 0–3s; the view rises and tilts up from the floor to the cabinet fronts as the hand carries the meter down out of the bottom of frame, 3–5s; the empty RIGHT hand reaches up to the round silver knob on the left door of the sink cabinet, fingers settle on it, and pull the door slowly open about 25 degrees, a narrow dark gap showing a white drain pipe inside, 5–8s. The move ends held still exactly on the last frame.
+No stabilized glide, no floaty drone; the move physical and continuous, real body weight and breath.
+
+LIGHT: soft daylight from a window above and to the right of the sink, the same direction and temperature from first frame to last, soft shadows on the planks and under the counter. The meter screen throws a faint coloured glow on the fingertips while it is in frame. Every surface readable, no black silhouettes.
+COLOUR: ~70% dark espresso cabinets and grey-brown planks; ~20% brushed stainless steel and grey granite; ~10% the meter screen's heat-map colours, the red bracelet and the silver knobs.
+
+ATMOSPHERE: clean indoor air, full clarity from the lens to the cabinet fronts, blacks holding detail in the toe kick and the door gap. Low macro contrast, high micro contrast: razor detail on plank grain, water spots, wood grain, steel and skin.
+
+PHYSICS: the meter is a dense palm-sized tool; it leaves the floor with real weight, the wrist leading. The cabinet door swings on side hinges with slight resistance and stops where the hand stops it; its shadow sweeps the cabinet face. Nothing floats, nothing slides without traction, nothing passes through anything.
+
+ACTING: hands only, calm, exact and practiced. THE STILL HAND: the fingers rest on the knob for a beat before pulling. No fumbling, no flourish.
+
+AUDIO: none.
+
+LOCKS: the sequence runs in order — hand picks the meter up off the floor, view rises to the cabinets as the meter leaves frame, empty hand takes the knob, door eases open 25 degrees, hold. Meters: one, out of frame from second 4. Hands: one, the right, red bracelet on its wrist. Doors opened: one. Faces: zero. People: one. Cabinets dark espresso brown in every frame. Skin true and matte, fine even pore texture, never plastic. No CGI, no AI smoothness, no frozen posing.
