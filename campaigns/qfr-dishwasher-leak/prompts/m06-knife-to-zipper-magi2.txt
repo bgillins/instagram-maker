@@ -1,0 +1,35 @@
+SYNOPSIS: daytime inside a home, a restoration technician is building the doorway into a sealed work zone. Very close, a black folding knife slides slowly down a taut white plastic containment sheet, opening one clean vertical slit. Then his bare hand presses a long red adhesive zipper strip flat over the slit, smoothing it down from top to bottom. Finally the whole containment wall is seen from across the room: white plastic sealed with teal tape, two red zipper strips running down it. It plays like a patient, exact step in a quiet operation.
+
+3 shots. Total 12 seconds — shot 1 0–4s, shot 2 4–8s, shot 3 8–12s. Hard cuts, no transitions, no dissolves, no morphing between shots. Real-time throughout, every movement slow and deliberate, no slow motion, no speed ramping. No two consecutive shots share a focal length, camera height or side of the action.
+
+Style: photorealistic live-action handheld phone footage on a real job site, high dynamic range, with a restrained cinematic spy-thriller polish: slightly deepened shadows, cool tone in the darks, warm skin. NOT a 3D render, NOT a game engine, NOT a cartoon. Matte surfaces. Skin at pore level, natural asymmetry, no smoothing. 24fps, true 180-degree shutter, genuine motion blur. No flicker, no warping, no frame interpolation.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind added anywhere in frame at any point. No captions, no subtitles, no titles, no credits, no watermarks, no logos, no timecode, no UI or social-media overlays.
+
+THE HANDS AND THE KNIFE — CRITICAL: only the technician's own bare RIGHT hand appears, never more than the hand and wrist, five fingers, normal proportions, never stretching, a thin red string bracelet on the wrist when the wrist is visible. In shot 1 the RIGHT hand holds one black-handled folding knife with a plain steel blade, used only as a work tool on the plastic. The knife appears only in shot 1 and never again. In shot 2 the RIGHT hand is empty and presses the zipper strip. No hand appears in shot 3. No second hand, no face, no other person.
+
+THE PLASTIC AND THE ZIPPERS — CRITICAL: the sheet is thin translucent white plastic, taut, softly wrinkled. The cut is one single straight vertical slit; the plastic never tears sideways and nothing is visible through the slit but dim shadow. Each zipper is a flat bright red adhesive strip about 5cm wide with a line of fine red zipper teeth down its centre, stuck vertically onto the plastic. In shot 2 exactly one red zipper strip is being applied, directly over the slit. In shot 3 exactly two red zipper strips run vertically down the sheet, side by side about half a metre apart, exactly as in the last frame.
+
+THE SOUND — CRITICAL: no audio of any kind. No music, no voices, no effects.
+
+GEOMETRY: the plastic sheet spans a room opening, about 2.4m tall, taped on every edge with teal painter's tape, light grey walls around it, dark wood floor below. Shots 1 and 2 are tight on the middle of the sheet at chest height, the plastic filling the frame. Shot 3 is from about 3m back and to the left, the sheet seen at an angle, kitchen trash bins and a window beyond its left edge.
+
+FIRST FRAME: exactly the first frame, the blade already through the plastic, the slit open above it. No empty hold.
+
+SHOT 1 (0–4s, 29° / 85mm, locked close-up at chest height, square to the plastic): the RIGHT hand draws the knife slowly straight down, the blade parting the plastic in one clean line, the slit lengthening above it and the plastic puckering at the edge of the blade; at the end of the shot the knife slides down out of the bottom of frame.
+SHOT 2 (4–8s, 47° / 50mm, handheld at shoulder height, angled from the left side of the slit, a little further back): a bright red zipper strip already stuck over the top half of the slit; the empty RIGHT hand, entering from the bottom-right, presses the rest of the strip onto the plastic and slides slowly downward along it, palm and fingers smoothing it flat until the slit is fully covered.
+SHOT 3 (8–12s, 84° / 24mm, handheld at eye height from across the room): the finished containment wall, two red zipper strips down the white plastic, teal tape around every edge; the view drifts back a small step and settles, holding still exactly on the last frame.
+No stabilized glide, no floaty drone; every move physical and continuous within its shot.
+
+LIGHT: soft daylight from a window off to the left, glowing softly through the white plastic, the same direction and temperature in all three shots. Every surface readable.
+COLOUR: ~70% white plastic and light grey walls; ~20% dark wood floor, the black knife handle and shadow in the slit; ~10% red zipper strips, teal tape, the red bracelet.
+
+ATMOSPHERE: clean indoor air, full clarity. Low macro contrast, high micro contrast: razor detail on plastic wrinkles, the blade edge, zipper teeth and skin.
+
+PHYSICS: the plastic is thin and taut; it resists the blade slightly, puckers at the cut and relaxes behind it. The zipper strip is flexible and sticky; it lies flat where pressed and stays put. Nothing floats, nothing passes through anything.
+
+ACTING: hand only, calm, exact and practiced. THE CLEAN DRAW: the knife moves at one steady speed with no sawing. No flourish.
+
+AUDIO: none.
+
+LOCKS: the sequence runs in order — knife draws down and leaves frame, cut, hand presses the red zipper strip over the slit, cut, the finished wall with two red zippers, hold. Knives: one, in shot 1 only. Slits: one. Zipper strips: one in shot 2, two in shot 3. Hands: one. Faces: zero. Injuries: zero. Tape teal in every frame. Skin true and matte. No CGI, no AI smoothness.
