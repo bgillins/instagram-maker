@@ -1,0 +1,35 @@
+SYNOPSIS: midday in a Las Vegas front yard of desert rock and a concrete sidewalk. A restoration technician kneels at the water meter box set in the sidewalk strip, flips the concrete lid off and looks down at the meter. Every tap in the house is off, yet the meter's small red leak indicator is turning: water is going somewhere it shouldn't. A finger taps the glass beside it, confirming the hidden leak.
+
+3 shots. Total 6 seconds — shot 1 0–2s, shot 2 2–4s, shot 3 4–6s. Hard cuts, no transitions. Real-time throughout, no slow motion, no speed ramping. No two consecutive shots share a focal length, camera height or side of the action.
+
+Style: photorealistic live-action footage shot on a modern phone held by a working tradesman, handheld and close to the work, a real job-site record, not a commercial. NOT a 3D render, NOT a game engine, NOT a cartoon. Matte surfaces, worn materials, dust and grit, no digital gloss. Skin at pore level with fine arm hair, natural asymmetry, no smoothing. Real-time 24fps, true 180-degree shutter, genuine motion blur on every moving hand. No flicker, no warping, no morphing, no frame interpolation.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind anywhere in frame at any point. No captions, no subtitles, no lower thirds, no titles, no credits, no watermarks, no logos, no timecode, no UI or social-media overlays.
+
+THE HANDS AND THE LID — CRITICAL: only the technician's own two bare forearms and hands ever appear, entering from the bottom of frame, attached to the camera's body. No face, no second person. The RIGHT wrist always wears the thin red string bracelet. Shot 1: the LEFT hand lifts the lid. Shot 3: the RIGHT index finger taps the glass. The lid is off and lying on the gravel from the end of shot 1 onward and never returns.
+
+THE METER — CRITICAL: one residential water meter only, inside one rectangular concrete meter box. A round brass-bodied meter with a dusty clear glass face, a white dial with black numbers, one large black sweep hand, and one small red triangular leak indicator near the center. The red triangle turns steadily in one direction for the whole time it is visible, a slow continuous spin, never reversing, never jumping. The sweep hand creeps almost imperceptibly. Faint dried mineral crust rings the meter's brass edge; the floor of the box is dry dirt with a few pebbles.
+
+@image1 = the technician's bare right forearm with light arm hair and a thin red string bracelet on the RIGHT wrist, short-sleeved, ungloved. THIS SCENE: lifting the lid, the tap on the glass. Hands and forearm only; the kitchen, cabinet and thermal camera in @image1 never appear. 100% match to the arm and bracelet.
+
+GEOMETRY: the meter box sits flush in a narrow strip of tan crushed desert rock between the concrete sidewalk (frame-top in POV) and the curb. A low agave and a stucco house wall are off-frame behind the camera. The technician kneels on the sidewalk side, so the hands always enter from the bottom of frame. The concrete lid, about the size of a shoebox top with a small pry notch at one end, comes up and lands on the gravel to the technician's own left.
+
+FIRST FRAME: already in motion, the LEFT fingertips already hooked into the lid's notch and the lid already rising. No empty establishing hold.
+
+SHOT 1 (0–2s, 84° / 24mm, handheld POV from kneeling eye height looking straight down, a slight sway): the LEFT hand lifts the grey concrete lid out of its frame and flips it over onto the gravel with a small puff of dust, revealing the meter below in shade.
+SHOT 2 (2–4s, 29° / 85mm, locked overhead macro directly above the meter face): the small red triangle leak indicator spins steadily under the dusty glass; nothing else moves except a faint shimmer of heat.
+SHOT 3 (4–6s, 107° / 16mm, ground-level lens on the gravel at the box's edge, low side angle from the curb side): the RIGHT index finger, red bracelet on the wrist, taps the glass twice right beside the spinning red triangle, then holds still pointing at it.
+No stabilized glide, no floaty drone; every move physical and continuous within its shot.
+
+LIGHT: hard, high midday desert sun from directly above and slightly behind the camera, crisp short shadows. The inside of the meter box is in open shade, filled by warm sunlight bouncing off the pale concrete, so the dial stays clearly readable. Skin warm and natural.
+COLOUR: ~70% sun-bleached tan gravel and pale grey concrete; ~20% warm bounce light on skin and brass; ~10% the red leak triangle and the red bracelet.
+
+ATMOSPHERE: dry, clear desert air at every depth, a faint heat shimmer above the concrete in the wide shots only. Low macro contrast, high micro contrast: razor detail on gravel grit, concrete pores, glass dust and skin. No fog, no mist, no haze, no drifting particles except the single small puff of dust when the lid lands.
+
+PHYSICS: the concrete lid is heavy for its size; the fingers strain, it comes up with a slight scrape against its frame, swings over and lands flat on the gravel with a thud, a few pebbles skittering and a little dust kicking up, then settles with a contact shadow. The fingertip tap flexes the skin against the glass and leaves no mark. Nothing floats, nothing slides without traction, nothing passes through anything.
+
+ACTING: hands only, deliberate and practiced, unhurried, like someone who has opened a thousand of these boxes. THE CONFIRMING TAP: two light taps on the glass, then the finger rests, pointing, still.
+
+AUDIO: none. No music, no score, no words, no humming, no ambient pad, no drone, no swell.
+
+LOCKS: the sequence runs in order — lid lifts and lands on the gravel, the red leak triangle spins, the finger taps twice and points. Lids: one, off from shot 1's end onward. Meters: one. Red triangles: one, always spinning the same direction. Hands visible: only the technician's own, red bracelet on the RIGHT wrist. Faces: zero. People: one. Skin true and matte, fine even pore texture, never plastic. No CGI, no AI smoothness, no frozen posing.
