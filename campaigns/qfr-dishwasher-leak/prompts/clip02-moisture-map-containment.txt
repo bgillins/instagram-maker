@@ -1,0 +1,38 @@
+SYNOPSIS: daytime in a residential kitchen where a dishwasher has leaked. A restoration technician, seen only as his own hands, sets a thermal moisture meter face-up on the plank floor where the dishwasher stood; its screen wakes and a cold blue-purple stain blooms across the heat map, revealing water hidden under the floor. He moves to the open sink cabinet and scans inside it, the screen glowing blue. Then the camera swings to the doorway behind him and a white plastic containment wall is pressed up to the ceiling, sealing the room before anything is opened. It plays like a quiet, precise 1990s spy-thriller insert sequence.
+
+4 shots. Total 12 seconds — shot 1 0–3s, shot 2 3–5s, shot 3 5–9s, shot 4 9–12s. Hard cuts, no transitions. Real-time throughout, no slow motion, no speed ramping. No two consecutive shots share a focal length, camera height or side of the action.
+
+Style: photorealistic live-action cinema graded like a 1990s spy thriller: deep inky blacks, cool steel-teal shadows, warm amber-gold highlights, high contrast, rich saturated colour, a glossy polished finish and fine 35mm film grain. Still clearly a real lived-in kitchen on a real job, not a set. NOT a 3D render, NOT a game engine, NOT a cartoon. Matte worn materials, dust on the floor, no plastic sheen on skin. Skin at pore level with fine arm hair, no smoothing. Real-time 24fps, true 180-degree shutter, genuine motion blur on moving hands. No flicker, no warping, no morphing, no frame interpolation.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind anywhere in frame at any point. No captions, no subtitles, no lower thirds, no titles, no credits, no watermarks, no logos, no timecode, no UI or social-media overlays.
+
+THE METER SCREEN — CRITICAL: the meter's small rectangular colour screen shows only a thermal heat map: smooth blended fields of red, orange, yellow and magenta with a cold blue-purple patch. No readable numbers, no letters, no menus on the screen at any time. In shot 2 the screen starts black, wakes, and the image fades in; then the cold blue-purple patch grows outward from one edge across a third of the screen, slowly, like ink spreading. In shot 3 the screen shows a mostly blue-purple field.
+
+THE HANDS AND THE METER — CRITICAL: only the technician's own bare forearms and hands appear, entering from the bottom or side of frame, attached to the camera's body. No face, no second person. A thin red string bracelet is always on the RIGHT wrist. The RIGHT hand holds the meter in shots 1 and 3; in shot 4 the meter is clipped out of sight and both hands work the plastic. One meter only.
+
+@image1 = the black handheld thermal moisture meter (rubberised black body, small colour heat-map screen near the top, round buttons below, short sensor nose on top) and the light grey-brown wood-look plank floor with water spots. THIS SCENE: the meter set down and waking in shots 1 and 2. 100% match to the meter body and the floor. Its screen follows THE METER SCREEN.
+@image2 = the technician's bare right forearm with the thin red string bracelet, holding the meter into an open sink-base cabinet, a red laser dot on the cabinet's back wall. THIS SCENE: shot 3's scan framing and the arm in every shot. Arm, bracelet and framing only; the cabinet takes this kitchen's finish.
+@image3 = a floor-to-ceiling white plastic containment wall across an opening, its edges sealed with teal tape, two vertical red zipper strips on its face, a grey plank floor beneath. THIS SCENE: shot 4. 100% match to the plastic, the teal edge tape and the red zipper strips. Geography and materials only; the camera position is free.
+
+GEOMETRY: the empty dishwasher bay is a dark rectangular gap in the base cabinets, frame-left of the sink cabinet, both under one grey granite counter. The sink cabinet doors stand open. A window over the sink lets in daylight. Behind the technician, directly opposite the sink run, is the open doorway to the hall where the containment wall goes up. The technician kneels on the floor in shots 1 and 2, crouches at the sink cabinet in shot 3, and stands facing the doorway in shot 4.
+
+FIRST FRAME: already in motion, the RIGHT hand already lowering the meter toward the floor. No empty establishing hold.
+
+SHOT 1 (0–3s, 84° / 24mm, handheld POV from kneeling height looking down at the floor in front of the empty dishwasher bay): the RIGHT hand sets the black meter face-up on the plank floor and lets go, the fingers lifting away.
+SHOT 2 (3–5s, 29° / 85mm, locked overhead macro straight down on the meter lying on the floor): the screen wakes from black and the heat map blooms, the cold blue-purple patch spreading across it.
+SHOT 3 (5–9s, 63° / 35mm, handheld at counter height, the camera sliding sideways from the dishwasher bay to the open sink cabinet): the RIGHT hand pushes the meter into the sink cabinet, its red laser dot landing on the damp back wall, the screen glowing blue-purple.
+SHOT 4 (9–12s, 47° / 50mm, standing eye height, the camera swinging round 180 degrees to face the doorway behind): both hands press the top edge of the white plastic sheet up to the ceiling line and it pulls taut across the doorway, teal-taped edges flat, red zipper strips running down its face.
+No stabilized glide, no floaty drone; every move physical and continuous within its shot.
+
+LIGHT: hard warm daylight through the window over the sink, raking low across the floor and counter, leaving deep shadow inside the cabinets and under the counter. The meter screen throws a faint coloured glow on the fingertips and the cabinet interior. In shot 4 the daylight from behind turns the white plastic softly luminous. Every hand and surface stays readable, no crushed silhouettes.
+COLOUR: ~70% inky teal-black shadows under the counter, inside the cabinets and in the hall; ~20% amber-gold window light on the floor, granite and skin; ~10% the meter screen's heat-map colours, the red laser dot, the red bracelet and the red zipper strips.
+
+ATMOSPHERE: clear indoor air with real depth from the lens to the back of each space, blacks deep but holding detail at every plane: the meter, the floor planks, the cabinet interior, the doorway and the hall beyond. Low macro contrast in the highlights, high micro contrast: razor detail on floor grain, water spots, skin and plastic creases. No fog, no haze, no smoke, no light shafts, no floating dust.
+
+PHYSICS: the meter is a dense palm-sized tool; it touches down on its back with a small settle and stays put, casting a hard contact shadow. In shot 3 the arm braces on the cabinet frame as it reaches in. In shot 4 the plastic sheet resists, creases, then pulls taut; the slack ripples once and settles flat; the tape edges press against the wall and hold. Nothing floats, nothing slides without traction, nothing passes through anything.
+
+ACTING: hands only, calm, exact and practiced, like a specialist working a quiet operation. THE STILL HAND: after setting the meter down, the fingers hover a beat above it before lifting away. No fumbling, no flourish.
+
+AUDIO: none. No music, no score, no words, no humming, no ambient pad, no drone, no swell.
+
+LOCKS: the sequence runs in order — meter set down on the floor, screen wakes and the cold patch spreads, meter scans inside the sink cabinet, camera swings and the plastic wall goes up across the doorway. Meters: one. Screens with readable text: zero. Laser dots: one, red, shot 3 only. Containment walls: one, white with teal edges and two red zipper strips. Bracelet on the RIGHT wrist in every shot it is visible. Faces: zero. People: one. Skin true and matte, fine even pore texture, never plastic. No CGI, no AI smoothness, no frozen posing.
