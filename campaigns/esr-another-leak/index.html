@@ -5,119 +5,74 @@
     <meta name="viewport" content="width=1080, height=1920" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <style>
-      @font-face { font-family: 'Playfair'; src: url('assets/playfair.woff2') format('woff2'); font-weight: 400 900; }
-      @font-face { font-family: 'Playfair'; src: url('assets/playfair-italic.woff2') format('woff2'); font-style: italic; font-weight: 400; }
-      :root {
-        --ground: #0d0c0a;
-        --ink: #ffffff;
-        --gold: #c5a059;
-        --gold-lt: #e2c48a;
-      }
       * { margin: 0; padding: 0; box-sizing: border-box; }
-      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); }
-      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Inter', sans-serif; color: var(--ink); }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: 'Inter', Arial, sans-serif; color: #fff; }
       .clip { position: absolute; inset: 0; }
+      #boom, #leak { width: 1080px; height: 1920px; object-fit: cover; }
 
-      /* Shot 1: source is 720x1280 with a white frame around the picture (x 31-688, y 143-1231)
-         and the watermark in the top band. Scale so only the picture is in frame. */
-      #tower-wrap { overflow: hidden; }
-      #tower { position: absolute; width: 1283px; height: 2280px; left: -101px; top: -264px; object-fit: fill; transform-origin: 540px 1224px; }
-      #leak { width: 1080px; height: 1920px; object-fit: cover; }
-
+      /* Basic text overlay: white bold sans, black outline. No boxes. */
       .cap {
-        position: absolute; left: 110px; right: 170px; top: 400px; background: rgba(0,0,0,.58); border-radius: 30px; padding: 26px 30px;
-        text-align: center; font-weight: 900; font-size: 84px; line-height: 1.08; letter-spacing: -0.02em;
-        text-shadow: 0 4px 0 rgba(0,0,0,.55), 0 0 36px rgba(0,0,0,.6);
+        position: absolute; left: 110px; right: 170px; top: 420px;
+        text-align: center; font-weight: 800; font-size: 76px; line-height: 1.12;
+        -webkit-text-stroke: 10px #000; paint-order: stroke fill;
+        text-shadow: 0 4px 12px rgba(0,0,0,.5);
       }
-      .cap .hl { color: #ffd84a; }
-      .cap.sm { font-size: 66px; }
-      .cap.low { top: auto; bottom: 540px; font-size: 68px; }
-      .tag {
-        position: absolute; left: 120px; top: 310px;
-        font-weight: 700; font-size: 30px; letter-spacing: .14em; text-transform: uppercase;
-        background: rgba(0,0,0,.6); padding: 14px 26px; border-radius: 999px; white-space: nowrap;
+      .label {
+        position: absolute; left: 130px; top: 340px;
+        font-weight: 700; font-size: 32px;
+        -webkit-text-stroke: 6px #000; paint-order: stroke fill;
       }
       #ring {
         position: absolute; left: 340px; top: 760px; width: 540px; height: 600px;
-        border: 10px solid #ffd84a; border-radius: 50%;
-        box-shadow: 0 0 0 4px rgba(0,0,0,.35), 0 0 40px rgba(255,216,74,.45);
+        border: 10px solid #fff; border-radius: 50%;
+        box-shadow: 0 0 0 5px #000, inset 0 0 0 5px #000;
       }
-      #flash { background: #fff; opacity: 0; }
 
-      /* End card */
-      #end { background: radial-gradient(ellipse at 50% 35%, #2a241b 0%, #0d0c0a 70%); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 150px 260px 90px; }
-      #end .line { font-family: 'Playfair', Georgia, serif; font-weight: 500; font-size: 78px; line-height: 1.08; }
-      #end .line em { color: var(--gold-lt); font-style: italic; }
-      #end .rule { width: 160px; height: 3px; background: var(--gold); margin: 56px 0 50px; }
-      #end img { width: 300px; height: auto; margin-bottom: 30px; }
-      #end .name { font-family: 'Playfair', serif; font-size: 58px; font-weight: 600; }
-      #end .phone { font-size: 58px; font-weight: 800; color: var(--gold-lt); margin-top: 22px; letter-spacing: .02em; }
-      #end .lic { font-size: 28px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; opacity: .75; margin-top: 30px; }
+      /* End card: same plain font */
+      #end { background: #000; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 150px 260px 110px; }
+      #end .line { font-weight: 800; font-size: 70px; line-height: 1.15; }
+      #end img { width: 260px; height: auto; margin: 70px 0 34px; }
+      #end .name { font-weight: 700; font-size: 54px; }
+      #end .phone { font-weight: 800; font-size: 60px; margin-top: 18px; }
+      #end .lic { font-weight: 600; font-size: 30px; opacity: .8; margin-top: 28px; }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="19.15" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="19.3" data-width="1080" data-height="1920">
 
-      <!-- Shot 1: water tower (0 - 4.35) -->
-      <div id="tower-wrap" class="clip" data-layout-allow-overflow>
-        <video id="tower" src="assets/tower.mp4" muted playsinline data-start="0" data-duration="4.35" data-media-start="0"></video>
-      </div>
+      <!-- Shot 1: house explosion, AI-generated (Higgsfield Seedance), 0 - 4.5 -->
+      <video id="boom" class="clip" src="assets/house-explosion.mp4" muted playsinline data-start="0" data-duration="4.5" data-media-start="0.5" data-track-index="0"></video>
 
-      <!-- Shot 2: real job, shower wall opened (4.35 - 15.65) -->
-      <video id="leak" class="clip" src="assets/leak.mp4" muted playsinline data-start="4.35" data-duration="11.3" data-media-start="0" data-track-index="0"></video>
-
-      <!-- White flash on the cut -->
-      <div id="flash" class="clip" data-start="4.2" data-duration="0.35" data-track-index="3"></div>
+      <!-- Shot 2: real job, shower wall opened, 4.5 - 15.8 -->
+      <video id="leak" class="clip" src="assets/leak.mp4" muted playsinline data-start="4.5" data-duration="11.3" data-media-start="0" data-track-index="0"></video>
 
       <!-- Captions -->
-      <div id="c1" class="cap clip-text" data-start="0" data-duration="4.35" data-track-index="1">That feeling when you find <span class="hl">ANOTHER</span> leak</div>
-      <div id="t1" class="tag" data-start="0.4" data-duration="3.95" data-track-index="2">Actual footage of our feelings</div>
+      <div id="c1" class="cap" data-start="0" data-duration="4.5" data-track-index="1">That feeling when you find another leak in your house</div>
+      <div id="l1" class="label" data-start="0" data-duration="4.5" data-track-index="2">Dramatization</div>
 
-      <div id="c2" class="cap" data-start="4.45" data-duration="2.6" data-track-index="1">We pulled <span class="hl">one</span> shower tile…</div>
-      <div id="c3" class="cap" data-start="7.05" data-duration="5.3" data-track-index="1">…and found <span class="hl">this</span> behind it.</div>
-      <div id="c4" class="cap sm" data-start="12.35" data-duration="3.3" data-track-index="1">Corrosion + mineral crust: signs of a <span class="hl">slow leak</span></div>
-      <div id="t2" class="tag" data-start="4.6" data-duration="11.05" data-track-index="2">Real job</div>
+      <div id="c2" class="cap" data-start="4.5" data-duration="2.6" data-track-index="1">We pulled one shower tile…</div>
+      <div id="c3" class="cap" data-start="7.1" data-duration="5.3" data-track-index="1">…and found this behind it</div>
+      <div id="c4" class="cap" data-start="12.4" data-duration="3.4" data-track-index="1">Corrosion + mineral crust: signs of a slow leak</div>
 
-      <div id="ring" data-start="13.35" data-duration="2.3" data-track-index="2"></div>
+      <div id="ring" data-start="13.4" data-duration="2.4" data-track-index="2"></div>
 
-      <!-- End card (15.65 - 19.15) -->
-      <div id="end" class="clip" data-start="15.65" data-duration="3.5" data-track-index="0">
-        <div class="line">Stains or loose tile in your shower? <em>Get it looked at early.</em></div>
-        <div class="rule"></div>
+      <!-- End card, 15.8 - 19.3 -->
+      <div id="end" class="clip" data-start="15.8" data-duration="3.5" data-track-index="0">
+        <div class="line">Stains or loose tile in your shower? Get it looked at early.</div>
         <img src="assets/logo.png" alt="" />
         <div class="name">Expert Stone Repair</div>
         <div class="phone">(702) 605-6528</div>
         <div class="lic">NV Lic. NV-0088050</div>
       </div>
 
-      <audio id="music" src="assets/bed.mp3" data-start="0" data-duration="19.15" data-media-start="0" data-volume="0.7" data-fade-in="0.3" data-fade-out="1.2"></audio>
+      <audio id="music" src="assets/bed.mp3" data-start="0" data-duration="19.3" data-media-start="0" data-volume="0.7" data-fade-in="0.3" data-fade-out="1.2"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-
-      // Shot 1: slow push-in, caption pops, shake on impact (~3.4s)
-      tl.fromTo("#tower", { scale: 1 }, { scale: 1.08, duration: 4.35, ease: "none" }, 0);
-      tl.fromTo("#c1", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 0.1);
-      tl.fromTo("#t1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.5);
-      tl.to("#tower-wrap", { keyframes: [ { x: -14, y: 8 }, { x: 12, y: -10 }, { x: -8, y: 6 }, { x: 5, y: -3 }, { x: 0, y: 0 } ], duration: 0.45, ease: "none" }, 3.4);
-
-      // Flash on the cut
-      tl.fromTo("#flash", { opacity: 0 }, { opacity: 0.9, duration: 0.15, ease: "power2.in" }, 4.2);
-      tl.to("#flash", { opacity: 0, duration: 0.2, ease: "power2.out" }, 4.35);
-
-      // Shot 2 captions
-      tl.fromTo("#c2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 4.45);
-      tl.fromTo("#t2", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 4.6);
-      tl.fromTo("#c3", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 7.05);
-      tl.fromTo("#c4", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 12.35);
-      tl.fromTo("#ring", { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.8)" }, 13.35);
-
-      // End card
-      tl.fromTo("#end .line", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 15.75);
-      tl.fromTo("#end .rule", { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "power2.out" }, 16.1);
-      tl.fromTo(["#end img", "#end .name", "#end .phone", "#end .lic"], { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.1, ease: "power2.out" }, 16.3);
-
+      // Kept simple: captions cut on with the shot; only the ring pops in.
+      tl.fromTo("#ring", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 13.4);
       window.__timelines["main"] = tl;
       tl.seek(0);
     </script>
