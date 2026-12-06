@@ -17,19 +17,22 @@ hold_photo() { # name path
 snap() { # name clip from to out_seconds
   local k; k=$(python3 -c "print(($4-$3)/$5)")
   ffmpeg -v error -y -ss "$3" -t "$(python3 -c "print($4-$3)")" -i "$C/$2" -an \
-    -vf "setpts=(PTS-STARTPTS)/$k,$FIT,$G,fps=30" -t "$5" -c:v libx264 -pix_fmt yuv420p -crf 16 "media/$1.mp4"; }
+    -vf "setpts=(PTS-STARTPTS)/$k,$FIT,$G,fps=12,fps=30" -t "$5" -c:v libx264 -pix_fmt yuv420p -crf 16 "media/$1.mp4"; }
 
 M2=clip02-moisture-map-containment.mp4
 hold_clip  h01-hand     $M2 1.0
-snap       s01-setdown  $M2 1.0 3.0 0.5
+snap       s01-setdown  $M2 1.0 3.0 0.4
 hold_clip  h02-meter    $M2 3.1
-snap       s02-wake     $M2 3.1 5.0 0.5
+snap       s02-wake     $M2 3.1 5.0 0.67
 hold_photo h03-thermal  media/newsletter/2026-11/dishwasher-thermal.webp
-snap       s03-scan     $M2 5.0 9.0 0.5
+snap       s03-scan     $M2 5.0 9.0 1.0
 hold_clip  h04-scan     $M2 8.6
-snap       s04-plastic  $M2 9.0 12.2 0.5
+snap       s04-plastic  $M2 9.0 12.2 0.3
 hold_photo h05-contain  media/newsletter/2026-11/dishwasher-containment.webp
 hold_photo h06-counters media/newsletter/2026-11/dishwasher-counter-supports.webp
 hold_photo h07-dry      media/newsletter/2026-11/dishwasher-air-scrubber.webp
 cp "$P/logo.png" media/logo.png
+# Reference track, first 12s, for timing review only (not for publishing).
+REF=${REF_VIDEO:-}
+if [ -n "$REF" ]; then ffmpeg -v error -y -t 12 -i "$REF" -vn -af "afade=t=out:st=10.6:d=1.4" -c:a aac -b:a 192k media/ref-track.m4a; fi
 echo "prep done"; ls media
