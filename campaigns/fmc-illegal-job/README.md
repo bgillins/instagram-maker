@@ -1,6 +1,6 @@
 # The Floor Maintenance Co: "Describe your job, but make it sound illegal"
 
-Trend reel (8s, 1080x1920, silent; add the trending sound in-app). Built with HyperFrames in `reel/`.
+Trend reel (8s, 1080x1920) with the trend sound baked in: `reel/assets/trend-audio.mp3` (10.2s music, trimmed to 8s with a 0.5s fade-out). Built with HyperFrames in `reel/`.
 
 ## Script (on-screen text)
 
