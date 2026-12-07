@@ -10,7 +10,7 @@ Title: Dishwasher Leak Water Damage Cleanup in Las Vegas | Mission Edition
 
 Description:
 
-Dishwasher leak water damage cleanup in a Las Vegas kitchen, start to finish, told as a spy mission. This is a real job in Providence, in northwest Las Vegas near Centennial Hills, where a dishwasher leak spread water across the kitchen floor and under the base cabinets.
+Quality First Restorations provides water damage restoration in Las Vegas, Nevada. A dishwasher leak caused water damage in this Providence kitchen, in northwest Las Vegas near Centennial Hills, and Quality First Restorations dried the kitchen with air movers and a dehumidifier. This video shows the dishwasher leak cleanup from start to finish, told as a spy mission.
 
 What water damage restoration after a dishwasher leak actually involves:
 
@@ -21,7 +21,7 @@ What water damage restoration after a dishwasher leak actually involves:
 5. Support the countertop. The countertop was set on temporary wood supports so the cabinet bases could dry.
 6. Dry it out. Air movers kept air circling across the wet bases and slab, with a dehumidifier in the middle of the room and an air scrubber filtering dust and airborne particles.
 
-No, we do not really use a bazooka. The tear-out is done by hand. Some scenes in this video are AI-generated dramatizations of the real job.
+Some scenes in this video are AI-generated dramatizations of the real job.
 
 Why a small dishwasher leak turns into a big job: water runs under plank flooring and into the bottom of the cabinets, where you cannot see it. A thermal moisture scan shows how far it travelled, and the wet materials have to come out or be dried in place before the kitchen can be put back together.
 
@@ -46,9 +46,9 @@ Tags (the separate tags box): dishwasher leak, water damage restoration las vega
 
 ## Instagram / Facebook Reels / TikTok (short)
 
-Dishwasher leak in Las Vegas? Here's what water damage cleanup actually looks like. 🕵️💧
+Quality First Restorations cleans up dishwasher leak water damage in Las Vegas. 🕵️💧
 
-Real job in northwest Las Vegas, near Centennial Hills: thermal scan, containment, wet flooring out, then air movers and a dehumidifier to dry it. (No real bazookas were used. 😅)
+Real job in northwest Las Vegas, near Centennial Hills: thermal scan, containment, wet flooring out, then air movers and a dehumidifier to dry it.
 
 Before and after coming soon. Follow so you don't miss it.
 
