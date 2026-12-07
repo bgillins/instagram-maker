@@ -64,3 +64,8 @@ echo "prep v3 done"; ls media
 ffmpeg -v error -y -i ../assets/sfx/folder-slide.mp3 -i ../assets/sfx/teletype.mp3 -i ../assets/sfx/stamp.mp3 -i ../assets/sfx/menu-confirm.mp3 \
   -filter_complex "[0]volume=0.9[a];[1]atrim=0:1.5,afade=t=out:st=1.42:d=0.08,adelay=500:all=1,volume=0.8[b];[2]adelay=2100:all=1,volume=1.5[c];[3]adelay=3300:all=1[d];[a][b][c][d]amix=4:normalize=0,apad,atrim=0:3.6[o]" \
   -map "[o]" -c:a aac -b:a 192k media/intro-audio.m4a
+
+# Short intro audio (1.2s): stamp, then menu confirm on the punch-in.
+ffmpeg -v error -y -i ../assets/sfx/folder-slide.mp3 -i ../assets/sfx/stamp.mp3 -i ../assets/sfx/menu-confirm.mp3 \
+  -filter_complex "[0]atrim=0:0.3,volume=0.7[a];[1]adelay=300:all=1,volume=1.5[c];[2]adelay=850:all=1[d];[a][c][d]amix=3:normalize=0,apad,atrim=0:1.2[o]" \
+  -map "[o]" -c:a aac -b:a 192k media/intro-audio-short.m4a
