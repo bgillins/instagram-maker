@@ -110,9 +110,6 @@
 
       <div id="flash" class="clip" data-start="0" data-duration="29.7" data-track-index="1"></div>
 
-      <div id="hook" class="cap clip" data-start="3.6" data-duration="1.87" data-track-index="2">
-        <div class="num">MISSION: DISHWASHER LEAK</div><div class="txt">Here's what it actually takes</div>
-      </div>
       <div id="c1" class="cap clip" data-start="5.47" data-duration="2.55" data-track-index="2">
         <div class="num">OBJECTIVE 1</div><div class="txt">Find the moisture</div>
       </div>
@@ -189,7 +186,7 @@
       tl.to("#v15", { x: 0, y: 0, scale: 1.0, duration: 0.4, ease: "power2.out" }, B + 0.24);
       tl.fromTo("#flash", { opacity: 0.9 }, { opacity: 0, duration: 0.25, ease: "power2.out", immediateRender: false }, B);
 
-      [["#hook",0],["#c1",1.87],["#c2",4.42],["#c3",7.28],["#c4",9.77],["#c5",14.19],["#c6",17.19],["#c7",20.4]].forEach(([sel,t0]) => { const t = t0 + I;
+      [["#c1",1.87],["#c2",4.42],["#c3",7.28],["#c4",9.77],["#c5",14.19],["#c6",17.19],["#c7",20.4]].forEach(([sel,t0]) => { const t = t0 + I;
         tl.fromTo(`${sel} .num`, { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.1, ease: "steps(3)" }, t);
         tl.fromTo(`${sel} .txt`, { clipPath: "inset(-10% 100% -10% -5%)" }, { clipPath: "inset(-10% -5% -10% -5%)", duration: 0.28, ease: "steps(12)" }, t + 0.06);
       });
