@@ -38,10 +38,16 @@ ramp v10-zipper   m06-knife-to-zipper.mp4  4.12 7.95 1.36
 ramp v11-zipwall  m06-knife-to-zipper.mp4  8.05 12.0 1.19
 ramp v12-pullout  m09-pull-out.mp4         0.0  5.95 2.23
 ramp v13-freed    m09-pull-out.mp4         6.05 8.0  0.77
-ramp v14-aim      m10-blast-strip.mp4      0.0  2.8  1.61
-lin  v15-blast    m10-blast-strip.mp4      2.8  6.0  1.6
-ramp v16-setdown  m11-drying.mp4           0.0  3.95 1.59
-ramp v17-drying   m11-drying.mp4           4.05 8.0  1.49
+# Ending (v7+): launcher blast (m12) and green air movers (m13). m12 cuts at 2.0 and 4.0, fires at 2.62; m13 cuts at 4.0.
+ramp v14-aim      m12-launcher-blast.mp4   0.0  1.95 1.05
+lin  v14b-sight   m12-launcher-blast.mp4   2.02 2.62 0.56
+lin  v15-blast    m12-launcher-blast.mp4   2.62 3.98 0.8
+# Reveal is punched in from the top so the blue machine at the bottom of the real photo stays out of frame.
+ffmpeg -v error -y -ss 4.04 -t 2.06 -i "$C/m12-launcher-blast.mp4" -an \
+  -vf "setpts=(PTS-STARTPTS)*0.8/2.06,fps=30,scale=1382:2458,crop=1080:1920:151:0,$G" -t 0.8 \
+  -c:v libx264 -pix_fmt yuv420p -crf 17 -g 15 media/v15b-reveal.mp4
+ramp v16-setdown  m13-air-movers.mp4       0.0  3.95 1.59
+ramp v17-drying   m13-air-movers.mp4       4.05 8.05 1.49
 hold_photo h07-dry      media/newsletter/2026-11/dishwasher-air-scrubber.webp
 hold_photo h06-counters media/newsletter/2026-11/dishwasher-counter-supports.webp
 cp "$P/logo.png" media/logo.png
