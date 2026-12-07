@@ -53,3 +53,8 @@ ffmpeg -v error -y -i "$MUSIC" -i ../assets/sfx/suppressed-shot.mp3 -i ../assets
   -filter_complex "[0:a]atrim=0:26.1,volume=0.9,afade=t=out:st=25.2:d=0.9[m];[1]adelay=5210:all=1,volume=1.4[s];[2]adelay=6400:all=1[w];[3]adelay=18800:all=1,volume=1.3[b];[m][s][w][b]amix=4:normalize=0,atrim=0:26.1[o]" \
   -map "[o]" -c:a aac -b:a 192k media/v3-audio.m4a
 echo "prep v3 done"; ls media
+
+# Intro audio for the case-file opening (3.6s): folder slide, teletype under the typed lines, stamp, menu confirm.
+ffmpeg -v error -y -i ../assets/sfx/folder-slide.mp3 -i ../assets/sfx/teletype.mp3 -i ../assets/sfx/stamp.mp3 -i ../assets/sfx/menu-confirm.mp3 \
+  -filter_complex "[0]volume=0.9[a];[1]atrim=0:1.5,afade=t=out:st=1.42:d=0.08,adelay=500:all=1,volume=0.8[b];[2]adelay=2100:all=1,volume=1.5[c];[3]adelay=3300:all=1[d];[a][b][c][d]amix=4:normalize=0,apad,atrim=0:3.6[o]" \
+  -map "[o]" -c:a aac -b:a 192k media/intro-audio.m4a
