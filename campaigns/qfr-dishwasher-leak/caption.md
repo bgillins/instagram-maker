@@ -29,7 +29,7 @@ https://www.qualityfirstrestorations.com/project/providence-dishwasher-leak/
 Before-and-after photos from this kitchen are coming when the job wraps up. Subscribe so you do not miss them.
 
 Found a leak under your dishwasher, sink, refrigerator or washing machine?
-Call Quality First Restorations at (888) 453-3591, 24/7.
+Call Quality First Restorations at (702) 979-7309, 24/7.
 Free in-person estimates from an IICRC-certified technician.
 https://www.qualityfirstrestorations.com
 
@@ -50,7 +50,7 @@ This kitchen in northwest Las Vegas had water under the floor and cabinets befor
 
 Before and after coming soon. Follow so you don't miss it.
 
-Leak at your place? (888) 453-3591, 24/7.
+Leak at your place? (702) 979-7309, 24/7.
 NV Lic. 91110
 
 #waterdamagelasvegas #dishwasherleak #waterdamagerestoration #lasvegashomeowners #centennialhills
