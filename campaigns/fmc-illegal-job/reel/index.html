@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;700&display=block"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #000;
+      }
+      body {
+        font-family: "Roboto Condensed", "Inter", sans-serif;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+      }
+      /* Trend-style stacked caption: white, centered, soft dark shadow */
+      #captions {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 560px 240px 0 110px;
+        gap: 48px;
+        text-align: center;
+      }
+      .line {
+        color: #fff;
+        font-weight: 500;
+        font-size: 64px;
+        line-height: 1.12;
+        letter-spacing: -0.5px;
+        text-shadow:
+          0 0 3px rgba(0, 0, 0, 0.9),
+          0 2px 14px rgba(0, 0, 0, 0.75),
+          0 0 40px rgba(0, 0, 0, 0.45);
+        opacity: 0;
+      }
+      #label {
+        position: absolute;
+        inset: auto;
+        left: 120px;
+        top: 330px;
+        width: auto;
+        height: auto;
+        padding: 8px 16px;
+        border-radius: 8px;
+        background: rgba(0, 0, 0, 0.45);
+        color: rgba(255, 255, 255, 0.9);
+        font-family: "Inter", sans-serif;
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+      }
+      #endcard {
+        background: #f3efe8;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 420px 240px 0 110px;
+        gap: 34px;
+        text-align: center;
+        opacity: 0;
+      }
+      #endcard img {
+        width: 720px;
+        height: auto;
+      }
+      .ec-services {
+        color: #3a3a3a;
+        font-size: 40px;
+        font-weight: 500;
+      }
+      .ec-phone {
+        color: #b8560d;
+        font-size: 84px;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+      .ec-small {
+        color: #5c5c5c;
+        font-family: "Inter", sans-serif;
+        font-size: 30px;
+        font-weight: 500;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="10.5"
+      data-width="1080"
+      data-height="1920"
+    >
+      <video
+        id="broll"
+        class="clip"
+        src="assets/vince-kneel-stamp-broll-v1-reversed.mp4"
+        playsinline
+        muted
+        data-start="0"
+        data-duration="8.04"
+        data-track-index="0"
+        style="width: 100%; height: 100%; object-fit: cover"
+      ></video>
+
+      <div id="label" class="clip" data-start="0" data-duration="7.9" data-track-index="1">
+        Dramatization
+      </div>
+
+      <div id="captions" class="clip" data-start="0" data-duration="7.9" data-track-index="2">
+        <div class="line" id="l1">Describe your job, but make it sound illegal.</div>
+        <div class="line" id="l2">We make things disappear beneath concrete.</div>
+        <div class="line" id="l3">Depending on the size, it usually takes a couple of guys.</div>
+      </div>
+
+      <div id="endcard" class="clip" data-start="7.9" data-duration="2.6" data-track-index="3">
+        <img src="assets/logo.png" alt="The Floor Maintenance Company" />
+        <div class="ec-services">Stamped concrete · Resurfacing · Staining</div>
+        <div class="ec-phone">(949) 510-4182</div>
+        <div class="ec-small">Orange County, CA · CSLB #661604</div>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const pop = { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" };
+      tl.fromTo("#l1", { opacity: 0, y: 18 }, pop, 0.25);
+      tl.fromTo("#l2", { opacity: 0, y: 18 }, pop, 2.2);
+      tl.fromTo("#l3", { opacity: 0, y: 18 }, pop, 4.3);
+      tl.fromTo("#endcard", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, 7.9);
+      tl.fromTo("#endcard img", { scale: 0.94 }, { scale: 1, duration: 0.6, ease: "power2.out" }, 7.9);
+      tl.set({}, {}, 10.5);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
