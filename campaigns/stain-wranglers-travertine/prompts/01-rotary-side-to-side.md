@@ -1,8 +1,8 @@
-# Rotary side-to-side: 1 continuous shot, 8s (Seedance 2.0, 9:16, 1080p, no audio)
+# Rotary side-to-side: 1 continuous shot, 8s (Seedance 2.5 omni_reference, 9:16, 1080p, no audio)
 
 References (attach in this order):
 1. @image1: `assets/seeds/justin-polishing-travertine-seed.png` (opening frame, composition, wardrobe, location)
-2. @image2: `assets/refs/justin-character-sheet.jpg` (face identity), or the Higgsfield Element `<<<9dcd2491-7965-4605-8766-28179c191c10>>>`
+2. @image2: `assets/refs/justin-character-sheet.jpg` (face identity), (Higgsfield media 1e2deb6a-bab8-4306-bc1b-ae8fa1936252)
 3. @image3: `assets/refs/travertine-mesa-0232.jpg` (stone only)
 
 Label on post: "Dramatization". Turn on the platform AI-content label.
