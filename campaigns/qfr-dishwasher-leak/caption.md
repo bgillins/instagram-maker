@@ -10,7 +10,7 @@ Title: Dishwasher Leak Water Damage Cleanup in Las Vegas | Mission Edition
 
 Description:
 
-Quality First Restorations provides water damage restoration in Las Vegas, Nevada. A dishwasher leak caused water damage in this Providence kitchen, in northwest Las Vegas near Centennial Hills, and Quality First Restorations dried the kitchen with air movers and a dehumidifier. This video shows the dishwasher leak cleanup from start to finish, told as a spy mission.
+A dishwasher leak soaked the floor and base cabinets of this kitchen in Providence, in northwest Las Vegas near Centennial Hills. Quality First Restorations repairs water damage in Las Vegas, Nevada, and this video walks through the whole cleanup, told as a spy mission.
 
 What water damage restoration after a dishwasher leak actually involves:
 
@@ -20,8 +20,6 @@ What water damage restoration after a dishwasher leak actually involves:
 4. Remove what is wet. The plank flooring came out down to the concrete slab and the toe kicks were cut out to reach the wet areas.
 5. Support the countertop. The countertop was set on temporary wood supports so the cabinet bases could dry.
 6. Dry it out. Air movers kept air circling across the wet bases and slab, with a dehumidifier in the middle of the room and an air scrubber filtering dust and airborne particles.
-
-Some scenes in this video are AI-generated dramatizations of the real job.
 
 Why a small dishwasher leak turns into a big job: water runs under plank flooring and into the bottom of the cabinets, where you cannot see it. A thermal moisture scan shows how far it travelled, and the wet materials have to come out or be dried in place before the kitchen can be put back together.
 
@@ -46,15 +44,14 @@ Tags (the separate tags box): dishwasher leak, water damage restoration las vega
 
 ## Instagram / Facebook Reels / TikTok (short)
 
-Quality First Restorations cleans up dishwasher leak water damage in Las Vegas. 🕵️💧
+Mission: one leaking dishwasher. 🕵️💧
 
-Real job in northwest Las Vegas, near Centennial Hills: thermal scan, containment, wet flooring out, then air movers and a dehumidifier to dry it.
+This kitchen in northwest Las Vegas had water under the floor and cabinets before anyone noticed. Quality First Restorations repairs water damage in Las Vegas, and this is the whole job: thermal scan, containment, wet flooring out, then air movers and a dehumidifier to dry it.
 
 Before and after coming soon. Follow so you don't miss it.
 
 Leak at your place? (888) 453-3591, 24/7.
-Quality First Restorations · NV Lic. 91110
-Some scenes are AI-generated dramatizations of a real job.
+NV Lic. 91110
 
 #waterdamagelasvegas #dishwasherleak #waterdamagerestoration #lasvegashomeowners #centennialhills
 
