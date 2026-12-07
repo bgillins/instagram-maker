@@ -35,3 +35,7 @@
 ## Review page
 
 - None yet.
+
+## Video clips
+
+- `prompts/vince-kneel-stamp-broll.txt`: Seedance 2.5 B-roll prompt (8s, 1080p, 9:16, no audio, omni_reference). start_image = seed C job `8fff15d8…`, image_references = character sheet (Higgsfield media `fa1a0d3e-5b72-44cf-9e22-5aa5f2efcf3f`). First run: job `b4f88cc5-967b-4763-acff-d33cbcd391ca` (128 credits).

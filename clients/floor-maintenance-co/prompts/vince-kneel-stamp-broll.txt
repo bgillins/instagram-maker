@@ -1,0 +1,44 @@
+1 continuous shot. Total 8 seconds, no cuts, no transitions, no dissolves. Real-time throughout, no slow motion, no speed ramping anywhere.
+
+Style: 8K photorealism, real organic grain, high dynamic range, documentary phone-camera look shot by a coworker on site. NOT a 3D render, NOT a game engine, NOT a game-cutscene aesthetic, NOT a cartoon.
+Operating style: observational job-site B-roll with intimate handheld closeness, in-camera feel, tactile textures, natural depth of field.
+Texture: matte non-reflective surfaces, wet grey concrete, chalky release powder, worn rubber, scuffed foam, raw lumber, no digital gloss, no plastic sheen.
+Skin: pore-level realism, stubble, sweat at the temple, natural asymmetry, no smoothing, no retouching.
+Technical: real-time 24fps, true 180-degree shutter with a real 1/48 second exposure on every frame, genuine photographic motion blur, each frame blending smoothly into the next. No flicker, no warping, no morphing, no frame interpolation, no frame blending, no ghosting, no high-shutter video crispness.
+
+NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind anywhere in frame at any point. No captions, no subtitles, no lower thirds, no titles, no credits, no watermarks, no timecode, no UI overlays, no social-media overlays. The only lettering in the whole frame is the small embroidered logo physically on his polo. The frame is clean of all overlay graphics from first frame to last.
+
+THE STAMP — CRITICAL: the stamp is a flat square grey rubber texture mat about 60cm across and 2cm thick, slate pattern moulded on its underside. It is pressed down into the wet concrete by his flat palms, then peeled up by one corner, flexing as it lifts, and the concrete underneath shows a crisp, sharp-edged slate texture with clean grout lines and a dusting of grey release powder — the impression stays exactly where the mat was, it never smears, never fills back in, never changes shape. The mat is one solid rubber object the whole time: it never melts, never duplicates, never passes through his hands or the concrete.
+
+NOBODY ELSE IS IN THE FRAME: only the one man. No coworkers, no homeowners, no passers-by, no animals, the person filming is never seen.
+
+ASSETS:
+@image1 = the opening frame. Open on the composition of @image1 exactly, already in motion. Controls framing, location, wardrobe state, props, and light.
+@image2 = identity reference for the man: a man around 180cm, solid medium build, warm olive skin rendering true and natural, never cool-shifted, never pale. Dark salt-and-pepper hair swept back, short grey stubble on chin and upper lip, dark brown eyes, deep-set, faint forehead lines. Thin silver chain at the neck. Black short-sleeve polo with the small orange-and-grey Floor Maintenance Company logo embroidered on his left chest exactly as in the reference, white crew undershirt at the collar, light-grey work pants, worn tan leather work boots. THIS SCENE: polo sleeves and forearms dusted with grey release powder, pant knees damp and dirty, kneeling on a blue foam pad at the slab edge doing the stamping. Face 100% match to @image2; wardrobe and dirt state 100% match to @image1.
+
+GEOMETRY MAP: camera stands on the lawn just off the slab, at standing height, looking down at about 40 degrees. The man kneels in the MIDDLE of frame, his knees on the blue foam pad on the RIGHT side of the slab edge, torso leaning toward camera-right over the wet concrete. The wooden 2x4 form board runs diagonally from bottom-right up toward the middle of frame, the slab to its left, raw dirt to its right. A small stack of spare stamp mats sits on the slab behind him, mid-ground. A white bucket on the lawn at the left edge of frame. Background: tan stucco Spanish-style house with a red clay barrel-tile roof, magenta bougainvillea on the wall, two queen palms, green lawn — all soft. Depth planes: his hands, the mat, and the form board sharp in the foreground; his face and shoulders sharp; the house and palms soft in the background.
+
+FIRST FRAME: already mid-task — both palms flat on the mat, arms locked, weight leaning onto it. No empty establishing hold.
+
+LENS LOCK = 63° (28mm) phone-camera main lens, eye-of-a-coworker perspective, natural perspective, mild depth of field. No focal drift, no zoom.
+
+CAMERA: gentle handheld, 3–6° of wandering cant — floating, riding the operator's breath, small organic corrections, drifting a few centimetres closer as the mat lifts, frames settling and holding on the reveal. Never locked, never stabilized, never gimbal-glide, never floaty drone — real handheld mass, human over-correction, every frame mid-move but always smooth and continuous in its own travel.
+
+LIGHT: soft hazy coastal daylight from high camera-left through a thin marine-layer overcast, wrapping gently, soft short shadows under his body and the mat, faithful skin, gentle raking light across the concrete so the slate texture reads in relief.
+COLOUR: ~70% neutral cool grey from the wet concrete, release powder, and overcast sky; ~20% warm tan and terracotta from the stucco wall, clay roof tiles, form lumber, and his boots; ~10% saturated magenta and green from the bougainvillea and lawn. Blacks sit in his polo and stay rich; nothing blooms.
+
+ATMOSPHERE: the air is clean coastal air with mild depth softening — the foreground razor-clear, the house and palms a touch lower in contrast behind. Low macro contrast, high micro contrast — sharp concrete grit, rubber texture, fabric weave, heavy organic grain in the shadows. The only thing in the air is a faint puff of grey release powder lifting off the concrete when the mat peels away, settling within 20cm. No fog, no plumes, no beams, no rays.
+
+ACTION TIMING:
+0.0–2.5s: both palms flat on the mat, he rocks his weight forward twice, pressing with straight arms, fingers spread, then walks his hands to the near edge of the mat along the form board and presses that strip down hard with his fingertips. Eyes on the mat.
+2.5–5.0s: he hooks his right-hand fingers under the mat's far corner and peels it up and back toward himself, the rubber flexing as it releases, a faint powder puff lifting; the crisp slate texture is revealed in the concrete. He glances along the impression, checking the lines.
+5.0–8.0s: he lifts the mat clear with both hands, shuffles his knees and the foam pad one step to his OWN left along the form, lays the mat down butted tight against the fresh impression so the pattern lines up, and plants both palms on it again, arms locking, leaning in. Ends mid-press.
+Motion layers: character as above; micro — breath lifting his shoulders, polo fabric creasing and stretching at the back, chain shifting at his collar, powder sifting off his forearms; environment — bougainvillea and palm fronds stirring slightly in a light breeze, nothing else moves; camera as specified.
+
+PHYSICS: real gravity and bodyweight — the mat sinking a few millimetres into the wet concrete under his locked arms, concrete squeezing up slightly at the mat's edge, the foam pad compressing under his knees and rebounding as he shifts, the rubber peeling with real suction resistance and sagging under its own weight in his hands, powder dropping straight down. Contact shadows under his knees, hands, and the mat. Nothing floats, nothing slides.
+
+ACTING: natural blinking, focused working face — brows drawn slightly together while pressing, a small lift of the brows and a short satisfied nod at the reveal, lips closed, breathing through the nose with effort. Eyes on the work the whole time, never into the lens. No smile at camera, no posing.
+
+AUDIO: no audio is generated for this clip.
+
+LOCKS: the sequence runs in order — pressing the mat, pressing the edge, peeling it to reveal the texture, moving one step left, laying and pressing the next mat. One continuous take. Same man, face identical to @image2 throughout; wardrobe, dirt, and logo identical to @image1. Location, light direction, and colour identical throughout. The slate impression, once revealed, stays exactly as made. The air holds uniform clarity. Skin reads true cinematic matte — light natural sheen only from sweat at the temple, real pore texture, stubble, rendering true and natural, never plastic, fine flattering texture. No CGI, no rendered look, no AI smoothness, no frozen posing, no stabilized glide, no high-shutter crispness, no frame interpolation, no dropped frames.
