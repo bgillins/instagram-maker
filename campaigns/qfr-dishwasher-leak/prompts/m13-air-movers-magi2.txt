@@ -1,0 +1,36 @@
+SYNOPSIS: daytime in a home kitchen that has just been stripped after a dishwasher leak: the granite countertop stands on bare wood supports, the base cabinets are gone and the floor is bare concrete. Seen through his own eyes, a restoration technician walks in carrying two worn lime-green drying air movers, one in each hand. He sets the first one down against the wall under the countertop, then the second one in the foreground, and the cords are run to the wall outlet. The room ends up set to dry, both machines sitting flat on the concrete. Quick, practised and satisfying.
+
+2 shots. Total 8 seconds: shot 1 0-4s, shot 2 4-8s. One hard cut, no transitions. Real-time throughout, no slow motion, no speed ramping. The two shots do not share a focal length or camera height.
+
+Style: photorealistic live-action, natural phone-camera daylight look, high dynamic range. NOT a 3D render, NOT a game engine, NOT a cartoon. First-person working footage with real handheld weight. Matte surfaces, worn scuffed plastic, no digital gloss. Skin at pore level, natural asymmetry, no smoothing. Real-time 24fps, true 180-degree shutter, genuine motion blur on every moving body. No flicker, no warping, no morphing, no frame interpolation.
+
+NO ON-SCREEN TEXT - CRITICAL: no on-screen text of any kind anywhere in frame at any point. No captions, no subtitles, no burned-in dialogue, no auto-captions, no karaoke text, no lower thirds, no titles, no credits, no watermarks, no logos, no timecode, no UI or social-media overlays.
+
+THE POINT OF VIEW - CRITICAL: both shots are seen through the technician's own eyes. Only his own two bare forearms and hands appear, entering from the bottom of frame, attached to the camera's body. A thin red string bracelet on the LEFT wrist only; the right wrist is bare. No face, no torso, no feet, no second person, no reflection of a person anywhere.
+
+THE AIR MOVERS - CRITICAL: exactly two machines, and they are the ones in @image2: low-profile drying air movers with a worn lime-green boxy angular plastic housing, a black top panel with a round chrome wire fan grille, a black power cord wrapped around the top, a black control box with a duplex outlet and a red switch, an orange-and-white warning sticker and a black carry handle. Each is about the size of a carry-on suitcase lying flat. They stay green, boxy and scuffed in every frame. They never turn blue, never turn into box fans, tower fans or round barrel fans, never multiply to three, never merge into one.
+
+THE HANDS AND THE MACHINES - CRITICAL: at the start the RIGHT hand carries one air mover by its black handle and the LEFT hand carries the other by its black handle, both hanging at his sides and swinging slightly with their weight. Shot 1: the RIGHT hand sets its machine down flat on the concrete against the base of the wall under the countertop, between the wood supports, outlet snout pointing to the right along the wall, and lets go. Shot 2: the LEFT hand sets its machine down flat in the left foreground and lets go. Once a machine is down it does not move again.
+
+@image1 = the opening frame: the stripped kitchen, empty, no equipment, no hands. THIS SCENE: shot 1 opens on it exactly. 100% match.
+@image2 = the same kitchen with both green air movers placed and cords run to the backsplash outlet. THIS SCENE: the last frame of shot 2. 100% match for room, machines, positions and cords.
+
+GEOMETRY MAP: the technician enters from the near side of the kitchen and faces the long countertop run on the back wall. The countertop on its wood supports runs left to right; the sink and window are to the right; the island on its own wood supports is at frame-right. The wall outlet is in the stainless backsplash above the countertop at frame-left. Far machine: on the floor against the back wall, centre-left, between two supports. Near machine: left foreground, an arm's length from the lens.
+
+FIRST FRAME: @image1 exactly, already moving: the view steps forward and the two green machines swing up into the bottom corners of frame in his hands. No empty hold.
+
+SHOT 1 (0-4s, 84 degrees / 24mm, handheld first-person at eye height, walking forward three steps): he carries both machines into the room, the view bobbing with each step, crouches slightly at the back wall and the RIGHT hand lowers its machine flat onto the concrete under the countertop, snout pointing right along the wall; the hand releases the handle and pulls back.
+SHOT 2 (4-8s, 63 degrees / 35mm, first-person from a step back and slightly higher, looking down the room): the LEFT hand lowers the second machine flat onto the concrete in the left foreground and releases it; the right hand pulls the black cord from the far machine up to the backsplash outlet and pushes the plug in; both hands withdraw out of the bottom of frame and the view settles and holds on @image2, both grilles humming, cords lying in loose curves.
+No stabilized glide, no floaty drone; every move physical and continuous within its shot.
+
+LIGHT AND COLOUR: soft cool daylight from the window at frame-right, even across the room. About 70% pale concrete, grey granite and off-white walls; about 20% daylight on the stainless backsplash; about 10% lime-green machines and warm bare wood supports.
+
+ATMOSPHERE: clean, clear indoor air from the lens to the back wall. No dust in the air, no haze, no light shafts.
+
+PHYSICS: each air mover weighs about 12 kg: his arms hang straight under the load, the machines swing a little and pull his shoulders down, and each lands with a firm flat thud, rocking once before sitting still on four contact points with a contact shadow. Cords are heavy rubber: they drape, slap the concrete and lie where they fall. Nothing passes through the wood supports, the countertop or the island. Nothing floats, nothing slides.
+
+ACTING: efficient, unhurried working hands. No flourish, no gestures to camera, no thumbs up.
+
+AUDIO: boot steps on gritty concrete, plastic housings thudding down, a rubber cord slapping the floor, a plug clicking into the outlet, then the low steady rush of two fans. No music, no score, no words, no humming, no ambient pad, no drone, no swell.
+
+LOCKS: the sequence runs in order: walk in with both machines, right hand sets the far one down, cut, left hand sets the near one down, cord plugged in, hands leave, hold. Air movers: exactly two, both green, both boxy. Bracelets: one, left wrist. People visible: zero beyond his own forearms. Blue machines: zero. The room matches @image1 at the start and @image2 at the end exactly. Skin true and matte, fine even pore texture, never plastic. No CGI look, no AI smoothness, no frozen posing.

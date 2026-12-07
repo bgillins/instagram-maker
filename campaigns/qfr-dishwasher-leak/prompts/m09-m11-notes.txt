@@ -3,3 +3,5 @@ m09 dishwasher pull-out   b5fe3d4b-5a89-4ec9-a7a2-cf4fc4cfbd32  start f01 kitche
 m10 blast strips the room 733990f3-7d3d-4033-a93f-0391f5bdcf69  start f06 -> end real counter-supports photo, 6s
 m11 drying equipment down ff64fe72-703c-4a05-8741-2472b464d249  start real counter-supports -> end real air-scrubber photo (media ffabe2a5-39ee-452d-b6b1-d697b29b496f), 8s
 Spares: m07 blast (dishwasher only) 3ec4e1ce-8be5-4516-8b54-5fb61c43297b; m08 time-lapse tear-out b234a61a-509c-4b22-95a3-e6263f676a5a
+m12 launcher blast        077d4576-1aa0-4d8e-897b-2c69cb7402dc  start f07b launcher-aim (9f6962a9) -> end real counter-supports photo, 6s, prompt in m12-launcher-blast-magi2.txt
+m13 green air movers down 8a8f7ac6-51ac-4e23-9594-0e68fa17263f  start real counter-supports -> end f08b-air-movers-a (5e9a0dfa), 8s, prompt in m13-air-movers-magi2.txt

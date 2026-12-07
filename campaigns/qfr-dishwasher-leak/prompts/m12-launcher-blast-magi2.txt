@@ -1,0 +1,37 @@
+SYNOPSIS: daytime in a home kitchen with dark espresso cabinets where a dishwasher has leaked and now stands pulled out on the floor. Seen through his own eyes, a restoration technician holds a chunky olive-green rocket launcher prop at hip height, lifts it, steadies his aim on the row of water-damaged base cabinets and fires once. A bright flash and a rolling burst of dust and splinters swallow the frame; when it clears, the base cabinets, the dishwasher and the plank flooring are gone and the granite countertop stands on bare wood supports over clean concrete. Played as deadpan action comedy: a demolition job done in one shot.
+
+3 shots. Total 6 seconds: shot 1 0-2s, shot 2 2-4s, shot 3 4-6s. Hard cuts, no transitions. Real-time throughout, no slow motion, no speed ramping. No two consecutive shots share a focal length or camera height.
+
+Style: photorealistic live-action, natural phone-camera daylight look, high dynamic range. NOT a 3D render, NOT a game engine, NOT a cartoon. First-person action-comedy with real handheld weight. Matte surfaces, worn materials, no digital gloss. Skin at pore level, natural asymmetry, no smoothing. Real-time 24fps, true 180-degree shutter, genuine motion blur on every moving body. No flicker, no warping, no morphing, no frame interpolation.
+
+NO ON-SCREEN TEXT - CRITICAL: no on-screen text of any kind anywhere in frame at any point. No captions, no subtitles, no burned-in dialogue, no auto-captions, no karaoke text, no lower thirds, no titles, no credits, no watermarks, no logos, no timecode, no UI or social-media overlays.
+
+THE POINT OF VIEW - CRITICAL: shots 1 and 2 are seen through the technician's own eyes. Only his own two bare forearms and hands appear, rising from the bottom of frame, attached to the camera's body. A thin red string bracelet on the LEFT wrist only; the right wrist is bare. No face, no torso, no legs, no second person, no reflection of a person anywhere.
+
+THE HANDS AND THE LAUNCHER - CRITICAL: the launcher is the chunky olive-green tube from @image1, about as long as his arm, with a blocky square sight on top, held along the right side of frame, muzzle pointing away from the viewer toward the cabinets. The RIGHT hand stays on the rear pistol grip and the LEFT hand stays on the front grip for the whole of shots 1 and 2. It fires exactly once, in shot 2. It never points at the lens, never changes shape or colour, never leaves his hands. In shot 3 the launcher and the hands are out of frame.
+
+THE BLAST - CRITICAL: one shot, shown by what it does. A short white-orange flash at the muzzle lights the granite and the backsplash for an instant. The launcher kicks back into his hands and the whole view jolts. At the cabinets a ball of pale dust, wood splinters and cabinet-door fragments bursts outward and rolls toward the lens until the frame is almost white-grey. No fire left burning, no scorch marks, no lingering flames. The granite countertop, the stainless tile backsplash, the upper cabinets, the window and the walls are untouched.
+
+@image1 = the opening frame: the real kitchen, dishwasher pulled out, launcher in the technician's hands. THIS SCENE: shot 1 opens on it exactly. 100% match for room, launcher and arms.
+@image2 = the same kitchen after the blast: granite countertop on bare 2x4 wood supports, base cabinets and flooring gone, bare concrete. THIS SCENE: the last frame of shot 3. 100% match.
+
+GEOMETRY MAP: the technician stands in the middle of the kitchen facing the long countertop run on the back wall. Base cabinets run left to right under the countertop; the open dishwasher bay is centre-right; the sink and window are further right; the island corner is at frame-right in the foreground. The pulled-out dishwasher stands on the floor at frame-left foreground. The launcher runs from the bottom-right of frame toward the centre.
+
+FIRST FRAME: @image1 exactly, already moving: his hands tightening on the grips as the tube starts to lift. No empty hold.
+
+SHOT 1 (0-2s, 84 degrees / 24mm, handheld first-person at eye height): he lifts the launcher from hip height to chest height and swings the muzzle left to right along the row of base cabinets, settling it on the stained open bay; the view bobs with one small step forward.
+SHOT 2 (2-4s, 63 degrees / 35mm, first-person, lower and tighter over the top of the tube with the square sight in the foreground): he squeezes the trigger once; the muzzle flashes, the tube kicks back, the view jolts, and the cabinets burst into a rolling wall of pale dust and splinters that fills the frame.
+SHOT 3 (4-6s, 47 degrees / 50mm, locked standing eye-level view of the same wall, no hands in frame): the dust thins and drops straight down in two seconds, revealing the room exactly as in @image2: countertop on wood supports, no base cabinets, no dishwasher, bare concrete floor. The last few specks settle and the frame holds still on @image2.
+No stabilized glide, no floaty drone; every move physical and continuous within its shot.
+
+LIGHT AND COLOUR: soft daylight from the window at frame-right, cool and even, with a brief warm flash from the muzzle in shot 2. About 70% dark espresso cabinets and grey granite; about 20% daylight on the stainless backsplash and concrete; about 10% olive-green launcher and the warm flash.
+
+ATMOSPHERE: clean indoor air before the shot. The only particulate is the dust and splinters thrown by the blast, heavy enough to fall and settle on the floor within shot 3. No smoke hanging, no haze, no light shafts.
+
+PHYSICS: the launcher has real weight, about 6 kg; his forearms tense to lift it and absorb the kick. Recoil pushes the tube straight back a hand's width and it returns. Fragments fly outward from the cabinets, arc and drop under gravity; dust billows then sinks. Nothing passes through the countertop, the island or the walls. Nothing floats.
+
+ACTING: calm, practised hands. No shaking, no flourish, no celebration. One steady aim, one squeeze.
+
+AUDIO: the hollow thump of the launcher, a crack of splitting wood, fragments pattering on concrete, then quiet room tone. No music, no score, no words, no humming, no ambient pad, no drone, no swell.
+
+LOCKS: the sequence runs in order: lift, sweep and aim, one shot, dust fills frame, dust falls, stripped room. Right hand on the rear grip and left hand on the front grip through shots 1 and 2. Shots fired: one. Flashes: one. Bracelets: one, left wrist. People visible: zero beyond his own forearms. Flames after the flash: zero. Countertop, backsplash, upper cabinets and window unchanged throughout. Final frame matches @image2 exactly. Skin true and matte, fine even pore texture, never plastic. No CGI look, no AI smoothness, no frozen posing.
