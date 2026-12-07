@@ -38,4 +38,4 @@
 
 ## Video clips
 
-- `prompts/vince-kneel-stamp-broll.txt`: Seedance 2.5 B-roll prompt (8s, 1080p, 9:16, no audio, omni_reference). start_image = seed C job `8fff15d8…`, image_references = character sheet (Higgsfield media `fa1a0d3e-5b72-44cf-9e22-5aa5f2efcf3f`). First run: job `b4f88cc5-967b-4763-acff-d33cbcd391ca` (128 credits).
+- `prompts/vince-kneel-stamp-broll.txt`: Seedance 2.5 B-roll prompt (8s, 1080p, 9:16, no audio, omni_reference). start_image = seed C job `8fff15d8…`, image_references = character sheet (Higgsfield media `fa1a0d3e-5b72-44cf-9e22-5aa5f2efcf3f`). First run: job `b4f88cc5-967b-4763-acff-d33cbcd391ca`, saved as `clips/vince-kneel-stamp-broll-v1.mp4` (paid with Seedance cashback). Good: natural, OC setting, pressing beat 0–4s usable. Problems: the mat lifts like a small rigid tile, the concrete under it shows no slate impression, and his face drifts a little younger by 5s.
