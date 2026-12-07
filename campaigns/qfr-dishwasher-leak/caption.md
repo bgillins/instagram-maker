@@ -10,7 +10,7 @@ Title: Dishwasher Leak Water Damage Cleanup in Las Vegas | Mission Edition
 
 Description:
 
-A dishwasher leak soaked the floor and base cabinets of this kitchen in Providence, in northwest Las Vegas near Centennial Hills. Quality First Restorations repairs water damage in Las Vegas, Nevada, and this video walks through the whole cleanup, told as a spy mission.
+A dishwasher leak soaked the floor and base cabinets of this kitchen in Providence, in northwest Las Vegas near Centennial Hills. Quality First Restorations repairs water damage in Las Vegas, Nevada, and this video walks through the whole cleanup.
 
 What water damage restoration after a dishwasher leak actually involves:
 
