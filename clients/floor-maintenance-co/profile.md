@@ -16,8 +16,15 @@
 
 ## Seed frames
 
-- `assets/seeds/vince-stamping-seed-b.png`: **preferred.** Stamping a patio on slate mats, work boots, tamper mid-stroke, late sun. Higgsfield job `5aa85a46-57df-43fa-9499-b3bbd3dd01b3`.
-- `assets/seeds/vince-stamping-seed-a.png`: alternate (sneakers, tamper on the mat). Job `2fbad9ae-36b3-4630-9275-329f91ff286e`.
+- `assets/seeds/vince-kneel-stamp-c.png`: **preferred.** On both knees on a blue foam pad at the slab edge beside the 2x4 form, palms pressing a slate stamp mat into the wet concrete. Orange County yard: red barrel-tile roof, bougainvillea, queen palms, lawn, marine-layer light. Higgsfield job `8fff15d8-a61c-42e0-8cb1-bb13e3761dbc`. Known flaw: the stamped squares behind him read a little like loose tiles.
+- `assets/seeds/vince-kneel-stamp-d.png`: alternate, same idea. Flaw: the flex stamp folds over the form board and there's wet concrete on both sides of it. Job `760f01e8-10c5-48ec-b18a-ee4b8f8b23dd`.
+- Rejected: standing on mats swinging a tamper (jobs `2fbad9ae…`, `5aa85a46…`). It looked AI-made and posed, and the block wall read as Las Vegas.
+
+## Scene rules
+
+- Southern California coast, not desert: red clay tile roofs, white or tan stucco, bougainvillea, queen palms, green lawn, soft marine-layer light. No cinder-block walls or desert landscaping.
+- Show hands-on work up close: kneeling at the edge, hands on the stamp. Avoid heroic standing poses.
+- Use Nano Banana with the Vince element for stills.
 
 ## Compliance rules for this client
 
