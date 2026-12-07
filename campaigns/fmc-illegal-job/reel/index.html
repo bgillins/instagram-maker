@@ -30,28 +30,33 @@
         position: absolute;
         inset: 0;
       }
-      /* Trend-style stacked caption: white, centered, soft dark shadow */
-      #captions {
-        text-align: center;
-      }
+      /* Caption boxes: black text on white, centered on the frame. Each wrapped
+         line gets its own rounded box (box-decoration-break: clone). */
       .line {
         position: absolute;
-        color: #fff;
+        left: 0;
+        width: 1080px;
+        padding: 0 140px;
+        text-align: center;
         font-weight: 500;
-        font-size: 64px;
-        line-height: 1.12;
-        letter-spacing: -0.5px;
-        text-shadow:
-          0 0 3px rgba(0, 0, 0, 0.9),
-          0 2px 14px rgba(0, 0, 0, 0.75),
-          0 0 40px rgba(0, 0, 0, 0.45);
+        font-size: 58px;
+        line-height: 1.42;
+        letter-spacing: -0.3px;
         opacity: 0;
       }
-      /* the question sits high; the punchlines sit over the patch where the
+      .line span {
+        background: #fff;
+        color: #111;
+        padding: 4px 18px;
+        border-radius: 12px;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+      }
+      /* the question sits high; the punchlines stack over the patch where the
          mat lifts and the concrete underneath is bare (about 1.4-4s) */
-      #l1 { left: 110px; width: 730px; top: 560px; }
-      #l2 { left: 250px; width: 660px; top: 1090px; font-size: 76px; }
-      #l3 { left: 230px; width: 700px; top: 1370px; font-size: 62px; }
+      #l1 { top: 560px; }
+      #l2 { top: 1110px; }
+      #l3 { top: 1300px; }
     </style>
   </head>
   <body>
@@ -76,9 +81,9 @@
       ></video>
 
       <div id="captions" class="clip" data-start="0" data-duration="8.04" data-track-index="2">
-        <div class="line" id="l1">Describe your job, but make it sound illegal.</div>
-        <div class="line" id="l2">We make things disappear beneath concrete.</div>
-        <div class="line" id="l3">Depending on the size, it usually takes a couple of guys.</div>
+        <div class="line" id="l1"><span>Describe your job, but make it sound illegal.</span></div>
+        <div class="line" id="l2"><span>We make things disappear beneath concrete.</span></div>
+        <div class="line" id="l3"><span>Depending on the size, it usually takes a couple of guys.</span></div>
       </div>
 
       <audio
