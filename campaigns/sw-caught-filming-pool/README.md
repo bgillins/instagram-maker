@@ -56,3 +56,14 @@ File: `out/caught-filming-pool-take2-draft480.mp4`. It starts with the door clos
   - line 2 lands late (8.0–9.4s).
 - Cause of the yellow cord: the backyard plate (`@image2`) has a yellow cord coiled on the machine's handle, and the start frame doesn't. Seedance blends the two. Fix: leave the plate out, because the start frame already shows the whole scene.
 
+## Take 3 (1080p, 10s, job `eb820f83-e2fe-45ef-8b4b-77642c5096c8`)
+
+File: `out/caught-filming-pool-take3.mp4`. Same as take 2 except for the prompt's throw (underhand toss past his hip, no turning) and tighter timing.
+
+- Better: "travertine" is now clear (speech-to-text: "Today, we're restoring this travertine."). His reaction is a closed-mouth stare with no "O" face. The door is right again.
+- Still wrong:
+  - **Throw:** at about 5.5s he turns to screen-right and throws sidearm toward the pool, then looks at the pool. Seedance keeps turning him because the pool is 1.5–2 m behind him, too far for a small toss.
+  - **Timing:** the door takes 3.5–5.0s, not 2.6–3.4s, so the rest slips. Line 2 is at 8.1–9.4s with about 0.6s after it.
+  - **Floor machine:** the yellow cord appears on the handle again from about 6.8s. The backyard plate is still attached.
+  - **Shirt:** a large gold logo appears on the back of his shirt when he kneels. The character sheet's back is plain.
+
