@@ -1,6 +1,6 @@
 # Seedance 2.5 prompt: caught filming, phone in the pool
 
-Status: **take 2 (480p draft).** Take 1 (job `c7c68ac6-5cb8-458e-9e77-46c821c0f651`, 1080p, 12s) had problems: her hand kept holding the door handle, his reaction was too big, he kept talking after the door opened, and the floor machine handle changed. Take 2 starts with the door closed, so the door opening stops him mid-line. It also makes the reaction small, locks the machine, and cuts the video to 10s.
+Status: **take 3 (1080p, job `eb820f83-e2fe-45ef-8b4b-77642c5096c8`).** Same as take 2 except for the throw (he stays facing the camera and tosses the phone underhand backward past his hip) and tighter timing (line 2 at 6.2–7.8s, then a held look). Earlier: Take 1 (job `c7c68ac6-5cb8-458e-9e77-46c821c0f651`, 1080p, 12s) had problems: her hand kept holding the door handle, his reaction was too big, he kept talking after the door opened, and the floor machine handle changed. Take 2 starts with the door closed, so the door opening stops him mid-line. It also makes the reaction small, locks the machine, and cuts the video to 10s.
 
 ## References (attach in this order)
 
@@ -11,7 +11,7 @@ Status: **take 2 (480p draft).** Take 1 (job `c7c68ac6-5cb8-458e-9e77-46c821c0f6
 | @image2 | `image_references` | `clients/stain-wranglers/locations/backyard-pool/plate.jpg` | job `f2a2554c-4a6d-4983-885f-21618c850726` |
 | @audio1 | `audio_references` | `clients/stain-wranglers/cast/justin/voice-ref.mp3` | media `15bdaad9-e9d3-4bb6-b9c2-7a237b898c58` |
 
-Settings: model `seedance_2_5`, mode `omni_reference`, duration 10, aspect 9:16, `generate_audio: true`. Draft at 480p (`draft: true`), then finalize the approved draft at 1080p with `draft_job_id`.
+Settings: model `seedance_2_5`, mode `omni_reference`, duration 10, resolution 1080p, aspect 9:16, `generate_audio: true`.
 
 ## Prompt
 
@@ -30,12 +30,12 @@ NO ON-SCREEN TEXT — CRITICAL: no on-screen text of any kind anywhere in frame 
 
 THE SCRIPT — CRITICAL: these are the only words spoken in this take, exactly as written, in this order, by the man on the deck. Nothing improvised, added, paraphrased, reordered, or skipped. The woman holding the camera never speaks.
 1. @image1: "Hey, what's up, guys? Justin here with Stain Wranglers. Today we're restoring this travertine—"
-   ("travertine" is said in full, all three syllables, then he stops dead; about three seconds with no words follow)
+   ("travertine" is said in full, all three syllables, then he stops dead; under three seconds with no words follow)
 2. @image1: "Mornin'. Just checkin' the sealer."
 
 THE DOOR OPENS AND HE STOPS — CRITICAL: the sliding glass door starts closed, with no hand in frame. Its one black D-shaped pull handle is fixed to the panel's left stile. At 2.6s the woman's right hand reaches in from the bottom-left, grabs that pull and gives it one shove to the right. The whole glass panel — stile, pull handle and glass together — rolls right along its track and out past the right edge of frame. Her hand lets go during the shove and drops back out of frame at the bottom-left by 3.1s, empty, and never returns. The handle never comes off the door; nothing stays in her hand; no handle or bar is left in the open doorway. The rumble of the door is what stops him: he finishes "travertine" and goes silent.
 
-THE PHONE GOES INTO THE POOL — CRITICAL: the moment he stops talking, his thumb jabs the screen to stop recording, then he gets rid of the phone with one quick, low backhand flick over his right shoulder — elbow below shoulder height, the wrist doing the work, no wind-up, no arm raised overhead. The phone arcs behind him and drops into the pool one metre behind him with a real splash, then sinks out of sight. It never lands on the deck, never vanishes in mid-air. He never turns around to look at it.
+THE PHONE GOES INTO THE POOL — CRITICAL: the moment he stops talking, his thumb jabs the screen to stop recording. Then, still standing square to the camera with his eyes on the lens, he drops his right hand to his hip and tosses the phone underhand backward past his hip — one short, low toss of about a metre, no wind-up, arm never above his waist, never over his shoulder. His body and head do not turn at all. The phone drops into the pool just behind him with a real splash and sinks out of sight. It never lands on the deck, never vanishes in mid-air. He never turns around, never turns his back to the camera, never looks back at the pool.
 
 THE REACTION IS SMALL — CRITICAL: deadpan comedy played completely straight. When the door opens he gives one tiny flinch — eyes flick to the camera, half a second of stillness, mouth closes — then instant poker face. No gasp, no open-mouthed shock face, no wide-eyed freeze, no arms flung up, no mugging, no slapstick, no laughter. He is the only person in frame; the woman filming is never seen except her hand from 2.6s to 3.1s.
 
@@ -61,26 +61,26 @@ ATMOSPHERE: clean dry air, full clarity to the mountains. The only thing in the 
 ACTION TIMING:
 0.0–2.6s: door closed, no hand in frame. Through the glass, @image1, phone raised, says "Hey, what's up, guys? Justin here with Stain Wranglers. Today we're restoring this travertine—" with bright on-camera energy, his left hand sweeping over the sealed deck at his feet, eyes between the deck and his phone screen.
 2.6–3.4s: her hand reaches in from the bottom-left, grabs the pull and shoves; the glass panel and its handle roll right and out of frame. Her hand drops back out of frame, empty, by 3.1s. @image1 finishes "travertine" at 3.5s and stops dead.
-3.5–4.0s: @image1 says nothing in this beat: one tiny flinch, eyes flick to the camera, half a second of stillness, mouth closes.
-4.0–4.6s: @image1 says nothing in this beat: his thumb jabs the screen, then one quick low backhand flick sends the phone over his right shoulder.
-4.6–5.0s: @image1 says nothing in this beat: the phone splashes into the pool behind him. He doesn't look back; poker face.
-5.0–6.4s: @image1 says nothing in this beat: he drops to one knee right where he stands, left of the floor machine, palm flat on a stone, sliding it across the surface, nodding at it with total seriousness. Rings spread across the pool behind him.
-6.6–8.2s: still kneeling, @image1 glances up at the camera with a tight, too-casual smile and says "Mornin'. Just checkin' the sealer."
-8.2–10.0s: @image1 says nothing in this beat: he looks back down and rubs the stone with two fingers, nodding slowly. The pool settles, a last few bubbles rising.
+3.5–3.9s: @image1 says nothing in this beat: one tiny flinch, eyes flick to the camera, a beat of stillness, mouth closes.
+3.9–4.4s: @image1 says nothing in this beat: his thumb jabs the screen, his hand drops to his hip, and one short underhand toss sends the phone backward past his hip. He stays square to the camera, eyes on the lens.
+4.4–4.8s: @image1 says nothing in this beat: the phone splashes into the pool just behind him. He doesn't turn or look back; poker face.
+4.8–6.0s: @image1 says nothing in this beat: he drops to one knee right where he stands, left of the floor machine, palm flat on a stone, sliding it across the surface, nodding at it with total seriousness. Rings spread across the pool behind him.
+6.2–7.8s: still kneeling, @image1 glances up at the camera with a tight, too-casual smile and says "Mornin'. Just checkin' the sealer."
+7.8–10.0s: @image1 says nothing in this beat: he holds the camera's eye for a beat, then looks back down and rubs the stone with two fingers, nodding slowly. The pool settles, a last few bubbles rising.
 Micro-motion: tee and jeans creasing as he kneels, a glint across his glasses as he looks up, palo verde leaves stirring in a light breeze.
 
 PHYSICS: real gravity and bodyweight. The glass panel rolls on its track with real mass and thumps its stop out of frame. The 200-gram phone spins on a true ballistic arc, enters the water edge-first, throws a crown of droplets that spatter and darken the coping, sends rings outward, and sinks. His knee takes his weight on the stone, denim compressing; his palm drags with friction. The floor machine is heavy and never moves. Contact shadows under boots, knee and equipment. Nothing floats, nothing slides.
 
-ACTING: natural blinking, active brows — lifted during the intro; on the door, one small flinch and a hard swallow, then a flat, too-calm face as he kneels, one quick lift on "Mornin'." Eyes between the deck and his phone screen for line 1, a flick to the lens when the door opens, then down at the stone, then up at the lens for line 2.
+ACTING: natural blinking, active brows — lifted during the intro; on the door, one small flinch and a hard swallow, then a flat, too-calm face as he kneels, one quick lift on "Mornin'." Eyes between the deck and his phone screen for line 1, a flick to the lens when the door opens and held on the lens through the toss, then down at the stone, then up at the lens for line 2.
 
 AUDIO: fully diegetic, on the phone's microphone.
 0.0–2.6s: his voice through the closed glass — slightly dulled by the glass but every word clearly understandable.
 Line 1 — @image1, 0.2–3.5s: "Hey, what's up, guys? Justin here with Stain Wranglers. Today we're restoring this travertine—" — upbeat practised on-camera energy, lifting on "guys?", stress on "Stain Wranglers," "travertine" pronounced fully and clearly, then nothing.
 2.6–3.4s: the latch click, then the aluminium slider rumbling along its track and thumping its stop; after it, open outdoor air and his voice clear.
-Silence 3.5–6.6s — no words. Carried by the pool pump hum and a mourning dove, a tiny tap of his thumb on glass, the phone's sharp plunk into the water at about 4.9s with a patter of spray on stone, then his knee settling and his palm scraping dry travertine.
-Line 2 — @image1, 6.6–8.2s: "Mornin'. Just checkin' the sealer." — a notch too casual, slightly higher than his normal register, quick and breezy, stress on "sealer," a small nervous exhale after.
-8.2–10.0s — no words: water lapping the pool tile, the pump hum, the dove.
+Silence 3.5–6.2s — no words. Carried by the pool pump hum and a mourning dove, a tiny tap of his thumb on glass, the phone's sharp plunk into the water at about 4.6s with a patter of spray on stone, then his knee settling and his palm scraping dry travertine.
+Line 2 — @image1, 6.2–7.8s: "Mornin'. Just checkin' the sealer." — a notch too casual, slightly higher than his normal register, quick and breezy, stress on "sealer," a small nervous exhale after.
+7.8–10.0s — no words: water lapping the pool tile, the pump hum, the dove.
 These are the only words spoken, by @image1 only, in this order — no invented dialogue, no substituted words, no extra sentences, no voice from the woman filming. No music, no score, no singing, no humming, no laugh track, no ambient pad, no swell, no drone, no rising tone, no comedic sound effects, no added foley beyond what is physically in frame, no voices off-frame beyond the scripted lines.
 
-LOCKS: in order — door closed, selfie intro, door rolls open, he stops, small flinch, thumb on screen, flick, splash, kneel, cover-up line, slow nod. One continuous take from one position. After 3.4s the doorway is open and empty: no glass, no handle, no hand in frame. The phone ends in the pool and stays there. He stays identical to @image1 — face, short brown hair with no hat, beard and clear glasses in every frame, black tee with only the small monogram, light-wash jeans, brown work boots. The floor machine stays exactly as in the start frame for all 10 seconds: same spot, same chrome handle at the same angle toward his hip, same look and colours, no cords or coils appearing on it, nothing added to it, never touched, never moved. The backyard stays identical to @image2 and the start frame. Sun direction and colour constant. Skin reads true cinematic matte — zero shine on forehead, nose bridge and cheekbones, real fine even pore texture, peach fuzz at the jaw and hairline, light absorbed like true subsurface scattering, rendering true and natural, never plastic — no acne, no blemishes, no rough pores, fine flattering texture that keeps every face looking good. No CGI, no rendered look, no digital cleanliness, no AI smoothness, no frozen posing, no stabilized glide, no frame interpolation, no dropped frames.
+LOCKS: in order — door closed, selfie intro, door rolls open, he stops, small flinch, thumb on screen, underhand toss, splash, kneel, cover-up line, held look, slow nod. One continuous take from one position. He faces the camera the whole time and never turns his back. After 3.4s the doorway is open and empty: no glass, no handle, no hand in frame. The phone ends in the pool and stays there. He stays identical to @image1 — face, short brown hair with no hat, beard and clear glasses in every frame, black tee with only the small monogram, light-wash jeans, brown work boots. The floor machine stays exactly as in the start frame for all 10 seconds: same spot, same chrome handle at the same angle toward his hip, same look and colours, no cords or coils appearing on it, nothing added to it, never touched, never moved. The backyard stays identical to @image2 and the start frame. Sun direction and colour constant. Skin reads true cinematic matte — zero shine on forehead, nose bridge and cheekbones, real fine even pore texture, peach fuzz at the jaw and hairline, light absorbed like true subsurface scattering, rendering true and natural, never plastic — no acne, no blemishes, no rough pores, fine flattering texture that keeps every face looking good. No CGI, no rendered look, no digital cleanliness, no AI smoothness, no frozen posing, no stabilized glide, no frame interpolation, no dropped frames.
 ```
