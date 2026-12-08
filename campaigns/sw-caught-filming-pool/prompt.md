@@ -1,6 +1,6 @@
 # Seedance 2.5 prompt: caught filming, phone in the pool
 
-Status: **draft, waiting for approval. Do not generate.**
+Status: **approved by Bowtie 2026-12-08 and sent at 1080p (no 480p draft).** Job `c7c68ac6-5cb8-458e-9e77-46c821c0f651`.
 
 ## References (attach in this order)
 

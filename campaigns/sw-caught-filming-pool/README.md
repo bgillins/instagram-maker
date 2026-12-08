@@ -14,7 +14,14 @@ One 12s vertical skit (9:16) for Reels, TikTok and Shorts, made with Seedance 2.
 | Start frame | `assets/start-frame.jpg` | New, needs approval |
 | Prompt | `prompt.md` | Draft, needs approval |
 
-No video has been generated. Cost once approved: 36 credits for a 480p draft, 192 credits for the 1080p final.
+Generated 2026-12-08 at 1080p, 12s, 24fps (Higgsfield job `c7c68ac6-5cb8-458e-9e77-46c821c0f651`, paid with Seedance cashback credits). Raw Seedance output, before captions and labels: `out/caught-filming-pool-raw.mp4`.
+
+Review of the raw take:
+- Both lines are spoken in order. A speech-to-text check heard "Stain Rangers" and a clipped "travertine—". Listen to confirm both words are clear.
+- He tosses the phone over his shoulder into the pool (about 6–7.5s) instead of letting it slip. The splash is in frame.
+- He kneels on all fours, not on one knee.
+- Continuity slip: as he kneels (about 8s on), the floor machine's handle stands up and a yellow cord appears on it.
+- No on-screen text and no music.
 
 ## Post (after Seedance)
 
