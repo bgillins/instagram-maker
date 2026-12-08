@@ -130,6 +130,18 @@ def build_project(c, cfg):
         if end < duration:
             tweens.append(f'      tl.fromTo("#hook .line", {{ opacity: 1 }}, {{ opacity: 0, duration: 0.33, ease: "power2.in" }}, {end - 0.36:.2f});')
 
+    # End line: company, license number (where the state requires it in ads) and phone, from `start` to the end.
+    endl = cfg.get("end_line")
+    if endl:
+        start = endl["start"]
+        if not 0 <= start < duration - 1:
+            sys.exit(f"end_line.start {start} must leave at least 1s before the clip ends ({duration}s)")
+        lines = "\n".join(f'        <span class="line">{html.escape(t)}</span>' for t in endl["lines"])
+        clips.append(f'''      <div id="end-line" class="clip" data-start="{start}" data-duration="{round(duration - start, 2)}" data-track-index="3" data-track-kind="graphics">
+{lines}
+      </div>''')
+        tweens.append(f'      tl.fromTo("#end-line .line", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.4, ease: "power2.out", stagger: 0.08 }}, {start:.2f});')
+
     font_face = (f'@font-face {{ font-family: "{font["family"]}"; src: url("assets/fonts/{Path(font["file"]).name}") '
                  f'format("woff2"); font-weight: {font.get("weights", "400 800")}; font-style: normal; }}')
     page = (KIT / "template.html").read_text()
@@ -139,6 +151,8 @@ def build_project(c, cfg):
         "__SAFE_LEFT__": str(SAFE_LEFT), "__SAFE_WIDTH__": str(SAFE_RIGHT - SAFE_LEFT),
         "__HOOK_BOTTOM__": str(H - (hook or {}).get("bottom", SAFE_BOTTOM - 8)),
         "__HOOK_SIZE__": str((hook or {}).get("size", 70)),
+        "__END_BOTTOM__": str(H - (endl or {}).get("bottom", SAFE_BOTTOM - 8)),
+        "__END_SIZE__": str((endl or {}).get("size", 40)),
         "__CLIPS__": "\n\n".join(clips), "__TWEENS__": "\n".join(tweens),
     }.items():
         page = page.replace(k, v)
@@ -178,6 +192,8 @@ def main():
     if a.preview:
         hook_end = (cfg.get("hook") or {}).get("end", duration)
         times = cfg.get("preview_at") or [0, round(hook_end - 0.8, 2), round(min(hook_end + 0.3, duration - 0.1), 2), round(duration - 0.6, 2)]
+        if cfg.get("end_line") and not cfg.get("preview_at"):
+            times.insert(-1, round(cfg["end_line"]["start"] + 0.6, 2))
         out = proj / "snapshots"
         if hf(["snapshot", "--at", ",".join(str(t) for t in times), "--no-end", "-o", str(out)], proj).returncode:
             sys.exit("snapshot failed")

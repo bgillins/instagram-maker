@@ -36,17 +36,36 @@
         align-items: center;
         gap: 8px;
       }
+      /* End line: company, license number and phone over the last beat, smaller, same pills. */
+      #end-line {
+        position: absolute;
+        left: __SAFE_LEFT__px;
+        width: __SAFE_WIDTH__px;
+        bottom: __END_BOTTOM__px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+      }
+      #end-line .line {
+        font-size: __END_SIZE__px;
+        padding: 6px 20px 9px;
+        border-radius: 14px;
+      }
       #hook .line {
+        font-size: __HOOK_SIZE__px;
+        padding: 8px 26px 12px;
+        border-radius: 20px;
+      }
+      #hook .line,
+      #end-line .line {
         display: inline-block;
         font-family: var(--font);
         font-weight: 800;
-        font-size: __HOOK_SIZE__px;
         line-height: 1.12;
         letter-spacing: -0.015em;
         color: var(--ink);
         background: var(--paper);
-        padding: 8px 26px 12px;
-        border-radius: 20px;
         white-space: nowrap;
         box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
       }

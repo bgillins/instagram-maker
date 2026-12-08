@@ -38,4 +38,6 @@ Then copy the filled example's `prompt.md`. Swap the ASSETS, GEOMETRY MAP, SCRIP
 4. Post with `post-kit/` (see CLAUDE.md): write `post.json` for the clip, preview, then render. It adds the hook caption ("When the customer walks in on you shooting content") and any word fixes from the cast's word bank. Seedance said "travertine" wrong once, so listen for it. The worked example is `campaigns/sw-caught-filming-pool/post.json`.
    - Hook: three lines, Manrope 800 at 74px, in paper pills. It sits in the lower safe band (bottom edge at y 1240) because the camera creeps in and his head rises into the top band by about 2.5s. It fades out before the mishap (4.8s in take 3), so the gag stays clear.
    - No "Dramatization" label, ever (Bowtie, 2026-12-08).
-5. Still to add: the end card, once the client's ROC number is known. Turn on the platform's AI-content label when posting.
+5. License: where the state requires the license number in ads, add an `end_line` to `post.json` (company · license · phone over the last 2.5 seconds or more, so `hyperframes check` counts it as readable). Example: `campaigns/fmc-caught-filming-pool/post.json` (California, CSLB). Put the number in the caption too.
+
+Second filled example: `campaigns/fmc-caught-filming-pool/` (The Floor Maintenance Company, Orange County concrete pool deck). It uses a GPT Image 2.6 start frame, a 480p draft, then the 1080p final.
