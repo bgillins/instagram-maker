@@ -2,7 +2,7 @@
 
 One 12s vertical skit (9:16) for Reels, TikTok and Shorts, made with Seedance 2.5. It's the Stain Wranglers video (`campaigns/sw-caught-filming-pool/`) remade for The Floor Maintenance Company, with Vince in an Orange County backyard. The format is in `templates/caught-filming/`.
 
-**Status:** final rendered 2026-12-08: `out/caught-filming-pool-final.mp4`. Bowtie approved the start frame, script and prompt the same day. Their choices: Seedance makes the voice (no recording of Vince), and the license line goes on screen. Not posted yet.
+**Status:** final rendered 2026-12-08: `out/caught-filming-pool-final.mp4`. Bowtie approved the start frame, script and prompt the same day. Their choices: Seedance makes the voice (no recording of Vince), and the license line goes on screen. Scheduled through Metricool for 14:45 Pacific the same day (see Posted).
 
 ## Script
 
@@ -50,15 +50,15 @@ How the start frame got here (2026-12-08):
 - The restored and worn halves are AI-generated. Don't caption them as a real before/after.
 - No competitor names, no claims about results, lifespan or price.
 - No "Dramatization" label.
-- AI-content tag: on, per CLAUDE.md, unless Bowtie says otherwise (it was off for Stain Wranglers).
+- AI-content tag: off on every network, at Bowtie's request ("similar to stain wranglers"). CLAUDE.md's default is on.
 
 ## Sign-off list
 
 - [x] Bowtie: start frame, script and prompt (2026-12-08).
 - [x] Bowtie: voice: Seedance makes it.
 - [x] Bowtie: CSLB line on screen.
-- [ ] Bowtie: AI tag on or off when posting.
-- [ ] Vince: OK to use his face (and voice) in AI video, and to say his name in line 1.
+- [x] Bowtie: post now, set up like Stain Wranglers, so the AI tags are off (2026-12-08).
+- [ ] Vince: OK to use his face (and voice) in AI video, and to say his name in line 1. Not on file: Bowtie posted on their own call.
 
 ## Draft (480p, 12s, job `d4b239e1-62f7-4ef2-96da-30dacb6ec2e0`)
 
@@ -79,3 +79,13 @@ File: `out/caught-filming-pool-draft480.mp4`. Everything happens in order, so th
   - **Hook:** frame 0 to 4.4s, in the lower band over his legs. It ends before the phone flick, and it stays clear of his face, the phone and her hand on the door.
   - **License line:** "The Floor Maintenance Company / CSLB #661604 · (949) 510-4182", from 9.5s to the end, over the hedge and roofs. It started at 10.0s at first, but `hyperframes check` flagged under 2s on screen, too short to read, so it moved to 9.5s. It fades in during "Just checkin' the sealer" and never covers him.
   - **Audio:** untouched, with no word fixes: the source and the final both measure mean −25.7/−25.8 dB, max −5.7 dB.
+
+## Posted
+
+Scheduled through Metricool on 2026-12-08 for 14:45 Pacific: post id `460037722`, uuid `-8103884607457636583`, [planner](https://app.metricool.com/planner/calendar?blogId=7171162&openWithPostUuid=-8103884607457636583).
+
+- **Setup:** the same as Stain Wranglers.
+- **Networks:** Instagram Reel (shown on the feed), TikTok (public), Facebook Reel, and YouTube Short titled "When the customer walks in on you shooting content" (not made for kids). The brand also has Pinterest and Google Business Profile, which weren't used.
+- **Video:** `out/caught-filming-pool-final.mp4`, hosted for Metricool as Higgsfield media `aa26474e-85dd-4284-8ded-3aaf32b82f53`.
+- **AI tags:** off on every network.
+- **Caption:** the draft above, as written, ending with "CSLB #661604".
