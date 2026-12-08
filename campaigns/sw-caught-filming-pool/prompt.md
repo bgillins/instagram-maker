@@ -1,6 +1,6 @@
 # Seedance 2.5 prompt: caught filming, phone in the pool
 
-Status: **take 3 (1080p, job `eb820f83-e2fe-45ef-8b4b-77642c5096c8`).** Same as take 2 except for the throw (he stays facing the camera and tosses the phone underhand backward past his hip) and tighter timing (line 2 at 6.2–7.8s, then a held look). Earlier: Take 1 (job `c7c68ac6-5cb8-458e-9e77-46c821c0f651`, 1080p, 12s) had problems: her hand kept holding the door handle, his reaction was too big, he kept talking after the door opened, and the floor machine handle changed. Take 2 starts with the door closed, so the door opening stops him mid-line. It also makes the reaction small, locks the machine, and cuts the video to 10s.
+Status: **take 3 (1080p, job `eb820f83-e2fe-45ef-8b4b-77642c5096c8`). Seedance said "trav-er-TYNE", which was fixed in post with Justin's real recording: `out/caught-filming-pool-take3-vofix.mp4` (see README).** Same as take 2 except for the throw (he stays facing the camera and tosses the phone underhand backward past his hip) and tighter timing (line 2 at 6.2–7.8s, then a held look). Earlier: Take 1 (job `c7c68ac6-5cb8-458e-9e77-46c821c0f651`, 1080p, 12s) had problems: her hand kept holding the door handle, his reaction was too big, he kept talking after the door opened, and the floor machine handle changed. Take 2 starts with the door closed, so the door opening stops him mid-line. It also makes the reaction small, locks the machine, and cuts the video to 10s.
 
 ## References (attach in this order)
 

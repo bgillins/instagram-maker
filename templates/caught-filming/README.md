@@ -35,4 +35,5 @@ Then copy the filled example's `prompt.md`. Swap the ASSETS, GEOMETRY MAP, SCRIP
 1. Stills only (about 2 credits each): location plate if new, then the start frame. Get approval.
 2. Seedance 2.5 draft: `mode: omni_reference`, `draft: true`, 480p, 12s, 9:16, `generate_audio: true` (about 36 credits). Watch it for: the right words, one voice, the mishap actually happening, no on-screen text.
 3. Finalize the approved draft at 1080p with `draft_job_id` (about 192 credits).
-4. Post: add the hook caption ("When the customer walks in on you shooting content"), a "Dramatization" label and the end card in our render pipeline, not in Seedance. Turn on the platform's AI-content label.
+4. If Seedance gets one word wrong (a mispronunciation), fix it in post with HyperFrames instead of regenerating. Mute the bad word with a volume lane on the video and lay in the person's real recording of the word. The worked example is `campaigns/sw-caught-filming-pool/hyperframes/`.
+5. Post: add the hook caption ("When the customer walks in on you shooting content"), a "Dramatization" label and the end card in our render pipeline, not in Seedance. Turn on the platform's AI-content label.

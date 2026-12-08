@@ -60,10 +60,26 @@ File: `out/caught-filming-pool-take2-draft480.mp4`. It starts with the door clos
 
 File: `out/caught-filming-pool-take3.mp4`. Same as take 2 except for the prompt's throw (underhand toss past his hip, no turning) and tighter timing.
 
-- Better: "travertine" is now clear (speech-to-text: "Today, we're restoring this travertine."). His reaction is a closed-mouth stare with no "O" face. The door is right again.
+- Better: his reaction is a closed-mouth stare with no "O" face. The door is right again.
+- **"Travertine" is mispronounced.** Seedance says "trav-er-TYNE", which speech-to-text doesn't catch. Fixed in post (see below).
 - Still wrong:
   - **Throw:** at about 5.5s he turns to screen-right and throws sidearm toward the pool, then looks at the pool. Seedance keeps turning him because the pool is 1.5–2 m behind him, too far for a small toss.
   - **Timing:** the door takes 3.5–5.0s, not 2.6–3.4s, so the rest slips. Line 2 is at 8.1–9.4s with about 0.6s after it.
   - **Floor machine:** the yellow cord appears on the handle again from about 6.8s. The backyard plate is still attached.
   - **Shirt:** a large gold logo appears on the back of his shirt when he kneels. The character sheet's back is plain.
 
+## Take 3, voice fix (HyperFrames, no regeneration)
+
+File: `out/caught-filming-pool-take3-vofix.mp4` (1080×1920, 24 fps, 10.04s). Bowtie flagged "travertine" as mispronounced, so the word was replaced in post.
+
+- **Source of the new word:** Justin's own recording, "This is travertine floor", in `justin-travertine-crack-inspection-gold-canyon.mp4` (site repo) at 16.54–17.20s. It was trimmed to `hyperframes/assets/justin-travertine-real.wav` (source 16.0–17.8s).
+- **Mix** (`hyperframes/index.html`):
+  - Take 3 keeps its own sound, but a volume lane mutes it from 3.49–3.535s to 4.03–4.10s. Its "tr" stays and the bad vowels go.
+  - Justin's word plays from 3.50s with a high-pass at 90 Hz, a low shelf of −4 dB at 200 Hz and +5 dB at 2 kHz, which matches his indoor recording to take 3's tone.
+  - Gain is +19 dB on "trav-er" and +15 dB on "teen", which matches the words either side.
+- **Checks:**
+  - Outside 3.48–4.22s the audio matches take 3 within 0.05 dB.
+  - The picture is a re-encode of take 3 (H.264 CRF 18, PSNR 47.8 dB, so visually identical).
+  - Speech-to-text reads "Today, we're restoring this travertine." The spectrogram shows a steady "ee" where take 3 had a gliding "-tyne".
+- **To re-render:** from `campaigns/sw-caught-filming-pool/hyperframes/`, run `DO_NOT_TRACK=1 HYPERFRAMES_NO_TELEMETRY=1 npx hyperframes render --fps 24 --quality delivery --crf 18 -o ../out/caught-filming-pool-take3-vofix.mp4` (hyperframes 0.10.25, Node 22+, FFmpeg). `assets/take3.mp4` is a symlink to `out/caught-filming-pool-take3.mp4`.
+- The rest of take 3 is unchanged: the throw, timing, cord and shirt-back notes above still apply.

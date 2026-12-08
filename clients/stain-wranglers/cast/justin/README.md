@@ -27,6 +27,7 @@ Uploaded media can expire. If a generation rejects an ID, upload the file again 
 
 ## Known drift
 
+- **"Travertine":** he says TRAV-er-teen. In take 3 of the caught-filming skit, Seedance said "trav-er-TYNE", and speech-to-text doesn't catch the difference, so listen for it. His real recording of the word is at 16.54–17.20s of `justin-travertine-crack-inspection-gold-canyon.mp4` (site repo). Splice it in with HyperFrames (example: `campaigns/sw-caught-filming-pool/hyperframes/`).
 - **Logo:** the sheet's chest logo has "STAIN WRANGLERS" plus two small lines that come out as fake lettering. In generated shots, ask for the monogram only: attach `sw-monogram.png` and say "monogram only, no words".
 - **Front panel:** the sheet's front panel is headless. The face comes from the close-up panel. Say "exactly his face from the close-up".
 - **Eyeline:** in selfie poses, models point his eyes at the camera or the deck instead of his phone. Check the start frame before animating.

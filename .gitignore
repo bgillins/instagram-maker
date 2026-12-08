@@ -2,3 +2,6 @@ campaigns/*/build/
 node_modules/
 .DS_Store
 campaigns/*/review-dist/
+campaigns/*/hyperframes/.hyperframes/
+campaigns/*/hyperframes/.transcode-cache/
+campaigns/*/hyperframes/renders/
