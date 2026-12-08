@@ -44,4 +44,4 @@ To add a word, find it with speech-to-text word timings on his real videos and t
 
 ## Consent
 
-His likeness and voice are used in AI video. Get his written OK before anything is posted.
+His likeness and voice are used in AI video. Bowtie confirmed his OK on 2026-12-08, before the first post.

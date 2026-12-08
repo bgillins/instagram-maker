@@ -94,4 +94,19 @@ File: `out/caught-filming-pool-take3-final.mp4` (1080×1920, 24 fps, 10.04s), bu
 - **No label.** The first version had "DRAMATIZATION" top-left; Bowtie had it removed and said never to place it.
 - **Audio:** bit-identical to the approved voice fix (`-vofix`).
 - **`hyperframes check`:** passes. The only warning is TikTok's conservative right edge (x 780) on lines 1 and 3. They end at about x 860, short of the buttons.
-- Before posting: Justin's written OK, turn on the AI-content label, and add the end card once the ROC question is answered.
+- Justin's OK was confirmed by Bowtie on 2026-12-08. The platform AI tag is off (Bowtie's call). There's no end card yet (the ROC question is open).
+
+## Posted
+
+Scheduled through Metricool on 2026-12-08 for 13:45 Pacific (14:45 Arizona): post id `459969222`, uuid `-3701043855596827951`, [planner](https://app.metricool.com/planner/calendar?blogId=7096018&openWithPostUuid=-3701043855596827951).
+
+- **Networks:** Instagram Reel (shown on the feed), TikTok (public), Facebook Reel, and YouTube Short titled "When the customer walks in on you shooting content" (not made for kids).
+- **Video:** `out/caught-filming-pool-take3-final.mp4`, hosted for Metricool as Higgsfield media `c9aae15d-3079-4fe6-9851-ec23f0ff7a75`.
+- **AI tags:** off on every network.
+- **Caption** (Bowtie's, with "don't" and "business" spelled out and two commas added):
+
+  > If I don't answer my phone for the next few hours, you know why.
+  >
+  > Stain Wranglers restores outdoor travertine in Arizona.
+  >
+  > Being a business owner today requires us to put on many hats, but we are glad you found us!
