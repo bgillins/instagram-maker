@@ -1,0 +1,8 @@
+{
+  "ink": "#1c1c1c",
+  "paper": "#f7f5f2",
+  "orange": "#e8720c",
+  "tan": "#b8956a",
+  "gray": "#808080",
+  "font": { "family": "Inter", "file": "fonts/inter-800-latin.woff2", "weights": "800" }
+}
