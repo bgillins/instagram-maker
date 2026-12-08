@@ -22,10 +22,10 @@ Keep line 1 to about 14 words and line 2 to about 6. That fits 12 seconds at a n
 
 ## Slots to fill
 
-1. **Character** from `clients/<slug>/cast/<name>/`: identity block, `character-sheet.jpg` (its Higgsfield element) and `real-face-refs.jpg`. Build every new character's sheet from frames of the real person's own videos, not from a text description, or the face won't match.
+1. **Character** from `clients/<slug>/cast/<name>/`: identity block plus `character-sheet.jpg`, which is the character's element in Bowtie's Higgsfield library. Before building a new character, search the library (`elements_search`) and ask Bowtie. If an element already exists, use it as the source of truth and don't make a new sheet.
 2. **Voice** from the same folder: `voice-ref.mp3`, attached as `audio_references`. Use the person's real voice, with their OK.
 3. **Location** from `clients/<slug>/locations/<place>/`: plate image plus its description block.
-4. **Start frame**: generate one still with the plate, the character sheet, the real-face refs and the logo (Nano Banana Pro, 9:16). Before moving on, check: face matches the real person, shirt print is the logo only, eyes are on his phone, equipment is complete (handles, cords).
+4. **Start frame**: generate one still with the plate, the character element (`<<<element-id>>>` in the prompt) and the logo (Nano Banana Pro, 9:16). Before moving on, check: face, hair and outfit match the sheet, shirt print is the logo only, eyeline fits the first beat, equipment is complete (handles, cords).
 5. **Script**: the two lines above, plus the mishap and the cover-up.
 
 Then copy the filled example's `prompt.md`. Swap the ASSETS, GEOMETRY MAP, SCRIPT, the mishap CRITICAL block, ACTION TIMING and AUDIO lines. Leave the rest as is.

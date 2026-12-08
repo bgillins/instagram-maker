@@ -21,7 +21,7 @@ Each video picks one character, one location and that character's voice. Write n
 
 | Kind | Name | Folder | Higgsfield |
 |------|------|--------|------------|
-| Character | Justin (owner, on-camera tech) | `cast/justin/` | Element `2a672bb2-2f8e-47fa-9770-87d6709fd063` "Justin (real face)" + real-face refs media `1e87ecc7-…`. The older element `9dcd2491-…` doesn't match his face. |
+| Character | Justin (owner, on-camera tech) | `cast/justin/` | Element `f1c4a5d2-1af6-410b-a8df-6287f81a4f35` "Justin" (image job `13fdd3a3-0ec0-41ea-aab9-595622113352`). Confirmed as Justin by Bowtie, 2026-12-08. Always attach it. |
 | Voice | Justin's real voice | `cast/justin/voice-ref.mp3` | Media `15bdaad9-e9d3-4bb6-b9c2-7a237b898c58` (upload; re-upload if expired) |
 | Location | Backyard travertine pool deck | `locations/backyard-pool/` | Image job `f2a2554c-4a6d-4983-885f-21618c850726` |
 

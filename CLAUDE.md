@@ -36,6 +36,7 @@ review-kit/           template.html + build.py: the reusable client review page
 
 - Write the campaign in `campaigns/<campaign>/spec.json`. Generate the voiceover with `python3 tools/voiceover.py campaigns/<campaign>`. Check stills with `node tools/render.js campaigns/<campaign> --preview`, then render with `node tools/render.js campaigns/<campaign>`.
 - ElevenLabs (`api.elevenlabs.io`) uses a proxy-injected key. Higgsfield clips: seedance, 1080p, 9:16, no audio.
+- On-camera characters: use the client's element in the Higgsfield library (`clients/<slug>/cast/<name>/`, or search with `elements_search`). It is the source of truth. Don't generate a replacement sheet; if a still doesn't look right, say so and ask.
 - Watch every render for a voiceover line that doesn't match its picture. Use `clipStart` to choose which part of a clip plays.
 
 ### 3. Build and publish the review page
