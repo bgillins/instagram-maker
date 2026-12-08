@@ -60,7 +60,7 @@ COLOUR: ~70% warm ivory and tan from the travertine, stucco and block wall; ~20%
 ATMOSPHERE: clean dry air, full clarity to the mountains. The only thing in the air is the splash spray from the phone, falling back within a second.
 
 ACTION TIMING:
-0.0–0.6s: the woman's hand slides the glass door the rest of the way open. @image1, eyes on his phone screen, is already talking.
+0.0–0.6s: the woman's hand slides the glass door the rest of the way open. @image1, eyes down on the deck he is presenting, is already talking.
 0.4–4.8s: @image1 says "Hey, what's up, guys? Justin here with Stain Wranglers. Today we're restoring this travertine—" with bright on-camera energy, his left hand sweeping over the sealed deck at his feet, eyes moving from the deck back up to his phone screen. On the dash his eyes flick to the doorway and lock on the camera.
 4.8–5.6s: @image1 says nothing in this beat: he freezes mid-gesture, smile stuck, mouth half open, phone still raised.
 5.6–6.6s: @image1 says nothing in this beat: the smile drops; he snaps the phone down behind his back and it squirts out of his fingers.
@@ -74,7 +74,7 @@ PHYSICS: real gravity and bodyweight. The door rolls on its track with real mass
 
 ACTING: natural blinking, active brows — lifted during the intro, shooting higher and freezing when he sees the camera, flattening into forced calm as he kneels, one quick lift on "Mornin'." A hard swallow after the splash. Eyes between the deck and his phone screen for line 1, then straight into the lens at the woman, then down at the stone.
 
-AUDIO: fully diegetic, on the phone's microphone inside the doorway — open outdoor air, no reflections, his voice four metres away and clear.
+AUDIO: fully diegetic, on the phone's microphone inside the doorway — open outdoor air, no reflections, his voice three and a half metres away and clear.
 0.0–0.6s: the aluminium slider rumbling along its track and bumping its stop.
 Line 1 — @image1, 0.4–4.8s: "Hey, what's up, guys? Justin here with Stain Wranglers. Today we're restoring this travertine—" — upbeat practised on-camera energy, lifting on "guys?", stress on "Stain Wranglers," cut off hard on the dash by a sharp intake of breath.
 Silence 4.8–8.6s — no words. Carried by the pool pump hum and a mourning dove, the phone's sharp plunk into the water at about 6.8s with a patter of spray on stone, then his knee settling and his palm scraping dry travertine.
