@@ -28,7 +28,7 @@ Review of the raw take:
 Done in `post.json` with `post-kit/` (see below). The end card is still to do.
 
 - Hook text: "When the customer walks in on you shooting content". It's on screen from frame 0 and fades out by 4.8s, before the phone toss.
-- "Dramatization" label for the whole video (it's AI footage).
+- No "Dramatization" label (Bowtie, 2026-12-08: never place it).
 - End card: SW monogram, "Stain Wranglers · Arizona stone & travertine restoration", (480) 259-8178, plus the ROC number if they have one.
 - Turn on the platform's AI-content label when posting.
 
@@ -86,12 +86,12 @@ File: `out/caught-filming-pool-take3-vofix.mp4` (1080×1920, 24 fps, 10.04s). Bo
 - This file was hand-built and has no text. The same fix is now part of the final below.
 - The rest of take 3 is unchanged: the throw, timing, cord and shirt-back notes above still apply.
 
-## Take 3, final post (hook + label + voice fix)
+## Take 3, final post (hook + voice fix)
 
 File: `out/caught-filming-pool-take3-final.mp4` (1080×1920, 24 fps, 10.04s), built from `post.json` with `python3 post-kit/build.py campaigns/sw-caught-filming-pool`.
 
 - **Hook:** "When the customer / walks in on you / shooting content", in Manrope 800 at 74px, ink on paper pills. It sits in the lower safe band (bottom edge at y 1240), over his jeans, so his face and phone stay clear. It fades out from 4.44s to 4.77s, before the toss.
-- **Label:** "DRAMATIZATION", top-left at y 292, for the whole video.
+- **No label.** The first version had "DRAMATIZATION" top-left; Bowtie had it removed and said never to place it.
 - **Audio:** bit-identical to the approved voice fix (`-vofix`).
 - **`hyperframes check`:** passes. The only warning is TikTok's conservative right edge (x 780) on lines 1 and 3. They end at about x 860, short of the buttons.
 - Before posting: Justin's written OK, turn on the AI-content label, and add the end card once the ROC question is answered.

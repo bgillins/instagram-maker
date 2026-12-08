@@ -36,5 +36,5 @@ Formats that use them are in `templates/` (start with `templates/caught-filming/
 
 - The site repo says license numbers, review counts, badges and certifications must not be invented. Use one only after the owner supplies it.
 - Arizona ROC: if Stain Wranglers holds an ROC license, its number has to go on every end card. **Open question for the owner.**
-- Every AI-generated video: "Dramatization" label on screen, and the platform's AI-content label turned on.
+- Every AI-generated video: the platform's AI-content label turned on. No "Dramatization" label on screen, ever (Bowtie, 2026-12-08).
 - Justin's face and voice are used in AI videos. Get his written OK before anything is posted (open sign-off item).

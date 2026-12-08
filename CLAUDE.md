@@ -43,13 +43,12 @@ post-kit/             template.html + build.py: HyperFrames post-production (hoo
 - ElevenLabs (`api.elevenlabs.io`) uses a proxy-injected key. Higgsfield clips: seedance, 1080p, 9:16, no audio.
 - On-camera characters: use the client's element in the Higgsfield library (`clients/<slug>/cast/<name>/`, or search with `elements_search`). It is the source of truth. Don't generate a replacement sheet; if a still doesn't look right, say so and ask.
 - Watch every render for a voiceover line that doesn't match its picture. Use `clipStart` to choose which part of a clip plays.
-- **Post-production for a finished Seedance clip** (hook text, "Dramatization" label, word fixes) runs in HyperFrames through `post-kit/`. Don't regenerate the video for any of these.
+- **Post-production for a finished Seedance clip** (hook text, word fixes) runs in HyperFrames through `post-kit/`. Don't regenerate the video for any of these.
   1. Write `campaigns/<campaign>/post.json`:
      - `client_slug`, `source` (the raw clip in `out/`), `output`, `fps` (24 for Seedance), `crf` (18).
      - `hook {lines[], end, bottom, size}`: one string per line, so the line breaks are yours. Keep about 17 characters per line at size 74. It shows from frame 0 and fades out just before `end`. `bottom` is the y of its lower edge, at most 1248.
-     - `label {text}`: "Dramatization" for AI footage.
      - `word_fixes[{word, why, clip, at, mute[4], volume, eq, gain_db}]`: `clip` comes from the cast word bank. `mute` is `[full until, silent from, silent until, full again]` on the source audio. `gain_db` is a number or `[[t, dB], ...]`. `eq` is `indoor-to-outdoor` or `none`.
-  2. Run `python3 post-kit/build.py campaigns/<campaign> --preview`. Look at `post/snapshots/contact-sheet.jpg`: the text must not cover a face or the gag, and every frame needs the label. Pick the hook band by watching where heads go over the whole clip.
+  2. Run `python3 post-kit/build.py campaigns/<campaign> --preview`. Look at `post/snapshots/contact-sheet.jpg`: the text must not cover a face or the gag. Pick the hook band by watching where heads go over the whole clip.
   3. Run `python3 post-kit/build.py campaigns/<campaign>` to render. The script runs `hyperframes check` first and stops on errors. The TikTok right-edge warning is fine for lines that end before x 900.
   4. Check a word fix by ear and on a spectrogram. Speech-to-text doesn't catch mispronunciations.
 
@@ -78,7 +77,7 @@ A comment sent to Claude on the artifact wakes the session that published it.
 ## Compliance (every client, every video)
 
 - No competitor names. Compare product *types*, and say "can", not "will". Don't make claims we can't back up.
-- Label AI footage "Dramatization" and animations "Illustration". Label before/after shots for what they really show.
+- Never put a "Dramatization" label on screen (Bowtie, 2026-12-08). Label animations "Illustration". Label before/after shots for what they really show.
 - Put the contractor license on every end card where the state requires it (Nevada: NV license number).
 - No warranty, lifespan or price claims unless the client has written terms.
 - Turn on the platform's AI-content label for any video with AI footage.

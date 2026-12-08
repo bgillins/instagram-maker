@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Post-production for a finished Seedance clip, in HyperFrames.
 
-Adds the hook text and the "Dramatization" label, and swaps any word the model
-said wrong for the person's real recording of it (from their word bank).
+Adds the hook text, and swaps any word the model said wrong for the person's
+real recording of it (from their word bank). Never adds a "Dramatization"
+label (Bowtie, 2026-12-08).
 The picture itself is never regenerated.
 
 Usage:  python3 post-kit/build.py campaigns/<campaign>              build, check, render
@@ -129,11 +130,6 @@ def build_project(c, cfg):
         if end < duration:
             tweens.append(f'      tl.fromTo("#hook .line", {{ opacity: 1 }}, {{ opacity: 0, duration: 0.33, ease: "power2.in" }}, {end - 0.36:.2f});')
 
-    # Compliance label (client rule: every AI video says "Dramatization" on screen).
-    label = cfg.get("label")
-    if label:
-        clips.append(f'      <div id="label">{html.escape(label["text"])}</div>')
-
     font_face = (f'@font-face {{ font-family: "{font["family"]}"; src: url("assets/fonts/{Path(font["file"]).name}") '
                  f'format("woff2"); font-weight: {font.get("weights", "400 800")}; font-style: normal; }}')
     page = (KIT / "template.html").read_text()
@@ -143,7 +139,6 @@ def build_project(c, cfg):
         "__SAFE_LEFT__": str(SAFE_LEFT), "__SAFE_WIDTH__": str(SAFE_RIGHT - SAFE_LEFT),
         "__HOOK_BOTTOM__": str(H - (hook or {}).get("bottom", SAFE_BOTTOM - 8)),
         "__HOOK_SIZE__": str((hook or {}).get("size", 70)),
-        "__LABEL_TOP__": str((label or {}).get("top", SAFE_TOP + 4)),
         "__CLIPS__": "\n\n".join(clips), "__TWEENS__": "\n".join(tweens),
     }.items():
         page = page.replace(k, v)
@@ -175,6 +170,8 @@ def main():
     a = ap.parse_args()
     c = Path(a.campaign).resolve()
     cfg = json.loads((c / "post.json").read_text())
+    if "label" in cfg:
+        sys.exit('post.json has "label": on-screen labels like "Dramatization" are never placed (Bowtie, 2026-12-08). Remove it.')
     proj, duration = build_project(c, cfg)
     print(f"Built {proj / 'index.html'} ({duration}s)")
     check(proj)
