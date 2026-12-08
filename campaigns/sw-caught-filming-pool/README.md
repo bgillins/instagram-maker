@@ -42,3 +42,17 @@ Review of the raw take:
 - [ ] Justin: OK to use his face and voice in AI video.
 - [ ] Justin: ROC license number for the end card, or confirmation that none is needed.
 - [ ] Justin: OK for his name to be said in the video (it's in line 1).
+
+## Take 2 (480p draft, 10s, job `ced84bdb-fe03-401c-a720-4bf9445c1f7b`)
+
+File: `out/caught-filming-pool-take2-draft480.mp4`. It starts with the door closed. Her hand shoves the door open, and the handle goes with the door.
+
+- Fixed: the door and handle behave correctly, her hand leaves the frame, "Justin here with Stain Wranglers" is clear, he taps the phone to stop recording, the phone lands in the pool, and he kneels on one knee.
+- Still wrong:
+  - an open-mouth "O" face for about 0.75s after the door opens;
+  - he turns his back and throws the phone overhand, then looks back at the splash;
+  - the yellow cord reappears on the floor machine's handle;
+  - "travertine" is garbled at the cut-off (speech-to-text heard "trow bone");
+  - line 2 lands late (8.0–9.4s).
+- Cause of the yellow cord: the backyard plate (`@image2`) has a yellow cord coiled on the machine's handle, and the start frame doesn't. Seedance blends the two. Fix: leave the plate out, because the start frame already shows the whole scene.
+
