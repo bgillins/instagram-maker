@@ -35,5 +35,7 @@ Then copy the filled example's `prompt.md`. Swap the ASSETS, GEOMETRY MAP, SCRIP
 1. Stills only (about 2 credits each): location plate if new, then the start frame. Get approval.
 2. Seedance 2.5 draft: `mode: omni_reference`, `draft: true`, 480p, 12s, 9:16, `generate_audio: true` (about 36 credits). Watch it for: the right words, one voice, the mishap actually happening, no on-screen text.
 3. Finalize the approved draft at 1080p with `draft_job_id` (about 192 credits).
-4. If Seedance gets one word wrong (a mispronunciation), fix it in post with HyperFrames instead of regenerating. Mute the bad word with a volume lane on the video and lay in the person's real recording of the word. The worked example is `campaigns/sw-caught-filming-pool/hyperframes/`.
-5. Post: add the hook caption ("When the customer walks in on you shooting content"), a "Dramatization" label and the end card in our render pipeline, not in Seedance. Turn on the platform's AI-content label.
+4. Post with `post-kit/` (see CLAUDE.md): write `post.json` for the clip, preview, then render. It adds the hook caption ("When the customer walks in on you shooting content"), the "Dramatization" label, and any word fixes from the cast's word bank. Seedance said "travertine" wrong once, so listen for it. The worked example is `campaigns/sw-caught-filming-pool/post.json`.
+   - Hook: three lines, Manrope 800 at 74px, in paper pills. It sits in the lower safe band (bottom edge at y 1240) because the camera creeps in and his head rises into the top band by about 2.5s. It fades out before the mishap (4.8s in take 3), so the gag stays clear.
+   - Label: top-left at y 292, the one corner his head stays clear of.
+5. Still to add: the end card, once the client's ROC number is known. Turn on the platform's AI-content label when posting.

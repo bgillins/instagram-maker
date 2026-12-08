@@ -25,9 +25,19 @@ Voice source: `public/assets/video/library/justin-travertine-crack-inspection-go
 
 Uploaded media can expire. If a generation rejects an ID, upload the file again and update this table. The element and image job don't expire.
 
+## Word bank (`words/`)
+
+Justin's real recordings of words AI voices get wrong. Use them through `post-kit` (`word_fixes` in a campaign's `post.json`). Each file is 48 kHz mono WAV, trimmed to the word.
+
+| Word | File | Source (site repo) | Mix that worked |
+|------|------|--------------------|-----------------|
+| travertine (TRAV-er-teen) | `words/travertine.wav`, 0.70s | `justin-travertine-crack-inspection-gold-canyon.mp4`, 16.54–17.24s, indoors | `eq: indoor-to-outdoor`, `volume: 2.82`, `gain_db: [[0,10],[0.38,10],[0.44,6]]` (he stresses "teen") |
+
+To add a word, find it with speech-to-text word timings on his real videos and trim it with a little room either side. Then add a row here.
+
 ## Known drift
 
-- **"Travertine":** he says TRAV-er-teen. In take 3 of the caught-filming skit, Seedance said "trav-er-TYNE", and speech-to-text doesn't catch the difference, so listen for it. His real recording of the word is at 16.54–17.20s of `justin-travertine-crack-inspection-gold-canyon.mp4` (site repo). Splice it in with HyperFrames (example: `campaigns/sw-caught-filming-pool/hyperframes/`).
+- **"Travertine":** he says TRAV-er-teen. In take 3 of the caught-filming skit, Seedance said "trav-er-TYNE", and speech-to-text doesn't catch the difference, so listen for it. His real recording of the word is at 16.54–17.20s of `justin-travertine-crack-inspection-gold-canyon.mp4` (site repo). It's in the word bank below. Use it through a `word_fixes` entry in `post.json` (example: `campaigns/sw-caught-filming-pool/post.json`).
 - **Logo:** the sheet's chest logo has "STAIN WRANGLERS" plus two small lines that come out as fake lettering. In generated shots, ask for the monogram only: attach `sw-monogram.png` and say "monogram only, no words".
 - **Front panel:** the sheet's front panel is headless. The face comes from the close-up panel. Say "exactly his face from the close-up".
 - **Eyeline:** in selfie poses, models point his eyes at the camera or the deck instead of his phone. Check the start frame before animating.

@@ -8,11 +8,15 @@ Short vertical videos (9:16, Reels/TikTok/Shorts) for Bowtie Effect's clients. E
 clients/<client-slug>/
   profile.md          who they are, brand, contact, license, compliance rules
   preferences.md      what they approved, rejected and asked for (append-only log, newest first)
+  brand/              brand.json (colours, font file) + fonts/, used by post-kit
   cast/<name>/        reusable on-camera character: identity block, character sheet, voice-ref.mp3, Higgsfield IDs
+    words/            word bank: the person's real recording of words AI voices get wrong
   locations/<place>/  reusable location: plate image + description block
 templates/<format>/   reusable skit formats (beats, slots, workflow) for Seedance videos
 campaigns/<campaign>/
   spec.json           voice, brand, videos -> scenes (see tools/render.js)
+  post.json           post-production for a Seedance clip (see post-kit/build.py)
+  post/               generated HyperFrames project (gitignored)
   assets/             photos, clips (Higgsfield), music, brand logo
   out/<id>.mp4 .srt   final renders (committed)
   review.json         review page config for this month
@@ -20,6 +24,7 @@ campaigns/<campaign>/
   README.md           brief: scripts, ad copy, compliance review, sign-off list
 tools/                voiceover.py, template.html (compositor), render.js
 review-kit/           template.html + build.py: the reusable client review page
+post-kit/             template.html + build.py: HyperFrames post-production (hook text, labels, word fixes)
 ```
 
 ## Monthly cycle (do these in order)
@@ -38,6 +43,15 @@ review-kit/           template.html + build.py: the reusable client review page
 - ElevenLabs (`api.elevenlabs.io`) uses a proxy-injected key. Higgsfield clips: seedance, 1080p, 9:16, no audio.
 - On-camera characters: use the client's element in the Higgsfield library (`clients/<slug>/cast/<name>/`, or search with `elements_search`). It is the source of truth. Don't generate a replacement sheet; if a still doesn't look right, say so and ask.
 - Watch every render for a voiceover line that doesn't match its picture. Use `clipStart` to choose which part of a clip plays.
+- **Post-production for a finished Seedance clip** (hook text, "Dramatization" label, word fixes) runs in HyperFrames through `post-kit/`. Don't regenerate the video for any of these.
+  1. Write `campaigns/<campaign>/post.json`:
+     - `client_slug`, `source` (the raw clip in `out/`), `output`, `fps` (24 for Seedance), `crf` (18).
+     - `hook {lines[], end, bottom, size}`: one string per line, so the line breaks are yours. Keep about 17 characters per line at size 74. It shows from frame 0 and fades out just before `end`. `bottom` is the y of its lower edge, at most 1248.
+     - `label {text}`: "Dramatization" for AI footage.
+     - `word_fixes[{word, why, clip, at, mute[4], volume, eq, gain_db}]`: `clip` comes from the cast word bank. `mute` is `[full until, silent from, silent until, full again]` on the source audio. `gain_db` is a number or `[[t, dB], ...]`. `eq` is `indoor-to-outdoor` or `none`.
+  2. Run `python3 post-kit/build.py campaigns/<campaign> --preview`. Look at `post/snapshots/contact-sheet.jpg`: the text must not cover a face or the gag, and every frame needs the label. Pick the hook band by watching where heads go over the whole clip.
+  3. Run `python3 post-kit/build.py campaigns/<campaign>` to render. The script runs `hyperframes check` first and stops on errors. The TikTok right-edge warning is fine for lines that end before x 900.
+  4. Check a word fix by ear and on a spectrogram. Speech-to-text doesn't catch mispronunciations.
 
 ### 3. Build and publish the review page
 

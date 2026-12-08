@@ -1,0 +1,26 @@
+{
+  "client_slug": "stain-wranglers",
+  "source": "out/caught-filming-pool-take3.mp4",
+  "output": "out/caught-filming-pool-take3-final.mp4",
+  "fps": 24,
+  "crf": 18,
+  "hook": {
+    "lines": ["When the customer", "walks in on you", "shooting content"],
+    "end": 4.8,
+    "bottom": 1240,
+    "size": 74
+  },
+  "label": { "text": "Dramatization" },
+  "word_fixes": [
+    {
+      "word": "travertine",
+      "why": "Seedance said trav-er-TYNE; Bowtie flagged it 2026-12-08",
+      "clip": "clients/stain-wranglers/cast/justin/words/travertine.wav",
+      "at": 3.5,
+      "mute": [3.49, 3.535, 4.03, 4.1],
+      "volume": 2.82,
+      "eq": "indoor-to-outdoor",
+      "gain_db": [[0, 10], [0.38, 10], [0.44, 6]]
+    }
+  ]
+}

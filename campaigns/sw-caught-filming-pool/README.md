@@ -25,7 +25,9 @@ Review of the raw take:
 
 ## Post (after Seedance)
 
-- Hook text over the first 3s: "When the customer walks in on you shooting content".
+Done in `post.json` with `post-kit/` (see below). The end card is still to do.
+
+- Hook text: "When the customer walks in on you shooting content". It's on screen from frame 0 and fades out by 4.8s, before the phone toss.
 - "Dramatization" label for the whole video (it's AI footage).
 - End card: SW monogram, "Stain Wranglers · Arizona stone & travertine restoration", (480) 259-8178, plus the ROC number if they have one.
 - Turn on the platform's AI-content label when posting.
@@ -72,8 +74,8 @@ File: `out/caught-filming-pool-take3.mp4`. Same as take 2 except for the prompt'
 
 File: `out/caught-filming-pool-take3-vofix.mp4` (1080×1920, 24 fps, 10.04s). Bowtie flagged "travertine" as mispronounced, so the word was replaced in post.
 
-- **Source of the new word:** Justin's own recording, "This is travertine floor", in `justin-travertine-crack-inspection-gold-canyon.mp4` (site repo) at 16.54–17.20s. It was trimmed to `hyperframes/assets/justin-travertine-real.wav` (source 16.0–17.8s).
-- **Mix** (`hyperframes/index.html`):
+- **Source of the new word:** Justin's own recording, "This is travertine floor", in `justin-travertine-crack-inspection-gold-canyon.mp4` (site repo) at 16.54–17.20s. It's now in Justin's word bank: `clients/stain-wranglers/cast/justin/words/travertine.wav` (source 16.54–17.24s).
+- **Mix** (the `word_fixes` entry in `post.json`):
   - Take 3 keeps its own sound, but a volume lane mutes it from 3.49–3.535s to 4.03–4.10s. Its "tr" stays and the bad vowels go.
   - Justin's word plays from 3.50s with a high-pass at 90 Hz, a low shelf of −4 dB at 200 Hz and +5 dB at 2 kHz, which matches his indoor recording to take 3's tone.
   - Gain is +19 dB on "trav-er" and +15 dB on "teen", which matches the words either side.
@@ -81,5 +83,15 @@ File: `out/caught-filming-pool-take3-vofix.mp4` (1080×1920, 24 fps, 10.04s). Bo
   - Outside 3.48–4.22s the audio matches take 3 within 0.05 dB.
   - The picture is a re-encode of take 3 (H.264 CRF 18, PSNR 47.8 dB, so visually identical).
   - Speech-to-text reads "Today, we're restoring this travertine." The spectrogram shows a steady "ee" where take 3 had a gliding "-tyne".
-- **To re-render:** from `campaigns/sw-caught-filming-pool/hyperframes/`, run `DO_NOT_TRACK=1 HYPERFRAMES_NO_TELEMETRY=1 npx hyperframes render --fps 24 --quality delivery --crf 18 -o ../out/caught-filming-pool-take3-vofix.mp4` (hyperframes 0.10.25, Node 22+, FFmpeg). `assets/take3.mp4` is a symlink to `out/caught-filming-pool-take3.mp4`.
+- This file was hand-built and has no text. The same fix is now part of the final below.
 - The rest of take 3 is unchanged: the throw, timing, cord and shirt-back notes above still apply.
+
+## Take 3, final post (hook + label + voice fix)
+
+File: `out/caught-filming-pool-take3-final.mp4` (1080×1920, 24 fps, 10.04s), built from `post.json` with `python3 post-kit/build.py campaigns/sw-caught-filming-pool`.
+
+- **Hook:** "When the customer / walks in on you / shooting content", in Manrope 800 at 74px, ink on paper pills. It sits in the lower safe band (bottom edge at y 1240), over his jeans, so his face and phone stay clear. It fades out from 4.44s to 4.77s, before the toss.
+- **Label:** "DRAMATIZATION", top-left at y 292, for the whole video.
+- **Audio:** bit-identical to the approved voice fix (`-vofix`).
+- **`hyperframes check`:** passes. The only warning is TikTok's conservative right edge (x 780) on lines 1 and 3. They end at about x 860, short of the buttons.
+- Before posting: Justin's written OK, turn on the AI-content label, and add the end card once the ROC question is answered.

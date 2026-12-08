@@ -1,0 +1,8 @@
+{
+  "ink": "#1b1713",
+  "paper": "#f8f4ec",
+  "gold": "#c9954f",
+  "copper": "#a9612c",
+  "rust": "#7d2f21",
+  "font": { "family": "Manrope", "file": "fonts/manrope-latin.woff2", "weights": "400 800" }
+}

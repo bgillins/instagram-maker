@@ -11,6 +11,7 @@
 
 - Palette: ink `#1b1713`, gold `#c9954f`, copper `#a9612c`, paper `#f8f4ec`, rust `#7d2f21`.
 - Type: Bitter (slab serif) headings, Manrope body.
+- Brand kit for video post: `brand/brand.json` + `brand/fonts/manrope-latin.woff2` (OFL, from the site repo). Hook text uses Manrope 800, ink on paper.
 - Logo: SW monogram, `public/assets/images/sw-monogram.png` in the site repo. A copy is at `cast/justin/sw-monogram.png`.
 - Older work shirts (polos) carry a green cactus "STAIN WRANGLERS" logo. The site and current tees use the gold SW. Use the gold SW unless told otherwise.
 - Never mention carpet cleaning. They no longer offer it.
