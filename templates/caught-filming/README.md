@@ -22,10 +22,10 @@ Keep line 1 to about 14 words and line 2 to about 6. That fits 12 seconds at a n
 
 ## Slots to fill
 
-1. **Character** from `clients/<slug>/cast/<name>/`: identity block, character sheet, Higgsfield element.
+1. **Character** from `clients/<slug>/cast/<name>/`: identity block plus `real-face-refs.jpg` (frames from the person's own videos). Real frames hold the likeness far better than an AI character sheet.
 2. **Voice** from the same folder: `voice-ref.mp3`, attached as `audio_references`. Use the person's real voice, with their OK.
 3. **Location** from `clients/<slug>/locations/<place>/`: plate image plus its description block.
-4. **Start frame**: generate one still with the plate and the character element (Nano Banana Pro, 9:16). Check the shirt print and that his eyes are on his phone before moving on.
+4. **Start frame**: generate one still with the plate, the real-face refs and the logo (Nano Banana Pro, 9:16). Before moving on, check: face matches the real person, shirt print is the logo only, eyes are on his phone, equipment is complete (handles, cords).
 5. **Script**: the two lines above, plus the mishap and the cover-up.
 
 Then copy the filled example's `prompt.md`. Swap the ASSETS, GEOMETRY MAP, SCRIPT, the mishap CRITICAL block, ACTION TIMING and AUDIO lines. Leave the rest as is.

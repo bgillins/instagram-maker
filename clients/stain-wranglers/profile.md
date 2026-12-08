@@ -12,6 +12,7 @@
 - Palette: ink `#1b1713`, gold `#c9954f`, copper `#a9612c`, paper `#f8f4ec`, rust `#7d2f21`.
 - Type: Bitter (slab serif) headings, Manrope body.
 - Logo: SW monogram, `public/assets/images/sw-monogram.png` in the site repo. A copy is at `cast/justin/sw-monogram.png`.
+- Older work shirts (polos) carry a green cactus "STAIN WRANGLERS" logo. The site and current tees use the gold SW. Use the gold SW unless told otherwise.
 - Never mention carpet cleaning. They no longer offer it.
 
 ## Reusable cast, locations and voice
@@ -20,9 +21,9 @@ Each video picks one character, one location and that character's voice. Write n
 
 | Kind | Name | Folder | Higgsfield |
 |------|------|--------|------------|
-| Character | Justin (owner, on-camera tech) | `cast/justin/` | Element `9dcd2491-7965-4605-8766-28179c191c10` |
+| Character | Justin (owner, on-camera tech) | `cast/justin/` | Real-face refs media `1e87ecc7-d539-4f09-a8a2-7315935d4a39` (the older element `9dcd2491-…` doesn't match his face) |
 | Voice | Justin's real voice | `cast/justin/voice-ref.mp3` | Media `15bdaad9-e9d3-4bb6-b9c2-7a237b898c58` (upload; re-upload if expired) |
-| Location | Backyard travertine pool deck | `locations/backyard-pool/` | Image job `43d42334-60b1-4462-88fe-55dfb0e348a3` |
+| Location | Backyard travertine pool deck | `locations/backyard-pool/` | Image job `f2a2554c-4a6d-4983-885f-21618c850726` |
 
 Formats that use them are in `templates/` (start with `templates/caught-filming/`).
 

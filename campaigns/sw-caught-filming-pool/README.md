@@ -8,7 +8,7 @@ One 12s vertical skit (9:16) for Reels, TikTok and Shorts, made with Seedance 2.
 
 | Asset | File | Status |
 |-------|------|--------|
-| Character: Justin | `clients/stain-wranglers/cast/justin/character-sheet.jpg` | Existing Higgsfield element |
+| Character: Justin (real face) | `clients/stain-wranglers/cast/justin/real-face-refs.jpg` | Frames from his own videos |
 | Voice: Justin's real voice (15s) | `clients/stain-wranglers/cast/justin/voice-ref.mp3` | Cut from his own job video |
 | Location: backyard pool deck | `clients/stain-wranglers/locations/backyard-pool/plate.jpg` | New, needs approval |
 | Start frame | `assets/start-frame.jpg` | New, needs approval |
