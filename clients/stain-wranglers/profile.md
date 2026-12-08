@@ -1,0 +1,38 @@
+# Stain Wranglers
+
+- Business: Stain Wranglers LLC. Owner: Justin Brevik.
+- Market: San Tan Valley and the East Valley, Arizona (Mesa, Gilbert, Queen Creek, Chandler, Gold Canyon, Scottsdale).
+- Phone (480) 259-8178. Email stainwranglers@gmail.com. Instagram/Facebook/YouTube: @stainwranglers.
+- Services: natural stone, travertine, marble, tile and grout, pavers and pool decks. Honing, polishing, sealing, stain and etch removal, crack and chip repair, color sealing.
+- Positioning: "Craftsmen, not cleaners." Arizona's luxury hard-surface restoration specialist.
+- Website source: repo `bgillins/stain-wranglers` (Astro). Real job photos are in `public/assets/photos/`, real job videos in `public/assets/video/`.
+
+## Brand
+
+- Palette: ink `#1b1713`, gold `#c9954f`, copper `#a9612c`, paper `#f8f4ec`, rust `#7d2f21`.
+- Type: Bitter (slab serif) headings, Manrope body.
+- Logo: SW monogram, `public/assets/images/sw-monogram.png` in the site repo. A copy is at `cast/justin/sw-monogram.png`.
+- Never mention carpet cleaning. They no longer offer it.
+
+## Reusable cast, locations and voice
+
+Each video picks one character, one location and that character's voice. Write new ones in the same format.
+
+| Kind | Name | Folder | Higgsfield |
+|------|------|--------|------------|
+| Character | Justin (owner, on-camera tech) | `cast/justin/` | Element `9dcd2491-7965-4605-8766-28179c191c10` |
+| Voice | Justin's real voice | `cast/justin/voice-ref.mp3` | Media `15bdaad9-e9d3-4bb6-b9c2-7a237b898c58` (upload; re-upload if expired) |
+| Location | Backyard travertine pool deck | `locations/backyard-pool/` | Image job `43d42334-60b1-4462-88fe-55dfb0e348a3` |
+
+Formats that use them are in `templates/` (start with `templates/caught-filming/`).
+
+## Review page
+
+- Not published yet.
+
+## Compliance rules for this client
+
+- The site repo says license numbers, review counts, badges and certifications must not be invented. Use one only after the owner supplies it.
+- Arizona ROC: if Stain Wranglers holds an ROC license, its number has to go on every end card. **Open question for the owner.**
+- Every AI-generated video: "Dramatization" label on screen, and the platform's AI-content label turned on.
+- Justin's face and voice are used in AI videos. Get his written OK before anything is posted (open sign-off item).

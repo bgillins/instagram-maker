@@ -8,6 +8,9 @@ Short vertical videos (9:16, Reels/TikTok/Shorts) for Bowtie Effect's clients. E
 clients/<client-slug>/
   profile.md          who they are, brand, contact, license, compliance rules
   preferences.md      what they approved, rejected and asked for (append-only log, newest first)
+  cast/<name>/        reusable on-camera character: identity block, character sheet, voice-ref.mp3, Higgsfield IDs
+  locations/<place>/  reusable location: plate image + description block
+templates/<format>/   reusable skit formats (beats, slots, workflow) for Seedance videos
 campaigns/<campaign>/
   spec.json           voice, brand, videos -> scenes (see tools/render.js)
   assets/             photos, clips (Higgsfield), music, brand logo
