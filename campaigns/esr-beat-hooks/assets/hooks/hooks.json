@@ -6,6 +6,7 @@
     "hook-02": { "start": 18.4, "end": 34.3,  "bpm": 92.0,  "beat": 0.6522, "phase": 19.25,  "notes": "Music runs 19.0s-33.8s, with a near-silent break 28s-31s. Grid measured, bar structure not mapped yet." },
     "hook-03": { "start": 34.3, "end": 50.8,  "bpm": 136.0, "beat": 0.4410, "phase": 34.94,  "notes": "Music runs 34.9s-48.9s. Grid measured, bar structure not mapped yet." },
     "hook-04": { "start": 50.8, "end": 68.05, "bpm": 110.0, "beat": 0.5456, "phase": 52.70,
+      "video": "hook-04.mp4", "videoStart": 51.5,
       "notes": "Beats count from phase (beat 0 = 52.70s). Build = beats -1..17: a low thump every 2 beats on the half beat (-0.5, 1.5, ... 17.5), layers added from beat 4 and beat 8. Drop = beats 18..27: a 4-beat pattern, so beats 18..25 loop cleanly. Beats 26..27 are the ending." }
   }
 }

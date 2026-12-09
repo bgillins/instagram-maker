@@ -10,6 +10,8 @@
  *   cuts: [beats]      where the photo changes, counted from the start of the part   (or)
  *   cutEvery: n        change photo every n beats
  *   shots: [{src, word?, pos?}]   photos in order; `word` is the big caption for that photo
+ *                      a shot with `clip: true` plays the hook's own footage in sync with the music instead of a photo
+ *                      (hooks.json gives the hook a `video` and `videoStart`); `notBefore` holds on that source time until the footage reaches it
  *   badge, headline, headlineBeats, flash (white flash on the first frame), endCardFrom (beats), end (all end card)
  */
 const fs = require('fs'), path = require('path'), { spawn, execFileSync } = require('child_process');
@@ -25,6 +27,8 @@ fs.mkdirSync(OUT, { recursive: true });
 
 function timeline(v) {
   const track = JSON.parse(fs.readFileSync(path.join(ROOT, 'build', v.id + '.track.json'), 'utf8'));
+  const hooksFile = path.join(ROOT, SPEC.hooks || 'assets/hooks/hooks.json');
+  const hook = JSON.parse(fs.readFileSync(hooksFile, 'utf8')).hooks[v.hook];
   const beat = track.beat, shots = [];
   let endAt = null;
   v.parts.forEach((p, k) => {
@@ -37,7 +41,8 @@ function timeline(v) {
     if (used.length !== p.shots.length) throw new Error(`${v.id} / ${p.name}: ${used.length} cuts but ${p.shots.length} shots`);
     used.forEach((c, i) => {
       const start = t0 + c * beat, next = t0 + (i + 1 < used.length ? used[i + 1] : stop) * beat;
-      shots.push({ ...p.shots[i], part: p.name, start, dur: next - start, badge: p.badge,
+      const clip = p.shots[i].clip ? footage(v, hook, hooksFile, shots.length, track.parts[k].src + c * track.beat, next - start, track.fps) : null;
+      shots.push({ ...p.shots[i], ...clip, part: p.name, start, dur: next - start, badge: p.shots[i].badge ?? p.badge,
         flashAt: p.flash ? t0 : null, headline: p.headline, headlineFrom: t0,
         headlineUntil: t0 + (p.headlineBeats ?? stop) * beat });
     });
@@ -45,6 +50,17 @@ function timeline(v) {
   if (endAt === null) endAt = track.total;
   return { shots, endAt, total: track.total, fps: track.fps, kick: track.kick, hit: track.hit,
     brand: SPEC.brand, end: v.end, assets: 'file://' + path.join(ROOT, 'assets') + '/' };
+}
+
+// Cut the hook's footage for one shot into frames the page can step through.
+function footage(v, hook, hooksFile, n, srcAt, dur, fps) {
+  if (!hook.video) throw new Error(`${v.id}: hook ${v.hook} has no video in hooks.json`);
+  const dir = path.join(ROOT, 'build/frames', v.id, String(n));
+  fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', (srcAt - hook.videoStart).toFixed(4), '-t', (dur + 2 / fps).toFixed(4),
+    '-i', path.join(path.dirname(hooksFile), hook.video),
+    '-vf', `fps=${fps},scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920`, '-q:v', '2', path.join(dir, '%05d.jpg')]);
+  return { frames: 'file://' + dir + '/', frameCount: fs.readdirSync(dir).length, srcAt };
 }
 
 async function renderVideo(browser, v) {

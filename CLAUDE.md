@@ -38,6 +38,7 @@ review-kit/           template.html + build.py: the reusable client review page
 - **Beat-cut videos** (photos cut to a music hook, no voiceover) use `tools/beat_track.py` and `tools/beat_render.js` instead. A video with a `hook` in `spec.json` is one of these.
   - Hooks live in `campaigns/<campaign>/assets/hooks/hooks.json`: a source audio file, and for each hook its `beat` length and `phase` (the time of beat 0).
   - Each part of the video plays a beat range of the hook (`from`, `to`, `repeat`) and lists the photos for that stretch. To make a hook longer, repeat a range that loops. See `campaigns/esr-beat-hooks/` for a worked example.
+  - A shot with `"clip": true` plays the hook's own footage in sync with the music instead of a photo (the hook needs `video` and `videoStart` in `hooks.json`).
   - Run `python3 tools/beat_track.py campaigns/<campaign>`, then `node tools/beat_render.js campaigns/<campaign> --preview`, then without `--preview`.
   - Give before and after photos the same treatment. Don't grade one to look worse.
   - Music we didn't make needs permission or a license before it is posted. Note the status in the campaign README.

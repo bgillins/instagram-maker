@@ -58,7 +58,8 @@ const stage = document.getElementById('stage');
 
 const els = T.shots.map((s) => {
   const d = document.createElement('div'); d.className = 'shot';
-  const img = new Image(); img.decoding = 'sync'; img.src = T.assets + 'photos/' + s.src;
+  const img = new Image(); img.decoding = 'sync';
+  img.src = s.frames ? s.frames + '00001.jpg' : T.assets + 'photos/' + s.src;
   if (s.pos) img.style.objectPosition = s.pos;
   d.appendChild(img); stage.appendChild(d);
   return { d, img };
@@ -79,7 +80,7 @@ window.READY = Promise.all([document.fonts.ready, ...els.map((e) => e.img.decode
   document.querySelector('.end .logo').decode()]);
 
 let shown = -1;
-window.renderFrame = (t) => {
+window.renderFrame = async (t) => {
   const raw = t; t += 0.5 / T.fps;            // snap cuts to the nearest frame instead of the next one
   const f = Math.min(T.kick.length - 1, Math.round(raw * T.fps));
   const kick = T.kick[f] || 0, hit = T.hit[f] || 0;
@@ -107,7 +108,16 @@ window.renderFrame = (t) => {
   // Picture: slow push through the shot, a quick settle after each cut, and a pulse that follows the track's low end.
   const drift = 0.05 * clamp(u / s.dur) * (i % 2 ? -1 : 1) + (i % 2 ? 0.05 : 0);
   const settle = 0.07 * (1 - out3(u / 0.18));
-  els[i].img.style.transform = `scale(${1.04 + drift + settle + 0.045 * kick + 0.012 * hit})`;
+  if (s.frames) {
+    // The hook's own footage, frame for frame with the music. Only the low-end pulse is added.
+    const at = Math.max(s.srcAt + (raw - s.start), s.notBefore || 0) - s.srcAt;
+    const n = Math.min(s.frameCount, Math.max(1, Math.round(at * T.fps) + 1));
+    const src = s.frames + String(n).padStart(5, '0') + '.jpg';
+    if (els[i].img.src !== src) { els[i].img.src = src; await els[i].img.decode(); }
+    els[i].img.style.transform = `scale(${1 + 0.03 * kick})`;
+  } else {
+    els[i].img.style.transform = `scale(${1.04 + drift + settle + 0.045 * kick + 0.012 * hit})`;
+  }
 
   flash.style.opacity = s.flashAt != null && t >= s.flashAt ? 0.85 * (1 - clamp((t - s.flashAt) / 0.32)) : 0;
 

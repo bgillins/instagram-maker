@@ -57,7 +57,8 @@ def build(root, spec, video):
             seg[-n:] *= np.linspace(1, 0, n)[:, None]
         dur = (p['to'] - p['from']) * beat
         if r == 0:
-            parts.append({'name': p['name'], 'start': t, 'beats': p['to'] - p['from'], 'repeat': p.get('repeat', 1)})
+            parts.append({'name': p['name'], 'start': t, 'beats': p['to'] - p['from'], 'repeat': p.get('repeat', 1),
+                          'src': phase + p['from'] * beat - PRE})
         out = np.concatenate([out, seg])
         t += dur
     out *= 0.89 / (np.abs(out).max() + 1e-9)     # peak at -1 dBFS; no compressor, so the groove is untouched

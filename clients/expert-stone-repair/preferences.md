@@ -7,7 +7,8 @@ Newest first. Before each month's scripts, read this file and pull new feedback 
 - Requested by Bowtie Effect, not the client: take the four music sequences from a remix clip as hooks, and cut job photos to the fourth one with the song extended.
 - Review page checked the same day: no feedback saved for the December videos yet.
 - Draft made: `01-before-after-drop`, 33s. Not on the review page yet.
-- Open: music rights for the hooks. See the campaign README.
+- Bowtie Effect then asked for the funny clips themselves as the opening hook, with the stone photos after. Made as `02-funny-hook-drop`, 33s.
+- Open: rights to the music (both videos) and to the funny clips (video 02). See the campaign README.
 
 ## 2026-12: RexPro Etch Guard launch (5 videos)
 

@@ -1,6 +1,6 @@
 # Expert Stone Repair: beat-cut reels
 
-Photo reels cut to a music hook. No voiceover. Draft, not yet on the client review page.
+Photo reels cut to a music hook. No voiceover. Drafts, not yet on the client review page.
 
 ## Hooks
 
@@ -27,6 +27,25 @@ Hook 04, extended from 17s to 33s by looping whole beats:
 | 23.5s | Drop, played twice (16 beats) | 12 finished jobs, then the end card from 30.0s |
 | 32.2s | Original ending (2 beats) | End card |
 
+## 02-funny-hook-drop (33.4s)
+
+Same track as video 01. The first 10 seconds show the remix's own funny clips (parrot, sheep, cyclist, cockatiel, the crosswalk fall) in sync with the music, under the caption "Wait for the drop." Stone takes over on the drop.
+
+| Time | Music | Picture |
+|---|---|---|
+| 0.0s | Build | The hook's own footage (`assets/hooks/hook-04.mp4`), frame for frame |
+| 10.0s | Last thump of the build | Cracked black marble counter, labelled "Before" |
+| 10.4s | Drop, played twice | The same counter polished, then 15 more finished jobs, one per beat |
+| 19.1s | Breakdown | 4 "before" photos with one-word captions |
+| 23.5s | Drop | 4 crew photos, 8 finished jobs, then the end card from 30.0s |
+
+Two edits to the source footage:
+
+- The first half second holds on the parrot. In the source those frames carry the big "4" sequence number.
+- The remix artist's own face (a third of a second, just before the drop) is replaced by the cracked counter, so the reel doesn't look like his endorsement.
+
+**Footage rights are not cleared either.** The clips belong to whoever filmed them, and they show real people (the woman falling, the cyclist). A music license would not cover them. Treat this version as a draft until that is settled.
+
 Photos come from the site repo (`expertstonerepair`, `frontend/public/assets/job-photos/`), resized to 2000px. File names match the site's.
 
 ## Compliance
@@ -41,6 +60,7 @@ Photos come from the site repo (`expertstonerepair`, `frontend/public/assets/job
 ## Sign-off list
 
 - [ ] Music rights (above).
+- [ ] Video 02 only: rights to the funny clips, and whether the client wants a stranger's fall in their ad.
 - [ ] Robert confirms each "before" caption matches the damage: Split, Etched, Chipped, Hard water, Dull, Broken, Weathered, Cracked, Cracked through.
 - [ ] Robert is happy for the crew photos (faces visible) to run in a reel. They are already on the website.
 
