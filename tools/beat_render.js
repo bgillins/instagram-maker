@@ -9,7 +9,7 @@
  * Each part plays beats [from, to) of the hook, `repeat` times, and carries the pictures for that stretch:
  *   cuts: [beats]      where the photo changes, counted from the start of the part   (or)
  *   cutEvery: n        change photo every n beats
- *   shots: [{src, word?, pos?}]   photos in order; `word` is the big caption for that photo
+ *   shots: [{src, word?, tag?, pos?}]   photos in order; `word` is the big caption for that photo, `tag` a small label above it (Before / After)
  *                      a shot with `clip: true` plays the hook's own footage in sync with the music instead of a photo
  *                      (hooks.json gives the hook a `video` and `videoStart`); `notBefore` holds on that source time until the footage reaches it
  *   badge, headline, headlineBeats, flash (white flash on the first frame), endCardFrom (beats), end (all end card)

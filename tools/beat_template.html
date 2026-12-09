@@ -21,6 +21,7 @@
   .badge i { width: 11px; height: 11px; border-radius: 50%; background: var(--gold); display: inline-block; }
   #word { position: absolute; left: 70px; right: 70px; top: 1200px; transform-origin: 0 100%; white-space: pre-line;
     font-family: 'Playfair', Georgia, serif; font-weight: 700; font-size: 168px; line-height: .98; letter-spacing: -.015em; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
+  #tag { position: absolute; left: 74px; top: 1118px; font-size: 46px; font-weight: 800; letter-spacing: .28em; text-transform: uppercase; color: var(--gold-lt); text-shadow: 0 2px 18px rgba(0,0,0,.85); }
   #word::before { content: ''; display: block; width: 120px; height: 8px; background: var(--gold); margin-bottom: 30px; }
   #headline { position: absolute; left: 70px; right: 70px; top: 1040px; transform-origin: 0 100%; white-space: pre-line;
     font-family: 'Playfair', Georgia, serif; font-weight: 700; font-size: 150px; line-height: 1; letter-spacing: -.015em; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.65); }
@@ -43,6 +44,7 @@
 <div id="shade"></div>
 <div id="ui">
   <div class="badge" id="badge"><i></i><span></span></div>
+  <div id="tag"></div>
   <div id="word"></div>
   <div id="headline"></div>
   <div id="mark"></div>
@@ -126,6 +128,8 @@ window.renderFrame = async (t) => {
   badge.lastElementChild.textContent = s.badge || '';
 
   const pop = 1 + 0.16 * (1 - out3(u / 0.14)) + 0.02 * kick;
+  const tag = document.getElementById('tag');
+  tag.style.display = s.tag ? 'block' : 'none'; tag.textContent = s.tag || '';
   const word = document.getElementById('word');
   word.style.display = s.word ? 'block' : 'none';
   if (s.word) { word.textContent = s.word; word.style.transform = `scale(${pop})`; }

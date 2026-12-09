@@ -27,22 +27,21 @@ Hook 04, extended from 17s to 33s by looping whole beats:
 | 23.5s | Drop, played twice (16 beats) | 12 finished jobs, then the end card from 30.0s |
 | 32.2s | Original ending (2 beats) | End card |
 
-## 02-funny-hook-drop (33.4s)
+## 02-funny-hook-drop (17.5s)
 
-Same track as video 01. The first 10 seconds show the remix's own funny clips (parrot, sheep, cyclist, cockatiel, the crosswalk fall) in sync with the music, with no text over them. Stone takes over on the drop.
+Hook 04 at its original length, played once with no loops. The remix's own funny clips are the hook; the drop is four before/after pairs of the same stone, each captioned for what the photo shows.
 
 | Time | Music | Picture |
 |---|---|---|
-| 0.0s | Build | The hook's own footage (`assets/hooks/hook-04.mp4`), frame for frame |
-| 10.0s | Last thump of the build | Cracked black marble counter, labelled "Before" |
-| 10.4s | Drop, played twice | The same counter polished, then 15 more finished jobs, one per beat |
-| 19.1s | Breakdown | 4 "before" photos with one-word captions |
-| 23.5s | Drop | 4 crew photos, 8 finished jobs, then the end card from 30.0s |
+| 0.0s | Build | The hook's own footage (`assets/hooks/hook-04.mp4`), frame for frame, no text |
+| 10.0s | Last thump of the build | Before: "Broken." (quartzite counter edge) |
+| 10.4s | Drop | After: "Rebuilt." Then Hard water / Cleaned (granite shower floor), Etched / Polished (Jura limestone counter), Cracked / Repaired (black marble counter). One photo per beat |
+| 14.7s | Ending, then 1.6s of silence | End card |
 
 Two edits to the source footage:
 
 - The first half second holds on the parrot. In the source those frames carry the big "4" sequence number.
-- The remix artist's own face (a third of a second, just before the drop) is replaced by the cracked counter, so the reel doesn't look like his endorsement.
+- The remix artist's own face (a third of a second, just before the drop) is replaced by the first "before" photo, so the reel doesn't look like his endorsement.
 
 **Footage rights are not cleared either.** The clips belong to whoever filmed them, and they show real people (the woman falling, the cyclist). A music license would not cover them. Treat this version as a draft until that is settled.
 
@@ -53,7 +52,7 @@ Photos come from the site repo (`expertstonerepair`, `frontend/public/assets/job
 - Every photo is real. No AI footage, so no "Dramatization" label and no AI-content flag needed.
 - Badges say what each stretch shows: "Before · real customer stone", "After · finished Expert Stone Repair jobs", "On the job · Expert Stone Repair crew".
 - Before and after photos get the same treatment. Nothing is graded to look worse or better.
-- The before and after photos are mostly different jobs. The end card says so.
+- Video 01: the before and after photos are mostly different jobs, and the end card says so. Video 02: each pair is the same stone, and the badge and end card say so.
 - No RexPro, etch, warranty, lifespan or price claims. "Restore. Don't replace." is a tagline, not a promise about any one job.
 - End card carries NV Lic. NV-0088050.
 
@@ -62,6 +61,7 @@ Photos come from the site repo (`expertstonerepair`, `frontend/public/assets/job
 - [ ] Music rights (above).
 - [ ] Video 02 only: rights to the funny clips, and whether the client wants a stranger's fall in their ad.
 - [ ] Robert confirms each "before" caption matches the damage: Split, Etched, Chipped, Hard water, Dull, Broken, Weathered, Cracked, Cracked through.
+- [ ] Video 02: Robert confirms the four pairs and their captions: Broken / Rebuilt, Hard water / Cleaned, Etched / Polished, Cracked / Repaired.
 - [ ] Robert is happy for the crew photos (faces visible) to run in a reel. They are already on the website.
 
 ## Rebuild

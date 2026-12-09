@@ -61,6 +61,8 @@ def build(root, spec, video):
                           'src': phase + p['from'] * beat - PRE})
         out = np.concatenate([out, seg])
         t += dur
+    hold = plays[-1][0].get('hold', 0.0)         # seconds of silence after the music, for the end card
+    out = np.concatenate([out, np.zeros((int(hold * SR), 2))])
     out *= 0.89 / (np.abs(out).max() + 1e-9)     # peak at -1 dBFS; no compressor, so the groove is untouched
     total = len(out) / SR
 
