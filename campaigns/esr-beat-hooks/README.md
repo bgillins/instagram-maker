@@ -29,7 +29,7 @@ Hook 04, extended from 17s to 33s by looping whole beats:
 
 ## 02-funny-hook-drop (33.4s)
 
-Same track as video 01. The first 10 seconds show the remix's own funny clips (parrot, sheep, cyclist, cockatiel, the crosswalk fall) in sync with the music, under the caption "Wait for the drop." Stone takes over on the drop.
+Same track as video 01. The first 10 seconds show the remix's own funny clips (parrot, sheep, cyclist, cockatiel, the crosswalk fall) in sync with the music, with no text over them. Stone takes over on the drop.
 
 | Time | Music | Picture |
 |---|---|---|
