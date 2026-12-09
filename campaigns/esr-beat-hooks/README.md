@@ -52,7 +52,7 @@ Photos come from the site repo (`expertstonerepair`, `frontend/public/assets/job
 - Every photo is real. No AI footage, so no "Dramatization" label and no AI-content flag needed.
 - Badges say what each stretch shows: "Before · real customer stone", "After · finished Expert Stone Repair jobs", "On the job · Expert Stone Repair crew".
 - Before and after photos get the same treatment. Nothing is graded to look worse or better.
-- Video 01: the before and after photos are mostly different jobs, and the end card says so. Video 02: each pair is the same stone, and the badge and end card say so.
+- Video 01: the before and after photos are mostly different jobs, and the end card says so. Video 02: each pair is the same stone. It carries only the Before / After tags and captions; the "real jobs" badge and the end-card fine print were removed at Bowtie Effect's request.
 - No RexPro, etch, warranty, lifespan or price claims. "Restore. Don't replace." is a tagline, not a promise about any one job.
 - End card carries NV Lic. NV-0088050.
 

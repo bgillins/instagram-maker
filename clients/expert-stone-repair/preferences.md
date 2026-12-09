@@ -12,6 +12,7 @@ Newest first. Before each month's scripts, read this file and pull new feedback 
   - "I hate how you end up replaying the music again." Rule: play a hook once at its original length. Don't loop it to make a video longer.
   - "The pictures and the wording needs to match up together." Rule: every caption describes the photo it sits on, and before/after photos run as pairs of the same stone (Broken / Rebuilt), not as loose montages under one headline.
   - Also asked for no caption over the funny hook.
+  - "Remove the tags that say real job, real photos... they're just like AI artifacts... and even the disclaimer on the final caption." Rule: no "real job photo" badges and no fine print on the end card. Keep the Before / After tags, the captions and the license.
 - `02-funny-hook-drop` remade to those rules: 17.5s, funny hook, then four before/after pairs.
 - Open: rights to the music (both videos) and to the funny clips (video 02). See the campaign README.
 

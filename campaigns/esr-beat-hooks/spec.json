@@ -227,7 +227,7 @@
       "hook": "hook-04",
       "end": {
         "headline": "Text us photos for a free quote.",
-        "fine": "Real photos from Expert Stone Repair jobs. Each before and after pair shows the same stone. Results depend on the stone and the damage."
+        "fine": ""
       },
       "parts": [
         {
@@ -237,12 +237,10 @@
           "cuts": [
             18.3
           ],
-          "badge": "Real jobs · same stone, before and after",
           "shots": [
             {
               "clip": true,
-              "notBefore": 52.64,
-              "badge": ""
+              "notBefore": 52.64
             },
             {
               "src": "quartzite-countertop-side-edge-break-before.jpg",
@@ -264,7 +262,6 @@
             6
           ],
           "flash": true,
-          "badge": "Real jobs · same stone, before and after",
           "shots": [
             {
               "src": "quartzite-countertop-side-edge-rebuilt-after.jpg",

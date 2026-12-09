@@ -39,6 +39,7 @@ review-kit/           template.html + build.py: the reusable client review page
   - Hooks live in `campaigns/<campaign>/assets/hooks/hooks.json`: a source audio file, and for each hook its `beat` length and `phase` (the time of beat 0).
   - Each part of the video plays a beat range of the hook (`from`, `to`, `repeat`) and lists the photos for that stretch. See `campaigns/esr-beat-hooks/` for a worked example.
   - Play a hook once, at its original length. Don't loop it to make a video longer unless asked: Bowtie Effect disliked hearing the music replay.
+  - No "real job photo" badges and no fine print on the end card: Bowtie Effect finds them cluttered. This only works when every before/after pair is the same job; the Before / After tags and the license stay.
   - Captions must match the photo they sit on. Run before/after photos as pairs of the same job, each with its own caption and a Before / After `tag`.
   - A shot with `"clip": true` plays the hook's own footage in sync with the music instead of a photo (the hook needs `video` and `videoStart` in `hooks.json`).
   - Run `python3 tools/beat_track.py campaigns/<campaign>`, then `node tools/beat_render.js campaigns/<campaign> --preview`, then without `--preview`.
