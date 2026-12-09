@@ -1,0 +1,62 @@
+{
+  "brand": {
+    "company": "Quality First Restorations",
+    "tagline": "Fire, water & mold restoration",
+    "phone": "(888) 453-3591",
+    "cta": "Call (888) 453-3591",
+    "license": "NV Lic. 91110",
+    "areas": "Las Vegas · Henderson · Summerlin",
+    "logo": "assets/brand/quality-first-logo.png",
+    "logoWidth": 620,
+    "mark": "Quality First Restorations · Las Vegas",
+    "display": "sans",
+    "accent": "#c8232c",
+    "accentLight": "#ffffff",
+    "ctaText": "#ffffff",
+    "card": "linear-gradient(180deg, #ffffff 0%, #e9eef6 100%)",
+    "cardText": "#15233f",
+    "cardAccent": "#3b7bc1"
+  },
+  "hooks": "assets/hooks/hooks.json",
+  "videos": [
+    {
+      "id": "01-funny-hook-drop",
+      "title": "Funny hook, then four before and afters",
+      "angle": "Trend reel, no voiceover. The remix's own funny clips play as the hook at its original length. The drop is four before/after pairs, each one the same job and captioned for what the photo shows.",
+      "hook": "hook-04",
+      "end": {
+        "headline": "Call or text 24/7 for a free estimate.",
+        "fine": ""
+      },
+      "parts": [
+        {
+          "name": "hook",
+          "from": -1,
+          "to": 18,
+          "cuts": [18.3],
+          "shots": [
+            { "clip": true, "notBefore": 52.64 },
+            { "src": "centennial-hills-garage-ceiling-stains-flue.jpg", "tag": "Before", "word": "Stained." }
+          ]
+        },
+        {
+          "name": "drop",
+          "from": 18,
+          "to": 26,
+          "cuts": [1, 2, 3, 4, 5, 6],
+          "flash": true,
+          "shots": [
+            { "src": "centennial-hills-garage-ceiling-repaired.jpg", "tag": "After", "word": "Repaired." },
+            { "src": "desert-shores-shower-wall-opened-to-insulation.jpg", "tag": "Before", "word": "Torn out." },
+            { "src": "desert-shores-shower-retiled-finished.jpg", "tag": "After", "word": "Retiled." },
+            { "src": "whitney-before-wall-and-ceiling-open.jpg", "tag": "Before", "word": "Bare studs." },
+            { "src": "whitney-after-finished-walls.jpg", "tag": "After", "word": "Finished." },
+            { "src": "cadence-closet-walls-opened-to-framing.jpg", "tag": "Before", "word": "Cut open." },
+            { "src": "cadence-closet-walls-rebuilt.jpg", "tag": "After", "word": "Rebuilt." }
+          ]
+        },
+        { "name": "out", "from": 26, "to": 28, "tail": 0.12, "hold": 1.6, "end": true }
+      ]
+    }
+  ]
+}

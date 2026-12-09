@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <style>
   @font-face { font-family: 'Playfair'; src: url('fonts/playfair.woff2') format('woff2'); font-weight: 400 900; }
-  :root { --gold: #c5a059; --gold-lt: #d6b77a; --ink: #14110e; }
+  :root { --gold: #c5a059; --gold-lt: #d6b77a; --ink: #14110e;
+    /* A brand can override these from spec.json (brand.accent, accentLight, ctaText, card, cardText, cardAccent, display). */
+    --cta-fg: var(--ink); --card: radial-gradient(120% 80% at 50% 30%, #2a241d 0%, var(--ink) 70%); --card-fg: #fff; --card-accent: var(--gold-lt);
+    --display: 'Playfair', Georgia, serif; --display-weight: 700; --display-track: -.015em; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
   body { font-family: 'Inter', system-ui, sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
@@ -20,23 +23,23 @@
     background: rgba(12,10,8,.66); border: 1px solid rgba(255,255,255,.3); padding: 10px 20px; border-radius: 999px; }
   .badge i { width: 11px; height: 11px; border-radius: 50%; background: var(--gold); display: inline-block; }
   #word { position: absolute; left: 70px; right: 70px; top: 1200px; transform-origin: 0 100%; white-space: pre-line;
-    font-family: 'Playfair', Georgia, serif; font-weight: 700; font-size: 168px; line-height: .98; letter-spacing: -.015em; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
+    font-family: var(--display); font-weight: var(--display-weight); font-size: 168px; line-height: .98; letter-spacing: var(--display-track); text-shadow: 0 6px 40px rgba(0,0,0,.6); }
   #tag { position: absolute; left: 74px; top: 1118px; font-size: 46px; font-weight: 800; letter-spacing: .28em; text-transform: uppercase; color: var(--gold-lt); text-shadow: 0 2px 18px rgba(0,0,0,.85); }
   #word::before { content: ''; display: block; width: 120px; height: 8px; background: var(--gold); margin-bottom: 30px; }
   #headline { position: absolute; left: 70px; right: 70px; top: 1040px; transform-origin: 0 100%; white-space: pre-line;
-    font-family: 'Playfair', Georgia, serif; font-weight: 700; font-size: 150px; line-height: 1; letter-spacing: -.015em; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.65); }
+    font-family: var(--display); font-weight: var(--display-weight); font-size: 150px; line-height: 1; letter-spacing: var(--display-track); color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.65); }
   #headline.small { font-size: 96px; top: 1150px; }
   #mark { position: absolute; left: 70px; top: 1470px; font-size: 27px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: var(--gold-lt); text-shadow: 0 2px 14px rgba(0,0,0,.8); }
 
-  #endcard { display: none; background: radial-gradient(120% 80% at 50% 30%, #2a241d 0%, var(--ink) 70%); }
+  #endcard { display: none; background: var(--card); color: var(--card-fg); }
   .end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 300px 80px 0; }
   .end .logo { width: 420px; height: auto; filter: drop-shadow(0 10px 30px rgba(0,0,0,.5)); }
-  .end .name { font-family: 'Playfair', serif; font-size: 100px; font-weight: 600; line-height: 1.02; margin-top: 50px; }
-  .end .name small { display: block; font-family: 'Inter', sans-serif; font-size: 30px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-lt); margin-bottom: 24px; font-weight: 600; }
-  .end .hl { font-size: 48px; line-height: 1.25; margin-top: 46px; color: rgba(255,255,255,.92); max-width: 860px; }
-  .end .cta { margin-top: 48px; background: var(--gold); color: var(--ink); font-size: 54px; font-weight: 800; padding: 28px 56px; }
-  .end .area { font-size: 29px; color: rgba(255,255,255,.75); margin-top: 28px; letter-spacing: .03em; line-height: 1.5; }
-  .end .fine { position: absolute; left: 90px; right: 90px; bottom: 380px; font-size: 23px; line-height: 1.5; color: rgba(255,255,255,.6); }
+  .end .name { font-family: var(--display); font-size: 100px; font-weight: 600; line-height: 1.02; margin-top: 50px; }
+  .end .name small { display: block; font-family: 'Inter', sans-serif; font-size: 30px; letter-spacing: .3em; text-transform: uppercase; color: var(--card-accent); margin-bottom: 24px; font-weight: 600; }
+  .end .hl { font-size: 48px; line-height: 1.25; margin-top: 46px; color: color-mix(in srgb, var(--card-fg) 92%, transparent); max-width: 860px; }
+  .end .cta { margin-top: 48px; background: var(--gold); color: var(--cta-fg); font-size: 54px; font-weight: 800; padding: 28px 56px; }
+  .end .area { font-size: 29px; color: color-mix(in srgb, var(--card-fg) 75%, transparent); margin-top: 28px; letter-spacing: .03em; line-height: 1.5; }
+  .end .fine { position: absolute; left: 90px; right: 90px; bottom: 380px; font-size: 23px; line-height: 1.5; color: color-mix(in srgb, var(--card-fg) 60%, transparent); }
 </style>
 </head>
 <body>
@@ -66,13 +69,20 @@ const els = T.shots.map((s) => {
   d.appendChild(img); stage.appendChild(d);
   return { d, img };
 });
-document.getElementById('mark').textContent = B.company + ' · Las Vegas';
+// Brand look. Every field is optional; without them the page keeps its original gold-on-dark serif look.
+const root = document.documentElement.style;
+const setVar = (name, value) => { if (value) root.setProperty(name, value); };
+setVar('--gold', B.accent); setVar('--gold-lt', B.accentLight); setVar('--cta-fg', B.ctaText);
+setVar('--card', B.card); setVar('--card-fg', B.cardText); setVar('--card-accent', B.cardAccent);
+if (B.display === 'sans') { setVar('--display', "'Inter', system-ui, sans-serif"); setVar('--display-weight', '800'); setVar('--display-track', '-.03em'); }
+const CARD_DARK = !B.cardText;   // a light end card gets no drop shadow or white flash
+document.getElementById('mark').textContent = B.mark || B.company + ' · Las Vegas';
 document.getElementById('endcard').innerHTML = `
   <div class="end">
-    <img class="logo" src="${T.assets + B.logo.replace(/^assets\//, '')}">
+    <img class="logo" style="${B.logoWidth ? `width:${B.logoWidth}px;` : ''}${CARD_DARK ? '' : 'filter:none;'}" src="${T.assets + B.logo.replace(/^assets\//, '')}">
     <div class="name"><small>${B.tagline}</small>${B.company}</div>
     <div class="hl">${T.end.headline}</div>
-    <div class="cta">Text ${B.phone}</div>
+    <div class="cta">${B.cta || 'Text ' + B.phone}</div>
     <div class="area">${B.areas}<br><span style="white-space:nowrap">${B.license}</span></div>
     <div class="fine">${T.end.fine}</div>
   </div>`;

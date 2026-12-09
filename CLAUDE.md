@@ -42,6 +42,7 @@ review-kit/           template.html + build.py: the reusable client review page
   - No "real job photo" badges and no fine print on the end card: Bowtie Effect finds them cluttered. This only works when every before/after pair is the same job; the Before / After tags and the license stay.
   - Captions must match the photo they sit on. Run before/after photos as pairs of the same job, each with its own caption and a Before / After `tag`.
   - A shot with `"clip": true` plays the hook's own footage in sync with the music instead of a photo (the hook needs `video` and `videoStart` in `hooks.json`).
+  - The look comes from `brand` in `spec.json`. Without extra fields it is Expert Stone Repair's gold serif on a dark end card. Optional fields: `accent`, `accentLight`, `ctaText`, `card`, `cardText`, `cardAccent`, `display: "sans"`, `cta`, `mark`, `logoWidth`. See `campaigns/qfr-beat-hooks/` for a light end card.
   - Run `python3 tools/beat_track.py campaigns/<campaign>`, then `node tools/beat_render.js campaigns/<campaign> --preview`, then without `--preview`.
   - Give before and after photos the same treatment. Don't grade one to look worse.
   - Music we didn't make needs permission or a license before it is posted. Note the status in the campaign README.
