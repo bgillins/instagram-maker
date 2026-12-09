@@ -64,6 +64,13 @@ Photos come from the site repo (`expertstonerepair`, `frontend/public/assets/job
 - [ ] Video 02: Robert confirms the four pairs and their captions: Broken / Rebuilt, Hard water / Cleaned, Etched / Polished, Cracked / Repaired.
 - [ ] Robert is happy for the crew photos (faces visible) to run in a reel. They are already on the website.
 
+## Posting
+
+- `02-funny-hook-drop` is scheduled in Metricool (brand Expert Stone Repair) as an Instagram + Facebook Reel for **Wed 2026-12-09, 9:30 AM PT**. Cover frame at 13.9s ("After · Repaired.").
+- It took the slot of the quartz / quartzite Reel, which moved to Thu 2026-12-10, 9:00 AM PT.
+- Caption opens with the triplet Bowtie Effect asked for: "Expert Stone Repair restores marble, quartzite, and granite countertops and flooring in Henderson, Summerlin, and Las Vegas." The same line is the Facebook Reel title.
+- It was scheduled before the music and hook-footage rights were cleared (see the sign-off list).
+
 ## Rebuild
 
 ```
