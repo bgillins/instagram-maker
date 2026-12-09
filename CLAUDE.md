@@ -16,6 +16,7 @@ campaigns/<campaign>/
   review-dist/        built review page (gitignored, publish this)
   README.md           brief: scripts, ad copy, compliance review, sign-off list
 tools/                voiceover.py, template.html (compositor), render.js
+                      beat_track.py, beat_render.js, beat_template.html (beat-cut videos)
 review-kit/           template.html + build.py: the reusable client review page
 ```
 
@@ -34,6 +35,12 @@ review-kit/           template.html + build.py: the reusable client review page
 - Write the campaign in `campaigns/<campaign>/spec.json`. Generate the voiceover with `python3 tools/voiceover.py campaigns/<campaign>`. Check stills with `node tools/render.js campaigns/<campaign> --preview`, then render with `node tools/render.js campaigns/<campaign>`.
 - ElevenLabs (`api.elevenlabs.io`) uses a proxy-injected key. Higgsfield clips: seedance, 1080p, 9:16, no audio.
 - Watch every render for a voiceover line that doesn't match its picture. Use `clipStart` to choose which part of a clip plays.
+- **Beat-cut videos** (photos cut to a music hook, no voiceover) use `tools/beat_track.py` and `tools/beat_render.js` instead. A video with a `hook` in `spec.json` is one of these.
+  - Hooks live in `campaigns/<campaign>/assets/hooks/hooks.json`: a source audio file, and for each hook its `beat` length and `phase` (the time of beat 0).
+  - Each part of the video plays a beat range of the hook (`from`, `to`, `repeat`) and lists the photos for that stretch. To make a hook longer, repeat a range that loops. See `campaigns/esr-beat-hooks/` for a worked example.
+  - Run `python3 tools/beat_track.py campaigns/<campaign>`, then `node tools/beat_render.js campaigns/<campaign> --preview`, then without `--preview`.
+  - Give before and after photos the same treatment. Don't grade one to look worse.
+  - Music we didn't make needs permission or a license before it is posted. Note the status in the campaign README.
 
 ### 3. Build and publish the review page
 

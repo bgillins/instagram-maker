@@ -2,6 +2,13 @@
 
 Newest first. Before each month's scripts, read this file and pull new feedback from the review page (see CLAUDE.md, step 1).
 
+## 2026-12-09: beat-cut reel draft (`campaigns/esr-beat-hooks`)
+
+- Requested by Bowtie Effect, not the client: take the four music sequences from a remix clip as hooks, and cut job photos to the fourth one with the song extended.
+- Review page checked the same day: no feedback saved for the December videos yet.
+- Draft made: `01-before-after-drop`, 33s. Not on the review page yet.
+- Open: music rights for the hooks. See the campaign README.
+
 ## 2026-12: RexPro Etch Guard launch (5 videos)
 
 - Status: sent for review; no feedback yet.

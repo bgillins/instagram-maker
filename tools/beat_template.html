@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Playfair'; src: url('fonts/playfair.woff2') format('woff2'); font-weight: 400 900; }
+  :root { --gold: #c5a059; --gold-lt: #d6b77a; --ink: #14110e; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  body { font-family: 'Inter', system-ui, sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
+  #stage, #ui, #flash, #endcard { position: absolute; inset: 0; overflow: hidden; }
+  .shot { position: absolute; inset: 0; display: none; }
+  .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; will-change: transform; }
+  /* Same shade on every photo, before and after, so neither is graded to look better or worse. */
+  #shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(10,8,6,.62) 0%, rgba(10,8,6,.18) 20%, rgba(10,8,6,0) 34%, rgba(10,8,6,0) 52%, rgba(10,8,6,.5) 72%, rgba(10,8,6,.78) 100%); }
+  #flash { background: #fff; opacity: 0; }
+
+  .badge { position: absolute; left: 70px; top: 150px; display: flex; align-items: center; gap: 12px; font-size: 30px; font-weight: 600; letter-spacing: .03em;
+    background: rgba(12,10,8,.66); border: 1px solid rgba(255,255,255,.3); padding: 10px 20px; border-radius: 999px; }
+  .badge i { width: 11px; height: 11px; border-radius: 50%; background: var(--gold); display: inline-block; }
+  #word { position: absolute; left: 70px; right: 70px; top: 1200px; transform-origin: 0 100%; white-space: pre-line;
+    font-family: 'Playfair', Georgia, serif; font-weight: 700; font-size: 168px; line-height: .98; letter-spacing: -.015em; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
+  #word::before { content: ''; display: block; width: 120px; height: 8px; background: var(--gold); margin-bottom: 30px; }
+  #headline { position: absolute; left: 70px; right: 70px; top: 1040px; transform-origin: 0 100%; white-space: pre-line;
+    font-family: 'Playfair', Georgia, serif; font-weight: 700; font-size: 150px; line-height: 1; letter-spacing: -.015em; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.65); }
+  #headline.small { font-size: 96px; top: 1150px; }
+  #mark { position: absolute; left: 70px; top: 1470px; font-size: 27px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: var(--gold-lt); text-shadow: 0 2px 14px rgba(0,0,0,.8); }
+
+  #endcard { display: none; background: radial-gradient(120% 80% at 50% 30%, #2a241d 0%, var(--ink) 70%); }
+  .end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 300px 80px 0; }
+  .end .logo { width: 420px; height: auto; filter: drop-shadow(0 10px 30px rgba(0,0,0,.5)); }
+  .end .name { font-family: 'Playfair', serif; font-size: 100px; font-weight: 600; line-height: 1.02; margin-top: 50px; }
+  .end .name small { display: block; font-family: 'Inter', sans-serif; font-size: 30px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-lt); margin-bottom: 24px; font-weight: 600; }
+  .end .hl { font-size: 48px; line-height: 1.25; margin-top: 46px; color: rgba(255,255,255,.92); max-width: 860px; }
+  .end .cta { margin-top: 48px; background: var(--gold); color: var(--ink); font-size: 54px; font-weight: 800; padding: 28px 56px; }
+  .end .area { font-size: 29px; color: rgba(255,255,255,.75); margin-top: 28px; letter-spacing: .03em; line-height: 1.5; }
+  .end .fine { position: absolute; left: 90px; right: 90px; bottom: 380px; font-size: 23px; line-height: 1.5; color: rgba(255,255,255,.6); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="shade"></div>
+<div id="ui">
+  <div class="badge" id="badge"><i></i><span></span></div>
+  <div id="word"></div>
+  <div id="headline"></div>
+  <div id="mark"></div>
+</div>
+<div id="endcard"></div>
+<div id="flash"></div>
+<script>
+const T = window.TIMELINE;   // injected by beat_render.js: { shots, endAt, total, fps, kick, hit, brand, end, assets }
+const B = T.brand;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const out3 = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const stage = document.getElementById('stage');
+
+const els = T.shots.map((s) => {
+  const d = document.createElement('div'); d.className = 'shot';
+  const img = new Image(); img.decoding = 'sync'; img.src = T.assets + 'photos/' + s.src;
+  if (s.pos) img.style.objectPosition = s.pos;
+  d.appendChild(img); stage.appendChild(d);
+  return { d, img };
+});
+document.getElementById('mark').textContent = B.company + ' · Las Vegas';
+document.getElementById('endcard').innerHTML = `
+  <div class="end">
+    <img class="logo" src="${T.assets + B.logo.replace(/^assets\//, '')}">
+    <div class="name"><small>${B.tagline}</small>${B.company}</div>
+    <div class="hl">${T.end.headline}</div>
+    <div class="cta">Text ${B.phone}</div>
+    <div class="area">${B.areas}<br><span style="white-space:nowrap">${B.license}</span></div>
+    <div class="fine">${T.end.fine}</div>
+  </div>`;
+const endParts = [...document.querySelectorAll('.end > *')];
+
+window.READY = Promise.all([document.fonts.ready, ...els.map((e) => e.img.decode().catch(() => { throw new Error('missing photo ' + e.img.src); })),
+  document.querySelector('.end .logo').decode()]);
+
+let shown = -1;
+window.renderFrame = (t) => {
+  const raw = t; t += 0.5 / T.fps;            // snap cuts to the nearest frame instead of the next one
+  const f = Math.min(T.kick.length - 1, Math.round(raw * T.fps));
+  const kick = T.kick[f] || 0, hit = T.hit[f] || 0;
+  const ended = t >= T.endAt - 1e-6;
+  document.getElementById('endcard').style.display = ended ? 'block' : 'none';
+  document.getElementById('ui').style.display = ended ? 'none' : 'block';
+  const flash = document.getElementById('flash');
+
+  if (ended) {
+    const u = t - T.endAt;
+    endParts.forEach((p, i) => {
+      if (p.classList.contains('fine')) { p.style.opacity = out3((u - .5) / .5); return; }
+      const k = out3((u - i * 0.07) / 0.3);
+      p.style.opacity = k; p.style.transform = `translateY(${(1 - k) * 36}px) scale(${1 + (p.classList.contains('cta') ? 0.03 * kick : 0)})`;
+    });
+    flash.style.opacity = 0.5 * (1 - clamp(u / 0.3));
+    return;
+  }
+
+  let i = T.shots.length - 1;
+  while (i > 0 && T.shots[i].start > t + 1e-6) i--;
+  const s = T.shots[i], u = t - s.start;
+  if (i !== shown) { if (shown >= 0) els[shown].d.style.display = 'none'; els[i].d.style.display = 'block'; shown = i; }
+
+  // Picture: slow push through the shot, a quick settle after each cut, and a pulse that follows the track's low end.
+  const drift = 0.05 * clamp(u / s.dur) * (i % 2 ? -1 : 1) + (i % 2 ? 0.05 : 0);
+  const settle = 0.07 * (1 - out3(u / 0.18));
+  els[i].img.style.transform = `scale(${1.04 + drift + settle + 0.045 * kick + 0.012 * hit})`;
+
+  flash.style.opacity = s.flashAt != null && t >= s.flashAt ? 0.85 * (1 - clamp((t - s.flashAt) / 0.32)) : 0;
+
+  const badge = document.getElementById('badge');
+  badge.style.display = s.badge ? 'flex' : 'none';
+  badge.lastElementChild.textContent = s.badge || '';
+
+  const pop = 1 + 0.16 * (1 - out3(u / 0.14)) + 0.02 * kick;
+  const word = document.getElementById('word');
+  word.style.display = s.word ? 'block' : 'none';
+  if (s.word) { word.textContent = s.word; word.style.transform = `scale(${pop})`; }
+
+  const hl = document.getElementById('headline'), showHl = s.headline && t < s.headlineUntil - 1e-6;
+  hl.style.display = showHl ? 'block' : 'none';
+  if (showHl) {
+    const hu = t - s.headlineFrom;
+    hl.textContent = s.headline; hl.className = s.headline.length > 14 ? 'small' : '';
+    hl.style.transform = `scale(${1 + 0.16 * (1 - out3(hu / 0.14)) + 0.02 * kick})`;
+  }
+  document.getElementById('mark').style.display = s.word || showHl ? 'none' : 'block';
+};
+</script>
+</body>
+</html>

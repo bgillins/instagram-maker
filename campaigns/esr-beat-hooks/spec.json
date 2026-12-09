@@ -1,0 +1,83 @@
+{
+  "brand": {
+    "company": "Expert Stone Repair",
+    "tagline": "Stone repair & restoration",
+    "phone": "(702) 605-6528",
+    "license": "NV Lic. NV-0088050",
+    "areas": "Las Vegas · Henderson · Summerlin",
+    "logo": "assets/brand/expert-stone-logo.png"
+  },
+  "hooks": "assets/hooks/hooks.json",
+  "videos": [
+    {
+      "id": "01-before-after-drop",
+      "title": "Before the call. After the drop.",
+      "angle": "Brand reel, no voiceover. Damage photos on the build, finished jobs on the drop.",
+      "hook": "hook-04",
+      "end": {
+        "headline": "Text us photos for a free quote.",
+        "fine": "Real photos from Expert Stone Repair jobs and customers. Before and after photos are not all of the same surface. Results depend on the stone and the damage."
+      },
+      "parts": [
+        { "name": "build", "from": -1, "to": 18, "cuts": [2.5, 4.5, 6.5, 8.5, 10.5, 12.5, 14.5, 16.5],
+          "badge": "Before · real customer stone",
+          "shots": [
+            { "src": "granite-countertop-crack-before-closeup.jpg", "word": "Split." },
+            { "src": "jura-limestone-counter-etch-rings-before.jpg", "word": "Etched." },
+            { "src": "marble-vanity-edge-chip-before.jpg", "word": "Chipped." },
+            { "src": "sky-las-vegas-granite-shower-floor-hard-water-before.jpg", "word": "Hard water." },
+            { "src": "dull-etched-dark-marble-vanity-customer-photo.jpg", "word": "Dull." },
+            { "src": "quartzite-countertop-side-edge-break-before.jpg", "word": "Broken." },
+            { "src": "travertine-pool-coping-before.jpg", "word": "Weathered." },
+            { "src": "granite-countertop-crack-repair-before-1.jpg", "word": "Cracked." },
+            { "src": "black-marble-countertop-crack-before.jpg", "word": "Cracked\nthrough." }
+          ] },
+        { "name": "drop", "from": 18, "to": 26, "repeat": 2, "cutEvery": 1, "flash": true,
+          "badge": "After · finished Expert Stone Repair jobs", "headline": "Restored.", "headlineBeats": 4,
+          "shots": [
+            { "src": "black-marble-countertop-crack-after-polished.jpg" },
+            { "src": "jura-limestone-island-polished-reflection-after.jpg" },
+            { "src": "marble-mirror-finish.jpg" },
+            { "src": "granite-countertop-polished-mirror-finish.jpg" },
+            { "src": "stone-shower-restoration-after.jpg" },
+            { "src": "outdoor-granite-bbq-after-mirror.jpg" },
+            { "src": "white-quartz-island-seam-repaired-after.jpg" },
+            { "src": "dark-granite-kitchen-finished-wide.jpg" },
+            { "src": "carrara-marble-island.jpg" },
+            { "src": "granite-countertop-crack-repair-after.jpg" },
+            { "src": "travertine-pool-deck-after-sealed.jpg" },
+            { "src": "quartzite-countertop-corner-polished-after.jpg" },
+            { "src": "quartzite-countertop-side-edge-rebuilt-after.jpg" },
+            { "src": "dark-granite-kitchen-polished-closeup.jpg" },
+            { "src": "natural-stone-shower-restoration-luxury.jpg" },
+            { "src": "granite-island-polished-finish-las-vegas.jpg" }
+          ] },
+        { "name": "work", "from": 10, "to": 18, "cuts": [1.5, 3.5, 5.5],
+          "badge": "On the job · Expert Stone Repair crew", "headline": "Repaired and polished\non site.",
+          "shots": [
+            { "src": "dark-granite-orbital-polisher-process.jpg" },
+            { "src": "travertine-floor-polishing-luxury-home.jpg" },
+            { "src": "outdoor-granite-bbq-during-polishing.jpg" },
+            { "src": "quartz-bar-polishing-two-technicians.jpg" }
+          ] },
+        { "name": "drop-2", "from": 18, "to": 26, "repeat": 2, "cutEvery": 1, "flash": true, "endCardFrom": 12,
+          "badge": "After · finished Expert Stone Repair jobs", "headline": "Restore.\nDon't replace.", "headlineBeats": 4,
+          "shots": [
+            { "src": "outdoor-granite-bbq-after-edge.jpg" },
+            { "src": "sky-las-vegas-marble-tile-floor-granite-border.jpg" },
+            { "src": "travertine-shower-restored-satin-finish.jpg" },
+            { "src": "luxury-home-travertine-floor-restoration.jpg" },
+            { "src": "granite-kitchen-island-restoration-after.jpg" },
+            { "src": "sky-las-vegas-granite-tub-deck-polished.jpg" },
+            { "src": "paver-restoration-after-sealed.jpg" },
+            { "src": "garden-statue-restoration-after.jpg" },
+            { "src": "sky-las-vegas-granite-tub-deck-marble-floor.jpg" },
+            { "src": "quartz-countertop-polished-result.jpg" },
+            { "src": "quartzite-countertop-cabinet-run-finished-after.jpg" },
+            { "src": "quartz-countertop-chip-after-reveal.jpg", "pos": "100% 50%" }
+          ] },
+        { "name": "out", "from": 26, "to": 28, "tail": 0.12, "end": true }
+      ]
+    }
+  ]
+}
