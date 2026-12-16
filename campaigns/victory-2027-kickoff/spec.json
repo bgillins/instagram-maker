@@ -1,0 +1,36 @@
+{
+  "brand": {
+    "company": "Victory Painting",
+    "city": "Las Vegas",
+    "phone": "",
+    "license": "",
+    "url": ""
+  },
+  "disclosure": "Scenes marked “Dramatization” are AI-generated.",
+  "videos": [
+    {
+      "id": "01-2027-goals",
+      "title": "2027 goals",
+      "music": "music/01-goals.mp3",
+      "scenes": [
+        {"clip": "goals-1-driveway", "clipStart": 0.3, "dur": 4.0, "badge": "Dramatization", "text": "My 2027 goals:\nfaster swim.\nstronger bike.\nbetter run."},
+        {"clip": "goals-2-faded", "clipStart": 0.5, "dur": 3.2, "badge": "Dramatization", "text": "Yours?\nFinally paint\nthe house."},
+        {"clip": "goals-3-rolling", "clipStart": 0.5, "dur": 3.2, "badge": "Dramatization", "text": "I can't do\nyour workouts."},
+        {"clip": "goals-4-reveal", "clipStart": 0.8, "dur": 3.6, "badge": "Dramatization", "text": "I can do\nyour walls."},
+        {"end": true, "dur": 3.0, "text": "Start 2027 with\na fresh coat."}
+      ]
+    },
+    {
+      "id": "02-found-someone-cheaper",
+      "title": "Found someone cheaper",
+      "music": "music/02-cheaper.mp3",
+      "scenes": [
+        {"clip": "cheaper-1-phone", "clipStart": 0.2, "dur": 4.2, "badge": "Dramatization", "bubble": "Thanks Vic, we found someone cheaper.", "text": "No hard feelings."},
+        {"clip": "cheaper-2-wash", "clipStart": 0.5, "dur": 3.0, "badge": "Dramatization", "text": "But ask what's\nin that price."},
+        {"clip": "cheaper-3-patch", "clipStart": 0.5, "dur": 3.8, "badge": "Dramatization", "text": "A lower bid can skip\nthe wash, the patching,\nthe primer."},
+        {"clip": "cheaper-4-tape", "clipStart": 0.6, "dur": 3.6, "badge": "Dramatization", "text": "Prep is the part\nyou can't see."},
+        {"end": true, "dur": 3.2, "text": "Ask every painter\nwhat prep is included."}
+      ]
+    }
+  ]
+}
