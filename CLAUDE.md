@@ -15,7 +15,7 @@ campaigns/<campaign>/
   review.json         review page config for this month
   review-dist/        built review page (gitignored, publish this)
   README.md           brief: scripts, ad copy, compliance review, sign-off list
-tools/                voiceover.py, template.html (compositor), render.js
+  tools/              voiceover.py, template.html (compositor), render.js (each campaign has its own copy)
 review-kit/           template.html + build.py: the reusable client review page
 ```
 
@@ -31,13 +31,13 @@ review-kit/           template.html + build.py: the reusable client review page
 
 ### 2. Make the videos
 
-- Write the campaign in `campaigns/<campaign>/spec.json`. Generate the voiceover with `python3 tools/voiceover.py campaigns/<campaign>`. Check stills with `node tools/render.js campaigns/<campaign> --preview`, then render with `node tools/render.js campaigns/<campaign>`.
+- Write the campaign in `campaigns/<campaign>/spec.json`. From the campaign folder, generate the voiceover with `python3 tools/voiceover.py`, check stills with `node tools/render.js --preview`, then render with `node tools/render.js`. Start a new campaign by copying the `tools/` folder of the closest existing one: `rexpro-etch-guard` for narrated ads, `stone-care-shorts` for short text-on-footage posts.
 - ElevenLabs (`api.elevenlabs.io`) uses a proxy-injected key. Higgsfield clips: seedance, 1080p, 9:16, no audio.
 - Watch every render for a voiceover line that doesn't match its picture. Use `clipStart` to choose which part of a clip plays.
 
 ### 3. Build and publish the review page
 
-1. Write `campaigns/<campaign>/review.json`. Copy the last one; the fields are `client, client_slug, month (YYYY-MM), title, intro, meta[], accent, contact, videos[{id,title,length,job,audience,tags[],primary,headline,poster_at?}], compliance{doneTitle,done[],todoTitle,todo[]}, copyNote, footer`.
+1. Write `campaigns/<campaign>/review.json`. Copy the last one; the fields are `client, client_slug, month (YYYY-MM), title, intro, meta[], accent, contact, videos[{id,title,length,job,audience,tags[],primary,headline,poster_at?,src?}], compliance{doneTitle,done[],todoTitle,todo[]}, copyNote, footer`.
 2. Run `python3 review-kit/build.py campaigns/<campaign>`. This writes `review-dist/` (index.html, review.json, MP4s, posters).
 3. Publish it as an artifact:
    - **New client page:** `publish_files` with every file in `review-dist/`. Then `read_declaration`, then `declare_capabilities` with

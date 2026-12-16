@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:01,100
+The morning after:
+
+2
+00:00:01,100 --> 00:00:03,400
+one spill, two problems.
+
+3
+00:00:03,400 --> 00:00:04,900
+1. The color = a stain
+
+4
+00:00:04,900 --> 00:00:07,000
+2. The dull spot = an etch
+
+5
+00:00:07,000 --> 00:00:10,000
+They need different fixes.

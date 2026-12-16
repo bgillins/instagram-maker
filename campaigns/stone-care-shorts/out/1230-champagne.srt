@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:02,400
+Champagne is acidic.
+
+2
+00:00:02,400 --> 00:00:05,600
+On marble, that wet ring can leave a dull mark.
+
+3
+00:00:05,600 --> 00:00:09,000
+Use a coaster tomorrow night.

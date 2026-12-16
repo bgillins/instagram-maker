@@ -1,0 +1,15 @@
+1
+00:00:00,250 --> 00:00:03,004
+Quartz and quartzite are not the same thing.
+
+2
+00:00:03,404 --> 00:00:06,808
+Quartz is made in a factory, from minerals and resin.
+
+3
+00:00:07,208 --> 00:00:10,241
+Quartzite is natural rock, cut from a quarry.
+
+4
+00:00:10,641 --> 00:00:13,395
+Different material, different care.

@@ -1,0 +1,11 @@
+1
+00:00:00,250 --> 00:00:02,540
+Sealer doesn't make stone shiny.
+
+2
+00:00:03,050 --> 00:00:07,662
+This does. Shine comes from honing and polishing the stone itself.
+
+3
+00:00:08,061 --> 00:00:11,512
+Sealer helps with stains. Polish makes the shine.

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,600
+Your sealer didn't fail.
+
+2
+00:00:02,600 --> 00:00:06,000
+It was never built to stop this.
+
+3
+00:00:06,000 --> 00:00:07,400
+Sealers help with stains.
+
+4
+00:00:07,400 --> 00:00:10,200
+Acid etching is a different problem.

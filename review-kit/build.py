@@ -4,7 +4,7 @@
 Usage:  python3 review-kit/build.py campaigns/<campaign>
 
 Reads   campaigns/<campaign>/review.json   (page config, see CLAUDE.md)
-        campaigns/<campaign>/out/<id>.mp4  (one per video in review.json)
+        campaigns/<campaign>/out/<id>.mp4  (one per video in review.json; a video's optional "src" names another folder)
 Writes  campaigns/<campaign>/review-dist/  index.html, review.json, <id>.mp4, <id>.jpg
 Then publish review-dist/ with the artifacts publish_files tool (see CLAUDE.md).
 """
@@ -23,7 +23,8 @@ def main(campaign):
     shutil.copy(c / "review.json", dist / "review.json")
     missing = []
     for v in cfg["videos"]:
-        src = c / "out" / f"{v['id']}.mp4"
+        # "src" lets a video come from another campaign's out/ folder, e.g. "../rexpro-etch-guard/out"
+        src = (c / v.get("src", "out")).resolve() / f"{v['id']}.mp4"
         if not src.exists():
             missing.append(src.name); continue
         shutil.copy(src, dist / src.name)

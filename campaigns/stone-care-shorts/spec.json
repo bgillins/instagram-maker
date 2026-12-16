@@ -1,0 +1,1042 @@
+{
+ "voice": {
+  "id": "EXAVITQu4vr4xnSDxMaL",
+  "name": "Sarah",
+  "model": "eleven_multilingual_v2"
+ },
+ "brand": {
+  "company": "Expert Stone Repair",
+  "phone": "(702) 605-6528",
+  "license": "NV Lic. NV-0088050",
+  "url": "expertstonerepair.com"
+ },
+ "videos": [
+  {
+   "id": "1218-not-a-stain",
+   "post": "2026-12-18",
+   "title": "That dull ring isn't a stain",
+   "music": "bed2",
+   "scenes": [
+    {
+     "type": "photo",
+     "src": "photos/jura-limestone-counter-etch-rings-before.webp",
+     "badge": "Real customer countertop",
+     "dur": 3.4,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "That dull ring\non your counter?"
+      },
+      {
+       "at": 1.5,
+       "add": true,
+       "text": "It's not a stain."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/honed-stone-countertop-etch-marks-customer-photo.webp",
+     "badge": "Real customer countertop",
+     "dur": 3.6,
+     "texts": [
+      {
+       "at": 0,
+       "style": "answer",
+       "text": "It's an etch."
+      },
+      {
+       "at": 1.0,
+       "add": true,
+       "text": "Acid from lemon, wine or\nsauce dulled the stone itself."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/emperador-marble-polishing.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 3.4,
+     "pan": [
+      30,
+      60
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "text": "Cleaning won't lift it."
+      },
+      {
+       "at": 1.2,
+       "add": true,
+       "style": "answer",
+       "text": "Honing & polishing can."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Not sure which one you have?\nText us a photo."
+    }
+   ]
+  },
+  {
+   "id": "1221-sealer-didnt-fail",
+   "post": "2026-12-21",
+   "title": "Your sealer didn't fail",
+   "music": "bed1",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "lemon",
+     "badge": "Dramatization",
+     "dur": 6.0,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Your sealer didn't fail."
+      },
+      {
+       "at": 2.6,
+       "add": true,
+       "text": "It was never built\nto stop this."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/jura-limestone-counter-etch-mark-before.webp",
+     "badge": "Real customer countertop",
+     "dur": 4.2,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "text": "Sealers help with stains."
+      },
+      {
+       "at": 1.4,
+       "add": true,
+       "style": "answer",
+       "text": "Acid etching is\na different problem."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Dull spots on marble or limestone?\nText us a photo."
+    }
+   ]
+  },
+  {
+   "id": "1223-holiday-hosting",
+   "post": "2026-12-23",
+   "title": "Hosting? Three things your marble hates",
+   "music": "bed3",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "party",
+     "badge": "Dramatization",
+     "dur": 3.2,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Hosting this week?"
+      },
+      {
+       "at": 1.3,
+       "add": true,
+       "text": "3 things your\nmarble hates:"
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "clip": "wine",
+     "badge": "Dramatization",
+     "dur": 4.6,
+     "texts": [
+      {
+       "at": 0,
+       "text": "1. Red wine"
+      },
+      {
+       "at": 1.3,
+       "add": true,
+       "text": "2. Citrus"
+      },
+      {
+       "at": 2.6,
+       "add": true,
+       "text": "3. Tomato &\ncranberry sauce"
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "clip": "party",
+     "clipStart": 3.2,
+     "badge": "Dramatization",
+     "dur": 3.4,
+     "texts": [
+      {
+       "at": 0,
+       "style": "answer",
+       "text": "Coasters. Trays."
+      },
+      {
+       "at": 1.0,
+       "add": true,
+       "style": "answer",
+       "text": "Wipe spills right away."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Happy holidays from\nExpert Stone Repair."
+    }
+   ]
+  },
+  {
+   "id": "1228-watch-the-etch-disappear",
+   "post": "2026-12-28",
+   "title": "Watch the etch disappear",
+   "music": "bed2",
+   "scenes": [
+    {
+     "type": "photo",
+     "src": "photos/jura-limestone-counter-etch-mark-before.webp",
+     "badge": "Real customer countertop · Before",
+     "dur": 3.4,
+     "zoom": [
+      1.14,
+      1.0
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Watch the etch\ndisappear."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/jura-limestone-counter-polished-after.webp",
+     "badge": "Same countertop · After polishing",
+     "dur": 3.8,
+     "pan": [
+      35,
+      62
+     ],
+     "texts": [
+      {
+       "at": 0.3,
+       "style": "answer",
+       "text": "Same countertop."
+      },
+      {
+       "at": 1.4,
+       "add": true,
+       "text": "Honed & polished."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/jura-limestone-island-polished-reflection-after.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 3.6,
+     "pan": [
+      60,
+      35
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "text": "No replacement."
+      },
+      {
+       "at": 1.2,
+       "add": true,
+       "style": "answer",
+       "text": "Just restoration."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Text us photos for a free quote."
+    }
+   ]
+  },
+  {
+   "id": "1230-champagne",
+   "post": "2026-12-30",
+   "title": "Champagne is acidic",
+   "music": "bed1",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "champagne",
+     "badge": "Dramatization",
+     "dur": 9.0,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Champagne is acidic."
+      },
+      {
+       "at": 2.4,
+       "add": true,
+       "text": "On marble, that wet ring\ncan leave a dull mark."
+      },
+      {
+       "at": 5.6,
+       "style": "answer",
+       "text": "Use a coaster\ntomorrow night."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Happy New Year from\nExpert Stone Repair."
+    }
+   ]
+  },
+  {
+   "id": "0101-morning-after",
+   "post": "2027-01-01",
+   "title": "The morning after: one spill, two problems",
+   "music": "bed3",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "wipe",
+     "badge": "Dramatization",
+     "dur": 3.4,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "The morning after:"
+      },
+      {
+       "at": 1.1,
+       "add": true,
+       "text": "one spill, two problems."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/dull-etched-dark-marble-vanity-customer-photo.webp",
+     "badge": "Real customer countertop",
+     "dur": 6.6,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "text": "1. The color = a stain"
+      },
+      {
+       "at": 1.5,
+       "add": true,
+       "text": "2. The dull spot = an etch"
+      },
+      {
+       "at": 3.6,
+       "style": "answer",
+       "text": "They need\ndifferent fixes."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Text us a photo.\nWe'll tell you which it is."
+    }
+   ]
+  },
+  {
+   "id": "0104-quartz-vs-quartzite",
+   "post": "2027-01-04",
+   "title": "Quartz and quartzite are not the same",
+   "music": "bed2",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "quarry",
+     "badge": "Dramatization",
+     "dur": 3.0,
+     "vo": "Quartz and quartzite are not the same thing.",
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Quartz and quartzite\nare NOT the same thing."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/white-quartz-kitchen-counter-cooktop-after.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 3.6,
+     "pan": [
+      30,
+      60
+     ],
+     "vo": "Quartz is made in a factory, from minerals and resin.",
+     "texts": [
+      {
+       "at": 0,
+       "style": "answer",
+       "text": "Quartz"
+      },
+      {
+       "at": 0.7,
+       "add": true,
+       "text": "Made in a factory from\nminerals and resin."
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "clip": "quarry",
+     "clipStart": 2.6,
+     "badge": "Dramatization",
+     "dur": 3.4,
+     "vo": "Quartzite is natural rock, cut from a quarry.",
+     "texts": [
+      {
+       "at": 0,
+       "style": "answer",
+       "text": "Quartzite"
+      },
+      {
+       "at": 0.7,
+       "add": true,
+       "text": "Natural rock,\ncut from a quarry."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Different material.\nDifferent care.\nNot sure which you have?\nText us a photo.",
+     "vo": "Different material, different care."
+    }
+   ]
+  },
+  {
+   "id": "0106-water-beads",
+   "post": "2027-01-06",
+   "title": "Water beads. Oil is another story.",
+   "music": "bed1",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "hero",
+     "badge": "Dramatization",
+     "dur": 4.4,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Water beads up."
+      },
+      {
+       "at": 1.6,
+       "add": true,
+       "text": "So it's protected, right?"
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "clip": "oil",
+     "badge": "Dramatization",
+     "dur": 6.2,
+     "texts": [
+      {
+       "at": 0,
+       "text": "Cooking oil is\na different story."
+      },
+      {
+       "at": 3.0,
+       "style": "answer",
+       "text": "A water test only\ntests water."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Oil marks on your stone?\nText us a photo."
+    }
+   ]
+  },
+  {
+   "id": "0108-shine-number",
+   "post": "2027-01-08",
+   "title": "We measure shine with a number",
+   "music": "bed3",
+   "scenes": [
+    {
+     "type": "photo",
+     "src": "photos/black-marble-countertop-gloss-meter.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 6.4,
+     "zoom": [
+      1.0,
+      1.5
+     ],
+     "focus": [
+      50,
+      40
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "We measure shine\nwith a number."
+      },
+      {
+       "at": 2.6,
+       "text": "This is a gloss meter."
+      },
+      {
+       "at": 3.9,
+       "add": true,
+       "text": "It reads how much light\nthe stone reflects."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/marble-mirror-finish.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 3.6,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "style": "answer",
+       "text": "So \"shiny\"\nisn't a guess."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Lost your shine?\nText us a photo."
+    }
+   ]
+  },
+  {
+   "id": "0111-sealer-isnt-shine",
+   "post": "2027-01-11",
+   "title": "Sealer doesn't make stone shiny",
+   "music": "bed2",
+   "scenes": [
+    {
+     "type": "photo",
+     "src": "photos/dull-etched-dark-marble-vanity-customer-photo.webp",
+     "badge": "Real customer countertop",
+     "dur": 2.8,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "vo": "Sealer doesn't make stone shiny.",
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Sealer doesn't\nmake stone shiny."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/emperador-marble-polishing.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 4.0,
+     "pan": [
+      30,
+      60
+     ],
+     "vo": "This does. Shine comes from honing and polishing the stone itself.",
+     "texts": [
+      {
+       "at": 0,
+       "style": "answer",
+       "text": "This does."
+      },
+      {
+       "at": 1.1,
+       "add": true,
+       "text": "Shine comes from honing\n& polishing the stone."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/marble-mirror-finish.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 3.6,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "vo": "Sealer helps with stains. Polish makes the shine.",
+     "texts": [
+      {
+       "at": 0,
+       "text": "Sealer helps with stains."
+      },
+      {
+       "at": 1.5,
+       "add": true,
+       "style": "answer",
+       "text": "Polish makes the shine."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Dull stone? Text us a photo."
+    }
+   ]
+  },
+  {
+   "id": "0113-vegas-hard-water",
+   "post": "2027-01-13",
+   "title": "Vegas hard water: skip the vinegar",
+   "music": "bed1",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "hardwater",
+     "badge": "Dramatization",
+     "dur": 6.2,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Vegas hard water\non your marble?"
+      },
+      {
+       "at": 2.6,
+       "style": "answer",
+       "text": "Skip the vinegar."
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/marble-vanity-polishing-las-vegas.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 4.6,
+     "zoom": [
+      1.3,
+      1.42
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "text": "Vinegar is an acid."
+      },
+      {
+       "at": 1.4,
+       "add": true,
+       "text": "It can etch marble\nand limestone."
+      }
+     ],
+     "focus": [
+      35,
+      12
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Hard-water buildup on stone?\nText us a photo first."
+    }
+   ]
+  },
+  {
+   "id": "0115-guess-the-stone",
+   "post": "2027-01-15",
+   "title": "Marble, quartz or limestone?",
+   "music": "bed3",
+   "scenes": [
+    {
+     "type": "photo",
+     "src": "photos/carrara-marble-island.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 4.6,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Marble, quartz\nor limestone?"
+      },
+      {
+       "at": 1.5,
+       "add": true,
+       "text": "Guess before the answer."
+      },
+      {
+       "at": 3.3,
+       "style": "answer",
+       "text": "1. Marble"
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/white-quartz-kitchen-counter-cooktop-after.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 3.4,
+     "pan": [
+      35,
+      60
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "text": "2. ?"
+      },
+      {
+       "at": 1.9,
+       "style": "answer",
+       "text": "2. Quartz"
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/jura-limestone-island-polished-reflection-after.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 4.6,
+     "pan": [
+      60,
+      38
+     ],
+     "texts": [
+      {
+       "at": 0,
+       "text": "3. ?"
+      },
+      {
+       "at": 1.9,
+       "style": "answer",
+       "text": "3. Limestone"
+      },
+      {
+       "at": 3.0,
+       "add": true,
+       "text": "Each one needs\ndifferent care."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Not sure what you have?\nText us a photo."
+    }
+   ]
+  },
+  {
+   "id": "0118-ph-neutral",
+   "post": "2027-01-18",
+   "title": "\"pH neutral\" doesn't mean safe",
+   "music": "bed2",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "bottles",
+     "badge": "Dramatization",
+     "dur": 9.4,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "\"pH neutral\" doesn't\nmean safe for your stone."
+      },
+      {
+       "at": 3.0,
+       "text": "pH is one property."
+      },
+      {
+       "at": 4.3,
+       "add": true,
+       "text": "The rest of the formula,\nand what you scrub with,\nmatter too."
+      },
+      {
+       "at": 7.0,
+       "style": "answer",
+       "text": "Check what's approved\nfor YOUR stone first."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Not sure what's safe?\nText us a photo of your stone."
+    }
+   ]
+  },
+  {
+   "id": "0120-not-a-scratch",
+   "post": "2027-01-20",
+   "title": "That \"scratch\" might be metal from your pan",
+   "music": "bed1",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "porcelain",
+     "badge": "Dramatization",
+     "dur": 9.2,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "That \"scratch\" might\nnot be a scratch."
+      },
+      {
+       "at": 2.8,
+       "text": "Pans can leave metal marks\nthat sit on the surface."
+      },
+      {
+       "at": 6.0,
+       "style": "answer",
+       "text": "Check before anyone\ngrinds or polishes."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Mystery mark?\nText us a photo."
+    }
+   ]
+  },
+  {
+   "id": "0122-travertine-holes",
+   "post": "2027-01-22",
+   "title": "Those holes in travertine aren't damage",
+   "music": "bed3",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "travertine",
+     "badge": "Dramatization",
+     "dur": 9.4,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Those holes in\nyour travertine?"
+      },
+      {
+       "at": 1.8,
+       "add": true,
+       "text": "They aren't damage."
+      },
+      {
+       "at": 3.6,
+       "text": "They're natural.\nThe stone formed that way."
+      },
+      {
+       "at": 6.4,
+       "style": "answer",
+       "text": "When the fill pops out,\nit can be refilled & honed."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Travertine looking tired?\nText us a photo."
+    }
+   ]
+  },
+  {
+   "id": "0125-granite-sealing",
+   "post": "2027-01-25",
+   "title": "Does every granite need sealing?",
+   "music": "bed2",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "granite",
+     "badge": "Dramatization",
+     "dur": 3.0,
+     "vo": "Does every granite countertop need sealing?",
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Does every granite\nneed sealing?"
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "clip": "granite",
+     "clipStart": 2.4,
+     "badge": "Dramatization",
+     "dur": 5.0,
+     "vo": "Not automatically. It depends on the stone, the finish, and what's already on it.",
+     "texts": [
+      {
+       "at": 0,
+       "style": "answer",
+       "text": "Not automatically."
+      },
+      {
+       "at": 1.5,
+       "add": true,
+       "text": "It depends on the stone,\nthe finish and what's\nalready on it."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Test first.\nSeal only if it needs it.\nText us a photo.",
+     "vo": "Test first. Seal only if it needs it."
+    }
+   ]
+  },
+  {
+   "id": "0127-leaking-shower",
+   "post": "2027-01-27",
+   "title": "Sealer won't fix a leaking shower",
+   "music": "bed1",
+   "scenes": [
+    {
+     "type": "clip",
+     "clip": "shower",
+     "badge": "Dramatization",
+     "dur": 2.9,
+     "vo": "Sealer won't fix a leaking shower.",
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "Sealer won't fix\na leaking shower."
+      }
+     ]
+    },
+    {
+     "type": "clip",
+     "clip": "shower",
+     "clipStart": 2.4,
+     "badge": "Dramatization",
+     "dur": 5.2,
+     "vo": "A dark patch that keeps coming back can mean water is getting in somewhere.",
+     "texts": [
+      {
+       "at": 0,
+       "text": "A dark patch that\nkeeps coming back?"
+      },
+      {
+       "at": 2.2,
+       "add": true,
+       "style": "answer",
+       "text": "Water may be getting\nin somewhere."
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Find the water first.\nThen restore the stone.\nText us a photo.",
+     "vo": "Find the water first. Then restore the stone."
+    }
+   ]
+  },
+  {
+   "id": "0129-six-questions",
+   "post": "2027-01-29",
+   "title": "Six questions before anyone touches your stone",
+   "music": "bed3",
+   "scenes": [
+    {
+     "type": "photo",
+     "src": "photos/marble-polishing-process-las-vegas.webp",
+     "badge": "Expert Stone Repair job photo",
+     "dur": 11.6,
+     "pan": [
+      25,
+      60
+     ],
+     "dim": 0.35,
+     "texts": [
+      {
+       "at": 0,
+       "style": "hook",
+       "text": "6 questions to ask before\nanyone touches your stone"
+      },
+      {
+       "at": 2.2,
+       "add": true,
+       "size": 54,
+       "text": "1. What changed?"
+      },
+      {
+       "at": 3.5,
+       "add": true,
+       "size": 54,
+       "text": "2. What work fixes it?"
+      },
+      {
+       "at": 4.8,
+       "add": true,
+       "size": 54,
+       "text": "3. What will it look like after?"
+      },
+      {
+       "at": 6.1,
+       "add": true,
+       "size": 54,
+       "text": "4. What's still uncertain?"
+      },
+      {
+       "at": 7.4,
+       "add": true,
+       "size": 54,
+       "text": "5. How will you test the result?"
+      },
+      {
+       "at": 8.7,
+       "add": true,
+       "size": 54,
+       "text": "6. How do I care for it after?"
+      }
+     ]
+    },
+    {
+     "type": "end",
+     "headline": "Save this for later.\nQuestions? Text us a photo."
+    }
+   ]
+  }
+ ]
+}

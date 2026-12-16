@@ -1,0 +1,343 @@
+{
+ "client": "Expert Stone Repair",
+ "client_slug": "expert-stone-repair",
+ "month": "2027-01",
+ "title": "18 short stone-care videos for Dec 18 to Jan 29, ready for your review",
+ "intro": "These are short, text-on-footage tips, one for every Monday, Wednesday and Friday through January 29 (no post on Christmas Day). Watch each one, then tap Approve or Needs changes and tell us what you'd change. The five RexPro launch videos from December are at the end, still waiting on your review.",
+ "meta": [
+  "Expert Stone Repair · Las Vegas",
+  "Dec 18, 2026 to Jan 29, 2027",
+  "Vertical 9:16 for Reels, TikTok & Shorts"
+ ],
+ "accent": "#c5a059",
+ "contact": "Brandon",
+ "videos": [
+  {
+   "id": "1218-not-a-stain",
+   "title": "Fri Dec 18 · That dull ring isn't a stain",
+   "length": "",
+   "job": "Explains that a dull ring is an etch, not a stain, using real countertop photos.",
+   "audience": "Posts Fri Dec 18",
+   "tags": [
+    "Your real photos",
+    "Text + music only"
+   ],
+   "primary": "That dull ring on your counter isn't a stain. It's an etch: acid from lemon, wine or sauce dulled the stone itself, so cleaning won't lift it. Honing and polishing can. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "1221-sealer-didnt-fail",
+   "title": "Mon Dec 21 · Your sealer didn't fail",
+   "length": "",
+   "job": "Why a sealed counter still gets dull spots: sealers are for stains, not acid.",
+   "audience": "Posts Mon Dec 21",
+   "tags": [
+    "Your real photos",
+    "AI footage (Dramatization)",
+    "Text + music only"
+   ],
+   "primary": "Your sealer didn't fail. Sealers help with stains, but acid etching is a different problem on marble and limestone. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "1223-holiday-hosting",
+   "title": "Wed Dec 23 · Hosting? Three things your marble hates",
+   "length": "",
+   "job": "Holiday hosting tip: the three spills marble hates.",
+   "audience": "Posts Wed Dec 23",
+   "tags": [
+    "AI footage (Dramatization)",
+    "Text + music only"
+   ],
+   "primary": "Hosting this week? Red wine, citrus, and tomato or cranberry sauce are the three things your marble hates. Coasters, trays, and wipe spills right away. Happy holidays! Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "1228-watch-the-etch-disappear",
+   "title": "Mon Dec 28 · Watch the etch disappear",
+   "length": "",
+   "job": "Real before and after of one countertop, honed and polished.",
+   "audience": "Posts Mon Dec 28",
+   "tags": [
+    "Your real photos",
+    "Text + music only"
+   ],
+   "primary": "Same countertop, before and after honing and polishing. No replacement, just restoration. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "1230-champagne",
+   "title": "Wed Dec 30 · Champagne is acidic",
+   "length": "",
+   "job": "New Year's Eve tip: champagne is acidic, so use a coaster.",
+   "audience": "Posts Wed Dec 30",
+   "tags": [
+    "AI footage (Dramatization)",
+    "Text + music only"
+   ],
+   "primary": "Champagne is acidic. On marble, that wet ring under the glass can leave a dull mark. Use a coaster tomorrow night. Happy New Year! Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0101-morning-after",
+   "title": "Fri Jan 1 · The morning after: one spill, two problems",
+   "length": "",
+   "job": "One spill can leave both a stain and an etch, and they need different fixes.",
+   "audience": "Posts Fri Jan 1",
+   "tags": [
+    "Your real photos",
+    "AI footage (Dramatization)",
+    "Text + music only"
+   ],
+   "primary": "The morning after: one spill, two problems. The color is a stain. The dull spot is an etch. They need different fixes. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0104-quartz-vs-quartzite",
+   "title": "Mon Jan 4 · Quartz and quartzite are not the same",
+   "length": "",
+   "job": "Quartz (factory-made) versus quartzite (quarried rock). Has a short voiceover.",
+   "audience": "Posts Mon Jan 4",
+   "tags": [
+    "Your real photos",
+    "AI footage (Dramatization)",
+    "Voiceover"
+   ],
+   "primary": "Quartz and quartzite are not the same thing. Quartz is made in a factory from minerals and resin. Quartzite is natural rock cut from a quarry. Different material, different care. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0106-water-beads",
+   "title": "Wed Jan 6 · Water beads. Oil is another story.",
+   "length": "",
+   "job": "Water beading doesn't prove a counter is protected against oil.",
+   "audience": "Posts Wed Jan 6",
+   "tags": [
+    "AI footage (Dramatization)",
+    "Text + music only"
+   ],
+   "primary": "Water beads up, so it's protected, right? Cooking oil is a different story. A water test only tests water. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0108-shine-number",
+   "title": "Fri Jan 8 · We measure shine with a number",
+   "length": "",
+   "job": "Your gloss meter photo: shine measured with a number.",
+   "audience": "Posts Fri Jan 8",
+   "tags": [
+    "Your real photos",
+    "Text + music only"
+   ],
+   "primary": "We measure shine with a number. A gloss meter reads how much light the stone reflects, so \"shiny\" isn't a guess. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0111-sealer-isnt-shine",
+   "title": "Mon Jan 11 · Sealer doesn't make stone shiny",
+   "length": "",
+   "job": "Sealer doesn't create shine; honing and polishing do. Has a short voiceover.",
+   "audience": "Posts Mon Jan 11",
+   "tags": [
+    "Your real photos",
+    "Voiceover"
+   ],
+   "primary": "Sealer doesn't make stone shiny. Shine comes from honing and polishing the stone itself. Sealer helps with stains; polish makes the shine. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0113-vegas-hard-water",
+   "title": "Wed Jan 13 · Vegas hard water: skip the vinegar",
+   "length": "",
+   "job": "Local angle: don't use vinegar on hard-water buildup on marble.",
+   "audience": "Posts Wed Jan 13",
+   "tags": [
+    "Your real photos",
+    "AI footage (Dramatization)",
+    "Text + music only"
+   ],
+   "primary": "Vegas hard water on your marble? Skip the vinegar. Vinegar is an acid, and it can etch marble and limestone. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0115-guess-the-stone",
+   "title": "Fri Jan 15 · Marble, quartz or limestone?",
+   "length": "",
+   "job": "Guessing game with three of your job photos: marble, quartz, limestone.",
+   "audience": "Posts Fri Jan 15",
+   "tags": [
+    "Your real photos",
+    "Text + music only"
+   ],
+   "primary": "Marble, quartz or limestone? Guess before the answer. Each one needs different care. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0118-ph-neutral",
+   "title": "Mon Jan 18 · \"pH neutral\" doesn't mean safe",
+   "length": "",
+   "job": "\"pH neutral\" on a cleaner label doesn't make it safe for every stone.",
+   "audience": "Posts Mon Jan 18",
+   "tags": [
+    "AI footage (Dramatization)",
+    "Text + music only"
+   ],
+   "primary": "\"pH neutral\" doesn't automatically mean safe for your stone. pH is one property. The rest of the formula, and what you scrub with, matter too. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0120-not-a-scratch",
+   "title": "Wed Jan 20 · That \"scratch\" might be metal from your pan",
+   "length": "",
+   "job": "A gray line on porcelain may be metal transfer from a pan, not a scratch.",
+   "audience": "Posts Wed Jan 20",
+   "tags": [
+    "AI footage (Dramatization)",
+    "Text + music only"
+   ],
+   "primary": "That \"scratch\" might not be a scratch. Pans can leave metal marks that sit on the surface. Check before anyone grinds or polishes. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0122-travertine-holes",
+   "title": "Fri Jan 22 · Those holes in travertine aren't damage",
+   "length": "",
+   "job": "The holes in travertine are natural, and lost fill can be redone.",
+   "audience": "Posts Fri Jan 22",
+   "tags": [
+    "AI footage (Dramatization)",
+    "Text + music only"
+   ],
+   "primary": "Those holes in your travertine aren't damage. They're natural; the stone formed that way. When the fill pops out, it can be refilled and honed. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0125-granite-sealing",
+   "title": "Mon Jan 25 · Does every granite need sealing?",
+   "length": "",
+   "job": "Not every granite needs sealing; test first. Has a short voiceover.",
+   "audience": "Posts Mon Jan 25",
+   "tags": [
+    "AI footage (Dramatization)",
+    "Voiceover"
+   ],
+   "primary": "Does every granite need sealing? Not automatically. It depends on the stone, the finish and what's already on it. Test first, and seal only if it needs it. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0127-leaking-shower",
+   "title": "Wed Jan 27 · Sealer won't fix a leaking shower",
+   "length": "",
+   "job": "A recurring dark patch in a stone shower is a water problem, not a sealer problem. Has a short voiceover.",
+   "audience": "Posts Wed Jan 27",
+   "tags": [
+    "AI footage (Dramatization)",
+    "Voiceover"
+   ],
+   "primary": "Sealer won't fix a leaking shower. A dark patch that keeps coming back can mean water is getting in somewhere. Find the water first, then restore the stone. Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "0129-six-questions",
+   "title": "Fri Jan 29 · Six questions before anyone touches your stone",
+   "length": "",
+   "job": "Six questions a homeowner should ask any stone restorer. A save-for-later post.",
+   "audience": "Posts Fri Jan 29",
+   "tags": [
+    "Your real photos",
+    "Text + music only"
+   ],
+   "primary": "6 questions to ask before anyone touches your stone: What changed? What work fixes it? What will it look like after? What's still uncertain? How will you test the result? How do I care for it after? Text a photo to (702) 605-6528. Las Vegas, Henderson, Summerlin. NV Lic. NV-0088050.",
+   "poster_at": 0.9
+  },
+  {
+   "id": "01-not-a-stain",
+   "src": "../rexpro-etch-guard/out",
+   "title": "RexPro launch · That dull spot isn't a stain",
+   "length": "33s",
+   "job": "Explains what etching is, why sealers don't stop it, and introduces RexPro.",
+   "audience": "From December, still waiting on your review",
+   "tags": [
+    "Real customer photos",
+    "Illustration",
+    "Dramatization"
+   ],
+   "primary": "That dull ring on your marble isn't a stain. It's an etch, and a sealer won't stop it. RexPro Etch Guard is a breathable, highly etch-resistant coating for marble, limestone and quartz, so wine, lemon and sauce become spills you wipe away. Text us photos for a free quote. (702) 605-6528",
+   "headline": "That dull spot? It's etching."
+  },
+  {
+   "id": "02-breathable-not-plastic",
+   "src": "../rexpro-etch-guard/out",
+   "title": "RexPro launch · Why we don't wrap stone in plastic",
+   "length": "40s",
+   "job": "Animated cross-section: films and thick coatings vs. a breathable bond. No brand names.",
+   "audience": "From December, still waiting on your review",
+   "tags": [
+    "Illustration",
+    "Job photo"
+   ],
+   "primary": "Films and thick epoxy or urethane coatings sit on top of your stone, and they can trap moisture underneath. RexPro Etch Guard bonds into the surface, so your counters still breathe and still look and feel like natural stone. Matte or gloss. Free quotes in Las Vegas, Henderson & Summerlin.",
+   "headline": "Etch protection without the plastic look"
+  },
+  {
+   "id": "03-dinner-party",
+   "src": "../rexpro-etch-guard/out",
+   "title": "RexPro launch · Wipe it up. Keep the party going.",
+   "length": "27s",
+   "job": "The everyday benefit, time to wipe up spills, plus the one overnight-acid rule.",
+   "audience": "From December, still waiting on your review",
+   "tags": [
+    "Dramatization"
+   ],
+   "primary": "Red wine. Lemon. Tomato sauce. On marble, that's usually a panic moment. RexPro Etch Guard gives you time to wipe it up. One rule: don't leave harsh acids sitting overnight. Text us photos for a free quote.",
+   "headline": "Host on marble without the panic"
+  },
+  {
+   "id": "04-restore-then-protect",
+   "src": "../rexpro-etch-guard/out",
+   "title": "RexPro launch · Restore first, then protect",
+   "length": "34s",
+   "job": "Your real job photos, step by step: assess, restore, protect, cure and care.",
+   "audience": "From December, still waiting on your review",
+   "tags": [
+    "Job photos",
+    "Before / after (restoration)"
+   ],
+   "primary": "We don't coat over damage. We test your stone, hone and polish out the etch marks and stains, then apply RexPro Etch Guard in matte or gloss, and leave you a simple care card. Licensed (NV-0088050), IICRC-certified, local to Las Vegas.",
+   "headline": "Restore first. Then protect."
+  },
+  {
+   "id": "05-one-honest-rule",
+   "src": "../rexpro-etch-guard/out",
+   "title": "RexPro launch · The honest truth about etch protection",
+   "length": "29s",
+   "job": "Sets expectations: highly etch-resistant, not etch-proof.",
+   "audience": "From December, still waiting on your review",
+   "tags": [
+    "Dramatization"
+   ],
+   "primary": "Straight talk: RexPro Etch Guard is highly etch-resistant, not etch-proof. Wipe spills when you see them and they wipe away. Leave harsh acids pooling overnight and they can reach the stone. That's the trade for a coating that lets your stone breathe. Questions? Text us photos.",
+   "headline": "Highly etch-resistant. Not etch-proof."
+  }
+ ],
+ "compliance": {
+  "doneTitle": "Compliance already built in",
+  "done": [
+   "No competitor or product names in the 18 new videos. They teach; they don't pitch RexPro.",
+   "AI-generated footage is labeled \"Dramatization\" on screen and disclosed on the end card. Your own photos are labeled as real customer or job photos.",
+   "The before/after in the Dec 28 video is labeled as the same countertop after polishing.",
+   "Claims use \"can\" and \"may\", not \"will\". No warranty, lifespan or price claims.",
+   "NV license NV-0088050 is on every end card."
+  ],
+  "todoTitle": "Needs your sign-off",
+  "todo": [
+   "Confirm the photos are your jobs and that the stone names are right: the Dec 28 before/after is one countertop, and the Jan 15 guessing game shows marble, quartz and limestone in that order.",
+   "Confirm you offer travertine refilling and honing (Jan 22) and that \"free quote\" from texted photos is still your offer.",
+   "Send phone clips of real polishing, honing or travertine work if you have them. We'll swap them in for the AI footage.",
+   "We'll turn on the platform's \"AI-generated\" label for every video tagged AI footage.",
+   "RexPro launch videos: the December sign-off items still apply (maker data for \"covalent bond\", \"breathable\" and \"highly etch-resistant\"; a real side-by-side demo; a trademark search)."
+  ]
+ },
+ "copyNote": "Suggested captions for each post.",
+ "footer": "Prepared by Bowtie Effect for Expert Stone Repair. Scenes marked \"Dramatization\" were generated with Higgsfield; narration and music with ElevenLabs."
+}

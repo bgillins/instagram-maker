@@ -9,7 +9,7 @@
 ## Review page
 
 - Artifact: https://claude.ai/artifact/MkneHqF6iBFj4qPvf5Aqt4 (slug `a813e23e-9807-4b7b-b515-f5a50ec6bff9`)
-- Months published: 2026-12 (RexPro Etch Guard launch, 5 videos)
+- Months published: 2026-12 (RexPro Etch Guard launch, 5 videos); 2027-01 (stone-care shorts, 18 videos, with the 5 RexPro videos kept at the end)
 
 ## Compliance rules for this client
 

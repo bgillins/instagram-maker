@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Playfair'; src: url('../fonts/playfair.woff2') format('woff2'); font-weight: 400 900; }
+  :root { --gold: #c5a059; --gold-lt: #d6b77a; --ink: #14110e; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  body { font-family: 'Inter', system-ui, sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
+  #stage { position: absolute; inset: 0; overflow: hidden; }
+  .layer { position: absolute; inset: 0; opacity: 0; overflow: hidden; }
+  .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .dim { position: absolute; inset: 0; background: #000; }
+  .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 72%, rgba(0,0,0,.35) 100%); }
+
+  /* Small provenance label, inside the Reels safe area */
+  .badge { position: absolute; left: 60px; top: 236px; display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 600; letter-spacing: .02em;
+    background: rgba(0,0,0,.55); padding: 8px 16px; border-radius: 999px; }
+  .badge i { width: 10px; height: 10px; border-radius: 50%; background: var(--gold); display: inline-block; }
+
+  /* Native-style text: one rounded box per line, like text typed in the Reels editor */
+  .texts { position: absolute; left: 60px; right: 60px; top: 330px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; }
+  .t { font-weight: 800; font-size: 64px; line-height: 1.42; letter-spacing: -.012em; white-space: pre-line; transform-origin: 50% 50%; }
+  .t span { background: rgba(0,0,0,.82); color: #fff; padding: 8px 22px; border-radius: 16px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .t.hook span { background: #fff; color: #111; }
+  .t.answer span { background: var(--gold); color: #14110e; }
+
+  /* End card */
+  .ink { background: radial-gradient(120% 80% at 50% 30%, #2a241d 0%, var(--ink) 70%); }
+  .end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 400px 80px 0; }
+  .end .logo { width: 380px; height: auto; filter: drop-shadow(0 10px 30px rgba(0,0,0,.5)); }
+  .end .hl { font-family: 'Playfair', Georgia, serif; font-weight: 500; font-size: 62px; line-height: 1.2; margin-top: 60px; white-space: pre-line; max-width: 900px; }
+  .end .cta { margin-top: 54px; background: var(--gold); color: var(--ink); font-size: 50px; font-weight: 800; padding: 26px 50px; border-radius: 14px; }
+  .end .area { font-size: 28px; color: rgba(255,255,255,.75); margin-top: 30px; letter-spacing: .03em; line-height: 1.5; }
+  .end .fine { position: absolute; left: 90px; right: 90px; bottom: 420px; font-size: 23px; line-height: 1.5; color: rgba(255,255,255,.6); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+const T = window.TIMELINE, B = window.BRAND;   // injected by render.js
+const FPS = 30, XF = 0.18;
+const $ = (h) => { const d = document.createElement('div'); d.innerHTML = h.trim(); return d.firstChild; };
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
+const back = (x) => { x = clamp(x); const c = 1.6; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const esc = (s) => (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const badge = (sc) => sc.badge ? `<div class="badge"><i></i>${esc(sc.badge)}</div>` : '';
+
+/* Text items: each shows from its "at" until the next item without "add" replaces the stack. */
+function textLayer(sc) {
+  const items = (sc.texts || []).map((t, i, all) => {
+    let end = sc.dur + 1;
+    for (let j = i + 1; j < all.length; j++) if (!all[j].add) { end = all[j].at; break; }
+    return { ...t, end };
+  });
+  const html = `<div class="texts">${items.map(t => `<div class="t ${t.style || ''}" style="${t.size ? `font-size:${t.size}px` : ''}"><span>${esc(t.text)}</span></div>`).join('')}</div>`;
+  return { html, update(el, u) {
+    [...el.children].forEach((n, i) => { const t = items[i], on = u >= t.at && u < t.end;
+      n.style.display = on ? '' : 'none';
+      if (on) { const k = (u - t.at) / 0.22; n.style.opacity = clamp(k * 1.6); n.style.transform = `scale(${0.86 + 0.14 * back(k)})`; } });
+  } };
+}
+
+const BUILD = {
+  photo(sc) {
+    const tl = textLayer(sc);
+    const el = $(`<div class="layer"><img class="bg" src="../assets/${sc.src}"><div class="dim" style="opacity:${sc.dim || 0}"></div><div class="shade"></div>${badge(sc)}${tl.html}</div>`);
+    const img = el.querySelector('.bg'), tx = el.querySelector('.texts');
+    const z = sc.zoom || [1.04, 1.12], pan = sc.pan || [50, 50], f = sc.focus || [50, 50];
+    img.style.transformOrigin = `${f[0]}% ${f[1]}%`;
+    return { el, update(u, d) { const p = clamp(u / d);
+      img.style.objectPosition = `${pan[0] + (pan[1] - pan[0]) * p}% ${f[1]}%`;
+      img.style.transform = `scale(${z[0] + (z[1] - z[0]) * p})`;
+      tl.update(tx, u); } };
+  },
+  clip(sc) {
+    const tl = textLayer(sc);
+    const el = $(`<div class="layer"><img class="bg"><div class="shade"></div>${badge(sc)}${tl.html}</div>`);
+    const img = el.querySelector('.bg'), tx = el.querySelector('.texts');
+    let last = '';
+    return { el, async update(u, d) {
+      const off = Math.round((sc.clipStart || 0) * FPS), n = sc.frames - off;
+      const rate = Math.min(1, (n / FPS) / (d + XF));          // slow the clip down if the scene outlasts it
+      const fr = Math.min(sc.frames, off + 1 + Math.floor(u * FPS * rate));
+      const src = `../build/frames/${sc.clip}/${String(fr).padStart(4, '0')}.jpg`;
+      if (src !== last) { img.src = src; last = src; try { await img.decode(); } catch (e) {} }
+      tl.update(tx, u); } };
+  },
+  end(sc) {
+    const el = $(`<div class="layer ink"><img class="bg" src="../assets/photos/carrara-marble-island.webp" style="opacity:.16">
+      <div class="end">
+        <img class="logo" src="../assets/brand/expert-stone-logo.png">
+        <div class="hl">${esc(sc.headline)}</div>
+        <div class="cta">Text ${B.phone}</div>
+        <div class="area">Las Vegas · Henderson · Summerlin<br>${B.license}</div>
+        <div class="fine">${esc((T.disclosures || []).join(' '))}</div>
+      </div></div>`);
+    const parts = [...el.querySelectorAll('.end > *')];
+    return { el, update(u) { parts.forEach((p, i) => { const k = ease((u - 0.04 - i * 0.07) / 0.35); p.style.opacity = k; p.style.transform = `translateY(${(1 - k) * 24}px)`; }); } };
+  },
+};
+
+const stage = document.getElementById('stage');
+const scenes = T.scenes.map((sc) => { const s = BUILD[sc.type](sc); stage.appendChild(s.el); return Object.assign(s, sc); });
+
+window.renderFrame = async function (t) {
+  const jobs = [];
+  scenes.forEach((s, i) => {
+    const u = t - s.start, d = s.dur;
+    if (!(u >= 0 && u < d + XF)) { s.el.style.opacity = 0; s.el.style.zIndex = 0; return; }
+    s.el.style.opacity = i === 0 ? 1 : ease(u / XF); s.el.style.zIndex = 1 + i;
+    jobs.push(s.update(u, d));
+  });
+  await Promise.all(jobs);
+};
+window.READY = document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.decode().catch(() => {}))));
+</script>
+</body>
+</html>
