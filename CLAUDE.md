@@ -32,6 +32,7 @@ review-kit/           template.html + build.py: the reusable client review page
 ### 2. Make the videos
 
 - Write the campaign in `campaigns/<campaign>/spec.json`. Generate the voiceover with `python3 tools/voiceover.py campaigns/<campaign>`. Check stills with `node tools/render.js campaigns/<campaign> --preview`, then render with `node tools/render.js campaigns/<campaign>`.
+- **Get the user's approval before any video generation.** Show the shot list, the clip count and the credit cost, and wait for a yes. A general "build it" is not approval.
 - ElevenLabs (`api.elevenlabs.io`) uses a proxy-injected key. Higgsfield clips: seedance, 1080p, 9:16, no audio.
 - Watch every render for a voiceover line that doesn't match its picture. Use `clipStart` to choose which part of a clip plays.
 
