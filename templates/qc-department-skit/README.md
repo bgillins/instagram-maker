@@ -80,16 +80,18 @@ Other hooks: "Our QC department has zero tolerance", "He had ONE job. Literally 
 
 | Platform | Angle | Ending / CTA | Flags |
 |---|---|---|---|
-| Instagram Reel | "POV: …" hook + 2 triplets | "Tag the coworker who hovers like this 👇" | `isAiGenerated: true` |
+| Instagram Reel | "POV: …" hook + 2 triplets | "Tag the coworker who hovers like this 👇" | per client (QFR: off) |
 | Facebook Reel | Story-style opener + 2 triplets | "Who's the hover-er on your crew? 👇", plus a FB title | none (no AI flag in API) |
-| TikTok | lowercase, "he had ONE screw 💀" + triplet | tag-a-coworker, #contractortok | `isAigc: true` |
-| YouTube Short | Title: "[Hook] \| [Service] [City], [City], [City]" + 3 triplets + 24/7 line | tags: "[service] [city]" for each city, category COMEDY | `isAiGeneratedContent: true`, madeForKids false |
+| TikTok | lowercase, "he had ONE screw 💀" + triplet | tag-a-coworker, #contractortok | per client (QFR: off) |
+| YouTube Short | Title: "[Hook] \| [Service] [City], [City], [City]" + 3 triplets + 24/7 line | tags: "[service] [city]" for each city, category COMEDY | AI flag per client (QFR: off), madeForKids false |
 | LinkedIn | Training/quality lesson, says "dramatization", 3 triplets, ends with a question | "What's the first lesson you learned on a jobsite?" | none |
 
 Every caption closes with: "[Business] serves [City, ST], [City, ST] and [City, ST], 24/7." Then phone, website, and 5 hashtags: `#[service] #[city1] #[city2] #[city3] #[niche]`. The full QFR captions are in `campaigns/qfr-qc-department/README.md`.
 
 ## Scheduling (Metricool)
 
+- Check the client's local date first (`TZ=America/Los_Angeles date`). "Tomorrow" is their date, not UTC.
+- AI-content flags: follow the client's `preferences.md` (QFR wants them off).
 - `getBrandSettings`: find the brand id and timezone.
 - `getScheduledPosts` for the target day: if a post already holds the day, move it to the first empty day with `updateScheduledPost`, sending the full original content back.
 - Upload the final MP4 to a public URL (Higgsfield `media_upload` gives a CloudFront link). Use it for the first post, then reuse the `static.metricool.com` URL Metricool returns for the others.

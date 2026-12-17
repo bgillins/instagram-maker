@@ -12,16 +12,17 @@ Skit recreating the "QC department" reel in a QFR kitchen. Worker 1 (boss) hover
 - Seed (start frame): `assets/seeds/grab-seed-v3.png` (Higgsfield job 948376c5-313a-4a2e-81ac-34f760dc56e8)
 - Take: `assets/clips/grab-take-v2.mp4` (prompt `grab-take-prompt-v2.txt`), trimmed to 5.0 s, plus `kiss-extend-v1.mp4` (Happy Wan `video_extend`)
 
-## Scheduled in Metricool (brand "Quality First", 7136526): Fri Dec 18 2026, 7:00 AM PT
+## Posted via Metricool (brand "Quality First", 7136526): Thu Dec 17 2026, 9:55 AM PT
+First scheduled for Dec 18, 7 AM by mistake (I read the UTC date). Moved to Dec 17, 9:55 AM, AI labels off.
 | Network | Post id | AI label |
 |---|---|---|
-| Instagram Reel | 472307951 | isAiGenerated |
-| Facebook Reel | 472308057 | n/a |
-| TikTok | 472308083 | isAigc |
-| YouTube Short | 472308140 | isAiGeneratedContent |
-| LinkedIn | 472308164 | n/a (caption says "dramatization") |
+| Instagram Reel | 473238657 | off |
+| Facebook Reel | 473238985 | off |
+| TikTok | 473239060 | off |
+| YouTube Short | 473239113 | off |
+| LinkedIn | 473239179 | off (caption says "dramatization") |
 
-The repaint reel ("Same room. 4 days apart") moved from Dec 18 8 AM to **Jan 1 2027 8 AM** (post 472308250).
+The repaint reel ("Same room. 4 days apart") stays on Dec 18 8 AM (post 473239239).
 
 ## Captions (semantic triplets: water damage restoration in Las Vegas NV, Bullhead City AZ, St. George UT)
 

@@ -16,4 +16,4 @@
 ## Caption rules
 - Semantic triplets: "Quality First Restorations [verb] [service] in [cities]."
 - Each platform gets its own caption.
-- Turn on the AI-content label on every platform for AI footage.
+- AI-content labels stay OFF on all platforms (agency decision, 2026-12-17).
