@@ -51,3 +51,10 @@ All captions end with: serves Las Vegas, NV, Bullhead City, AZ and St. George, U
 ## Open items
 - No NV licence number on file for an end card (CLAUDE.md rule for Nevada).
 - The reel's music and end clip are third-party; the client will tag the sound in-app.
+
+## Live links (published Dec 17 2026, 9:55 AM PT)
+- Instagram: https://www.instagram.com/reel/DhDw4R8B0_k/
+- Facebook: https://facebook.com/reel/1635207891262285
+- TikTok: https://www.tiktok.com/@user1062409156181/video/7720333111413771534
+- YouTube: https://www.youtube.com/shorts/kS1TuXXL2FY
+- LinkedIn: https://linkedin.com/feed/update/urn:li:ugcPost:7539387896454189057
