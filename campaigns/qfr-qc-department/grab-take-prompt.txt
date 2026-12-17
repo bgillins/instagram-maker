@@ -1,0 +1,50 @@
+1 SHOT, 7 seconds, ONE CONTINUOUS HANDHELD TAKE with no cut, no fade, no dissolve and no jump in time anywhere inside it. Real-time speed, no slow motion. Numbers in brackets are seconds from the start of the take.
+
+SCENE: The take opens on the attached start frame, in a kitchen remodel. A lean young worker in a black beanie and a navy logo polo kneels on the concrete at frame-left, holding a black-and-red cordless drill with a screw on its bit up to a white-oak cabinet door marked with two pencil crosses. His heavyset supervisor in a brown cap, black glasses and the same navy logo polo stands across the cabinet at frame-right, leaning in close. The supervisor points at the right pencil cross: here. The worker starts driving the screw; the bit slips off the screw head, the screw drops, and the spinning bit skates down across the door, cutting one short pale scratch into the finish. Both men freeze. The supervisor reaches across, palms the top of the worker's beanie and gives his head one light, playful push. The worker shuts his eyes. Nobody speaks.
+
+NO ON-SCREEN TEXT: no captions, no subtitles, no titles, no watermarks, no logos overlaid on the image, no UI or social-media overlays anywhere in the frame.
+
+START FRAME: the attached image is the first frame. Everything in it carries unchanged through the whole take: the camera position, the room, both men's faces, bodies, and every piece of clothing, the drill, the door with its two pencil crosses, and the window light.
+
+LOCKS
+COUNT — exactly two people for the whole take: the kneeling worker at frame-left and the leaning supervisor at frame-right. One drill, one screw, one door, one scratch.
+GEOGRAPHY — the run of white-oak shaker base cabinets crosses the middle of the frame; the tall door being worked on is in the center of the frame; the countertop above it, the cream drywall behind, the open upper cabinets at top-left, and the concrete floor at the bottom never change.
+POSITIONS — the worker stays kneeling in the lower-left foreground, his back three-quarters to the lens, his face in profile. The supervisor stays standing at frame-right beside the drawer stack, bent forward over the cabinet run, his face three-quarters to the lens. Neither man changes place; only arms, hands, and heads move.
+HANDS — the worker's right hand holds the drill by its pistol grip the whole take; his left hand stays flat on the door below the rail. The supervisor's gloved left hand stays braced on his left knee the whole take. Only the supervisor's bare right hand moves: it points, returns, and later does the one push.
+THE SCREW — one silver wood screw on the tip of the driver bit. It turns two or three times into the right pencil cross, then the bit slips off its head at [3.0]; the screw tips sideways and drops to the floor out of frame.
+THE SCRATCH — one single scratch, cut by the spinning bit between [3.0] and [3.6]. It starts at the right pencil cross on the door's upper rail and runs about eight centimetres down and to the right onto the recessed panel, a thin pale raw-wood line about two millimetres wide through the satin finish. Before [3.0] the door is clean apart from the two pencil crosses; after [3.6] the scratch stays exactly the same in every frame.
+THE PUSH — one light, playful push: the supervisor's open right palm lands on the top of the black beanie, tips the worker's head a few centimetres toward frame-left, and lets go. The beanie stays on. The worker's head never touches the door. No injury.
+LOGOS — the only readable lettering anywhere is the embroidered "1st Quality RESTORATION" logo on the left chest of each navy polo, never re-spelled.
+
+ACTING
+THE WORKER — focused, then caught. Tells: eyes on the pencil cross, a small exhale as he starts the screw; at the slip his whole body locks, eyes wide on the scratch, a slow swallow, lips pressed together; at the push his eyes shut and stay shut. His face never smiles, never speaks, never shows teeth.
+THE SUPERVISOR — the hovering quality-control boss. Tells: eyes narrowed behind the glasses on the pencil cross; a short sharp point of his index finger; at the slip his eyebrows lift a few millimetres and his mouth presses flat; a long breath out through the nose; then the push, almost gentle, his eyes still on the scratch. His face never grins, never shows teeth, never shouts, never speaks.
+
+CAMERA: the phone from the start frame, about one metre high behind and to the left of the kneeling worker, natural wide phone lens, deep focus. Small natural handheld sway the whole take, and a quick small jolt of the frame at [3.0] as the person filming flinches, settling at once. No zoom, no reframing.
+LOOK: real vertical phone video of a real jobsite. True warm oak tones, neutral whites, natural skin tones, a little sensor noise in the shadows.
+LIGHT: soft even daylight from a window off-frame camera-right, across the supervisor's face and the cabinet fronts, unchanged for the whole take.
+SOUND: quiet room tone; the short buzz of the drill as the screw starts turning; a sharp metallic skip and a short screech as the bit slips and skates at [3.0]; the tiny tick of the screw hitting the concrete; silence; the supervisor's long breath out through the nose; a soft muffled pat of palm on knit at the push. No music, no voices.
+
+SHOT 1 (0–7 s) — MEDIUM WIDE, OVER THE WORKER'S SHOULDER, "HERE". THIRD PERSON.
+FIRST FRAME: exactly the start frame — the worker kneeling at lower-left with the drill raised level at the door's upper rail and a screw on the bit a few centimetres from the right pencil cross, his left hand flat on the door; the supervisor at frame-right leaning in over the cabinet, gloved left hand on his left knee, bare right hand loose near the countertop edge.
+[0.0–1.3] The supervisor lifts his bare right hand and jabs his index finger at the right pencil cross, stopping a few centimetres short of the wood, holds it there for a beat, then pulls his hand back to rest near the countertop edge.
+[1.3–3.0] The worker brings the screw tip onto the right pencil cross and squeezes the trigger; the drill buzzes and the screw turns two or three times into the wood, the bit square to the door.
+[3.0–3.6] The bit slips off the screw head with a skip; the screw tips and drops away; the still-spinning bit skates down and to the right across the door, cutting the one short pale scratch; the worker releases the trigger and the bit stops at [3.6], hanging just off the panel at the end of the scratch.
+[3.6–5.0] Both men freeze, eyes on the scratch. The worker swallows. The supervisor lets out one long breath through his nose; his eyes move from the scratch to the worker's beanie.
+[5.0–5.8] The supervisor reaches across the cabinet with his bare right arm, his open palm lands on the top of the black beanie and gives one light push that tips the worker's head a few centimetres toward frame-left; the worker's eyes shut; the supervisor's hand lifts off.
+[5.8–7.0] The supervisor's right hand returns near the countertop edge, his lips pressed flat. The worker stays kneeling, eyes shut, the drill lowered a few centimetres, the single scratch showing on the door in the center of the frame.
+END: both men still in the same places as the start frame, the worker's eyes closed, the one scratch on the door.
+
+IF ANY OF THE BELOW HAPPENS, THE SCENE IS WRONG:
+CUTS AND SPEED — there is a cut, a fade, or a jump in time inside the take. Any motion is slowed.
+COUNT — a third person appears. Either man appears twice. A second drill, a second screw, or a second scratch appears.
+GEOGRAPHY — the room, the cabinet run, or the door changes. The camera moves to another side of the men or zooms in.
+POSITIONS — the worker stands up or turns to face the camera. The supervisor walks around the cabinet, kneels, or straightens up fully. The two men swap sides of the frame.
+HANDS — the drill changes hands or is dropped. The supervisor's gloved left hand leaves his knee. The supervisor touches the door or the drill. A hand or arm passes through the cabinet or the countertop.
+THE SCREW — the screw goes all the way in. The screw stays on the bit after the slip. The screw floats.
+THE SCRATCH — the door is scratched before [3.0]. The scratch is long, deep, dark, a gouge, or a hole. The scratch changes length or position after [3.6]. The drawer front above is marked.
+THE PUSH — the push is a slap, a punch, a hard shove, or a grab of the face. The worker's head hits the door or jerks hard. The beanie comes off. More than one push lands. Anyone is hurt.
+LOGOS — any word other than "1st Quality RESTORATION" is readable. The logo is misspelled. A logo appears on the beanie, the cap, the shoes, or the drill.
+WARDROBE — either man's clothing changes. The supervisor loses his glasses, the pencil behind his ear, his glove, or his cap.
+ACTING — either man smiles with teeth, laughs, talks, shouts, or looks into the lens.
+WORDS AND SOUND — any spoken word is heard. Any music, subtitle, caption, or added text appears.
