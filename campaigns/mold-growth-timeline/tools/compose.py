@@ -127,7 +127,7 @@ def overlay(f):
             if a <= 0: continue
             c = Image.new("RGBA", (860, 200), (0, 0, 0, 0)); g = ImageDraw.Draw(c); g.rounded_rectangle((0, 0, 859, 188), 40, fill=(14, 17, 22, 205), outline=(255, 255, 255, 50), width=2); g.ellipse((36, 46, 132, 142), fill=AMB); g.text((84, 94), str(n + 1), font=font(56), fill=(20, 22, 26), anchor="mm"); g.text((172, 88), a_, font=font(56), fill=WHITE, anchor="ls"); g.text((172, 142), b_, font=font(36, False), fill=(208, 216, 228), anchor="ls")
             c.putalpha(c.getchannel("A").point(lambda v: int(v * a))); im.alpha_composite(c, (110, 600 + n * 218 + int(20 * (1 - a))))
-    pill(im, 1600, "Illustration. Timing varies with material, moisture and temperature.", 1, (14, 17, 22, 130), (225, 230, 238), 23); captions(im, t); return im
+    pill(im, 1600, "Illustration. Timing varies with material, moisture and temperature.", 1, (14, 17, 22, 130), (225, 230, 238), 23); (None if t < 2.45 else captions(im, t)); return im
 def render(f):
     a = (picture(f) * 255 + .5).astype(np.uint8); im = Image.fromarray(a).convert("RGBA"); im.alpha_composite(overlay(f)); return im.convert("RGB").tobytes()
 
