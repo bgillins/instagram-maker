@@ -46,7 +46,7 @@ Checked through search extracts only; these sites are blocked from the build env
 | Musty smell can point to hidden mold; visible mold usually doesn't need sampling | [EPA](https://www.epa.gov/mold/mold-testing-or-sampling) |
 | Dry within 24-48 hours (a drying window, not when mold appears) | [EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) |
 | Stachybotrys: greenish black, grows on gypsum board and paper, needs constant moisture; no need to identify the type; treat all molds the same for health risk and removal | [CDC](https://www.cdc.gov/mold-health/data-research/facts-stats/) |
-| About 10 sq ft / 3x3 ft DIY rule of thumb; don't paint over mold | Client site FAQ, citing EPA and NIOSH. Still to be matched to the EPA/NIOSH pages. |
+| About 10 sq ft / 3x3 ft DIY rule of thumb; don't paint over mold | [EPA, Mold Cleanup in Your Home](https://www.epa.gov/mold/mold-cleanup-your-home). EPA adds: see a health professional first if you have health concerns. |
 
 **Client to confirm from their own jobs:** the four Las Vegas causes in video 1 (slab leaks, AC drains, swamp coolers, monsoon roof leaks) and "trapped inside a wall, it can stay wet". No independent source ranks these, so the script doesn't say "most common".
 
