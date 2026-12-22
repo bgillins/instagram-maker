@@ -1,6 +1,6 @@
 # How long does it take for mold to grow?
 
-One 66-second vertical educational video (1080x1920, 24 fps). Built in Blender (Cycles). Not branded to a client yet: the end card has no company name, phone or license.
+One 66-second vertical educational video (1080x1920, 24 fps). Built in Blender (Cycles). For Quality First Restorations; client details are in `clients/quality-first-restorations/profile.md`.
 
 ## Story and script
 
@@ -32,7 +32,8 @@ The source pages could not be opened from the build environment. These were chec
 
 ## Before publishing
 
-- Add the client's name, phone and, where the state requires it, contractor license to the end card.
+- Confirm NV Lic. 91110 is active with the Nevada State Contractors Board.
+- Replace the logo with a clean original; the website's file is slightly clipped at the top.
 - Have an IICRC-certified person at the client confirm the S520 line.
 - Turn on the platform's AI-content label: the narration is synthetic and the surface textures were AI-generated.
 

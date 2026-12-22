@@ -5,9 +5,9 @@ import json, math, os, subprocess, sys, argparse, glob
 from multiprocessing import Pool
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); J = json.load(open(R + "/shots.json")); SPEC = json.load(open(R + "/spec.json"))["videos"][0]
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); J = json.load(open(R + "/shots.json")); SPEC = json.load(open(R + "/spec.json"))["videos"][0]; BRAND = json.load(open(R + "/spec.json"))["brand"]
 W, H, FPS = 1080, 1920, J["fps"]; FR = R + "/build/frames"; SEQ = J["seq"]; LEN = {k: v["frames"] for k, v in J["shots"].items()}; TOTAL = J["total"]
-AMB = (255, 196, 61); WHITE = (255, 255, 255)
+RED = (200, 35, 44); NAVY = (21, 35, 63); AMB = (255, 196, 61); WHITE = (255, 255, 255)
 _f = {}
 def font(sz, b=True):
     k = (sz, b)
@@ -94,6 +94,11 @@ def window_bar(im, d, a):
     c = c.resize((w, h), Image.LANCZOS)
     if a < 1: c.putalpha(c.getchannel("A").point(lambda v: int(v * a)))
     im.alpha_composite(c, ((W - w) // 2, 424))
+def brand(im, a):
+    if a <= 0: return
+    c = Image.new("RGBA", (860, 356), (0, 0, 0, 0)); g = ImageDraw.Draw(c); g.rounded_rectangle((0, 0, 859, 355), 40, fill=(255, 255, 255, 250)); L = Image.open(R + "/assets/brand/qfr-logo.png"); h = 150; L = L.resize((round(L.width * h / L.height), h), Image.LANCZOS); c.alpha_composite(L, ((860 - L.width) // 2, 24))
+    g.text((430, 228), BRAND["phone"], font=font(66), fill=NAVY, anchor="mm"); g.text((430, 284), BRAND["site"], font=font(32, False), fill=NAVY, anchor="mm"); g.text((430, 326), BRAND["legal"], font=font(26, False), fill=(70, 82, 104), anchor="mm")
+    c.putalpha(c.getchannel("A").point(lambda v: int(v * a))); im.alpha_composite(c, (110, 1010 + int(20 * (1 - a))))
 def captions(im, t):
     for k, g in enumerate(CAPS):
         end = min(g[-1]["e"] + .35, CAPS[k + 1][0]["s"] if k + 1 < len(CAPS) else 1e9)
@@ -121,12 +126,13 @@ def overlay(f):
     if k == "grow" and ti > 6.2: pill(im, 424, "Untreated wallboard: Krause et al., 2006 (JOEH)", ss(6.2, 6.6, ti))
     if k == "fix": pill(im, 262, "ANSI/IICRC S520: mold remediation", ss(.1, .4, ti), sz=32)
     if k == "end":
-        shadow_text(im, (W / 2, 470), "Found a leak?", font(104), WHITE)
+        shadow_text(im, (W / 2, 300), "Found a leak?", font(104), WHITE)
         for n, (a_, b_) in enumerate((("Stop the water", "Shut off the valve or the main"), ("Start drying", "Within 24 to 48 hours"), ("Already moldy?", "Remove it. Don't just spray it."))):
             a = ss(.35 + n * .45, .7 + n * .45, ti)
             if a <= 0: continue
-            c = Image.new("RGBA", (860, 200), (0, 0, 0, 0)); g = ImageDraw.Draw(c); g.rounded_rectangle((0, 0, 859, 188), 40, fill=(14, 17, 22, 205), outline=(255, 255, 255, 50), width=2); g.ellipse((36, 46, 132, 142), fill=AMB); g.text((84, 94), str(n + 1), font=font(56), fill=(20, 22, 26), anchor="mm"); g.text((172, 88), a_, font=font(56), fill=WHITE, anchor="ls"); g.text((172, 142), b_, font=font(36, False), fill=(208, 216, 228), anchor="ls")
-            c.putalpha(c.getchannel("A").point(lambda v: int(v * a))); im.alpha_composite(c, (110, 600 + n * 218 + int(20 * (1 - a))))
+            c = Image.new("RGBA", (860, 200), (0, 0, 0, 0)); g = ImageDraw.Draw(c); g.rounded_rectangle((0, 0, 859, 188), 40, fill=(14, 17, 22, 205), outline=(255, 255, 255, 50), width=2); g.ellipse((36, 46, 132, 142), fill=RED); g.text((84, 94), str(n + 1), font=font(56), fill=WHITE, anchor="mm"); g.text((172, 88), a_, font=font(56), fill=WHITE, anchor="ls"); g.text((172, 142), b_, font=font(36, False), fill=(208, 216, 228), anchor="ls")
+            c.putalpha(c.getchannel("A").point(lambda v: int(v * a))); im.alpha_composite(c, (110, 385 + n * 206 + int(20 * (1 - a))))
+    if k == "end": brand(im, ss(.2, .6, ti))
     pill(im, 1600, "Illustration. Timing varies with material, moisture and temperature.", 1, (14, 17, 22, 130), (225, 230, 238), 23); (None if t < 2.45 else captions(im, t)); return im
 def render(f):
     a = (picture(f) * 255 + .5).astype(np.uint8); im = Image.fromarray(a).convert("RGBA"); im.alpha_composite(overlay(f)); return im.convert("RGB").tobytes()
