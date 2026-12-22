@@ -550,7 +550,7 @@ class Soak:
 class Window(Soak):
     def at(s, u, t, T):
         d = SHOTS["days"]["window"]; setday(lerp(d[0], d[1], u)); pool(.0392, t, .0005); stream(t, 1.2); a, b, f = CUTCAM
-        cam((a[0] - .03 - .20 * u, a[1] + .16 + .10 * u, a[2] - .03 - .05 * u), (b[0] - .01 * u, b[1], b[2] - .035 - .06 * u), f)
+        cam((a[0] - .03 - .20 * u, a[1] + .16 + .10 * u, a[2] - .03 - .01 * u), (b[0] - .01 * u, b[1], b[2] - .035 + .022 * u), f)
 class Grow(Soak):
     def at(s, u, t, T):
         d = SHOTS["days"]["grow"]; e = u ** .9; setday(lerp(d[0], d[1], e)); pool(.0395, t, .0005); stream(t, 1.25); g = float(ss(0, 1, u))
