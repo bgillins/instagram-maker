@@ -663,4 +663,4 @@ if __name__ == "__main__":
     for f in fr:
         p = f"{d}/{f:04d}.png"
         if os.path.exists(p) and not A.frames: continue
-        t0 = time.time(); c.seed = f; S.frame_current = f; sh.at(f / max(1, T - 1), f / FPS, T / FPS); t1 = time.time() - t0; S.render.filepath = p; bpy.ops.render.render(write_still=True); print(f"{A.shot} {f}/{T} {t1:.1f}+{time.time() - t0 - t1:.1f}s", flush=True)
+        t0 = time.time(); c.seed = f; S.frame_current = f; sh.at(f / max(1, T - 1), f / FPS, T / FPS); t1 = time.time() - t0; S.render.filepath = p[:-4] + "_part.png"; bpy.ops.render.render(write_still=True); os.replace(p[:-4] + "_part.png", p); print(f"{A.shot} {f}/{T} {t1:.1f}+{time.time() - t0 - t1:.1f}s", flush=True)

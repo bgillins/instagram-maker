@@ -40,7 +40,7 @@ FIX = {"EPA": "EPA", "IICRC": "IICRC"}
 def load(shot, i):
     p = f"{FR}/{shot}/{i:04d}.png"
     if not os.path.exists(p):
-        c = sorted(glob.glob(f"{FR}/{shot}/*.png"))
+        c = sorted(glob.glob(f"{FR}/{shot}/[0-9][0-9][0-9][0-9].png"))
         if not c: return np.full((H, W, 3), .25, np.float32)
         p = min(c, key=lambda q: abs(int(os.path.basename(q)[:-4]) - i))
     im = Image.open(p).convert("RGB"); im = im if im.size == (W, H) else im.resize((W, H), Image.LANCZOS); return np.asarray(im, np.float32) / 255
