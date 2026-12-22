@@ -1,6 +1,9 @@
 # Vegas mold questions (2 videos)
 
-For Quality First Restorations. **Status: script draft, waiting for approval. Nothing recorded or animated.**
+For Quality First Restorations. **Status: rendered. Not sent to the client yet.**
+
+- `out/01-can-mold-grow-in-vegas.mp4` (46 s) and `out/02-is-this-black-mold.mp4` (53 s), 1080x1920, 30 fps, with matching `.srt` files.
+- Every scene is AI-made (Higgsfield stills) and animated in C++. A label says so on screen the whole time. **Turn on the platform's AI-content label when posting.**
 
 ## Video 1: Can mold grow in Vegas?
 
@@ -15,22 +18,22 @@ For Quality First Restorations. **Status: script draft, waiting for approval. No
 | 7 | Monsoon cloudburst; water runs in at a roof crack | Or one monsoon storm that finds a crack. |
 | 8 | Split screen: puddle on concrete shrinks, wall cavity stays wet | Outside, that water dries fast. Trapped inside a wall, it can stay wet. |
 | 9 | Close-up: growth on damp drywall paper | And mold can grow right on the paper in your drywall. |
-| 10 | Clean-looking hallway, faint haze at the baseboard | You might not see it. But a musty smell can be a clue. |
-| 11 | Leak stopped, fans running, 24-48 h clock | So find the water. Fix it. And dry it out within twenty-four to forty-eight hours. |
+| 10 | Clean-looking hallway, faint green haze at the baseboard (stands for the smell) | You might not see it. But a musty smell can be a clue. |
+| 11 | Wall cut open, air mover and dehumidifier, "24 to 48 hours" | So find the water. Fix it. And dry it out within twenty-four to forty-eight hours. |
 | 12 | End card | Dry city. Wet wall. That's all it takes. |
 
 ## Video 2: Is this black mold?
 
 | # | Picture | Voiceover |
 |---|---|---|
-| 1 | Hand moves a box; dark patch on the wall; phone light hits it | Is this black mold? |
+| 1 | Boxes slide aside; dark patch in the corner; a light finds it | Is this black mold? |
 | 2 | Phone camera hunts for focus on the patch | Honest answer? You can't tell by looking. And neither can we. |
 | 3 | Dive into the patch, down to microscopic scale. Label: Stachybotrys chartarum | When people say "black mold," they usually mean one kind: Stachybotrys. |
 | 4 | It spreads on wet drywall paper | It's greenish black, and it needs constant moisture to grow. |
-| 5 | Three near-identical dark patches side by side, no names | But plenty of other molds look dark too. |
-| 6 | The three patches merge; one label: "Remove it" | And here's what surprises people. The CDC says you don't need to know which kind it is. Treat them all the same. |
+| 5 | Three dark samples, numbered, no names | But plenty of other molds look dark too. |
+| 6 | The three patches merge; one label: "Same rule: remove it" | And here's what surprises people. The CDC says you don't need to know which kind it is. Treat them all the same. |
 | 7 | Air drifting through a lived-in room | Any mold can bother some people, especially with allergies or asthma. |
-| 8 | Color swatch gets crossed out; water drop and tape measure appear | So forget the color. Ask two questions. Where's the water coming from? And how big is it? |
+| 8 | Water stain runs down the corner; tape measure slides out | So forget the color. Ask two questions. Where's the water coming from? And how big is it? |
 | 9 | 3 ft x 3 ft square drawn over the patch; growth spreads past it | Under about three feet by three feet, the EPA says you can often clean it yourself. Bigger than that, call a pro. |
 | 10 | Paint roller covers it; patch bleeds back through | Just don't paint over it. That only hides it. |
 | 11 | End card | Black, green, or white: fix the water, and remove the mold. |
@@ -51,3 +54,20 @@ Checked through search extracts only; these sites are blocked from the build env
 **Client to confirm from their own jobs:** the four Las Vegas causes in video 1 (slab leaks, AC drains, swamp coolers, monsoon roof leaks) and "trapped inside a wall, it can stay wet". No independent source ranks these, so the script doesn't say "most common".
 
 Left out on purpose: "toxic", "deadly", any illness promise, how common mold is in Las Vegas.
+
+## Before posting
+
+- [ ] Client confirms the four causes and the "stay wet" line (above)
+- [ ] Client is happy telling people small patches can be DIY, and saying "neither can we" about identifying mold by eye
+- [ ] NV Lic. 91110 checked with the Nevada State Contractors Board; phone number is the right one for ads
+- [ ] Source links opened once
+- [ ] Someone listens to the full audio
+- [ ] AI-content label on
+
+## Rebuild
+
+`./build.sh 1` or `./build.sh 2`. After changing captions or timing, run `python3 tools/overlay.py` and `python3 tools/mix.py <n>` first.
+
+- `assets/plates/`: Higgsfield stills (matched wet and dry versions, depth maps). `stucco` and `bench` are scanned textures from Poly Haven (CC0).
+- `engine/render.cpp`: camera moves, spreading water, drops, rain, mold growth, light, dust, captions. It checks every frame for invalid pixels and exits with an error if it finds one.
+- `tools/`: `voiceover.py` (narration), `sfx.py` (sound effects), `prep.py` (stills to raw buffers), `overlay.py` (timing, captions, labels, end card), `mix.py` (audio).

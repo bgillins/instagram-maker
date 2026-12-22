@@ -1,0 +1,119 @@
+{
+ "voice": {
+  "id": "nPczCjzI2devNBz1zQrb",
+  "name": "Brian",
+  "model": "eleven_multilingual_v2"
+ },
+ "videos": [
+  {
+   "id": "01-can-mold-grow-in-vegas",
+   "title": "Can mold grow in Vegas?",
+   "scenes": [
+    {
+     "id": "desert",
+     "vo": "It's the desert. It barely rains. So can mold even grow in Las Vegas?"
+    },
+    {
+     "id": "wall",
+     "vo": "Yes. Because mold doesn't need humid weather. It needs a wet spot."
+    },
+    {
+     "id": "xray",
+     "vo": "And a dry city still has plenty of those."
+    },
+    {
+     "id": "slab",
+     "vo": "A pipe leaking under your floor."
+    },
+    {
+     "id": "ac",
+     "vo": "An AC drain that backs up in July."
+    },
+    {
+     "id": "cooler",
+     "vo": "A swamp cooler dripping on the roof."
+    },
+    {
+     "id": "monsoon",
+     "vo": "Or one monsoon storm that finds a crack."
+    },
+    {
+     "id": "split",
+     "vo": "Outside, that water dries fast. Trapped inside a wall, it can stay wet."
+    },
+    {
+     "id": "paper",
+     "vo": "And mold can grow right on the paper in your drywall."
+    },
+    {
+     "id": "hall",
+     "vo": "You might not see it. But a musty smell can be a clue."
+    },
+    {
+     "id": "dry",
+     "vo": "So find the water. Fix it. And dry it out within twenty-four to forty-eight hours."
+    },
+    {
+     "id": "end",
+     "vo": "Dry city. Wet wall. That's all it takes."
+    }
+   ]
+  },
+  {
+   "id": "02-is-this-black-mold",
+   "title": "Is this black mold?",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "Is this black mold?"
+    },
+    {
+     "id": "cant",
+     "vo": "Honest answer? You can't tell by looking. And neither can we."
+    },
+    {
+     "id": "dive",
+     "vo": "When people say 'black mold,' they usually mean one kind: Stachybotrys."
+    },
+    {
+     "id": "stachy",
+     "vo": "It's greenish black, and it needs constant moisture to grow."
+    },
+    {
+     "id": "three",
+     "vo": "But plenty of other molds look dark too."
+    },
+    {
+     "id": "merge",
+     "vo": "And here's what surprises people. The CDC says you don't need to know which kind it is. Treat them all the same."
+    },
+    {
+     "id": "air",
+     "vo": "Any mold can bother some people, especially with allergies or asthma."
+    },
+    {
+     "id": "ask",
+     "vo": "So forget the color. Ask two questions. Where's the water coming from? And how big is it?"
+    },
+    {
+     "id": "size",
+     "vo": "Under about three feet by three feet, the EPA says you can often clean it yourself. Bigger than that, call a pro."
+    },
+    {
+     "id": "paint",
+     "vo": "Just don't paint over it. That only hides it."
+    },
+    {
+     "id": "end",
+     "vo": "Black, green, or white: fix the water, and remove the mold."
+    }
+   ]
+  }
+ ],
+ "brand": {
+  "name": "Quality First Restorations",
+  "phone": "(702) 979-7309",
+  "site": "qualityfirstrestorations.com",
+  "legal": "Quality First Restorations  |  NV Lic. 91110"
+ }
+}
