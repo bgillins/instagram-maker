@@ -71,4 +71,6 @@ Left out on purpose: "toxic", "deadly", any illness promise, how common mold is 
 - `assets/plates/`: Higgsfield stills (matched wet and dry versions, depth maps). `stucco` and `bench` are scanned textures from Poly Haven (CC0).
 - `engine/render.cpp`: camera moves, spreading water, drops, rain, mold growth, light, dust, captions. It checks every frame for invalid pixels and exits with an error if it finds one.
 - AI video test (Dec 2026, first 23 s of video 1): Muse Video 2.0 on Higgsfield, 23 credits, about 2.5 minutes, 720p. Guide = the engine's own render without captions, plus the seven stills. Good water motion; cuts drifted up to 1 s and the attic floor changed. `tools/retime.py` moves the cuts back onto the narration, `tools/dress.py` adds voice, captions and labels.
+- Same test on Happy Wan: 46 credits, about 20 minutes, 720p. Cuts within 0.1 s of the guide and objects stayed put, but calmer water, and it copied the wavy edges on the attic AC box from our guide. Muse chosen as the default. The method is now the `bowtie-animation` skill.
+- Known flaw in the finished C++ video 1: slightly wavy edges on the AC box in the attic shot (depth effect too strong).
 - `tools/`: `voiceover.py` (narration), `sfx.py` (sound effects), `prep.py` (stills to raw buffers), `overlay.py` (timing, captions, labels, end card), `mix.py` (audio).
