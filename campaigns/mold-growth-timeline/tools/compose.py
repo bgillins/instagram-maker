@@ -147,7 +147,7 @@ def audio(out):
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inp, "-filter_complex", fc, "-map", "[o]", "-c:a", "pcm_s16le", out], check=True)
 def srt(p):
     ts = lambda x: f"{int(x // 3600):02d}:{int(x // 60 % 60):02d}:{int(x % 60):02d},{int(x * 1000 % 1000):03d}"
-    open(p, "w").write("\n".join(f"{n}\n{ts(g[0]['s'])} --> {ts(g[-1]['e'] + .15)}\n{' '.join(w['w'] for w in g)}\n" for n, g in enumerate(CAPS, 1)))
+    open(p, "w").write("\n".join(f"{n}\n{ts(g[0]['s'])} --> {ts(min(g[-1]['e'] + .15, CAPS[n][0]['s'] - .01 if n < len(CAPS) else 1e9))}\n{' '.join(w['w'] for w in g)}\n" for n, g in enumerate(CAPS, 1)))
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--still"); ap.add_argument("--procs", type=int, default=max(2, (os.cpu_count() or 4) - 2)); A = ap.parse_args(); os.makedirs(R + "/out", exist_ok=True); os.makedirs(R + "/build", exist_ok=True)
     if A.still:
