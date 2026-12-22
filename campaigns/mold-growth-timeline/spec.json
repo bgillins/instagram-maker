@@ -1,0 +1,23 @@
+{
+  "voice": { "id": "nPczCjzI2devNBz1zQrb", "name": "Brian", "model": "eleven_multilingual_v2" },
+  "videos": [
+    {
+      "id": "01-how-long-does-mold-take",
+      "title": "How long does it take for mold to grow?",
+      "angle": "Education: water damage and mold (no client branding yet)",
+      "scenes": [
+        { "id": "room",    "vo": "How long does it take for mold to grow? Let's look inside this wall." },
+        { "id": "leak",    "vo": "It starts with a tiny leak at a pipe fitting. Just a drip." },
+        { "id": "soak",    "vo": "Then a steady trickle. The paper on the drywall soaks it up. Damp, but not soaked through." },
+        { "id": "window",  "vo": "This is your window. The EPA says dry it within twenty-four to forty-eight hours, and in most cases, mold won't grow." },
+        { "id": "macro",   "vo": "Miss it, and spores that were already there can start to grow. Too small to see." },
+        { "id": "grow",    "vo": "Warm days. Cooler nights. It keeps going, as long as it stays wet. In one controlled study, visible mold showed up on wet drywall at around two weeks." },
+        { "id": "outside", "vo": "And from the room? The wall still looks fine." },
+        { "id": "burst",   "vo": "Then the fitting fails, and that little drip becomes a flood." },
+        { "id": "open",    "vo": "Now we open the wall, and it's a much bigger mess than a small leak." },
+        { "id": "fix",     "vo": "The IICRC mold standard is clear. Fix the moisture, and physically remove the mold. Don't just spray it." },
+        { "id": "end",     "vo": "So if you find a leak, stop the water, and start drying today." }
+      ]
+    }
+  ]
+}

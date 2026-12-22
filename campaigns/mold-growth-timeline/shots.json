@@ -1,0 +1,150 @@
+{
+ "fps": 24,
+ "total": 1588,
+ "days": {
+  "soak": [
+   0.12,
+   1.0
+  ],
+  "window": [
+   1.0,
+   2.0
+  ],
+  "grow": [
+   3.0,
+   18.1
+  ]
+ },
+ "seq": [
+  {
+   "id": "room",
+   "vo": "b37cfd5f7658",
+   "start": 0,
+   "frames": 114,
+   "vo_at": 0.35,
+   "vo_len": 3.947
+  },
+  {
+   "id": "leak",
+   "vo": "0463cb8edca6",
+   "start": 114,
+   "frames": 103,
+   "vo_at": 5.0,
+   "vo_len": 3.437
+  },
+  {
+   "id": "soak",
+   "vo": "20f72dc3434b",
+   "start": 217,
+   "frames": 147,
+   "vo_at": 9.241666666666665,
+   "vo_len": 5.433
+  },
+  {
+   "id": "window",
+   "vo": "8145227d0062",
+   "start": 364,
+   "frames": 164,
+   "vo_at": 15.366666666666665,
+   "vo_len": 6.13
+  },
+  {
+   "id": "macro",
+   "vo": "2fe1e6657787",
+   "start": 528,
+   "frames": 142,
+   "vo_at": 22.2,
+   "vo_len": 5.108
+  },
+  {
+   "id": "grow",
+   "vo": "1b3ab3bd6719",
+   "start": 670,
+   "frames": 276,
+   "vo_at": 28.116666666666667,
+   "vo_len": 10.588
+  },
+  {
+   "id": "outside",
+   "vo": "6e42222d8e44",
+   "start": 946,
+   "frames": 79,
+   "vo_at": 39.61666666666667,
+   "vo_len": 2.601
+  },
+  {
+   "id": "burst",
+   "vo": "ed2bc4b8a26f",
+   "start": 1025,
+   "frames": 106,
+   "vo_at": 42.858333333333334,
+   "vo_len": 3.251
+  },
+  {
+   "id": "open",
+   "vo": "abc68f987c7e",
+   "start": 1131,
+   "frames": 122,
+   "vo_at": 47.425,
+   "vo_len": 4.087
+  },
+  {
+   "id": "fix",
+   "vo": "f36e4d4cf644",
+   "start": 1253,
+   "frames": 198,
+   "vo_at": 52.40833333333334,
+   "vo_len": 7.57
+  },
+  {
+   "id": "end",
+   "vo": "ab8401c646f7",
+   "start": 1451,
+   "frames": 137,
+   "vo_at": 60.708333333333336,
+   "vo_len": 3.251
+  }
+ ],
+ "shots": {
+  "room": {
+   "frames": 114
+  },
+  "leak": {
+   "frames": 103
+  },
+  "soak": {
+   "frames": 147
+  },
+  "window": {
+   "frames": 164
+  },
+  "macro": {
+   "frames": 142
+  },
+  "grow": {
+   "frames": 276
+  },
+  "outside": {
+   "frames": 79
+  },
+  "burst": {
+   "frames": 106
+  },
+  "open": {
+   "frames": 122
+  },
+  "end": {
+   "frames": 137
+  },
+  "fix1": {
+   "frames": 103
+  },
+  "fix2": {
+   "frames": 95
+  },
+  "roomcut": {
+   "frames": 114,
+   "start": 92
+  }
+ }
+}
