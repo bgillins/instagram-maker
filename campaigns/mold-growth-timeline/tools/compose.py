@@ -162,7 +162,7 @@ if __name__ == "__main__":
     miss = [f"{s}/{i:04d}" for s, v in J["shots"].items() for i in range(v.get("start", 0), v["frames"]) if not os.path.exists(f"{FR}/{s}/{i:04d}.png")]
     if miss: print("missing frames:", len(miss), miss[:5])
     audio(R + "/build/mix.wav"); o = f"{R}/out/{SPEC['id']}"; srt(o + ".srt")
-    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", R + "/build/mix.wav", "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-maxrate", "14M", "-bufsize", "28M", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", o + ".mp4"], stdin=subprocess.PIPE)
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", R + "/build/mix.wav", "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", o + ".mp4"], stdin=subprocess.PIPE)
     with Pool(A.procs) as pool:
         for n, b in enumerate(pool.imap(render, range(TOTAL), chunksize=4)): p.stdin.write(b)
     p.stdin.close(); p.wait(); print("done", o + ".mp4")
