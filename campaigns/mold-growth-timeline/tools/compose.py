@@ -46,7 +46,7 @@ def load(shot, i):
     im = Image.open(p).convert("RGB"); im = im if im.size == (W, H) else im.resize((W, H), Image.LANCZOS); return np.asarray(im, np.float32) / 255
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); VIG = 1 - .26 * np.clip((((xx / W - .5) / .75) ** 2 + ((yy / H - .5) / .72) ** 2), 0, 1) ** 1.3
 rr = np.random.default_rng(3); _n = np.asarray(Image.fromarray((rr.random((160 // 8 + 12, 90 // 8 + 12)) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), np.float32) / 255; _m = np.asarray(Image.fromarray((rr.random((220, 124)) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), np.float32) / 255
-WIPE = np.hypot((xx - W * .5) / W, (yy - H * .52) / H * 1.25) + (_n - .5) * .34 + (_m - .5) * .10
+WIPE = np.hypot((xx - W * .5) / W, (yy - H * .52) / H * 1.25) + (_n - .5) * .13 + (_m - .5) * .05
 def picture(f):
     s, i = where(f); k = s["id"]
     if k == "fix": n = LEN["fix1"]; a = load("fix1", i) if i < n else load("fix2", i - n)
