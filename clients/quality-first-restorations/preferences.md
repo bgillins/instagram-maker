@@ -4,5 +4,5 @@ Newest first. Before each month's scripts, read this file and pull new feedback 
 
 ## 2026-12: How long does it take for mold to grow? (1 video)
 
-- Status: in production; no client feedback yet.
+- Status: rendered; not sent to the client yet, no feedback.
 - Asked for by the agency: educational, as realistic as possible, fact-checked against IICRC standards.

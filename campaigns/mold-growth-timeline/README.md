@@ -47,3 +47,11 @@ uv venv -p 3.13 .venv && uv pip install -p .venv -r tools/requirements.txt
 ```
 
 `tools/compose.py` reads voice files from `assets/vo/` (copy them from `build/vo/` after re-recording).
+
+## Next time: render faster
+
+The agency asked for C++ next time because this render took far too long: about 3 hours of GPU time (6-13 s a frame at 48 samples), plus a night lost when the Mac's 2-hour background limit stopped the job.
+
+- The slow part is path tracing, not the language: Blender's Cycles is already C++ running on the Mac GPU. Use a **real-time renderer** instead (a C++/Metal app, Unreal, or Blender EEVEE).
+- Test one 5-second shot first. Agree on the look and the measured time per frame before building the rest.
+- Get the storyboard approved from stills before the full render, and never leave a render that needs a manual restart overnight.
