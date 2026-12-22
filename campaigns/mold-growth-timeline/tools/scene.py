@@ -44,12 +44,12 @@ c.samples = A.spp; c.use_adaptive_sampling = True; c.adaptive_threshold = .04
 c.use_denoising = True; c.denoiser = "OPENIMAGEDENOISE"; c.denoising_input_passes = "RGB_ALBEDO_NORMAL"
 c.max_bounces = 7; c.diffuse_bounces = 2; c.glossy_bounces = 3; c.transmission_bounces = 6; c.transparent_max_bounces = 8
 c.caustics_reflective = False; c.caustics_refractive = False; c.sample_clamp_indirect = 3
-S.render.use_persistent_data = True
+S.render.use_persistent_data = True; S.render.use_motion_blur = True; S.render.motion_blur_shutter = .5; BLUR = 1.
 W, H = map(int, A.res.split("x"))
 S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = W, H, 100
 S.render.image_settings.file_format = "PNG"
 S.view_settings.view_transform = "AgX"
-S.view_settings.look = "AgX - Medium High Contrast"
+S.view_settings.look = "AgX - Medium High Contrast"; S.view_settings.exposure = .42
 DAY = []     # Value nodes holding the current day
 def set_day(d):
     for n in DAY: n.outputs[0].default_value = d
@@ -93,6 +93,12 @@ class M:
         s.l(h, x.inputs["Height"])
         if base: s.l(base, x.inputs["Normal"])
         return x.outputs[0]
+    def tex(s, im, vec, scale=1., box=False, rot=0.):
+        mp = s.n("ShaderNodeMapping"); s.l(vec, mp.inputs[0]); mp.inputs["Scale"].default_value = (scale,) * 3; mp.inputs["Rotation"].default_value = (0, 0, rot)
+        x = s.n("ShaderNodeTexImage", image=im, extension="MIRROR", interpolation="Cubic"); s.l(mp.outputs[0], x.inputs[0])
+        if box: x.projection = "BOX"; x.projection_blend = .15
+        return x.outputs[0], x.outputs[1]
+    def lum(s, c0): x = s.n("ShaderNodeRGBToBW"); s.l(c0, x.inputs[0]); return x.outputs[0]
     def day(s):
         x = s.n("ShaderNodeValue"); DAY.append(x); return x.outputs[0]
     def set(s, **k):
@@ -111,11 +117,16 @@ def mesh_np(name, v, f, mat=None, smooth=True):
     me = bpy.data.meshes.new(name); me.from_pydata([tuple(map(float, q)) for q in v], [], faces(f)); me.update()
     if smooth: me.shade_smooth()
     return obj(name, me, mat)
-def box(name, lo, hi, mat, bevel=.0015):
+def box(name, lo, hi, mat, bevel=.0015, grain=2):
     bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1)
     ctr = [(a + b) / 2 for a, b in zip(lo, hi)]
     for v in bm.verts: v.co = Vector([v.co[i] * (hi[i] - lo[i]) for i in range(3)])
     if bevel: bmesh.ops.bevel(bm, geom=bm.edges[:], offset=bevel, segments=2, affect="EDGES", profile=.5)
+    lay = bm.loops.layers.uv.new("UVMap"); off = rng.uniform(0, 3, 2)
+    for f in bm.faces:
+        k = max(range(3), key=lambda q: abs(f.normal[q])); vx = grain if k != grain else (grain + 1) % 3; ux = 3 - k - vx
+        for l in f.loops: l[lay].uv = (l.vert.co[ux] + off[0], l.vert.co[vx] + off[1])
+        f.smooth = False
     me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free()
     o = obj(name, me, mat); o.location = ctr; return o
 def tube(name, pts, r, mat, res=10, smooth=True, radii=None):
@@ -125,6 +136,17 @@ def tube(name, pts, r, mat, res=10, smooth=True, radii=None):
         sp.points[i].co = (*p, 1); sp.points[i].radius = 1 if radii is None else radii[i]
     sp.use_smooth = smooth
     o = bpy.data.objects.new(name, cu); S.collection.objects.link(o); cu.materials.append(mat.m); return o
+def chunks(name, r, n, at, size, mat):
+    """irregular convex crumbs"""
+    from scipy.spatial import ConvexHull
+    V = []; F = []
+    for _ in range(n):
+        p = r.normal(size=(16, 3)); p /= np.linalg.norm(p, axis=1)[:, None]; p *= r.uniform(.7, 1.1, (16, 1)); s_ = size[0] * (size[1] / size[0]) ** (r.random() ** 1.8); p *= np.array([1, r.uniform(.6, 1), r.uniform(.4, .8)]) * s_
+        h = ConvexHull(p); c0 = np.array(at()); c0[2] += s_ * .35; k = len(V); ctr = p.mean(0)
+        V += [tuple(c0 + q) for q in p]
+        for t in h.simplices:
+            a, b, c_ = p[t]; t = t if np.dot(np.cross(b - a, c_ - a), a - ctr) > 0 else t[::-1]; F.append(tuple(int(q) + k for q in t))
+    return mesh_np(name, V, F, mat, False)
 def panel_poly(name, outer, holes, y0, y1, mats):
     """extruded polygon in xz with holes; mats = (front paint, gypsum edge)"""
     cu = bpy.data.curves.new(name, "CURVE"); cu.dimensions = "2D"; cu.fill_mode = "BOTH"; cu.extrude = (y1 - y0) / 2
@@ -141,7 +163,14 @@ def panel_poly(name, outer, holes, y0, y1, mats):
     for p in me.polygons: p.material_index = 0 if p.normal.y < -.9 else 1; p.use_smooth = False
     o = bpy.data.objects.new(name, me); S.collection.objects.link(o); return o
 def jag(x0, z0, x1, z1, amp, seed, n=26):
-    r = np.random.default_rng(seed); P = []
+    r = np.random.default_rng(seed); P = []; nf = lambda m_: np.cumsum(r.normal(0, 1, m_))
+    if n == 26:
+        n = 150; per = 4 * n; q = np.arange(per); w = sum(a * np.sin(q / per * 6.2832 * k + r.uniform(0, 6.28)) for k, a in ((9, .8), (17, .8), (31, .7), (57, .6), (97, .45), (163, .35), (241, .25)) ) * amp
+        cs = [(x0, z0), (x1, z0), (x1, z1), (x0, z1)]; nm = [(0, 1), (-1, 0), (0, -1), (1, 0)]
+        for i in range(4):
+            a, b = np.array(cs[i]), np.array(cs[(i + 1) % 4])
+            for k in range(n): P.append(tuple(a + (b - a) * k / n + np.array(nm[i]) * w[i * n + k] + r.normal(0, amp * .07, 2)))
+        return P
     cs = [(x0, z0), (x1, z0), (x1, z1), (x0, z1)]
     for i in range(4):
         a, b = np.array(cs[i]), np.array(cs[(i + 1) % 4])
@@ -189,52 +218,53 @@ def img(name, *ch):
     for i, q in enumerate(ch): a[..., i] = q
     im.pixels.foreach_set(a.ravel()); im.update(); im.pack(); return im
 IMG = img("arrival", WET, MOLD, KIND)
-def detail():
-    h, w = 3180, 1536; q = lambda a: np.clip((a - a.mean()) / a.std() * .15 + .5, 0, 1); f = fbm(h // 4 + 1, w, 330, 31, 2); f = np.repeat(f, 4, 0)[:h]; f = gaussian_filter(f, (2.0, .4))
-    a = np.ones((h, w, 4), np.float32); a[..., 0] = q(f); a[..., 1] = q(fbm(h, w, 5, 32, 5)); a[..., 2] = q(fbm(h, w, 228, 33, 3)); a[..., 3] = q(fbm(h, w, 18, 34, 6))
-    im = bpy.data.images.new("detail", w, h, alpha=True, float_buffer=True, is_data=True); im.alpha_mode = "CHANNEL_PACKED"; im.pixels.foreach_set(a.ravel()); im.update(); im.pack(); return im
-IMG2 = detail()
+def photo(name, alpha=None):
+    from PIL import Image
+    f = next(q for q in (f"{HERE}/assets/tex/{name}.png", f"{HERE}/assets/tex/{name}.jpg") if os.path.exists(q))
+    a = np.asarray(Image.open(f).convert("RGB"), np.float32)[::-1] / 255; h, w = a.shape[:2]; lin = np.where(a <= .04045, a / 12.92, ((a + .055) / 1.055) ** 2.4)
+    o = np.ones((h, w, 4), np.float32); o[..., :3] = lin
+    if alpha is not None: o[..., 3] = alpha(a)
+    im = bpy.data.images.new("tx_" + name, w, h, alpha=True, float_buffer=True, is_data=True); im.alpha_mode = "CHANNEL_PACKED"; im.pixels.foreach_set(o.ravel()); im.update(); im.pack(); return im
+def mold_alpha(a):          # brown paper showing between colonies -> 0, dark/grey colony -> 1
+    a = gaussian_filter(a, (.6, .6, 0)); q = ss(.27, .10, a[..., 0] - a[..., 2]) * .65 + ss(.62, .28, a.mean(-1)) * .55; return np.clip(q, 0, 1)
+T_PAPER, T_MOLD, T_WOOD, T_GYP = photo("paper"), photo("mold", mold_alpha), photo("wood"), photo("gypsum")
 
 # ---------- materials ----------
-def grown(m, base, rough, height, wet_t, mold_t, kind, spk, cn=None):
-    """layer wetness + mould over a base by arrival time"""
-    d = m.day()
-    wet = m.step(m.math('SUBTRACT', d, m.math('MULTIPLY', wet_t, m.math('MULTIPLY_ADD', spk, .5, .75))), -.1, 1.1)
-    age = m.math("SUBTRACT", d, mold_t)
-    pres = m.math("MULTIPLY", m.step(age, 0, 1.6), m.step(m.math('ADD', spk, m.math('MULTIPLY', m.step(age, 0, 9.), .16)), .44, .60))
-    halo = m.math("MULTIPLY", m.step(age, -1.6, .8), .30)
-    col = m.mix(wet, base, m.mix(1., base, (.50, .43, .36), "MULTIPLY"))
-    young = m.mix(kind, (.27, .27, .21), (.17, .20, .13))
-    old = m.mix(m.math('ADD', m.math('MULTIPLY', kind, .16), m.step((cn or m.noise(m.pos(), 48, 5, .78)), .38, .72, 0., .84)), (.014, .015, .012), (.082, .084, .062))
-    mc = m.mix(m.step(age, .5, 3.2), young, old)
-    col = m.mix(halo, col, (.17, .15, .085)); col = m.mix(m.math("MULTIPLY", pres, .96), col, mc)
-    rg = m.math("ADD", m.math("MULTIPLY", m.math("SUBTRACT", 1., wet), rough), m.math("MULTIPLY", wet, .34))
-    rg = m.math("MAXIMUM", rg, m.math("MULTIPLY", pres, .95))
-    nrm = m.bump(m.math("ADD", height, m.math("MULTIPLY", pres, m.math("ADD", spk, .6))), .55, .0012)
-    m.set(color=col, rough=rg, normal=nrm)
+def grown(m, base, rough, height, wet_t, mold_t, vec, box, edge):
+    """layer wetness + photographic mould over a base, both driven by arrival time in days"""
+    d = m.day(); m1, a1 = m.tex(T_MOLD, vec, 1 / .205, box, .55); m2, a2 = m.tex(T_MOLD, vec, 1 / .165, box, 2.23)
+    k = m.step(m.noise(vec, 13, 3), .44, .56); mc = m.mix(k, m1, m2); ma = m.math("ADD", m.math("MULTIPLY", a1, m.math("SUBTRACT", 1., k)), m.math("MULTIPLY", a2, k))
+    wet = m.step(m.math("SUBTRACT", d, m.math("MULTIPLY", wet_t, m.math("MULTIPLY_ADD", edge, .5, .75))), -.1, 1.3)
+    age = m.math("SUBTRACT", d, mold_t); cover = m.math("ADD", ma, m.math("MULTIPLY", m.step(age, 1., 12.), .30))
+    pres = m.math("MULTIPLY", m.step(age, 0, 2.6), m.step(m.math("ADD", cover, m.math("MULTIPLY", m.step(age, 0, 6.), .35)), .62, 1.05))
+    col = m.mix(wet, base, m.mix(1., base, (.46, .39, .33), "MULTIPLY"))
+    col = m.mix(m.math("MULTIPLY", m.step(age, -2., 2.), .22), col, (.10, .085, .05))
+    young = m.mix(.5, mc, (.17, .175, .14)); old = m.mix(1., mc, (.62, .62, .60), "MULTIPLY")
+    col = m.mix(pres, col, m.mix(m.step(age, .5, 5.), young, old))
+    rg = m.math("ADD", m.math("MULTIPLY", m.math("SUBTRACT", 1., wet), rough), m.math("MULTIPLY", wet, .30)); rg = m.math("MAXIMUM", rg, m.math("MULTIPLY", pres, .97))
+    h = m.math("ADD", height, m.math("MULTIPLY", pres, m.math("ADD", m.lum(mc), .35)))
+    m.set(color=col, rough=rg, normal=m.bump(h, .45, .0012), coat=m.math("MULTIPLY", wet, m.math("SUBTRACT", .22, m.math("MULTIPLY", pres, .22)))); m.b.inputs["Coat Roughness"].default_value = .22
 def mat_paper():
-    m = M("paper"); uv = m.n("ShaderNodeUVMap"); t = m.n("ShaderNodeTexImage", image=IMG, extension="EXTEND"); m.l(uv.outputs[0], t.inputs[0])
+    m = M("paper"); uv = m.n("ShaderNodeUVMap", uv_map="UVMap"); t = m.n("ShaderNodeTexImage", image=IMG, extension="EXTEND"); m.l(uv.outputs[0], t.inputs[0])
     sp = m.n("ShaderNodeSeparateColor"); m.l(t.outputs[0], sp.inputs[0])
-    t2 = m.n("ShaderNodeTexImage", image=IMG2, extension="EXTEND"); m.l(uv.outputs[0], t2.inputs[0]); s2 = m.n("ShaderNodeSeparateColor"); m.l(t2.outputs[0], s2.inputs[0]); fib, blot = s2.outputs[0], s2.outputs[1]
-    base = m.mix(blot, (.40, .325, .235), (.52, .44, .335)); base = m.mix(m.step(fib, .35, .75), base, (.36, .29, .21))
-    grown(m, base, .92, m.math("MULTIPLY", fib, .25), sp.outputs[0], sp.outputs[1], sp.outputs[2], s2.outputs[2], t2.outputs[1])
-    return m
+    v = m.n("ShaderNodeVectorMath", operation="MULTIPLY"); m.l(uv.outputs[0], v.inputs[0]); v.inputs[1].default_value = (PX1 - PX0, PZ1 - PZ0, 1); v = v.outputs[0]
+    pc, _ = m.tex(T_PAPER, v, 1 / .20); base = m.mix(1., pc, (1., .93, .84), "MULTIPLY"); base = m.mix(m.step(m.noise(v, 9, 4), .35, .75), base, m.mix(1., base, (.82, .80, .78), "MULTIPLY"))
+    grown(m, base, .92, m.math("MULTIPLY", m.lum(pc), 1.1), sp.outputs[0], sp.outputs[1], v, False, m.noise(v, 300, 3)); return m
 def mat_wood(name, axis, mouldy=True, plate=False):
-    m = M(name); st = {"z": (1, 1, .06), "x": (.06, 1, 1)}[axis]
-    p = m.pos(); g = m.noise(m.pos(st), 60, 6, .6, 1.2); fine = m.noise(m.pos(tuple(q if q == 1 else .02 for q in st)), 420, 3)
-    base = m.mix(m.step(g, .3, .7), (.60, .40, .22), (.42, .25, .12)); base = m.mix(m.math("MULTIPLY", fine, .35), base, (.30, .17, .08))
-    if not mouldy: m.set(color=base, rough=.7, normal=m.bump(fine, .3, .0006)); return m
-    wp = m.n("ShaderNodeNewGeometry"); sx = m.n("ShaderNodeSeparateXYZ"); m.l(wp.outputs[0], sx.inputs[0]); z = sx.outputs[2]
-    big = m.noise(p, 9, 3); up = m.math("ADD", z, m.math("MULTIPLY", m.math("SUBTRACT", big, .5), .14))
+    m = M(name); uv = m.n("ShaderNodeUVMap", uv_map="UVMap").outputs[0]; wc, _ = m.tex(T_WOOD, uv, 1 / .16); base = m.mix(1., wc, (.93, .84, .74), "MULTIPLY")
+    if not mouldy: m.set(color=base, rough=.75, normal=m.bump(m.lum(wc), .5, .0012)); return m
+    wp = m.n("ShaderNodeNewGeometry"); sx = m.n("ShaderNodeSeparateXYZ"); m.l(wp.outputs[0], sx.inputs[0]); z = sx.outputs[2]; p = wp.outputs[0]
+    big = m.noise(p, 9, 4); up = m.math("ADD", z, m.math("MULTIPLY", m.math("SUBTRACT", big, .5), .16))
     wt = m.math("MULTIPLY_ADD", m.math("MAXIMUM", up, 0.), 48., -1.4 if plate else .4)
-    vo = m.n("ShaderNodeTexVoronoi"); m.l(p, vo.inputs[0]); vo.inputs["Scale"].default_value = 38
-    mt = m.math("ADD", m.math("MULTIPLY_ADD", m.noise(p, 75, 6, .72), 26., 1.5), m.math("MULTIPLY", m.math("MAXIMUM", up, 0.), 38.))
-    kc = m.n("ShaderNodeSeparateColor"); m.l(vo.outputs[1], kc.inputs[0])
-    grown(m, base, .75, m.math("MULTIPLY", fine, .4), wt, mt, kc.outputs[0], m.noise(p, 520, 5, .7)); return m
+    mt = m.math("ADD", m.math("MULTIPLY_ADD", m.noise(p, 45, 6, .72), 26., 1.5), m.math("MULTIPLY", m.math("MAXIMUM", up, 0.), 38.))
+    grown(m, base, .75, m.math("MULTIPLY", m.lum(wc), 1.2), wt, mt, uv, False, m.noise(p, 300, 3)); return m
 def mat_paint():
-    m = M("paint"); p = m.pos(); m.set(color=(.71, .69, .64), rough=.55, normal=m.bump(m.noise(p, 260, 2), .12, .0008)); return m
+    m = M("paint"); p = m.pos(); big = m.noise(p, 3, 5); st = m.noise(p, 420, 3, .6); st2 = m.noise(p, 120, 2)
+    g = m.n("ShaderNodeNewGeometry"); sx = m.n("ShaderNodeSeparateXYZ"); m.l(g.outputs[0], sx.inputs[0]); low = m.math("MULTIPLY", m.step(sx.outputs[2], .30, .06), m.noise(p, 22, 5, .7))
+    col = m.mix(m.step(big, .3, .7), (.66, .635, .585), (.62, .595, .545)); col = m.mix(m.math("MULTIPLY", low, .28), col, (.40, .37, .32))
+    m.set(color=col, rough=m.math("MULTIPLY_ADD", st2, .25, .42), normal=m.bump(m.math("ADD", st, m.math("MULTIPLY", st2, 1.5)), .22, .0011)); return m
 def mat_gyp():
-    m = M("gypsum"); p = m.pos(); m.set(color=m.mix(m.noise(p, 90, 5), (.80, .78, .74), (.62, .60, .56)), rough=.95, normal=m.bump(m.noise(p, 500, 5, .8), .9, .0015)); return m
+    m = M("gypsum"); gc, _ = m.tex(T_GYP, m.pos(), 1 / .05, True); m.set(color=m.mix(1., gc, (.96, .95, .92), "MULTIPLY"), rough=.95, normal=m.bump(m.lum(gc), .9, .003)); return m
 def mat_copper(patina):
     m = M("copper"); p = m.pos(); n = m.noise(p, 60, 6, .65); col = m.mix(m.step(n, .35, .7), (.83, .42, .26), (.50, .22, .12))
     rough = m.math("MULTIPLY_ADD", n, .35, .12); metal = 1.
@@ -266,11 +296,21 @@ def back_panel(clean=False):
     for i, q in enumerate([(0, 0), (1, 0), (1, 1), (0, 1)]): u.data[i].uv = q
     return obj("back", me, PAPER)
 PAPER = mat_paper()
+class Relief:
+    """colonies physically rise off the paper; wet paper cockles slightly"""
+    def __init__(s, nx=420, nz=870):
+        i = np.linspace(0, MH - 1, nz).astype(int); j = np.linspace(0, MW - 1, nx).astype(int); X, Z = np.meshgrid(gx[0, j], gz[i, 0]); s.arr = MOLD[np.ix_(i, j)]; s.wet = WET[np.ix_(i, j)]
+        a = np.empty(T_MOLD.size[0] * T_MOLD.size[1] * 4, np.float32); T_MOLD.pixels.foreach_get(a); a = a.reshape(T_MOLD.size[1], T_MOLD.size[0], 4)[..., 3]; tr = lambda q, n: (lambda k: np.where(k < 1, k, 2 - k))(np.mod(q / .21, 2)) * (n - 1)
+        s.a = gaussian_filter(a, a.shape[0] / 400)[tr(Z - PZ0, a.shape[0]).astype(int), tr(X - PX0, a.shape[1]).astype(int)]; s.ck = (n1[np.ix_(i, j)] - .5) * .006 + (n2[np.ix_(i, j)] - .5) * .0016
+        s.X, s.Z = X, Z; k = np.arange((nz - 1) * nx).reshape(nz - 1, nx)[:, :-1].ravel(); s.o = mesh_np("back", np.stack([X, np.full_like(X, .1016), Z], -1).reshape(-1, 3), np.stack([k, k + 1, k + nx + 1, k + nx], -1), PAPER)
+        me = s.o.data; u = me.uv_layers.new(name="UVMap"); li = np.empty(len(me.loops), np.int32); me.loops.foreach_get("vertex_index", li); uv = np.stack([(X - PX0) / (PX1 - PX0), (Z - PZ0) / (PZ1 - PZ0)], -1).reshape(-1, 2)[li]; u.data.foreach_set("uv", uv.astype(np.float32).ravel())
+    def set(s, day):
+        g = ss(0, 7, day - s.arr) * s.a * .0013 + ss(0, 6, day - s.wet) * s.ck; s.o.data.vertices.foreach_set("co", np.stack([s.X, .1012 - g, s.Z], -1).astype(np.float32).ravel()); s.o.data.update()
 G = {}      # groups
 def cavity():
-    back_panel()
+    G["relief"] = Relief()
     for s in (-1, 1): box("stud", (.184 if s > 0 else -.222, .0127, .038), (.222 if s > 0 else -.184, .1016, .9), WOODZ)
-    box("plate", (-.7, .0127, 0), (.7, .1016, .038), PLATE)
+    box("plate", (-.7, .0127, 0), (.7, .1016, .038), PLATE, .002, 0)
     box('behind', (-.7, .1145, -.02), (.7, .118, .95), mat_simple('bh', (.20, .16, .12), .95), 0)
     side = mat_simple("side", (.44, .37, .28), .92)
     for a, b in ((-.7, -.222), (.222, .7)): box("nb", (a, .1016, .038), (b, .114, .95), side, 0)
@@ -285,21 +325,42 @@ def cavity():
     parts += [tube("vbody", [(EX, -.020, EZ), (EX, -.056, EZ)], .0125, CHROME), tube("vnut", [(EX, -.018, EZ), (EX, -.030, EZ)], .0150, CHROME, res=1),
               tube("vup", [(EX, -.045, EZ), (EX, -.045, EZ + .030)], .0085, CHROME), tube("vupn", [(EX, -.045, EZ + .020), (EX, -.045, EZ + .034)], .0110, CHROME, res=1),
               tube("vstem", [(EX, -.056, EZ), (EX, -.072, EZ)], .0045, CHROME)]
-    hd = tube("vhandle", [(EX - .017, -.074, EZ), (EX + .017, -.074, EZ)], .0085, CHROME); hd.scale = (1, 1, 1); parts.append(hd)
+    V = []; F = []; n = 72; prof = [(.55, -.070), (.93, -.0705), (1., -.0725), (1.02, -.0765), (1., -.0805), (.93, -.0828), (.70, -.0838), (.35, -.0833), (.02, -.0830)]
+    for k, y in prof:
+        for a in np.linspace(0, 6.2832, n, endpoint=False): fl = 1 + (.045 * math.cos(a * 12) if k > .9 else 0); V.append((EX + .0195 * k * fl * math.cos(a), y, EZ + .0115 * k * fl * math.sin(a)))
+    for i in range(len(prof) - 1):
+        for j in range(n): F.append((i * n + j, i * n + (j + 1) % n, (i + 1) * n + (j + 1) % n, (i + 1) * n + j))
+    F += [tuple(range(n))[::-1], tuple((len(prof) - 1) * n + j for j in range(n))]; parts.append(mesh_np("vhandle", V, F, CHROME))
     m = M("braid"); w = m.n("ShaderNodeTexWave", wave_type="BANDS", bands_direction="DIAGONAL"); m.l(m.pos(), w.inputs[0]); w.inputs["Scale"].default_value = 260
     m.set(color=(.62, .63, .64), rough=.28, metal=1., normal=m.bump(w.outputs[1], .8, .0008))
     q = np.linspace(0, 1, 30); parts.append(tube("hose", [(EX + .035 * math.sin(t * 3.1) , -.045 - .06 * t, EZ + .034 + .32 * t) for t in q], .0055, m))
     for p in parts: p.parent = piv; p.matrix_parent_inverse = Matrix.Translation(-piv.location)
     G["pivot"] = piv
     # nail plate + staples of realism
-    for x, z in ((-.19, .7), (.19, .62)): pass
+    nm = mat_simple("romex", (.78, .74, .60), .42); q = np.linspace(0, 1, 40)
+    cb = tube("romex", [(.166 - .010 * math.sin(t * 5.2) ** 2, .066 + .006 * math.sin(t * 7), .95 - .60 * t) for t in q] + [(.166 + .02 * t, .070, .35 - .02 * t) for t in np.linspace(.1, 1, 8)], .0042, nm); cb.data.splines[0].use_smooth = True
+    ST = mat_simple("staple", (.55, .55, .56), .4, 1.)
+    for z in (.60, .40): tube("staple", [(.183, .058, z), (.158, .058, z), (.158, .076, z), (.183, .076, z)], .0011, ST, 3)
+    strap = tube("strap", [(EX - .040, .1000, .60), (EX - .013, .0995, .60), (EX - .0095, EY, .60), (EX - .0060, EY - .0088, .60), (EX, EY - .0100, .60), (EX + .0060, EY - .0088, .60), (EX + .0095, EY, .60), (EX + .013, .0995, .60), (EX + .040, .1000, .60)], .0016, mat_simple("strapm", (.60, .33, .22), .4, 1.), 3)
+    r = np.random.default_rng(77); chunks("dust", r, 420, lambda: (r.uniform(-.18, .18), r.uniform(.016, .098), .0385), (.0004, .0022), GYP)
+    chunks("saw", r, 260, lambda: (r.uniform(-.18, .18), r.uniform(.016, .098), .0384), (.0004, .0016), mat_simple("sawd", (.55, .38, .20), .9))
+    P = []                                                     # beads clinging to the fitting
+    for _ in range(11):
+        a = r.uniform(-2.6, .2); z = EZ + r.uniform(-.004, .024); rr = r.uniform(.0003, .0008); y = EY + .0112 * math.sin(a) if z > EZ + .010 else EY - .004 + .010 * math.sin(a); x = EX + .0112 * math.cos(a) if z > EZ + .010 else EX + .0095 * math.cos(a)
+        P.append(lathe((x, y, z), [(rr * math.sin(b), -rr * 1.25 * math.cos(b)) for b in np.linspace(.03, 3.11, 9)], 10))
+    G["beads"] = swap("beads", *join(P))
     esc = tube("escutcheon", [(EX, -.0005, EZ), (EX, -.004, EZ), (EX, -.009, EZ)], .030, CHROME, radii=[1, .95, .45]); G["esc"] = esc
+def torn(name, out, hole, seed):
+    """painted face paper tears further back than the gypsum core"""
+    r = np.random.default_rng(seed); h = np.array(hole); c0 = h.mean(0); n = len(h); q = np.arange(n) / n * 6.2832
+    w = np.clip(sum(a * np.sin(q * k + r.uniform(0, 6.28)) for k, a in ((7, 1), (19, .8), (43, .6), (91, .4), (180, .3))) * .0022 + .0022, .0002, .011); d = h - c0; d = np.sign(d) * (np.abs(d) / np.abs(d).max(0) > .86); d = d / np.maximum(np.linalg.norm(d, axis=1), 1)[:, None]
+    core = panel_poly(name + "_core", out, [hole], .0005, .0127, (GYP, GYP)); h2 = h + d * w[:, None]; h2[:, 1] = np.maximum(h2[:, 1], .0004)
+    face = panel_poly(name, out, [[tuple(x) for x in h2]], 0, .0005, (PAINT, GYP)); core.parent = face; return face
 def fronts():
     out = [(-1.3, .0), (1.3, .0), (1.3, 1.6), (-1.3, 1.6)]
     G["f_whole"] = panel_poly("f_whole", out, [], .0, .0127, (PAINT, GYP))
-    G["f_cut"] = panel_poly("f_cut", out, [jag(-.215, .125, .215, .665, .0022, 3)], 0, .0127, (PAINT, GYP))
-    o2 = [(-1.3, .0)] + [(-.30, .0)] + [(x, z) for x, z in jag(-.30, .0, .30, .70, .0035, 5)[26 * 3 + 1:][::-1]] 
-    J = jag(-.27, -.01, .33, .69, .0035, 5); G["f_open"] = panel_poly("f_open", out, [[(x, max(z, .0006)) for x, z in J]], 0, .0127, (PAINT, GYP))
+    G["f_cut"] = torn("f_cut", out, jag(-.215, .125, .215, .665, .0021, 3), 3)
+    J = [(x, max(z, .0006)) for x, z in jag(-.27, -.012, .33, .69, .0040, 5)]; G["f_open"] = torn("f_open", out, J, 5)
     G["f_neat"] = panel_poly("f_neat", out, [[(-.203, .001), (.203, .001), (.203, .61), (-.203, .61)]], 0, .0127, (PAINT, GYP))
     G["bb"] = box("baseboard", (-1.3, -.014, 0), (1.3, 0, .095), TRIM, .003)
     G["bbL"] = box("bbL", (-1.3, -.014, 0), (-.31, 0, .095), TRIM, .003); G["bbR"] = box("bbR", (.37, -.014, 0), (1.3, 0, .095), TRIM, .003)
@@ -311,7 +372,8 @@ def room():
     tube("tail", [(.16, -.24, .80), (.16, -.24, .66)], .016, CHROME)
     q = np.linspace(0, math.pi, 16); tube("trap", [(.16, -.24 + .04 - .04 * math.cos(t), .66 - .04 * math.sin(t)) for t in q] + [(.16, -.16, .70)] + [(.16, -.155 + .01 * k, .715) for k in range(16)], .016, CHROME)
 def vis(names):
-    for k in ("f_whole", "f_cut", "f_open", "f_neat", "bb", "bbL", "bbR", "esc"): G[k].hide_render = k not in names
+    for k in ("f_whole", "f_cut", "f_open", "f_neat", "bb", "bbL", "bbR", "esc"): 
+        for o in [G[k], *G[k].children]: o.hide_render = k not in names
 
 # ---------- light ----------
 def area(name, loc, tgt, size, color, power):
@@ -322,28 +384,38 @@ def lights():
     G["key"] = area("key", (-1, -1.5, 1.2), (0, 0, .35), .35, (1, .9, .78), 30)
     G["fill"] = area("fill", (.9, -1.7, .75), (0, 0, .35), 1.3, (.85, .92, 1), 8)
     G["rim"] = area("rim", (.05, -.30, .70), (0, .08, .25), .22, (1, .95, .88), .7)
-    w = bpy.data.worlds.new("w"); S.world = w; w.use_nodes = True; G["world"] = w.node_tree.nodes["Background"]
+    w = bpy.data.worlds.new("w"); S.world = w; w.use_nodes = True; t = w.node_tree; G["world"] = t.nodes["Background"]
+    from PIL import Image
+    a = np.asarray(Image.open(next(q for q in (HERE + "/assets/tex/room.png", HERE + "/assets/tex/room.jpg") if os.path.exists(q))).convert("RGB").resize((1024, 576)), np.float32)[::-1] / 255
+    lin = a ** 2.2; L_ = lin.mean(-1, keepdims=True); lin = lin * (1 + 14 * ss(.55, .95, L_))                      # recover window highlights
+    eq = np.zeros((1024, 2048, 4), np.float32); eq[..., :3] = lin.mean((0, 1)) * .35; eq[..., 3] = 1; eq[224:800, 512:1536, :3] = lin; eq[800:, 512:1536, :3] = lin[-1:]; eq[:224, 512:1536, :3] = lin[:1]
+    eq[..., :3] = gaussian_filter(eq[..., :3], (1, 1, 0)); im = bpy.data.images.new("room", 2048, 1024, float_buffer=True, is_data=True); im.pixels.foreach_set(eq.ravel()); im.update(); im.pack()
+    e = t.nodes.new("ShaderNodeTexEnvironment"); e.image = im; mx = t.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; mx.blend_type = "MULTIPLY"; mx.inputs[0].default_value = 1
+    t.links.new(e.outputs[0], mx.inputs[6]); t.links.new(mx.outputs[2], G["world"].inputs[0]); G["wtint"] = mx.inputs[7]
 def daylight(d, k=1.):
     """d in days; .0 = 8am. Sun sweeps left to right by day, moonlight by night."""
     h = (d * 24 + 8) % 24; el = math.sin((h - 6) / 12 * math.pi); day = float(ss(-.12, .35, el)); a = (h - 12) / 6
     warm = float(ss(.75, .15, max(el, 0)))
-    sun = np.array([1, lerp(.93, .62, warm), lerp(.82, .34, warm)]); moon = np.array([.60, .75, 1.])
+    sun = np.array([1, lerp(.94, .74, warm), lerp(.85, .50, warm)]); moon = np.array([.60, .75, 1.])
     col = sun * day + moon * (1 - day); L = G["key"]
     L.location = (float(np.clip(a, -1.2, 1.2)) * .95 * day - .5 * (1 - day), -1.45, .75 + .75 * max(el, 0) + .5 * (1 - day)); aim(L, (0, .02, .32))
     L.data.color = tuple(col / col.max()); L.data.energy = lerp(15., 34., day) * k
-    G["fill"].data.energy = lerp(5.0, 9., day) * k; G["fill"].data.color = tuple(lerp(np.array([.62, .77, 1]), np.array([.92, .95, 1]), day))
+    G["fill"].data.energy = lerp(2.8, 4.5, day) * k; G["fill"].data.color = tuple(lerp(np.array([.62, .77, 1]), np.array([.92, .95, 1]), day))
     G["rim"].data.energy = lerp(.55, .7, day) * k; G["rim"].data.color = tuple(lerp(np.array([.6, .75, 1]), np.array([1, .95, .88]), day))
-    b = lerp(.13, .28, day) * k; G["world"].inputs[0].default_value = (*lerp(np.array([.35, .5, 1]), np.array([.9, .95, 1]), day), 1); G["world"].inputs[1].default_value = float(b)
+    b = lerp(.08, .28, day) * k; G["wtint"].default_value = (*lerp(np.array([.42, .58, 1]), np.array([1, 1, 1]), day), 1); G["world"].inputs[1].default_value = float(b) * 3.2
 CAM = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); S.collection.objects.link(CAM); S.camera = CAM; CAM.data.sensor_fit = "VERTICAL"; CAM.data.clip_start = .002
-def cam(loc, tgt, fov, focus=None, fstop=4.):
+def cam(loc, tgt, fov, focus=(0, .07, .30), fstop=2.4):
+    q = S.frame_current / FPS; d = (Vector(tgt) - Vector(loc)).length; w = lambda k: sum(math.sin(q * f_ + k * 7.3 + i * 2.1) * a for i, (f_, a) in enumerate(((1.7, 1.), (2.9, .6), (5.3, .22))))
+    loc = [l + w(i) * .0011 * d for i, l in enumerate(loc)]; tgt = [l + w(i + 5) * .0014 * d for i, l in enumerate(tgt)]
     CAM.location = loc; aim(CAM, tgt); CAM.data.angle = math.radians(fov); CAM.data.dof.use_dof = focus is not None
     if focus is not None: CAM.data.dof.focus_distance = (Vector(focus) - Vector(loc)).length; CAM.data.dof.aperture_fstop = fstop
 
 # ---------- water ----------
-def swap(name, v, f, mat=WATER):
+def swap(name, v, f, mat=WATER, vel=None):
     o = bpy.data.objects.get(name); me = bpy.data.meshes.new(name)
     if len(v): me.from_pydata([tuple(map(float, q)) for q in v], [], faces(f)); me.update(); me.shade_smooth()
     me.materials.append(mat.m)
+    if vel is not None and len(v): a = me.attributes.new("velocity", "FLOAT_VECTOR", "POINT"); a.data.foreach_set("vector", np.asarray(vel, np.float32).ravel())
     if o is None: o = bpy.data.objects.new(name, me); S.collection.objects.link(o)
     else: old = o.data; o.data = me; bpy.data.meshes.remove(old)
     return o
@@ -396,7 +468,7 @@ def stream(t, amt=1.):
     swap("drip", *join(P))
 def pool(level, t, amp=.0004, spread=1., name="pool", x0=PX0, x1=PX1, y0=.0128, y1=.1012, base=.0375, ctr=(EX, DY)):
     """sheet of standing water. spread<1 shrinks to an organic puddle by dropping its rim"""
-    nx, ny = 110, 34; X, Y = np.meshgrid(np.linspace(x0, x1, nx), np.linspace(y0, y1, ny)); d = np.hypot(X - ctr[0], (Y - ctr[1]) * 1.6)
+    nx, ny = (110, 34) if name == "pool" else (420, 300); X, Y = np.meshgrid(np.linspace(x0, x1, nx), np.linspace(y0, y1, ny)); d = np.hypot(X - ctr[0], (Y - ctr[1]) * 1.6)
     Z = level + amp * (np.sin(d * 260 - t * 34) * np.exp(-d * 9) + .7 * np.sin(X * 90 + t * 9) * np.sin(Y * 120 - t * 11))
     if spread < 1:
         nn = zoom(np.random.default_rng(4).random((5, 9)), (ny / 5, nx / 9), order=3)[:ny, :nx]
@@ -426,16 +498,18 @@ class Burst:
                     w = np.abs(1 - dx - f[:, 0]) * np.abs(1 - dy - f[:, 1]) * np.abs(1 - dz - f[:, 2]); np.add.at(g, (b[:, 0] + dx, b[:, 1] + dy, b[:, 2] + dz), w * wt)
         g = gaussian_filter(g, 1.05)
         if g.max() < .2: return swap("spray", [], [])
-        v, f, _, _ = marching_cubes(g, .17); swap("spray", v * h + lo, f[:, ::-1])
+        v, f, _, _ = marching_cubes(g, .17); v = v * h + lo
+        from scipy.spatial import cKDTree
+        _, k = cKDTree(s.p).query(v, 6, workers=-1); swap("spray", v, f[:, ::-1], vel=s.v[k].mean(1) * BLUR)
 
 # ---------- mould fuzz ----------
 class Fuzz:
-    def __init__(s, n=52000):
-        r = np.random.default_rng(21); i = r.integers(0, MH, n * 12); j = r.integers(0, MW, n * 12); k = MOLD[i, j] < 32; i, j = i[k][:n], j[k][:n]; n = len(i)
+    def __init__(s, n=230000):
+        r = np.random.default_rng(21); i = r.integers(0, MH, n * 4); j = r.integers(0, MW, n * 4); k = MOLD[i, j] < 32; i, j = i[k][:n], j[k][:n]; n = len(i)
         s.root = np.stack([gx[0, j], np.full(n, .1015), gz[i, 0]], -1); s.arr = MOLD[i, j]; d = r.normal(0, .55, (n, 3)); d[:, 1] = -1; s.d = d / np.linalg.norm(d, axis=1)[:, None]
-        s.len = r.uniform(.0006, .0022, n); side = np.cross(s.d, r.normal(size=(n, 3))); s.side = side / np.linalg.norm(side, axis=1)[:, None] * .00011
+        s.len = .0004 + r.gamma(2., .00036, n); side = np.cross(s.d, r.normal(size=(n, 3))); s.side = side / np.linalg.norm(side, axis=1)[:, None] * .00006
         F = np.arange(n * 3).reshape(-1, 3); m = M("fuzz"); at = m.n("ShaderNodeAttribute", attribute_name="arr"); age = m.math("SUBTRACT", m.day(), at.outputs["Fac"])
-        m.set(color=m.mix(m.step(age, .8, 5.), (.42, .43, .36), (.05, .055, .035)), rough=.95); s.o = mesh_np("fuzz", s.verts(0), F, m, False)
+        m.set(color=m.mix(m.step(age, .8, 5.), (.34, .34, .29), (.045, .047, .036)), rough=.95); s.o = mesh_np("fuzz", s.verts(0), F, m, False)
         a = s.o.data.attributes.new("arr", "FLOAT", "POINT"); a.data.foreach_set("value", np.repeat(s.arr, 3).astype(np.float32))
     def verts(s, day):
         g = (ss(0, 3., day - s.arr) * s.len)[:, None]; return np.stack([s.root - s.side * (g > 0), s.root + s.side * (g > 0), s.root + s.d * g], 1).reshape(-1, 3)
@@ -449,6 +523,8 @@ def build_wall(fuzz=True):
 def setday(d, k=1.):
     set_day(d); daylight(d, k)
     if "fuzz" in G: G["fuzz"].set(d)
+    if "relief" in G: G["relief"].set(d)
+    if "dust" in S.objects: S.objects["dust"].hide_render = S.objects["saw"].hide_render = d > 1.5
 CUTCAM = ((.20, -1.02, .47), (.005, .05, .372), 35.5)
 ROOMCAM = ((.42, -2.05, .62), (.02, 0, .42), 36.)
 class Room:
@@ -479,7 +555,7 @@ class Window(Soak):
 class Grow(Soak):
     def at(s, u, t, T):
         d = SHOTS["days"]["grow"]; e = u ** .9; setday(lerp(d[0], d[1], e)); pool(.0395, t, .0005); stream(t, 1.25); g = float(ss(0, 1, u))
-        cam((lerp(.16, .10, g), lerp(-.72, -.46, g), lerp(.34, .27, g)), (lerp(.0, .015, g), .08, lerp(.27, .20, g)), 36)
+        cam((lerp(.16, .09, g), lerp(-.74, -.44, g), lerp(.37, .31, g)), (lerp(.0, .012, g), .08, lerp(.30, .255, g)), 36)
 class Outside(Room):
     def at(s, u, t, T):
         setday(20.12 + .02 * u); G["esc"].hide_render = False
@@ -502,15 +578,15 @@ class BurstS:
 def debris():
     r = np.random.default_rng(5)
     def slab(name, w, h, loc, rot, u0, v0, seed):
-        P = jag(-w / 2, -h / 2, w / 2, h / 2, .004, seed, 9); o = panel_poly(name, P, [], -.006, .006, (PAPER, GYP)); me = o.data; uv = me.uv_layers.new(name="UVMap")
+        P = jag(-w / 2, -h / 2, w / 2, h / 2, .004, seed, 9); o = panel_poly(name, P, [], -.006, .006, (PAPER, GYP)); me = o.data
+        while me.uv_layers: me.uv_layers.remove(me.uv_layers[0])
+        uv = me.uv_layers.new(name="UVMap")
         for l in me.loops: c0 = me.vertices[l.vertex_index].co; uv.data[l.index].uv = (u0 + (c0.x + w / 2) / (PX1 - PX0), v0 + (c0.z + h / 2) / (PZ1 - PZ0))
         o.location = loc; o.rotation_euler = [math.radians(q) for q in rot]
     slab("piece1", .30, .40, (.50, -.085, .195), (-19, 5, -9), .1, .0, 1)
     slab("piece2", .17, .12, (-.20, -.20, .014), (-84, 0, 25), .3, .05, 2); slab("piece3", .10, .08, (.10, -.27, .010), (-88, 0, -40), .5, .1, 3); slab("piece4", .07, .05, (-.05, -.13, .020), (-70, 10, 70), .4, .02, 4)
-    V = []; F = []
-    for _ in range(170):
-        s = r.uniform(.002, .008); c0 = np.array([r.normal(0, .19), -abs(r.normal(.02, .11)), s * .4]); k = len(V); V += [tuple(c0 + r.uniform(-1, 1, 3) * s * (1, 1, .5)) for _ in range(4)]; F += [(k, k + 1, k + 2), (k, k + 2, k + 3), (k, k + 3, k + 1), (k + 1, k + 3, k + 2)]
-    mesh_np("crumbs", V, F, GYP, False)
+    at = lambda: (r.normal(0, .20), -abs(r.normal(.015, .11)) - .004, .0008)
+    chunks("crumbs", r, 900, at, (.0006, .006), GYP); chunks("lumps", r, 40, at, (.005, .016), GYP)
 class Open:
     def init(s): build_wall(); vis(["f_open", "bbL", "bbR"]); debris(); G["pivot"].rotation_euler = (math.radians(7.5), 0, math.radians(3.5)); G["pivot"].location.z = EZ - .004
     def at(s, u, t, T):
@@ -586,4 +662,4 @@ if __name__ == "__main__":
     for f in fr:
         p = f"{d}/{f:04d}.png"
         if os.path.exists(p) and not A.frames: continue
-        t0 = time.time(); c.seed = f; sh.at(f / max(1, T - 1), f / FPS, T / FPS); t1 = time.time() - t0; S.render.filepath = p; bpy.ops.render.render(write_still=True); print(f"{A.shot} {f}/{T} {t1:.1f}+{time.time() - t0 - t1:.1f}s", flush=True)
+        t0 = time.time(); c.seed = f; S.frame_current = f; sh.at(f / max(1, T - 1), f / FPS, T / FPS); t1 = time.time() - t0; S.render.filepath = p; bpy.ops.render.render(write_still=True); print(f"{A.shot} {f}/{T} {t1:.1f}+{time.time() - t0 - t1:.1f}s", flush=True)
