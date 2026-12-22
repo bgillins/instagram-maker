@@ -46,13 +46,13 @@ def load(shot, i):
     im = Image.open(p).convert("RGB"); im = im if im.size == (W, H) else im.resize((W, H), Image.LANCZOS); return np.asarray(im, np.float32) / 255
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); VIG = 1 - .26 * np.clip((((xx / W - .5) / .75) ** 2 + ((yy / H - .5) / .72) ** 2), 0, 1) ** 1.3
 rr = np.random.default_rng(3); _n = np.asarray(Image.fromarray((rr.random((160 // 8 + 12, 90 // 8 + 12)) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), np.float32) / 255; _m = np.asarray(Image.fromarray((rr.random((64, 36)) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), np.float32) / 255
-WIPE = np.hypot((xx - W * .5) / W, (yy - H * .52) / H * 1.25) + (_n - .5) * .15 + (_m - .5) * .045
+WIPE = np.hypot((xx - W * .5) / W, (yy - H * .52) / H * 1.25) + (_n - .5) * .10 + (_m - .5) * .02
 def picture(f):
     s, i = where(f); k = s["id"]
     if k == "fix": n = LEN["fix1"]; a = load("fix1", i) if i < n else load("fix2", i - n)
     else: a = load(k, i)
     if k == "room" and i >= LEN["room"] - 22:
-        q = (i - LEN["room"] + 23) / 20; b = load("roomcut", i); e = np.clip((q * 1.12 - WIPE) / .035, 0, 1)[..., None]; rim = np.exp(-((q * 1.12 - WIPE) / .030) ** 2)[..., None] * (0 < q < 1.1); a = a * (1 - e) + b * e; a = a * (1 - .45 * rim)
+        q = (i - LEN["room"] + 23) / 20; b = load("roomcut", i); e = np.clip((q * 1.2 - WIPE) / .11, 0, 1)[..., None]; rim = np.exp(-((q * 1.12 - WIPE) / .030) ** 2)[..., None] * (0 < q < 1.1); a = a * (1 - e) + b * e; a = a * (1 - .07 * rim)
     if k == "end": a = a * (1 - .62 * ss(.1, .7, i / FPS))
     small = Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8)).resize((W // 6, H // 6), Image.BILINEAR); g = np.asarray(small, np.float32) / 255; g = np.clip(g - .72, 0, 1); g = Image.fromarray((np.clip(g * 3, 0, 1) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(9)).resize((W, H), Image.BICUBIC)
     a = a + np.asarray(g, np.float32) / 255 * .10; a *= VIG[..., None]
