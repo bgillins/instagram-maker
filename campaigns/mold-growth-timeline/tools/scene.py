@@ -189,7 +189,7 @@ def wet_map():
     t_w = .35 + (np.clip(up, 0, None) / .30) ** 2 * 12                    # slows with height (sqrt-time law)
     wid = .012 + .055 * np.clip((EZ - gz) / .35, 0, 1) + (n2 - .5) * .03
     d = np.abs(gx - EX + (n1 - .5) * .06) / np.clip(wid, .006, None)
-    t_s = .12 + np.clip((EZ - gz), 0, 1) * 1.0 + d ** 2 * .55 + np.where(gz > EZ + .012 + (n2 - .5) * .03, 60, 0)
+    t_s = .10 + np.clip((EZ - gz), 0, 1) * .8 + d ** 2 * .42 + np.where(gz > EZ + .012 + (n2 - .5) * .03, 60, 0)
     r = np.hypot(gx - EX, gz - EZ) + (n1 - .5) * .03
     t_r = .25 + (np.clip(r, 0, None) / .075) ** 2 * 5
     return np.minimum(np.minimum(t_w, t_s), t_r)
@@ -234,7 +234,7 @@ def grown(m, base, rough, height, wet_t, mold_t, vec, box, edge):
     """layer wetness + photographic mould over a base, both driven by arrival time in days"""
     d = m.day(); m1, a1 = m.tex(T_MOLD, vec, 1 / .205, box, .55); m2, a2 = m.tex(T_MOLD, vec, 1 / .165, box, 2.23)
     k = m.step(m.noise(vec, 13, 3), .44, .56); mc = m.mix(k, m1, m2); ma = m.math("ADD", m.math("MULTIPLY", a1, m.math("SUBTRACT", 1., k)), m.math("MULTIPLY", a2, k))
-    wet = m.step(m.math("SUBTRACT", d, m.math("MULTIPLY", wet_t, m.math("MULTIPLY_ADD", edge, .5, .75))), -.1, 1.3)
+    wet = m.step(m.math("SUBTRACT", d, m.math("MULTIPLY", wet_t, m.math("MULTIPLY_ADD", edge, .5, .75))), -.04, .42)
     age = m.math("SUBTRACT", d, mold_t); cover = m.math("ADD", ma, m.math("MULTIPLY", m.step(age, 1., 12.), .30))
     pres = m.math("MULTIPLY", m.step(age, 0, 2.6), m.step(m.math("ADD", cover, m.math("MULTIPLY", m.step(age, 0, 6.), .35)), .62, 1.05))
     col = m.mix(wet, base, m.mix(1., base, (.46, .39, .33), "MULTIPLY"))
@@ -277,7 +277,7 @@ def mat_copper(patina):
 def mat_simple(name, color, rough, metal=0., **k): return M(name).set(color=color, rough=rough, metal=metal, **k)
 def mat_water():
     m = M("water"); m.set(color=(.93, .97, .98), rough=.02, trans=1., ior=1.33)
-    lp = m.n("ShaderNodeLightPath"); tr = m.n("ShaderNodeBsdfTransparent"); tr.inputs[0].default_value = (.86, .92, .93, 1); mx = m.n("ShaderNodeMixShader")
+    lp = m.n("ShaderNodeLightPath"); tr = m.n("ShaderNodeBsdfTransparent"); tr.inputs[0].default_value = (.95, .97, .97, 1); mx = m.n("ShaderNodeMixShader")
     m.l(lp.outputs["Is Shadow Ray"], mx.inputs[0]); m.l(m.b.outputs[0], mx.inputs[1]); m.l(tr.outputs[0], mx.inputs[2]); m.l(mx.outputs[0], m.out.inputs[0]); return m
 def mat_tile():
     m = M("tile"); br = m.n("ShaderNodeTexBrick", offset=0.); m.l(m.pos(), br.inputs[0])
@@ -338,10 +338,9 @@ def cavity():
     G["pivot"] = piv
     # nail plate + staples of realism
     nm = mat_simple("romex", (.78, .74, .60), .42); q = np.linspace(0, 1, 40)
-    cb = tube("romex", [(.166 - .010 * math.sin(t * 5.2) ** 2, .066 + .006 * math.sin(t * 7), .95 - .60 * t) for t in q] + [(.166 + .02 * t, .070, .35 - .02 * t) for t in np.linspace(.1, 1, 8)], .0042, nm); cb.data.splines[0].use_smooth = True
+    cb = tube("romex", [(.166 - .010 * math.sin(t * 5.2) ** 2, .066 + .006 * math.sin(t * 7), .95 - .92 * t) for t in q], .0042, nm); cb.data.splines[0].use_smooth = True
     ST = mat_simple("staple", (.55, .55, .56), .4, 1.)
-    for z in (.60, .40): tube("staple", [(.183, .058, z), (.158, .058, z), (.158, .076, z), (.183, .076, z)], .0011, ST, 3)
-    strap = tube("strap", [(EX - .040, .1000, .60), (EX - .013, .0995, .60), (EX - .0095, EY, .60), (EX - .0060, EY - .0088, .60), (EX, EY - .0100, .60), (EX + .0060, EY - .0088, .60), (EX + .0095, EY, .60), (EX + .013, .0995, .60), (EX + .040, .1000, .60)], .0016, mat_simple("strapm", (.60, .33, .22), .4, 1.), 3)
+    for z in (.60, .30): tube("staple", [(.183, .058, z), (.158, .058, z), (.158, .076, z), (.183, .076, z)], .0011, ST, 3)
     r = np.random.default_rng(77); chunks("dust", r, 420, lambda: (r.uniform(-.18, .18), r.uniform(.016, .098), .0385), (.0004, .0022), GYP)
     chunks("saw", r, 260, lambda: (r.uniform(-.18, .18), r.uniform(.016, .098), .0384), (.0004, .0016), mat_simple("sawd", (.55, .38, .20), .9))
     P = []                                                     # beads clinging to the fitting
@@ -354,14 +353,14 @@ def torn(name, out, hole, seed):
     """painted face paper tears further back than the gypsum core"""
     r = np.random.default_rng(seed); h = np.array(hole); c0 = h.mean(0); n = len(h); q = np.arange(n) / n * 6.2832
     w = np.clip(sum(a * np.sin(q * k + r.uniform(0, 6.28)) for k, a in ((7, 1), (19, .8), (43, .6), (91, .4), (180, .3))) * .0022 + .0022, .0002, .011); d = h - c0; d = np.sign(d) * (np.abs(d) / np.abs(d).max(0) > .86); d = d / np.maximum(np.linalg.norm(d, axis=1), 1)[:, None]
-    core = panel_poly(name + "_core", out, [hole], .0005, .0127, (GYP, GYP)); h2 = h + d * w[:, None]; h2[:, 1] = np.maximum(h2[:, 1], .0004)
+    core = panel_poly(name + "_core", out, [hole], .0005, .0127, (GYP, GYP)); h2 = h + d * w[:, None]; h2[:, 1] = np.maximum(h2[:, 1], -.02)
     face = panel_poly(name, out, [[tuple(x) for x in h2]], 0, .0005, (PAINT, GYP)); core.parent = face; return face
 def fronts():
-    out = [(-1.3, .0), (1.3, .0), (1.3, 1.6), (-1.3, 1.6)]
+    out = [(-1.3, -.03), (1.3, -.03), (1.3, 1.6), (-1.3, 1.6)]
     G["f_whole"] = panel_poly("f_whole", out, [], .0, .0127, (PAINT, GYP))
     G["f_cut"] = torn("f_cut", out, jag(-.215, .125, .215, .665, .0021, 3), 3)
-    J = [(x, max(z, .0006)) for x, z in jag(-.27, -.012, .33, .69, .0040, 5)]; G["f_open"] = torn("f_open", out, J, 5)
-    G["f_neat"] = panel_poly("f_neat", out, [[(-.203, .001), (.203, .001), (.203, .61), (-.203, .61)]], 0, .0127, (PAINT, GYP))
+    J = [(x, max(z, -.012)) for x, z in jag(-.27, -.012, .33, .69, .0040, 5)]; G["f_open"] = torn("f_open", out, J, 5)
+    G["f_neat"] = panel_poly("f_neat", out, [[(-.203, -.01), (.203, -.01), (.203, .61), (-.203, .61)]], 0, .0127, (PAINT, GYP))
     G["bb"] = box("baseboard", (-1.3, -.014, 0), (1.3, 0, .095), TRIM, .003)
     G["bbL"] = box("bbL", (-1.3, -.014, 0), (-.31, 0, .095), TRIM, .003); G["bbR"] = box("bbR", (.37, -.014, 0), (1.3, 0, .095), TRIM, .003)
 def room():
@@ -524,7 +523,7 @@ def setday(d, k=1.):
     set_day(d); daylight(d, k)
     if "fuzz" in G: G["fuzz"].set(d)
     if "relief" in G: G["relief"].set(d)
-    if "dust" in S.objects: S.objects["dust"].hide_render = S.objects["saw"].hide_render = d > 1.5
+    if "dust" in S.objects: S.objects["dust"].hide_render = S.objects["saw"].hide_render = d > 1.5 or d < 0
 CUTCAM = ((.20, -1.02, .47), (.005, .05, .372), 35.5)
 ROOMCAM = ((.42, -2.05, .62), (.02, 0, .42), 36.)
 class Room:
@@ -602,7 +601,7 @@ class Fix2:
         build_wall(False); vis(["f_neat", "bbL", "bbR"]); new = mat_copper(False)
         for o in S.objects:
             if o.type == "CURVE" and o.data.materials and o.data.materials[0].name.startswith("copper") and "patina" not in o.name: o.data.materials[0] = new.m
-        S.objects["back"].hide_render = True; b = box("opening", (-.184, .102, .04), (.184, .115, .9), mat_simple("dk", (.62, .60, .56), .9), 0)
+        S.objects["back"].hide_render = True; b = box("opening", (-.184, .1005, .03), (.184, .114, .9), mat_simple("dk", (.62, .60, .56), .9), 0)
         air_mover()
     def at(s, u, t, T):
         setday(-90 + .16); G["fan"].rotation_euler[0] = t * 31; cam((lerp(.40, .30, u), lerp(-1.50, -1.38, u), lerp(.60, .56, u)), (.10, -.05, .29), 38)
@@ -611,7 +610,7 @@ def air_mover():
     bl = mat_simple("abs", (.02, .13, .36), .38); dk = mat_simple("rub", (.02, .02, .022), .6); R = .115; w = .15; cx, cy, cz = .30, -.34, .135; V = []; F = []
     prof = [(cy + R * math.cos(a) * (1 + .10 * a / 6), cz + R * math.sin(a) * (1 + .10 * a / 6)) for a in np.linspace(-.5, 4.3, 40)] + [(cy + .19, .012), (cy + .19, .085)]
     n = len(prof); V = [(cx - w / 2, y, z) for y, z in prof] + [(cx + w / 2, y, z) for y, z in prof]; F = [tuple(range(n)), tuple(range(2 * n - 1, n - 1, -1))] + [(i, i + n, (i + 1) % n + n, (i + 1) % n) for i in range(n) if i != n - 2]
-    o = mesh_np("snail", V, F, bl, False); piv = bpy.data.objects.new("am", None); S.collection.objects.link(piv); bv = o.modifiers.new("b", "BEVEL"); bv.width = .006; bv.segments = 3
+    o = mesh_np("snail", V, F, bl); o.data.set_sharp_from_angle(angle=math.radians(40)); piv = bpy.data.objects.new("am", None); S.collection.objects.link(piv); bv = o.modifiers.new("b", "BEVEL"); bv.width = .006; bv.segments = 3
     parts = [o, box("feet", (cx - w / 2 - .01, cy - .12, .0), (cx + w / 2 + .01, cy + .12, .014), dk, .003), tube("grille", [(cx - w / 2 - .002, cy + .075 * math.cos(a), cz + .075 * math.sin(a)) for a in np.linspace(0, 6.2832, 40)], .004, dk), tube("hand", [(cx - .05, cy, cz + .115), (cx - .05, cy, cz + .150), (cx + .05, cy, cz + .150), (cx + .05, cy, cz + .115)], .008, dk)]
     for r in (.055, .035, .016): parts.append(tube("g", [(cx - w / 2 - .003, cy + r * math.cos(a), cz + r * math.sin(a)) for a in np.linspace(0, 6.2832, 30)], .0018, dk))
     for a in np.linspace(0, math.pi, 5)[:-1]: parts.append(tube("g", [(cx - w / 2 - .003, cy + .075 * math.cos(a), cz + .075 * math.sin(a)), (cx - w / 2 - .003, cy - .075 * math.cos(a), cz - .075 * math.sin(a))], .0018, dk))
@@ -625,30 +624,32 @@ class Macro:
     """magnified paper surface. 1 unit = 100 microns"""
     def init(s):
         r = np.random.default_rng(9); lights(); s.lines = []
-        fm = M("fibre"); a = fm.n("ShaderNodeObjectInfo"); nn = fm.noise(fm.pos((1, 1, 1)), 6, 5, .65); fm.set(color=fm.mix(nn, (.50, .37, .23), (.27, .18, .10)), rough=.42, sss=.0, coat=.35, normal=fm.bump(nn, .5, .03))
-        for k in range(330):
-            z = -r.gamma(2., .28) ; x, y = r.uniform(-7, 7, 2); th = r.uniform(0, 3.14); L = r.uniform(4, 11); q = np.linspace(-.5, .5, 18); c1, c2 = r.uniform(-.7, .7, 2)
+        fm = M("fibre"); a = fm.n("ShaderNodeObjectInfo"); nn = fm.noise(fm.pos((1, 1, 1)), 6, 5, .65); fm.set(color=fm.mix(nn, (.50, .37, .23), (.27, .18, .10)), rough=.6, coat=.12, normal=fm.bump(fm.math("ADD", nn, fm.noise(fm.pos(), 30, 4, .7)), .8, .035))
+        for k in range(1050):
+            z = -r.gamma(2., .28) * (1 if k < 300 else .35) ; x, y = r.uniform(-7, 7, 2); th = r.uniform(0, 3.14); L = r.uniform(4, 11); q = np.linspace(-.5, .5, 18); c1, c2 = r.uniform(-.7, .7, 2)
             pts = [(x + L * p_ * math.cos(th) - c1 * math.sin(p_ * 5) * math.sin(th), y + L * p_ * math.sin(th) + c1 * math.sin(p_ * 5) * math.cos(th), z + .16 * math.sin(p_ * 7 + c2 * 9)) for p_ in q]
-            o = tube("f", pts, r.uniform(.09, .19), fm, 4); o.data.materials[0] = fm.m
+            o = tube("f", pts, (r.uniform(.09, .17) if k < 300 else r.uniform(.008, .030)), fm, 3); o.data.materials[0] = fm.m
         me = bpy.data.meshes.new("bed"); me.from_pydata([(-12, -12, -1.3), (12, -12, -1.3), (12, 12, -1.3), (-12, 12, -1.3)], [], [(0, 1, 2, 3)]); obj("bed", me, mat_simple("bed", (.13, .085, .05), .8))
         sp = M("spore"); n0 = sp.noise(sp.pos(), 9, 4, .7); sp.set(color=sp.mix(n0, (.16, .20, .09), (.07, .09, .04)), rough=.55, normal=sp.bump(n0, .9, .04))
-        hy = M("hypha"); hy.set(color=(.86, .87, .80), rough=.35, sss=.35); hy.b.inputs["Subsurface Radius"].default_value = (.1, .1, .08)
+        hy = M("hypha"); hy.set(color=(.80, .82, .76), rough=.28, sss=.0, trans=.45, ior=1.36); hy.b.inputs["Subsurface Radius"].default_value = (.1, .1, .08)
         s.sp = []
-        cs = [(0, 0), (1.5, 1.0), (-1.7, .7), (.6, -1.9), (-1.1, -1.6), (2.3, -.7), (-.4, 2.2), (-2.6, -.9), (1.9, 2.6), (3.2, 1.2)]
+        cs = [(0, 0), (.42, .22), (-.18, .46), (1.5, 1.0), (-1.7, .7), (.6, -1.9), (-1.1, -1.6), (2.3, -.7), (-.4, 2.2), (-2.6, -.9), (1.9, 2.6), (3.2, 1.2)]
         for i, (x, y) in enumerate(cs):
-            bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=20, radius=.17 * r.uniform(.85, 1.2), location=(x, y, .24)); o = bpy.context.object; o.scale = (1, 1.15, .95); o.data.shade_smooth(); o.data.materials.append(sp.m); s.sp.append(o)
-            for b in range(3 if i else 4): s.grow(r, np.array([x, y, .24]), r.uniform(0, 6.28), r.uniform(.05, .28), 1.0, r.uniform(3., 5.), 0, hy)
+            bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=20, radius=.15 * r.uniform(.8, 1.15), location=(x, y, .24)); o = bpy.context.object; o.scale = (1, 1.15, .95); o.data.shade_smooth(); o.data.materials.append(sp.m); s.sp.append(o)
+            for b in range(4 if i else 5): s.grow(r, np.array([x, y, .24]), r.uniform(0, 6.28), r.uniform(.05, .28), 1.0, r.uniform(3., 5.), 0, hy)
         dm = WATER
-        for k in range(26):
-            x, y = r.uniform(-4, 4, 2); q = r.uniform(.05, .22); v, f = lathe((x, y, .08), [(q * math.sin(a), q * .7 * -math.cos(a)) for a in np.linspace(.03, 3.1, 14)]); mesh_np("bead", v, f, dm)
+        for k in range(22):
+            x, y = r.uniform(-4, 4, 2)
+            if min(math.hypot(x - a_, y - b_) for a_, b_ in cs) < .6: continue
+            q = r.uniform(.05, .22); v, f = lathe((x, y, .08), [(q * math.sin(a), q * .7 * -math.cos(a)) for a in np.linspace(.03, 3.1, 14)]); mesh_np("bead", v, f, dm)
         G["key"].location = (-6, 3, 5.0); aim(G["key"], (0, 0, 0)); G["key"].data.size = 2.2; G["key"].data.energy = 950; G["key"].data.color = (1, .86, .68)
         G["fill"].location = (6, -4, 4); aim(G["fill"], (0, 0, 0)); G["fill"].data.size = 5; G["fill"].data.energy = 230; G["rim"].location = (3, 7, 2.2); aim(G["rim"], (0, 0, .3)); G["rim"].data.size = 1.5; G["rim"].data.energy = 520; G["rim"].data.color = (.7, .85, 1); G["world"].inputs[1].default_value = .10
     def grow(s, r, p, th, t0, rate, L, depth, mat):
         n = 46; pts = [p.copy()]; v = 0; up = .0; q = p.copy()
         for i in range(n):
             th += r.normal(0, .17); v = np.clip(v + r.normal(0, .10), -.35, .45); q = q + np.array([math.cos(th), math.sin(th), v]) * L / n; q[2] = np.clip(q[2], .10, .75); pts.append(q.copy())
-            if depth < 3 and i > 7 and r.random() < (.085 if depth < 2 else .04): s.grow(r, q.copy(), th + r.choice([-1, 1]) * r.uniform(.5, 1.1), t0 + .62 * (i / n) + .04, rate, L * r.uniform(.45, .75), depth + 1, mat)
-        rad = np.concatenate([np.full(n - 5, 1.), np.linspace(1, .55, 6)]); o = tube("h", pts, .040 * (.86 ** depth), mat, 4, radii=rad); s.lines.append((o, t0, .62 * (1 if depth == 0 else .7)))
+            if depth < 3 and i > 7 and r.random() < (.115 if depth < 2 else .05): s.grow(r, q.copy(), th + r.choice([-1, 1]) * r.uniform(.5, 1.1), t0 + .62 * (i / n) + .04, rate, L * r.uniform(.45, .75), depth + 1, mat)
+        rad = np.concatenate([np.full(n - 5, 1.), np.linspace(1, .55, 6)]); o = tube("h", pts, .021 * (.84 ** depth), mat, 5, radii=rad); s.lines.append((o, t0, .62 * (1 if depth == 0 else .7)))
     def at(s, u, t, T):
         for o, a, d in s.lines:
             g = float(np.clip((u - a) / d, 0, 1)); g = 1 - (1 - g) ** 1.4; o.hide_render = g <= .002; o.data.bevel_factor_end = max(g, .003)
