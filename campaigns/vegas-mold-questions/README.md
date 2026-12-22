@@ -13,7 +13,8 @@ The final uses the best take of each scene:
 |---|---|
 | 1, 2 (house, into the wall), 6 (swamp cooler), 7 (monsoon) | Muse, `assets/clips/01-muse.mp4` |
 | 4 (leak under the slab) | Happy Wan, `assets/clips/01-wan.mp4` |
-| 3 (house with the glowing blue rings), 5 (attic), 8 to 12 | C++ |
+| 5 (attic), 9 (mold close-up), 11 (drying room) | Muse, second section, `assets/clips/01-muse-b.mp4` |
+| 3 (house with the glowing blue rings), 8 (split screen), 10 (hallway), 12 (end card) | C++ |
 
 To swap a scene, render the C++ scenes without captions, list the takes in a `takes.json`, run `tools/bestof.py 1 takes.json best.mp4`, then `tools/dress.py 1 best.mp4 out/01-can-mold-grow-in-vegas.mp4`.
 

@@ -192,7 +192,7 @@ static V macroGrow(const Cam& c, F X, F Y, F g, F t) {
 }
 static void s_paper(F t, F T, F cx, F cy, F z0, F z1) { Cam c; c.ax = .5625f; F e = ss(-.2f, T, t); c.z = mix(z0, z1, e); c.cx = cx; c.cy = cy; c = hand(c, t, .6f); F g = powf(cl((t + .1f) / (T * .97f)), .8f); shadeAll([&](F X, F Y, F) { return macroGrow(c, X, Y, g, t) * 1.12f; }); }
 static void s_hall(F t, F T) {
-    static Img *A = load("hall"), *Z = load("hall_z"); Cam c; F e = ss(-.2f, T, t); c.D = Z; c.z = mix(1.08f, 1.24f, e); c.cx = mix(.5f, .485f, e); c.cy = mix(.5f, .53f, e); c.k = mix(0, .20f, e); c = hand(c, t, .8f); F l = c.lod(A);
+    static Img *A = load("hall"), *Z = load("hall_z"); Cam c; F e = ss(-.2f, T, t); c.D = Z; c.z = mix(1.08f, 1.32f, e); c.cx = mix(.5f, .485f, e); c.cy = mix(.5f, .53f, e); c.k = 0; c = hand(c, t, .8f); F l = c.lod(A);
     shadeAll([&](F X, F Y, F) { F u, v; c.inv(X, Y, u, v); V o = tex(A, u, v, l); F bx = .30f - (v - .62f) * .80f; F w1 = N(u * .7f + t * .012f, v * .5f + t * .055f), w2 = N(u * 1.1f + w1 * .35f, v * .8f + t * .09f + w1 * .3f); F ms = expf(-powf((u - bx - .03f) / .13f, 2.f)) * ss(.60f, .72f, v) * (1 - ss(.93f, 1.f, v)); F a = ms * powf(cl(w2 * 1.9f - .55f), 1.5f) * ss(.2f, 1.2f, t) * .42f; return mix(o * 1.12f, V{.42f, .45f, .30f}, a); });
 }
 static void s_dry(F t, F T) {
