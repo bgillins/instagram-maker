@@ -49,6 +49,7 @@ One file per campaign; it can hold several videos (video 1, video 2, ...). Paths
 | `ease` | `smooth` (default), `linear`, `rush` (speeds up into the next shot) |
 | `rain` | 0 to 1.5 |
 | `drips` | List of `[x, top, bottom]`. Rough marks for the AI to replace; they don't pass for water in a C++ scene |
+| `rings` | List of `[x, y, when]`: glowing blue rings that mark spots, popping on at `when` (fraction of the scene). Drawn only in finished C++ scenes and left out of the AI guide. A favorite with the agency on house cutaways |
 | `title` | Big lines at the top; the last one is highlighted. For the hook |
 | `chip` | `[number, "short label"]` badge near the top |
 | `callouts` | List of `text`, `y`, `size`; `at` = narration word it appears on; `hot: true` = highlight color; `style`: `"note"` (small pill, for sources) or `"alert"` (accent box) |

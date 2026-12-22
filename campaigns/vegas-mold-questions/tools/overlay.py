@@ -8,6 +8,29 @@ _f = {}
 def font(s, b=True):
     if (s, b) not in _f: _f[s, b] = ImageFont.truetype(str(R/f"assets/fonts/Inter_{'800ExtraBold' if b else '600SemiBold'}.ttf"), s)
     return _f[s, b]
+def groups(words):
+    """Split at sentence ends, then into even pieces of about 20 letters, so no word is left alone."""
+    S, g = [], []
+    for w in words:
+        g.append(w)
+        if w["w"][-1] in ".?!:": S.append(g); g = []
+    if g: S.append(g)
+    size = lambda x: len(" ".join(w["w"] for w in x)); R = []
+    for s in S:
+        best = None
+        for n in range(1, len(s)+1):
+            def cutup(ws, n):
+                if n == 1: yield [ws]; return
+                for i in range(1, len(ws)-n+2):
+                    if size(ws[:i]) <= 26 or i == 1:
+                        for rest in cutup(ws[i:], n-1): yield [ws[:i]]+rest
+            if size(s)/n > 26: continue
+            for c in cutup(s, n):
+                cost = sum((size(x)-20)**2/20+(40 if size(x) > 26 else 0)+(15 if len(x) == 1 and len(s) > 1 else 0)-(12 if x[-1]["w"][-1] == "," else 0) for x in c)
+                if best is None or cost < best[0]: best = (cost, c)
+            if best and n > size(s)/20+1: break
+        R += best[1] if best else [s]
+    return R
 def canvas(): return Image.new("RGBA", (W, H), (0, 0, 0, 0))
 def text(im, xy, t, f, fill, anchor="mm", blur=9, op=190):
     b = f.getbbox(t, anchor=anchor); p = 36; sh = Image.new("L", (int(b[2]-b[0]+2*p), int(b[3]-b[1]+2*p)), 0); ImageDraw.Draw(sh).text((p-b[0], p-b[1]+3), t, font=f, fill=op, anchor=anchor); sh = sh.filter(ImageFilter.GaussianBlur(blur)).point(lambda v: min(255, int(v*1.5)))
@@ -36,11 +59,7 @@ for vi, v in enumerate(SPEC["videos"], 1):
     # captions
     caps = []
     for k in order:
-        g = []
-        for w in seq[k]["words"]:
-            g.append(w); n = len(" ".join(x["w"] for x in g))
-            if n >= 17 or w["w"][-1] in ".?!:" or (w["w"][-1] in ",”" and n > 9): caps.append((k, g)); g = []
-        if g: caps.append((k, g))
+        for g in groups(seq[k]["words"]): caps.append((k, g))
     for i, (k, g) in enumerate(caps):
         end = min(g[-1]["e"]+.35, caps[i+1][1][0]["s"]-.03 if i+1 < len(caps) else 1e9)
         if k in ("end", "hook"): continue

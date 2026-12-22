@@ -36,7 +36,7 @@ Answer one question a customer really asks. One short sentence per scene. Pauses
 
 Check every factual claim against a primary source (government, standards body, manufacturer), and keep the links in the campaign README. Say "can", not "will". If you couldn't open a source, tell the user.
 
-Decide who draws each scene. Use `"footage": "ai"` for places, weather, water and movement. Use `"footage": "c++"` for the end card and anything that must be exact: measurements, diagrams, comparisons, numbers. The AI will happily change those.
+Decide who draws each scene. Use `"footage": "ai"` for places, weather, water and movement. Use `"footage": "c++"` for the end card and anything that must be exact: measurements, diagrams, comparisons, numbers, and overview shots that point at things (`rings`). The AI will happily change those.
 
 Write `spec.json` (all fields are in `references/spec.md`), then test the pacing for free. The stills don't need to exist yet, only the logo:
 
@@ -101,9 +101,19 @@ BT check  <campaign> 1
 
 (Clip paths are relative to where you run the command. `finish` can take a few minutes, so run it in the background. With no `--clip` it makes an all-C++ version, silent if there is no voice yet; `check` then reports the missing sound, as it should.)
 
-In the sheet, the guide is above and the AI clip below. Look for objects that change shape or vanish, water going the wrong way, extra cuts, or a picture that contradicts its line. A wrong picture in a teaching video is a wrong fact. For a bad shot, the cheapest fix comes first:
+In the sheet, the guide is above and the AI clip below. Look for objects that change shape or vanish, water going the wrong way, extra cuts, or a picture that contradicts its line. A wrong picture in a teaching video is a wrong fact. 
 
-1. Set that scene to `"footage": "c++"`, then run `plan` and `guide` again. This regroups the AI clips, so it only suits scenes at the start or end of a clip; otherwise use 2.
+**Build the final from the best take of every scene.** No single source wins everywhere. In our first video the agency picked C++ for the house cutaway with glowing rings on the wet spots, and Happy Wan for the leak under the slab; Muse was strongest on rain and pouring water. Go scene by scene, choose, and swap takes in with `--take`, giving the seconds to use from that file:
+
+```
+BT finish <campaign> 1 --clip A=build/A.mp4 --take xray=c++ --take slab=build/wan.mp4:12.6-15.0
+```
+
+Always show the user a complete video from the first line to the end card, not loose sections. If some sections aren't generated yet, fill them with C++ and say which.
+
+For a bad shot, the cheapest fix comes first:
+
+1. `--take <scene>=c++`, or a take from another clip you already have.
 2. Re-roll just that scene as its own short clip.
 3. Re-roll the whole clip with a clearer `action`.
 

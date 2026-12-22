@@ -7,12 +7,12 @@ It's the desert.
 It barely rains.
 
 3
-00:00:02,843 --> 00:00:04,063
-So can mold even grow
+00:00:02,843 --> 00:00:03,854
+So can mold even
 
 4
-00:00:04,073 --> 00:00:05,094
-in Las Vegas?
+00:00:03,864 --> 00:00:05,094
+grow in Las Vegas?
 
 5
 00:00:05,479 --> 00:00:05,783
@@ -39,28 +39,28 @@ And a dry city still
 has plenty of those.
 
 11
-00:00:12,701 --> 00:00:13,782
-A pipe leaking under
+00:00:12,701 --> 00:00:13,585
+A pipe leaking
 
 12
-00:00:13,792 --> 00:00:14,569
-your floor.
+00:00:13,595 --> 00:00:14,569
+under your floor.
 
 13
-00:00:15,112 --> 00:00:16,356
-An AC drain that backs
+00:00:15,112 --> 00:00:16,031
+An AC drain that
 
 14
-00:00:16,366 --> 00:00:17,352
-up in July.
+00:00:16,041 --> 00:00:17,352
+backs up in July.
 
 15
-00:00:17,868 --> 00:00:19,239
-A swamp cooler dripping
+00:00:17,868 --> 00:00:18,868
+A swamp cooler
 
 16
-00:00:19,249 --> 00:00:20,015
-on the roof.
+00:00:18,878 --> 00:00:20,015
+dripping on the roof.
 
 17
 00:00:20,535 --> 00:00:21,814
@@ -71,12 +71,12 @@ Or one monsoon storm
 that finds a crack.
 
 19
-00:00:23,355 --> 00:00:24,366
-Outside, that water
+00:00:23,355 --> 00:00:24,052
+Outside, that
 
 20
-00:00:24,377 --> 00:00:25,374
-dries fast.
+00:00:24,063 --> 00:00:25,374
+water dries fast.
 
 21
 00:00:25,665 --> 00:00:26,897
@@ -99,49 +99,45 @@ right on the paper
 in your drywall.
 
 26
-00:00:31,907 --> 00:00:32,676
-You might not see
+00:00:31,907 --> 00:00:33,001
+You might not see it.
 
 27
-00:00:32,686 --> 00:00:33,001
-it.
-
-28
 00:00:33,010 --> 00:00:33,953
 But a musty smell
 
-29
+28
 00:00:33,963 --> 00:00:34,843
 can be a clue.
 
-30
+29
 00:00:35,495 --> 00:00:36,597
 So find the water.
 
-31
+30
 00:00:36,727 --> 00:00:37,434
 Fix it.
 
+31
+00:00:37,608 --> 00:00:38,446
+And dry it out
+
 32
-00:00:37,608 --> 00:00:38,772
-And dry it out within
+00:00:38,456 --> 00:00:39,294
+within twenty-four
 
 33
-00:00:38,782 --> 00:00:39,839
-twenty-four to forty-eight
+00:00:39,304 --> 00:00:40,417
+to forty-eight hours.
 
 34
-00:00:39,849 --> 00:00:40,417
-hours.
-
-35
 00:00:41,224 --> 00:00:41,887
 Dry city.
 
-36
+35
 00:00:41,897 --> 00:00:42,433
 Wet wall.
 
-37
+36
 00:00:42,443 --> 00:00:43,464
 That's all it takes.

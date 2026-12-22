@@ -6,7 +6,8 @@
   bt.py plan   <campaign> <video#>                timings, captions, labels, .srt
   bt.py guide  <campaign> <video#> [--max 30]     caption-free guide clip(s) + reference stills + prompt for the AI video model
   bt.py sheet  <campaign> <video#> [clip.mp4 A]   contact sheet: guide, or guide (top) against an AI clip (bottom)
-  bt.py finish <campaign> <video#> [--clip A=clip.mp4[:cut,cut,..]] ...   final MP4. Without --clip, all C++
+  bt.py finish <campaign> <video#> [--clip A=clip.mp4[:cut,cut,..]] ... [--take scene=other.mp4:12.6-15.0] [--take scene=c++] ...
+                                                  final MP4. Without --clip, all C++. --take swaps in a better take of one scene
   bt.py check  <campaign> <video#>                size, length, sound level, black frames, one-frame flashes, contact sheet
 
 spec.json is described in references/spec.md."""
@@ -202,8 +203,8 @@ def render(j, P, a, b, w, dst, crf=16):
     L = []
     for sc, q in zip(j.v["scenes"], P["seq"]):
         if q["start"]+q["frames"] <= a or q["start"] >= b: L.append(None); continue
-        c0, c1 = sc.get("camera", [[.5, .5, 1.04], [.5, .5, 1.16]]); r = sc.get("reveal", {}); x, y = r.get("at", (.5, .5)); r0, r1 = r.get("when", (.15, .85)); D = sc.get("drips", [])
-        L.append(" ".join(map(str, [q["start"], q["frames"], raw(j, sc["image"]), raw(j, sc["after"]) if sc.get("after") else "-", raw(j, sc["depth"], True) if sc.get("depth") else "-", *c0, *c1, sc.get("ease", "smooth"), r.get("type", "fade"), x, y, r0, r1, sc.get("rain", 0), sc.get("parallax", .04), len(D), *[v for d in D for v in d]])))
+        c0, c1 = sc.get("camera", [[.5, .5, 1.04], [.5, .5, 1.16]]); r = sc.get("reveal", {}); x, y = r.get("at", (.5, .5)); r0, r1 = r.get("when", (.15, .85)); D = sc.get("drips", []); G = sc.get("rings", []) if w == W else []      # rings only in finished C++ scenes: an AI model would copy them
+        L.append(" ".join(map(str, [q["start"], q["frames"], raw(j, sc["image"]), raw(j, sc["after"]) if sc.get("after") else "-", raw(j, sc["depth"], True) if sc.get("depth") else "-", *c0, *c1, sc.get("ease", "smooth"), r.get("type", "fade"), x, y, r0, r1, sc.get("rain", 0), sc.get("parallax", .04), len(D), *[v for d in D for v in d], len(G), *[v for g in G for v in g]])))
     sh = j.D/f"{pathlib.Path(dst).stem}.txt"; sh.write_text("\n".join(x for x in L if x)+"\n"); h = w*16//9
     e = subprocess.Popen([str(exe), str(sh), str(w), str(h), str(a), str(b)], stdout=subprocess.PIPE)
     run("ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", FPS, "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-c:v", "libx264", "-preset", "ultrafast" if crf < 14 else "fast", "-crf", crf, "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", dst, stdin=e.stdout)
@@ -294,8 +295,10 @@ def audio(j, P):
     g += f",asplit=2[vo][key];{''.join(fx)}amix={len(fx)}:normalize=0[fx];[fx][key]sidechaincompress=threshold=.03:ratio=3.5:attack=20:release=350[fd];[vo][fd]amix=2:normalize=0" if fx else ""
     run("ffmpeg", "-v", "error", "-y", *inp, "-filter_complex", g+f",apad,atrim=0:{T:.3f},loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[o]", "-map", "[o]", "-c:a", "pcm_s16le", j.D/"mix.wav"); return j.D/"mix.wav"
 
-def finish(j, clips):
-    P = j.plan(); given = {}
+def finish(j, clips, takes=()):
+    P = j.plan(); given = {}; pick = {}
+    for t in takes:
+        m = re.fullmatch(r"([^=]+)=(?:c\+\+|(.+):([\d.]+)-([\d.]+))", t) or die(f"--take should look like slab=clip.mp4:12.6-15.0 or slab=c++, not {t}"); m[1] in [q["id"] for q in P["seq"]] or die(f"no scene called {m[1]}"); pick[m[1]] = (m[2], float(m[3]), float(m[4])) if m[2] else None
     for c in clips:
         m = re.fullmatch(r"([A-Z])=(.+?)(?::([\d.,]+))?", c) or die(f"--clip should look like A=clip.mp4, not {c}"); given[m[1]] = (m[2], [float(x) for x in m[3].split(",")] if m[3] else None)
     C = json.load(open(j.D/"chunks.json")) if given else []; parts, i = [], 0
@@ -308,6 +311,12 @@ def finish(j, clips):
             clip, g = given[chr(65+k)]; p = j.D/f"part-{i}.mp4"; print("AI clip", chr(65+k)); retime(clip, [P["seq"][x]["t0"]-q["t0"] for x in C[k]]+[P["seq"][C[k][-1]]["t1"]-q["t0"]], p, g)
             i = C[k][-1]+1
         parts.append(p)
+    for i, q in enumerate(P["seq"]):                         # best take per scene: laid over the assembled video
+        if q["id"] not in pick: continue
+        p = j.D/f"take-{i}.mp4"; t = pick[q["id"]]; print("take for", q["id"], t or "C++")
+        if t: r = q["frames"]/FPS/(t[2]-t[1]); print(f"  speed x{1/r:.2f}"); run("ffmpeg", "-v", "error", "-y", "-i", t[0], "-vf", f"trim={t[1]}:{t[2]},setpts=(PTS-STARTPTS)*{r:.6f},fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},tpad=stop_mode=clone:stop_duration=0.5,trim=end_frame={q['frames']}", "-an", "-c:v", "libx264", "-crf", 10, "-preset", "ultrafast", "-pix_fmt", "yuv420p", p)
+        else: render(j, P, q["start"], q["start"]+q["frames"], W, p, 12)
+        pick[q["id"]] = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(p), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     ov = P["ov"]; wav = audio(j, P); T = P["total"]/FPS; cache = {}
     dst = j.R/f"out/{j.v['id']}.mp4"; tmp = j.D/"final.mp4"; (j.D/"parts.txt").write_text("".join(f"file '{p}'\n" for p in parts))
     a = subprocess.Popen(["ffmpeg", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(j.D/"parts.txt"), "-vf", f"fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
@@ -318,6 +327,8 @@ def finish(j, clips):
         if len(r) < W*H*3:
             if P["total"]-f > 2 or last is None: die(f"footage ran out at frame {f} of {P['total']}")
             r = last
+        q = next(q for q in P["seq"] if q["start"] <= f < q["start"]+q["frames"])
+        if q["id"] in pick: r = pick[q["id"]].stdout.read(W*H*3); len(r) == W*H*3 or die(f"the take for {q['id']} is too short")
         last = r; im = np.frombuffer(r, np.uint8).reshape(H, W, 3).copy(); t = f/FPS
         for o in ov:
             if not o["a"]-1e-6 <= t < o["b"]-1e-6: continue
@@ -356,6 +367,6 @@ if __name__ == "__main__":
     elif cmd == "plan": plan(j)
     elif cmd == "guide": guide(j, float(r[r.index("--max")+1]) if "--max" in r else 30)
     elif cmd == "sheet": sheet(j, r[0] if r else None, r[1] if len(r) > 1 else "A")
-    elif cmd == "finish": finish(j, [r[i+1] for i, x in enumerate(r) if x == "--clip"])
+    elif cmd == "finish": finish(j, [r[i+1] for i, x in enumerate(r) if x == "--clip"], [r[i+1] for i, x in enumerate(r) if x == "--take"])
     elif cmd == "check": check(j)
     else: sys.exit(__doc__)

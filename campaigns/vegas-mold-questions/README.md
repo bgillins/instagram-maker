@@ -3,9 +3,19 @@
 For Quality First Restorations. **Status: rendered. Not sent to the client yet.**
 
 - `out/01-can-mold-grow-in-vegas.mp4` (46 s) and `out/02-is-this-black-mold.mp4` (53 s), 1080x1920, 30 fps, with matching `.srt` files.
-- Every scene is AI-made (Higgsfield stills) and animated in C++. A label says so on screen the whole time. **Turn on the platform's AI-content label when posting.**
+- Every scene is AI-made: Higgsfield stills animated in C++, plus AI video clips in video 1. A label says so on screen the whole time. **Turn on the platform's AI-content label when posting.**
 
 ## Video 1: Can mold grow in Vegas?
+
+The final uses the best take of each scene:
+
+| Scenes | Source |
+|---|---|
+| 1, 2 (house, into the wall), 6 (swamp cooler), 7 (monsoon) | Muse, `assets/clips/01-muse.mp4` |
+| 4 (leak under the slab) | Happy Wan, `assets/clips/01-wan.mp4` |
+| 3 (house with the glowing blue rings), 5 (attic), 8 to 12 | C++ |
+
+To swap a scene, render the C++ scenes without captions, list the takes in a `takes.json`, run `tools/bestof.py 1 takes.json best.mp4`, then `tools/dress.py 1 best.mp4 out/01-can-mold-grow-in-vegas.mp4`.
 
 | # | Picture | Voiceover |
 |---|---|---|

@@ -18,7 +18,7 @@ for i in range(round(dur*30)):
     if len(r) < W*H*3: break
     im = np.frombuffer(r, np.uint8).reshape(H, W, 3).copy(); t = t0+i/30
     for f, w, h, x, y, s, e, fi, fo, dy in ov:
-        if not s <= t < e: continue
+        if not s-.001 <= t < e-.001: continue
         al = (sm((t-s+.017)/fi) if fi else 1)*(1-sm((t-e+fo)/fo) if fo else 1); y += int(dy*(1-(sm((t-s)/fi) if fi else 1))); p = spr(f, w, h); k = p[..., 3:]/255*al; z = im[y:y+h, x:x+w]; im[y:y+h, x:x+w] = (z+(p[..., :3]-z)*k+.5).astype(np.uint8)
     b.stdin.write(im.tobytes())
 b.stdin.close(); b.wait(); a.kill(); print(out, round(dur, 2), "s")

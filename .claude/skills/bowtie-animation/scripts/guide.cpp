@@ -43,7 +43,7 @@ static F rnd(int a, int b = 0, int c = 0) { return (hs((uint32_t)a * 73856093u ^
 static F vn(F x, F y) { int a = (int)floorf(x), b = (int)floorf(y); F u = ss(0, 1, x - a), v = ss(0, 1, y - b); return mix(mix(rnd(a, b), rnd(a + 1, b), u), mix(rnd(a, b + 1), rnd(a + 1, b + 1), u), v); }
 static F fbm(F x, F y) { return .5f * vn(x, y) + .27f * vn(x * 2.1f, y * 2.1f) + .15f * vn(x * 4.3f, y * 4.3f) + .08f * vn(x * 9, y * 9); }
 
-struct Shot { int start, n; string a, b, z; F c0[3], c1[3]; string ease, reveal; F rx, ry, r0, r1; F rain, par; vector<F> drips; };
+struct Shot { int start, n; string a, b, z; F c0[3], c1[3]; string ease, reveal; F rx, ry, r0, r1; F rain, par; vector<F> drips, rings; };
 struct Cam { F cx, cy, z, k; const Img* D;
     F q(F u, F v) const { return z * (1 + k * ((D ? mono(D, u, v) : .5f) - .5f)); }
     void inv(F X, F Y, F& u, F& v) const { u = cx; v = cy; for (int i = 0; i < (D ? 5 : 1); i++) { F s = q(u, v); u = cx + (X - .5f) / s; v = cy + (Y - .5f) / s; } }
@@ -52,7 +52,7 @@ struct Cam { F cx, cy, z, k; const Img* D;
 int main(int c, char** a) {
     if (c < 6) { fprintf(stderr, "guide shots.txt W H first end\n"); return 1; }
     const int W = atoi(a[2]), H = atoi(a[3]), f0 = atoi(a[4]), f1 = atoi(a[5]); vector<Shot> S; std::ifstream in(a[1]); string l;
-    while (std::getline(in, l)) { if (l.empty()) continue; std::istringstream s(l); Shot x; int nd; s >> x.start >> x.n >> x.a >> x.b >> x.z; for (F& q : x.c0) s >> q; for (F& q : x.c1) s >> q; s >> x.ease >> x.reveal >> x.rx >> x.ry >> x.r0 >> x.r1 >> x.rain >> x.par >> nd; x.drips.resize(nd * 3); for (F& q : x.drips) s >> q; if (!s) { fprintf(stderr, "bad shot line: %s\n", l.c_str()); return 1; } S.push_back(x); }
+    while (std::getline(in, l)) { if (l.empty()) continue; std::istringstream s(l); Shot x; int nd; s >> x.start >> x.n >> x.a >> x.b >> x.z; for (F& q : x.c0) s >> q; for (F& q : x.c1) s >> q; s >> x.ease >> x.reveal >> x.rx >> x.ry >> x.r0 >> x.r1 >> x.rain >> x.par >> nd; x.drips.resize(nd * 3); for (F& q : x.drips) s >> q; s >> nd; x.rings.resize(nd * 3); for (F& q : x.rings) s >> q; if (!s) { fprintf(stderr, "bad shot line: %s\n", l.c_str()); return 1; } S.push_back(x); }
     static const F J4[4][2] = {{.125f, .375f}, {.625f, .125f}, {.375f, .875f}, {.875f, .625f}}, J2[2][2] = {{.25f, .25f}, {.75f, .75f}}; const int NJ = W >= 1080 ? 4 : 2; const F(*J)[2] = NJ == 4 ? J4 : J2;
     const int NT = std::max(1u, std::thread::hardware_concurrency()); vector<V> B(W * H); vector<uint8_t> O(W * H * 3);
     for (int f = f0; f < f1; f++) {
@@ -69,6 +69,11 @@ int main(int c, char** a) {
         auto dab = [&](F X, F Y, F X2, F Y2, F w, F al) { F dx = X2 - X, dy = Y2 - Y, L = dx * dx + dy * dy + 1e-6f; for (int y = std::max(0, (int)(std::min(Y, Y2) - w - 1)); y <= std::min(H - 1, (int)(std::max(Y, Y2) + w + 1)); y++) for (int x = std::max(0, (int)(std::min(X, X2) - w - 1)); x <= std::min(W - 1, (int)(std::max(X, X2) + w + 1)); x++) { F h = cl(((x - X) * dx + (y - Y) * dy) / L), d = hypotf(x - X - dx * h, y - Y - dy * h), k = al * cl(w - d + .5f); if (k > 0) B[y * W + x] = mix(B[y * W + x], V{.86f, .91f, .95f}, k); } };
         for (size_t i = 0; i + 2 < s->drips.size(); i += 3) for (int n = 0; n < 5; n++) { F q = t * 1.5f + n / 5.f + i * .13f, h = q - floorf(q), X, Y, X2, Y2; C.fwd(s->drips[i] + (rnd((int)q, n) - .5f) * .012f, s->drips[i + 1], X, Y); C.fwd(s->drips[i], s->drips[i + 2], X2, Y2); F yy = mix(Y, Y2, h * h) * H; dab(X * W, yy, X * W, yy + (.004f + .016f * h) * H, W / 640.f, .5f); }
         if (s->rain > 0) for (int i = 0; i < 420 * s->rain; i++) { F z = rnd(i, 3), sp = 1.6f + z, q = t * sp + rnd(i, 1), h = q - floorf(q), X = rnd(i, (int)q) * 1.1f, Y = h * 1.2f - .1f; dab(X * W, Y * H, (X - .012f) * W, (Y + .03f + .03f * z) * H, W / 1300.f * (1 + z), .13f + .2f * z); }
+        // glowing "look here" rings that pop on, then pulse
+        for (size_t i = 0; i + 2 < s->rings.size(); i += 3) { F age = t - s->rings[i + 2] * s->n / 30.f, X, Y; if (age <= 0) continue; C.fwd(s->rings[i], s->rings[i + 1], X, Y); X *= W; Y *= H;
+            F on = ss(0, .22f, age), R = W * .062f * (on + .18f * sinf(on * 3.14159f)), ph = age / 1.25f - floorf(age / 1.25f), R2 = R * (1 + 1.1f * ph); V blue{.35f, .68f, 1.f};
+            int m = (int)(R * 2.6f) + 2; for (int y = std::max(0, (int)Y - m); y <= std::min(H - 1, (int)Y + m); y++) for (int x = std::max(0, (int)X - m); x <= std::min(W - 1, (int)X + m); x++) { F d = hypotf(x - X, y - Y), w = W * .0035f;
+                F k = .95f * expf(-powf((d - R) / w, 2)) + .4f * expf(-powf((d - R) / (w * 4), 2)) + (d < R ? .2f + .15f * d / R : 0) + .6f * (1 - ph) * expf(-powf((d - R2) / (w * .8f), 2)) + expf(-powf(d / (W * .007f), 2)); V& p = B[y * W + x]; k = cl(k * on); p = mix(p, mix(blue, V{1, 1, 1}, .35f * k), k); } }
         for (int i = 0; i < W * H; i++) { V v = B[i]; if (!std::isfinite(v.r + v.g + v.b)) bad = true; O[i * 3] = (uint8_t)(cl(v.r) * 255 + .5f); O[i * 3 + 1] = (uint8_t)(cl(v.g) * 255 + .5f); O[i * 3 + 2] = (uint8_t)(cl(v.b) * 255 + .5f); }
         if (bad) { fprintf(stderr, "INVALID pixels in frame %d\n", f); return 2; }
         if (fwrite(O.data(), 1, O.size(), stdout) != O.size()) return 1;
