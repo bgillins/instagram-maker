@@ -28,7 +28,7 @@ for vi, v in enumerate(SPEC["videos"], 1):
         seq[sc["id"]] = dict(id=sc["id"], vo=h, start=f, frames=n, vo_at=t0+a, t0=t0, t1=(f+n)/FPS, words=[dict(w=w["w"].replace("'black", "“black").replace("mold,'", "mold,”"), s=w["s"]+t0+a, e=w["e"]+t0+a) for w in j["words"]]); order.append(sc["id"]); f += n
     tot = f/FPS; (D/"shots.txt").write_text("".join(f"{k} {seq[k]['start']} {seq[k]['frames']}\n" for k in order)); json.dump(dict(fps=FPS, total=f, seq=[seq[k] for k in order]), open(D/"shots.json", "w"), indent=1); LS = []
     def put(im, a, b, fi=.18, fo=.15, dy=0):
-        bb = im.getbbox(); c = im.crop(bb); n = f"{len(LS):03d}.rgba"; (D/"ov"/n).write_bytes(c.tobytes()); LS.append(f"{n} {c.width} {c.height} {bb[0]} {bb[1]} {a:.4f} {b-.01:.4f} {fi} {fo} {dy}")
+        bb = im.getbbox(); c = im.crop(bb); n = f"{len(LS):03d}.rgba"; (D/"ov"/n).write_bytes(c.tobytes()); LS.append(f"{n} {c.width} {c.height} {bb[0]} {bb[1]} {a:.4f} {b:.4f} {fi} {fo} {dy}")
     def at(k, word, nth=0): return [w for w in seq[k]["words"] if word in w["w"].lower()][nth]["s"]
     S = lambda k: (seq[k]["t0"], seq[k]["t1"])
     # permanent disclosure
