@@ -156,7 +156,7 @@ def plan(j):
             put(im, g[wi]["s"]-.03, g[wi+1]["s"]-.03 if wi+1 < len(g) else end, 0)
     ts = lambda x: f"{int(x//3600):02d}:{int(x//60%60):02d}:{int(x%60):02d},{int(x*1000%1000):03d}"; (j.R/"out").mkdir(exist_ok=True)
     (j.R/f"out/{j.v['id']}.srt").write_text("\n".join(f"{i}\n{ts(g[0]['s'])} --> {ts(min(g[-1]['e']+.15, caps[i][1][0]['s']-.01 if i < len(caps) else 1e9))}\n{' '.join(w['w'] for w in g)}\n" for i, (_, g) in enumerate(caps, 1)))
-    im = canvas(); pill(im, 1600, B.get("disclosure", "Illustration. AI-generated scenes, animated."), 23, INK+(130,), (225, 230, 238)); put(im, 0, tot, 0)
+    if B.get("disclosure"): im = canvas(); pill(im, 1600, B["disclosure"], 23, INK+(130,), (225, 230, 238)); put(im, 0, tot, 0)
     for sc, q in zip(S, seq):
         a, b = q["t0"], q["t1"]; name = sc["id"]
         if sc.get("title"):

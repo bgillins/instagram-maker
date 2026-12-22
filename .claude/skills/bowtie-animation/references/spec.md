@@ -32,7 +32,7 @@ One file per campaign; it can hold several videos (video 1, video 2, ...). Paths
 }
 ```
 
-`brand.accent` colors number badges and alerts, `ink` the end-card text, `highlight` the spoken words. `logo` is optional. `disclosure` (optional) replaces the small line "Illustration. AI-generated scenes, animated." A top-level `avoid` replaces the last line of the AI prompt.
+`brand.accent` colors number badges and alerts, `ink` the end-card text, `highlight` the spoken words. `logo` is optional. `disclosure` (optional) adds a small line of your own text on screen for the whole video; there is none by default. A top-level `avoid` replaces the last line of the AI prompt.
 
 ## Scene fields
 

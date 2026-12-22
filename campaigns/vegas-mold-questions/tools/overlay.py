@@ -54,8 +54,6 @@ for vi, v in enumerate(SPEC["videos"], 1):
         bb = im.getbbox(); c = im.crop(bb); n = f"{len(LS):03d}.rgba"; (D/"ov"/n).write_bytes(c.tobytes()); LS.append(f"{n} {c.width} {c.height} {bb[0]} {bb[1]} {a:.4f} {b:.4f} {fi} {fo} {dy}")
     def at(k, word, nth=0): return [w for w in seq[k]["words"] if word in w["w"].lower()][nth]["s"]
     S = lambda k: (seq[k]["t0"], seq[k]["t1"])
-    # permanent disclosure
-    im = canvas(); pill(im, 1600, "Illustration. AI-generated scenes, animated.", 23, INK+(130,), (225, 230, 238)); put(im, 0, tot, 0, 0)
     # captions
     caps = []
     for k in order:

@@ -127,7 +127,7 @@ Send the MP4 and `.srt`. Say plainly what is AI footage, what flaws remain, what
 
 ## Rules that protect the client
 
-- Every video carries one small line, "Illustration. AI-generated scenes, animated." Never use the word "Dramatization"; the agency decided against it. Remind the user to turn on the platform's AI-content label.
+- No "Illustration" or "Dramatization" tag on the video; the agency decided against both. Remind the user to turn on the platform's AI-content label instead.
 - No competitor names, and no price, warranty, lifespan, insurance or health promises unless the client has them in writing.
 - Copy the phone number, website and license from the client's profile, and put the license on the end card where the state requires it.
 - No realistic fakes of real people, and never present AI footage as the client's own job or a real before/after.

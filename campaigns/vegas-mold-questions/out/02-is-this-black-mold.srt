@@ -7,165 +7,153 @@ Is this black mold?
 Honest answer?
 
 3
-00:00:03,165 --> 00:00:03,933
-You can't tell by
+00:00:03,165 --> 00:00:04,444
+You can't tell by looking.
 
 4
-00:00:03,943 --> 00:00:04,444
-looking.
-
-5
 00:00:04,454 --> 00:00:05,463
 And neither can we.
 
+5
+00:00:05,999 --> 00:00:06,698
+When people say
+
 6
-00:00:05,999 --> 00:00:07,104
-When people say “black
+00:00:06,708 --> 00:00:08,068
+“black mold,” they
 
 7
-00:00:07,114 --> 00:00:08,416
-mold,” they usually
+00:00:08,078 --> 00:00:09,447
+usually mean one kind:
 
 8
-00:00:08,426 --> 00:00:09,447
-mean one kind:
-
-9
 00:00:09,471 --> 00:00:10,666
 Stachybotrys.
 
-10
+9
 00:00:11,468 --> 00:00:12,674
 It's greenish black,
 
-11
+10
 00:00:12,768 --> 00:00:13,942
 and it needs constant
 
-12
+11
 00:00:13,952 --> 00:00:14,927
 moisture to grow.
 
-13
+12
 00:00:15,458 --> 00:00:16,296
 But plenty of other
 
-14
+13
 00:00:16,306 --> 00:00:17,477
 molds look dark too.
 
+14
+00:00:18,221 --> 00:00:18,756
+And here's what
+
 15
-00:00:18,221 --> 00:00:19,291
-And here's what surprises
+00:00:18,766 --> 00:00:19,880
+surprises people.
 
 16
-00:00:19,301 --> 00:00:19,880
-people.
+00:00:20,171 --> 00:00:21,473
+The CDC says you
 
 17
-00:00:20,171 --> 00:00:21,740
-The CDC says you don't
+00:00:21,483 --> 00:00:22,193
+don't need to know
 
 18
-00:00:21,750 --> 00:00:22,402
-need to know which
+00:00:22,203 --> 00:00:23,352
+which kind it is.
 
 19
-00:00:22,412 --> 00:00:23,352
-kind it is.
+00:00:23,480 --> 00:00:24,768
+Treat them all the same.
 
 20
-00:00:23,480 --> 00:00:24,190
-Treat them all the
-
-21
-00:00:24,200 --> 00:00:24,768
-same.
-
-22
 00:00:25,379 --> 00:00:26,461
 Any mold can bother
 
-23
+21
 00:00:26,471 --> 00:00:27,236
 some people,
 
+22
+00:00:27,295 --> 00:00:28,121
+especially with
+
+23
+00:00:28,131 --> 00:00:29,419
+allergies or asthma.
+
 24
-00:00:27,295 --> 00:00:28,655
-especially with allergies
-
-25
-00:00:28,665 --> 00:00:29,419
-or asthma.
-
-26
 00:00:29,958 --> 00:00:30,923
 So forget the color.
 
-27
+25
 00:00:30,933 --> 00:00:32,117
 Ask two questions.
 
-28
+26
 00:00:32,176 --> 00:00:32,897
 Where's the water
 
-29
+27
 00:00:32,907 --> 00:00:33,640
 coming from?
 
-30
+28
 00:00:33,650 --> 00:00:34,682
 And how big is it?
 
-31
+29
 00:00:35,201 --> 00:00:36,027
 Under about three
 
-32
+30
 00:00:36,037 --> 00:00:37,072
 feet by three feet,
 
-33
+31
 00:00:37,082 --> 00:00:38,430
 the EPA says you can
 
-34
+32
 00:00:38,440 --> 00:00:39,925
 often clean it yourself.
 
-35
+33
 00:00:40,286 --> 00:00:41,170
 Bigger than that,
 
-36
+34
 00:00:41,180 --> 00:00:42,177
 call a pro.
 
-37
-00:00:42,879 --> 00:00:43,938
-Just don't paint over
+35
+00:00:42,879 --> 00:00:44,170
+Just don't paint over it.
 
-38
-00:00:43,948 --> 00:00:44,170
-it.
-
-39
+36
 00:00:44,180 --> 00:00:45,247
 That only hides it.
 
-40
+37
 00:00:46,358 --> 00:00:47,114
 Black, green,
 
-41
+38
 00:00:47,124 --> 00:00:47,762
 or white:
 
-42
+39
 00:00:47,937 --> 00:00:48,751
 fix the water,
 
-43
+40
 00:00:48,761 --> 00:00:49,852
 and remove the mold.

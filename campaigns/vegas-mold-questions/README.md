@@ -3,7 +3,7 @@
 For Quality First Restorations. **Status: rendered. Not sent to the client yet.**
 
 - `out/01-can-mold-grow-in-vegas.mp4` (46 s) and `out/02-is-this-black-mold.mp4` (53 s), 1080x1920, 30 fps, with matching `.srt` files.
-- Every scene is AI-made: Higgsfield stills animated in C++, plus AI video clips in video 1. A label says so on screen the whole time. **Turn on the platform's AI-content label when posting.**
+- Every scene is AI-made: Higgsfield stills animated in C++, plus AI video clips in both videos. There is no on-screen tag (agency decision). **Turn on the platform's AI-content label when posting.**
 
 ## Video 1: Can mold grow in Vegas?
 
@@ -74,6 +74,12 @@ Left out on purpose: "toxic", "deadly", any illness promise, how common mold is 
 - [ ] Source links opened once
 - [ ] Someone listens to the full audio
 - [ ] AI-content label on
+
+## Video 2 sources
+
+- Muse Video 2.0 (28 credits, Dec 2026, `assets/clips/02-muse-a.mp4` and `02-muse-b.mp4`): closet corner, phone shot, dive, spread on drywall, living room, two questions, paint roller.
+- C++ engine: three samples, merge, 3 ft square (size must be exact), end card.
+- Captions for posting: `captions.md`.
 
 ## Rebuild
 

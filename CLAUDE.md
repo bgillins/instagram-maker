@@ -60,7 +60,7 @@ A comment sent to Claude on the artifact wakes the session that published it.
 ## Compliance (every client, every video)
 
 - No competitor names. Compare product *types*, and say "can", not "will". Don't make claims we can't back up.
-- Label AI scenes and animations "Illustration". Don't use the word "Dramatization" (agency decision, Dec 2026). Label before/after shots for what they really show.
+- Don't put an "Illustration" or "Dramatization" tag on videos (agency decision, Dec 2026). Use the platform's AI-content label instead. Label before/after shots for what they really show.
 - Put the contractor license on every end card where the state requires it (Nevada: NV license number).
 - No warranty, lifespan or price claims unless the client has written terms.
 - Turn on the platform's AI-content label for any video with AI footage.

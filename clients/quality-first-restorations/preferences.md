@@ -10,7 +10,7 @@ Newest first. Before each month's scripts, read this file and pull new feedback 
 - Rule: animate photoreal stills in C++ (`campaigns/vegas-mold-questions/engine`) for this client; don't start a long 3D render without asking.
 - Agency liked the Muse AI-video test ("pretty dang good"). Rule for the next videos: C++ guide first, then Muse for the footage (skill `bowtie-animation`).
 - Agency picked the best take of each scene for video 1: C++ for the house with the glowing blue rings, Happy Wan for the leak under the foundation, Muse for most other scenes (two sections, 38 credits in all). Rule: make each AI video in sections, compare takes scene by scene, and always show the full video start to finish.
-- Agency: never put the word "Dramatization" on the videos.
+- Agency: no "Illustration" or "Dramatization" tag on the videos. Use the platform's AI-content label when posting.
 
 ## 2026-12: How long does it take for mold to grow? (1 video)
 
