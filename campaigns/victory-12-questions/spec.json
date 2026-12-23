@@ -1,0 +1,821 @@
+{
+ "voice": {
+  "id": "cjVigY5qzO86Huf0OWal",
+  "model": "eleven_multilingual_v2"
+ },
+ "brand": {
+  "name": "Victory Painting",
+  "phone": "(702) 755-9034",
+  "site": "victorypaintingvegas.com",
+  "legal": "Victory Painting  |  NV Lic. NSCB #0089288  |  Licensed, bonded, insured",
+  "logo": "assets/brand/logo.png",
+  "accent": "#0B4FB3",
+  "ink": "#0F172A",
+  "highlight": "#F4C400"
+ },
+ "avoid": "No faces. Hands only where the shot asks for them, natural and in work gloves. No text, no captions, no logos, no numbers, no glowing effects.",
+ "videos": [
+  {
+   "id": "01-why-wood-trim-peels-first",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "Why does wood trim peel before the walls?",
+     "image": "01-hook.jpg",
+     "action": "Roof corner of a stucco house. Loose curls of white paint tremble on the wood fascia in a light breeze and one flake drops. The stucco stays still. Slow push toward the fascia.",
+     "title": [
+      "Why does wood trim",
+      "peel first?"
+     ]
+    },
+    {
+     "id": "moves",
+     "vo": "Wood swells and shrinks as its moisture changes.",
+     "image": "01-moves.jpg",
+     "action": "Macro of wood grain. The light warms and moves across it; the fine checks in the grain open by a hair. Locked camera."
+    },
+    {
+     "id": "crack",
+     "vo": "Paint that can't keep up cracks at the joints.",
+     "image": "01-crack.jpg",
+     "action": "The hairline crack in the paint slowly lengthens along the joint. The boards keep their shape."
+    },
+    {
+     "id": "water",
+     "vo": "Water slips in and soaks the end grain.",
+     "image": "01-water.jpg",
+     "action": "Rain runs off the tile edge, beads on the board end and soaks in; the bare end grain darkens."
+    },
+    {
+     "id": "letgo",
+     "vo": "Then the paint lets go from behind.",
+     "image": "01-letgo.jpg",
+     "action": "A paint blister splits, and a strip curls away from the damp wood beneath."
+    },
+    {
+     "id": "fix",
+     "vo": "So scrape it, prime the bare wood, and seal the joints.",
+     "image": "01-fix.jpg",
+     "action": "A gloved hand draws a loaded brush along the bare wood, laying wet white primer that levels and catches the light."
+    },
+    {
+     "id": "end",
+     "vo": "Catch it at the crack, not at the rot.",
+     "image": "01-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Catch the crack,",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "not the rot.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "02-paint-or-stain",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "Should you paint outdoor wood, or stain it?",
+     "image": "02-hook.jpg",
+     "action": "Slow slide past the cedar post, sun raking the smooth painted half and the grain of the stained half. Shade leaves flicker behind.",
+     "title": [
+      "Outdoor wood:",
+      "paint or stain?"
+     ]
+    },
+    {
+     "id": "film",
+     "vo": "Paint sits on top, as a film.",
+     "image": "02-film.jpg",
+     "action": "The brush lays a thick wet white film that covers the wood grain completely."
+    },
+    {
+     "id": "peel",
+     "vo": "It blocks the sun best, but it can peel.",
+     "image": "02-peel.jpg",
+     "action": "Sun glints on the painted rail; one loose edge of paint lifts in the breeze."
+    },
+    {
+     "id": "soak",
+     "vo": "A penetrating stain soaks in, so the grain shows.",
+     "image": "02-soak.jpg",
+     "action": "The rag pulls amber stain across raw cedar; the wood drinks it in and the grain darkens."
+    },
+    {
+     "id": "fade",
+     "vo": "It doesn't peel. It fades, and needs a fresh coat.",
+     "image": "02-fade.jpg",
+     "action": "A brush moves along a faded deck board and leaves fresh rich brown stain behind it."
+    },
+    {
+     "id": "where",
+     "vo": "Trim and doors usually suit paint. Decks usually suit stain.",
+     "image": "02-where.jpg",
+     "action": "Slow walk-height push over the stained deck toward the painted white door and trim."
+    },
+    {
+     "id": "end",
+     "vo": "A film on top, or a soak within. That's the choice.",
+     "image": "02-where.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Film or soak.",
+       "y": 430,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "03-paint-over-rotted-wood",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "Can you just paint over rotted wood?",
+     "image": "03-hook.jpg",
+     "action": "Slow push toward the rotted corner; a few dark crumbs of wood fall away.",
+     "title": [
+      "Can you paint over",
+      "rotted wood?"
+     ]
+    },
+    {
+     "id": "no",
+     "vo": "No. Paint can hide rot, but it can't fix it.",
+     "image": "03-no.jpg",
+     "action": "A brush lays shiny white paint over a sunken, soft section; the hollow is still plainly visible under the wet paint."
+    },
+    {
+     "id": "test",
+     "vo": "Press the wood. If it's soft, it's decayed.",
+     "image": "03-test.jpg",
+     "action": "The screwdriver tip presses in and sinks easily into soft brown fibres."
+    },
+    {
+     "id": "source",
+     "vo": "Rot needs moisture, so find where the water gets in.",
+     "image": "03-source.jpg",
+     "action": "Water runs from the tile edge, follows the fascia and trickles into an open joint."
+    },
+    {
+     "id": "repair",
+     "vo": "Let it dry, then repair or replace the bad section.",
+     "image": "03-repair.jpg",
+     "action": "Gloved hands slide the new raw wood section into the gap until the joints close tight."
+    },
+    {
+     "id": "prime",
+     "vo": "Prime the new wood, cut ends too. Then paint.",
+     "image": "03-prime.jpg",
+     "action": "The brush works white primer into the open end grain until it is fully covered."
+    },
+    {
+     "id": "end",
+     "vo": "Solid wood first. Paint second.",
+     "image": "03-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Solid wood first.",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "Paint second.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "04-painting-a-garage-door",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "What does it take to paint a garage door?",
+     "image": "04-hook.jpg",
+     "action": "Slow push up the driveway toward the faded garage door, heat shimmer above the concrete.",
+     "title": [
+      "Painting a garage",
+      "door the right way"
+     ]
+    },
+    {
+     "id": "wash",
+     "vo": "Start by washing off the dust and chalk.",
+     "image": "04-wash.jpg",
+     "action": "The sponge wipes down the panel; milky, chalky water runs down the embossed steel."
+    },
+    {
+     "id": "scuff",
+     "vo": "Scuff the old finish, so new paint can grip.",
+     "image": "04-scuff.jpg",
+     "action": "The sanding sponge moves in short strokes and turns the shiny finish dull; fine dust falls."
+    },
+    {
+     "id": "prime",
+     "vo": "Prime any bare metal before it rusts.",
+     "image": "04-prime.jpg",
+     "action": "A small brush dabs grey primer over a bright bare steel spot and feathers it out."
+    },
+    {
+     "id": "dark",
+     "vo": "Going dark? Check the door maker's rules first.",
+     "image": "04-dark.jpg",
+     "action": "Clouds clear and hard sun sweeps across the dark door. The door stays flat and still."
+    },
+    {
+     "id": "bow",
+     "vo": "Dark colors in full sun can make some doors bow.",
+     "image": "04-bow.jpg",
+     "action": "Looking along the face of the dark door in the sun, one section slowly bows outward by a small amount."
+    },
+    {
+     "id": "end",
+     "vo": "The prep is the paint job.",
+     "image": "04-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "The prep is",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "the paint job.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "05-how-often-to-repaint",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "How often should you repaint your house?",
+     "image": "05-hook.jpg",
+     "action": "Slow push from the street toward the house. A breeze moves the palo verde.",
+     "title": [
+      "How often should",
+      "you repaint?"
+     ]
+    },
+    {
+     "id": "read",
+     "vo": "There's no single number. Read the walls.",
+     "image": "05-read.jpg",
+     "action": "Glide along the stucco wall in raking sun, texture passing close to the lens."
+    },
+    {
+     "id": "chalk",
+     "vo": "Rub the stucco. Powder on your hand means chalking.",
+     "image": "05-chalk.jpg",
+     "action": "A hand rubs the stucco and turns over to show pale chalky powder on the palm."
+    },
+    {
+     "id": "sun",
+     "vo": "Check the south and west sides first.",
+     "image": "05-sun.jpg",
+     "action": "The sun lowers and its light creeps across the faded wall; the shaded wall stays rich."
+    },
+    {
+     "id": "gaps",
+     "vo": "Look for cracks, split caulk and bare wood.",
+     "image": "05-gaps.jpg",
+     "action": "Slow move from the split caulk to the bare wood patch on the trim."
+    },
+    {
+     "id": "peel",
+     "vo": "Peeling means the surface underneath is exposed.",
+     "image": "05-peel.jpg",
+     "action": "A flap of paint lifts in the wind and shows raw grey wood."
+    },
+    {
+     "id": "end",
+     "vo": "Go by the wall, not the calendar.",
+     "image": "05-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Go by the wall,",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "not the calendar.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "06-why-paint-fades-in-las-vegas",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "Why does paint fade so fast in Las Vegas?",
+     "image": "06-hook.jpg",
+     "action": "Hard sun beats on the wall; the shadow of the eave slides back and shows the washed-out color.",
+     "title": [
+      "Why does paint",
+      "fade so fast here?"
+     ]
+    },
+    {
+     "id": "binder",
+     "vo": "Sunlight breaks down the binder that holds paint together.",
+     "image": "06-binder.jpg",
+     "action": "Macro of the paint film in fierce sun as very fine cracks spread through it."
+    },
+    {
+     "id": "chalk",
+     "vo": "The pigment comes loose, as chalk.",
+     "image": "06-chalk.jpg",
+     "action": "The dark cloth wipes across the wall and comes away covered in pale powder."
+    },
+    {
+     "id": "sides",
+     "vo": "South and west walls take the hardest sun.",
+     "image": "06-sides.jpg",
+     "action": "Late sun moves across the west wall while the other side falls into shade."
+    },
+    {
+     "id": "dark",
+     "vo": "Darker colors soak up more heat.",
+     "image": "06-dark.jpg",
+     "action": "Heat shimmer rises in front of the dark section, and hardly any in front of the pale one."
+    },
+    {
+     "id": "wash",
+     "vo": "Wash the chalk off first, or new paint sticks to powder.",
+     "image": "06-wash.jpg",
+     "action": "The water fan sweeps across the stucco and leaves a clean wet stripe; chalky water runs down."
+    },
+    {
+     "id": "end",
+     "vo": "In the desert, the sun sets the schedule.",
+     "image": "06-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "The sun sets",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "the schedule.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "07-stucco-cracks-before-painting",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "Can you just paint over stucco cracks?",
+     "image": "07-hook.jpg",
+     "action": "Slow push along the crack from the window corner across the stucco.",
+     "title": [
+      "Can you paint over",
+      "stucco cracks?"
+     ]
+    },
+    {
+     "id": "hair",
+     "vo": "Sometimes. Some elastomeric coatings can bridge hairline cracks.",
+     "image": "07-hair.jpg",
+     "action": "A roller lays a thick, stretchy wet coating and the hairline crack disappears under it."
+    },
+    {
+     "id": "wide",
+     "vo": "Wider ones get cleaned out and filled first.",
+     "image": "07-wide.jpg",
+     "action": "The trowel presses grey compound into the open crack and scrapes it flush."
+    },
+    {
+     "id": "texture",
+     "vo": "Then the patch gets textured to match the wall.",
+     "image": "07-texture.jpg",
+     "action": "The sponge float circles over the wet patch and raises a sandy texture that matches the wall."
+    },
+    {
+     "id": "wait",
+     "vo": "Give the patch time to cure.",
+     "image": "07-wait.jpg",
+     "action": "Hours pass: the damp dark centre of the patch slowly dries to an even pale grey."
+    },
+    {
+     "id": "prime",
+     "vo": "Stucco is alkaline, so use a primer made for it.",
+     "image": "07-prime.jpg",
+     "action": "A thick-nap roller spreads white primer over the grey patch, working it into every pit."
+    },
+    {
+     "id": "end",
+     "vo": "Fill it, texture it, prime it, then paint.",
+     "image": "07-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Fill. Texture.",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "Prime. Paint.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "08-exterior-paint-inside",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "Can you use exterior paint inside?",
+     "image": "08-hook.jpg",
+     "action": "Slow push toward the open paint can on the drop cloth; curtains move gently.",
+     "title": [
+      "Exterior paint",
+      "inside the house?"
+     ]
+    },
+    {
+     "id": "no",
+     "vo": "It'll stick, but it isn't made for indoor rooms.",
+     "image": "08-no.jpg",
+     "action": "The roller rolls wet beige paint up the textured wall and the sheen slowly settles."
+    },
+    {
+     "id": "add",
+     "vo": "Outdoor paint is built to fight sun and mildew.",
+     "image": "08-add.jpg",
+     "action": "Sun blazes across the painted wall as the leaf shadow in the damp corner sways."
+    },
+    {
+     "id": "flex",
+     "vo": "It stays flexible, to move with heat and cold.",
+     "image": "08-flex.jpg",
+     "action": "Light goes from cold dawn to hot noon; the joint moves by a hair and the paint film stretches without breaking."
+    },
+    {
+     "id": "scrub",
+     "vo": "Indoor paint is built for scrubbing.",
+     "image": "08-scrub.jpg",
+     "action": "The cloth wipes away the scuff and leaves the painted wall clean and unmarked."
+    },
+    {
+     "id": "swap",
+     "vo": "And indoor paint used outside can turn to chalk.",
+     "image": "08-swap.jpg",
+     "action": "Wind lifts fine pale powder off the chalky wall and ledge."
+    },
+    {
+     "id": "end",
+     "vo": "Inside paint in. Outside paint out.",
+     "image": "08-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Inside paint in.",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "Outside paint out.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "09-how-long-to-paint-a-room",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "How long does it take to paint a room?",
+     "image": "09-hook.jpg",
+     "action": "Morning light creeps across the furnished bedroom. Slow push in.",
+     "title": [
+      "How long does it take",
+      "to paint a room?"
+     ]
+    },
+    {
+     "id": "quick",
+     "vo": "Rolling the walls is the quick part.",
+     "image": "09-quick.jpg",
+     "action": "The roller climbs the wall in long strokes, laying a wet green band."
+    },
+    {
+     "id": "cover",
+     "vo": "First, furniture moves and everything gets covered.",
+     "image": "09-cover.jpg",
+     "action": "A clear plastic sheet floats down and settles over the furniture in the middle of the room."
+    },
+    {
+     "id": "fill",
+     "vo": "Holes get filled, sanded and primed.",
+     "image": "09-fill.jpg",
+     "action": "The putty knife drags white filler over a nail hole and leaves it flush."
+    },
+    {
+     "id": "cut",
+     "vo": "Edges get cut in by hand.",
+     "image": "09-cut.jpg",
+     "action": "The angled brush draws a slow, straight wet line right along the ceiling edge."
+    },
+    {
+     "id": "dry",
+     "vo": "And the first coat has to dry before the second.",
+     "image": "09-dry.jpg",
+     "action": "The sun patch moves across the wall as the wet shine slowly dries to matte."
+    },
+    {
+     "id": "end",
+     "vo": "One room is often a day. Prep decides.",
+     "image": "09-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Prep decides",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "the schedule.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10-which-finish-for-which-room",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "Which paint finish goes in which room?",
+     "image": "10-hook.jpg",
+     "action": "The window light sweeps across the four boards; the first stays matte and the last flashes bright.",
+     "title": [
+      "Which paint finish",
+      "for which room?"
+     ]
+    },
+    {
+     "id": "trade",
+     "vo": "More shine wipes clean easier, but shows more flaws.",
+     "image": "10-trade.jpg",
+     "action": "A light moves along the glossy wall and each small bump and the patch edge flash into view."
+    },
+    {
+     "id": "ceiling",
+     "vo": "Ceilings: flat.",
+     "image": "10-ceiling.jpg",
+     "action": "The ceiling fan turns slowly under a soft, shine-free white ceiling.",
+     "chip": [
+      1,
+      "Flat"
+     ]
+    },
+    {
+     "id": "bed",
+     "vo": "Bedrooms and living rooms: eggshell.",
+     "image": "10-bed.jpg",
+     "action": "Slow slide past the sofa; soft light glows on the low-luster wall.",
+     "chip": [
+      2,
+      "Eggshell"
+     ]
+    },
+    {
+     "id": "kitchen",
+     "vo": "Kitchens, baths and halls: satin.",
+     "image": "10-kitchen.jpg",
+     "action": "Steam drifts past the satin wall; a hand with a cloth wipes a splash away cleanly.",
+     "chip": [
+      3,
+      "Satin"
+     ]
+    },
+    {
+     "id": "trim",
+     "vo": "Trim and doors: semi-gloss.",
+     "image": "10-trim.jpg",
+     "action": "The door swings slowly and the window's reflection slides over its semi-gloss panels.",
+     "chip": [
+      4,
+      "Semi-gloss"
+     ]
+    },
+    {
+     "id": "end",
+     "vo": "Low shine hides. High shine wipes.",
+     "image": "10-bed.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Low shine hides.",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "High shine wipes.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11-make-a-drywall-patch-disappear",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "How do you make a drywall patch disappear?",
+     "image": "11-hook.jpg",
+     "action": "Slow push toward the jagged hole; a little gypsum dust falls from its edge.",
+     "title": [
+      "How do you make a",
+      "patch disappear?"
+     ]
+    },
+    {
+     "id": "cut",
+     "vo": "Cut back to solid drywall, and fit a new piece.",
+     "image": "11-cut.jpg",
+     "action": "Gloved hands press a square of new drywall into the cutout until it sits flush."
+    },
+    {
+     "id": "tape",
+     "vo": "Tape the seams, then build up thin coats.",
+     "image": "11-tape.jpg",
+     "action": "The wide knife pulls a thin, smooth coat of compound over the tape and feathers the edge."
+    },
+    {
+     "id": "smooth",
+     "vo": "But smooth isn't enough. Many walls here have texture.",
+     "image": "11-smooth.jpg",
+     "action": "Low light sweeps across the wall; the texture sparkles with shadow and the smooth patch stands out."
+    },
+    {
+     "id": "spray",
+     "vo": "So texture goes on past the patch, to blend.",
+     "image": "11-spray.jpg",
+     "action": "Fine wet droplets spatter across the patch and past its edges, building the same bumpy texture."
+    },
+    {
+     "id": "prime",
+     "vo": "Prime it, or it can dry to a dull spot.",
+     "image": "11-prime.jpg",
+     "action": "The roller spreads white primer across the textured patch in two strokes."
+    },
+    {
+     "id": "end",
+     "vo": "The texture is what hides the patch.",
+     "image": "11-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Texture hides",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "the patch.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-why-ceiling-stains-come-back",
+   "scenes": [
+    {
+     "id": "hook",
+     "vo": "Why does that ceiling stain keep coming back?",
+     "image": "12-hook.jpg",
+     "action": "Slow push toward the stain as its brown ring grows a little darker.",
+     "title": [
+      "Why does that stain",
+      "keep coming back?"
+     ]
+    },
+    {
+     "id": "paint",
+     "vo": "Because ordinary paint can't block it.",
+     "image": "12-paint.jpg",
+     "action": "The roller covers the brown stain with wet white paint until it is almost hidden."
+    },
+    {
+     "id": "bleed",
+     "vo": "The stain dissolves into the wet paint and bleeds through.",
+     "image": "12-bleed.jpg",
+     "action": "A faint tan ring slowly blooms up through the fresh white paint."
+    },
+    {
+     "id": "leak",
+     "vo": "So first, find the leak and fix it.",
+     "image": "12-leak.jpg",
+     "action": "Water drops fall one by one from the pipe elbow onto the dark damp drywall below."
+    },
+    {
+     "id": "dry",
+     "vo": "Let the drywall dry out completely.",
+     "image": "12-dry.jpg",
+     "action": "The damp dark patch on the drywall shrinks and fades to dry pale grey. No drips."
+    },
+    {
+     "id": "seal",
+     "vo": "Then seal it with a stain-blocking primer.",
+     "image": "12-seal.jpg",
+     "action": "The brush lays opaque white primer; the brown stain vanishes and stays gone."
+    },
+    {
+     "id": "end",
+     "vo": "Stop the water. Block the stain. Then paint.",
+     "image": "12-end.jpg",
+     "footage": "c++",
+     "end_card": true,
+     "callouts": [
+      {
+       "text": "Stop the water.",
+       "y": 430,
+       "size": 96,
+       "hot": 0
+      },
+      {
+       "text": "Block the stain.",
+       "y": 550,
+       "size": 96,
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
