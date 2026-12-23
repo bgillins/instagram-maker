@@ -16,63 +16,63 @@
  "avoid": "No faces. Hands only where the shot asks for them, natural and in work gloves. No text, no captions, no logos, no numbers, no glowing effects.",
  "videos": [
   {
-   "id": "01-why-wood-trim-peels-first",
+   "id": "01-what-is-fascia-and-why-it-peels",
    "scenes": [
     {
      "id": "hook",
-     "vo": "Why does wood trim peel before the walls?",
+     "vo": "What is fascia, and why does it peel first?",
      "image": "01-hook.jpg",
      "action": "Roof corner of a stucco house. Loose curls of white paint tremble on the wood fascia in a light breeze and one flake drops. The stucco stays still. Slow push toward the fascia.",
      "title": [
-      "Why does wood trim",
-      "peel first?"
+      "What is fascia, and",
+      "why does it peel?"
      ]
     },
     {
-     "id": "moves",
-     "vo": "Wood swells and shrinks as its moisture changes.",
-     "image": "01-moves.jpg",
-     "action": "Macro of wood grain. The light warms and moves across it; the fine checks in the grain open by a hair. Locked camera."
+     "id": "what",
+     "vo": "It's the long board along the edge of your roof.",
+     "image": "01-what.jpg",
+     "action": "Slow glide along the full length of the white fascia board under the roof tiles, tile ends passing above it."
+    },
+    {
+     "id": "weather",
+     "vo": "It takes direct sun, and the water running off the roof.",
+     "image": "01-weather.jpg",
+     "action": "Rainwater runs off the tile ends and down the face of the fascia board while hard sun breaks through."
     },
     {
      "id": "crack",
-     "vo": "Paint that can't keep up cracks at the joints.",
+     "vo": "Wood swells and shrinks, so paint cracks at the joints.",
      "image": "01-crack.jpg",
      "action": "The hairline crack in the paint slowly lengthens along the joint. The boards keep their shape."
     },
     {
-     "id": "water",
-     "vo": "Water slips in and soaks the end grain.",
-     "image": "01-water.jpg",
-     "action": "Rain runs off the tile edge, beads on the board end and soaks in; the bare end grain darkens."
-    },
-    {
      "id": "letgo",
-     "vo": "Then the paint lets go from behind.",
+     "vo": "Water gets in, and the paint lets go.",
      "image": "01-letgo.jpg",
      "action": "A paint blister splits, and a strip curls away from the damp wood beneath."
     },
     {
      "id": "fix",
-     "vo": "So scrape it, prime the bare wood, and seal the joints.",
+     "vo": "Scrape it, prime bare wood, seal the joints, then paint.",
      "image": "01-fix.jpg",
      "action": "A gloved hand draws a loaded brush along the bare wood, laying wet white primer that levels and catches the light."
     },
     {
      "id": "end",
-     "vo": "Catch it at the crack, not at the rot.",
+     "vo": "Look up at your roofline once a year.",
      "image": "01-end.jpg",
      "footage": "c++",
      "end_card": true,
      "callouts": [
       {
-       "text": "Catch the crack,",
+       "text": "Look up",
        "y": 430,
        "size": 96,
        "hot": 0
       },
       {
-       "text": "not the rot.",
+       "text": "once a year.",
        "y": 550,
        "size": 96,
        "hot": 1
@@ -288,13 +288,13 @@
     },
     {
      "id": "read",
-     "vo": "There's no single number. Read the walls.",
+     "vo": "For stucco coatings, Vic estimates twelve to fifteen years, in good conditions.",
      "image": "05-read.jpg",
      "action": "Glide along the stucco wall in raking sun, texture passing close to the lens."
     },
     {
      "id": "chalk",
-     "vo": "Rub the stucco. Powder on your hand means chalking.",
+     "vo": "But check sooner. Powder on your hand means chalking.",
      "image": "05-chalk.jpg",
      "action": "A hand rubs the stucco and turns over to show pale chalky powder on the palm."
     },
@@ -318,19 +318,19 @@
     },
     {
      "id": "end",
-     "vo": "Go by the wall, not the calendar.",
+     "vo": "Know the number, but trust the wall.",
      "image": "05-end.jpg",
      "footage": "c++",
      "end_card": true,
      "callouts": [
       {
-       "text": "Go by the wall,",
+       "text": "Know the number.",
        "y": 430,
        "size": 96,
        "hot": 0
       },
       {
-       "text": "not the calendar.",
+       "text": "Trust the wall.",
        "y": 550,
        "size": 96,
        "hot": 1
@@ -340,63 +340,75 @@
    ]
   },
   {
-   "id": "06-why-paint-fades-in-las-vegas",
+   "id": "06-spray-roll-or-brush",
    "scenes": [
     {
      "id": "hook",
-     "vo": "Why does paint fade so fast in Las Vegas?",
+     "vo": "Should you spray, roll or brush?",
      "image": "06-hook.jpg",
-     "action": "Hard sun beats on the wall; the shadow of the eave slides back and shows the washed-out color.",
+     "action": "Slow slide past the sprayer, the roller and the brush on the drop cloth; canvas edge lifts in the breeze.",
      "title": [
-      "Why does paint",
-      "fade so fast here?"
+      "Spray, roll",
+      "or brush?"
      ]
     },
     {
-     "id": "binder",
-     "vo": "Sunlight breaks down the binder that holds paint together.",
-     "image": "06-binder.jpg",
-     "action": "Macro of the paint film in fierce sun as very fine cracks spread through it."
+     "id": "look",
+     "vo": "Look at the surface first. Texture picks the tool.",
+     "image": "06-look.jpg",
+     "action": "Low sun sweeps across the three surfaces: the smooth one stays flat, the stucco sparkles, the grooves throw straight shadows."
     },
     {
-     "id": "chalk",
-     "vo": "The pigment comes loose, as chalk.",
-     "image": "06-chalk.jpg",
-     "action": "The dark cloth wipes across the wall and comes away covered in pale powder."
+     "id": "smooth",
+     "vo": "Smooth? Spray it, so there are no brush or roller marks.",
+     "image": "06-smooth.jpg",
+     "action": "A fine, even fan of paint passes across the smooth panel and leaves a flawless wet coat.",
+     "chip": [
+      1,
+      "Smooth: spray"
+     ]
     },
     {
-     "id": "sides",
-     "vo": "South and west walls take the hardest sun.",
-     "image": "06-sides.jpg",
-     "action": "Late sun moves across the west wall while the other side falls into shade."
+     "id": "rough",
+     "vo": "Textured? A thick roller pushes paint into the low spots.",
+     "image": "06-rough.jpg",
+     "action": "The thick roller rolls over rough stucco and presses paint down into every pit.",
+     "chip": [
+      2,
+      "Textured: roll"
+     ]
     },
     {
-     "id": "dark",
-     "vo": "Darker colors soak up more heat.",
-     "image": "06-dark.jpg",
-     "action": "Heat shimmer rises in front of the dark section, and hardly any in front of the pale one."
+     "id": "lines",
+     "vo": "Lined, like grain or grooves? That's where a brush is ideal.",
+     "image": "06-lines.jpg",
+     "action": "The brush strokes along the straight grain lines and works paint into each groove.",
+     "chip": [
+      3,
+      "Lines: brush"
+     ]
     },
     {
-     "id": "wash",
-     "vo": "Wash the chalk off first, or new paint sticks to powder.",
-     "image": "06-wash.jpg",
-     "action": "The water fan sweeps across the stucco and leaves a clean wet stripe; chalky water runs down."
+     "id": "fascia",
+     "vo": "Fascia can be smooth or grained, so check yours up close.",
+     "image": "06-fascia.jpg",
+     "action": "Slow move along the roof edge from the smooth board to the rough-sawn board, sun picking out its grain."
     },
     {
      "id": "end",
-     "vo": "In the desert, the sun sets the schedule.",
+     "vo": "Let the texture pick the tool.",
      "image": "06-end.jpg",
      "footage": "c++",
      "end_card": true,
      "callouts": [
       {
-       "text": "The sun sets",
+       "text": "Texture picks",
        "y": 430,
        "size": 96,
        "hot": 0
       },
       {
-       "text": "the schedule.",
+       "text": "the tool.",
        "y": 550,
        "size": 96,
        "hot": 1

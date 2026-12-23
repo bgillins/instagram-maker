@@ -14,7 +14,7 @@
 
 ## Compliance rules for this client
 
-- Not confirmed by Vic, so leave out: warranty, awards, low-VOC paint, specific paint brands, free color consultations, online scheduling.
+- Not confirmed by Vic, so leave out: warranty, awards, low-VOC paint (the Dec 12 reel says it, the site's copy rule says unconfirmed), specific paint brands, free color consultations, online scheduling.
 - Wood staining is not on the site's service list. Educate about it; don't say Victory offers it until Vic confirms.
-- No lifespan figures: the site's own pages disagree (stucco 5-8, 7-10 and 12-15 years).
+- Paint life: the only figure to use is "about 12 to 15 years" for stucco-specific coatings, always as Vic's estimate and "in good conditions". It is in the Dec 5, 2026 reel caption and the site's exterior FAQ. Never a promise. Blog posts still say 5-8 and 7-10; fix them to match once Vic confirms.
 - No prices in videos.
