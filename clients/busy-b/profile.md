@@ -10,7 +10,8 @@
 
 ## Review page
 
-- Not published yet. Artifact slug and URL go here.
+- Internal plan page (for Brandon, not the client): slug `70d76a24-bf87-459d-b4ff-c68e8e767a14`, https://claude.ai/artifact/EwBTtmq87dUPif4aodiLhq
+- Client review page: not created yet. Make it with `review-kit/build.py` once the first month is rendered.
 
 ## Compliance rules for this client
 
