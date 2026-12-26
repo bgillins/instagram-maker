@@ -11,7 +11,7 @@
 ## Review page
 
 - Internal plan page (for Brandon, not the client): slug `70d76a24-bf87-459d-b4ff-c68e8e767a14`, https://claude.ai/artifact/EwBTtmq87dUPif4aodiLhq
-- Client review page: not created yet. Make it with `review-kit/build.py` once the first month is rendered.
+- Client review page (one page, reused every month): slug `360970a1-229b-4bbf-95bc-84088e399fd3`, https://claude.ai/artifact/7g1yZU2qV8BHE2cxxnz8RG. January 2027 is on it now. Not shared with the owner yet (Brandon shares it).
 
 ## Compliance rules for this client
 
