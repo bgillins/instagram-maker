@@ -36,7 +36,11 @@
 0.7
 ],
 "floor": "concrete",
-"say": "How to remove oil stain from concrete? What you do in the first few minutes matters more than what you buy later."
+"say": "How to remove oil stain from concrete? What you do in the first few minutes matters more than what you buy later.",
+"spill": [
+1,
+1
+]
 },
 {
 "kind": "steps",
@@ -71,30 +75,20 @@
 ]
 },
 {
-"kind": "room",
-"set": "lot",
-"act": "think",
-"who": "folk4",
+"kind": "stain",
 "chapter": "story",
 "say": "Ray owns a two bay repair shop. A customer's truck sat out front all weekend, and it left a black puddle by the door."
 },
 {
-"kind": "room",
-"set": "lot",
-"act": "pressure",
-"who": "folk4",
-"dirt": [
-0.7,
-0.6
-],
-"floor": "concrete",
-"say": "Monday, he hit it with a garden hose. The puddle turned into a rainbow the size of a parking space.",
+"kind": "stain",
+"act": "hose",
 "items": [
 {
 "text": "Now it's bigger",
 "cue": "size of a parking space"
 }
-]
+],
+"say": "Monday, he hit it with a garden hose. The puddle turned into a rainbow the size of a parking space."
 },
 {
 "kind": "layers",
@@ -109,7 +103,7 @@
 {
 "text": "Oil soaking in",
 "cue": "Oil sinks in",
-"icon": "dirt"
+"icon": "oil"
 },
 {
 "text": "Water on top",
@@ -119,23 +113,16 @@
 ]
 },
 {
-"kind": "room",
-"set": "lot",
-"act": "sweep",
-"who": "folk4",
-"floor": "concrete",
-"dirt": [
-0.6,
-0.5
-],
+"kind": "stain",
+"act": "litter",
 "chapter": "soak first",
-"say": "So he started over, dry. He poured plain clay kitty litter on it, ground it in with his boot, and let it drink.",
 "items": [
 {
 "text": "Kitty litter, dry",
 "cue": "kitty litter"
 }
-]
+],
+"say": "So he started over, dry. He poured plain clay kitty litter on it, ground it in with his boot, and let it drink."
 },
 {
 "kind": "compare",
@@ -149,7 +136,7 @@
 {
 "text": "Rub",
 "cue": "Rub it",
-"icon": "warn"
+"icon": "smear"
 }
 ]
 },
@@ -163,7 +150,11 @@
 0.5,
 0.4
 ],
-"say": "Once the litter was swept up, he spread a concrete degreaser, just the way the label told him to. Then he left it alone."
+"say": "Once the litter was swept up, he spread a concrete degreaser, just the way the label told him to. Then he left it alone.",
+"spill": [
+0.8,
+0.7
+]
 },
 {
 "kind": "source",
@@ -219,21 +210,23 @@
 0.4,
 0.2
 ],
-"say": "He scrubbed in circles until the foam went brown. Brown foam is good news. It means the oil is coming up."
+"say": "He scrubbed in circles until the foam went brown. Brown foam is good news. It means the oil is coming up.",
+"spill": [
+0.8,
+0.4
+]
 },
 {
-"kind": "room",
-"set": "lot",
-"act": "point",
-"who": "folk4",
+"kind": "stain",
+"act": "drain",
 "chapter": "the drain",
-"say": "Then he stopped. The storm drain was a few steps away, and that brown water was headed right for it.",
 "items": [
 {
 "text": "Not down the drain",
 "cue": "storm drain"
 }
-]
+],
+"say": "Then he stopped. The storm drain was a few steps away, and that brown water was headed right for it."
 },
 {
 "kind": "source",
@@ -263,6 +256,10 @@
 "text": "A pale shadow",
 "cue": "pale shadow"
 }
+],
+"spill": [
+0.5,
+0.05
 ]
 },
 {
@@ -272,12 +269,12 @@
 {
 "text": "Fresh oil",
 "cue": "Fresh oil",
-"icon": "drop"
+"icon": "oil"
 },
 {
 "text": "Years old",
 "cue": "for years",
-"icon": "residue"
+"icon": "oldspot"
 }
 ]
 },

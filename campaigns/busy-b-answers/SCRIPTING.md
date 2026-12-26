@@ -20,7 +20,7 @@ Total `say` text: 1,750 to 2,150 characters (this runs a bit over 2 minutes; und
 ## Scenes
 14 to 19 scenes. Each `say` 60 to 190 characters. What is on screen must match what is being said at that moment. About half `room` scenes (people doing the thing), half explainer scenes. Never two explainer scenes of the same kind in a row, and do not use more than 3 `room` scenes in a row. Change set or act every scene.
 
-Fields: `kind`, `say`, and as needed `set`, `act`, `who`, `floor`, `dirt` ([start,end] 0 clean to 1 filthy), `night` (true), `title` (max 26 chars), `src` (chip text, only when that source backs the line), `items`, `chapter` (any text; plays a transition; use on 2 or 3 scenes).
+Fields: `kind`, `say`, and as needed `set`, `act`, `who`, `floor`, `dirt` ([start,end] 0 clean to 1 filthy), `night` (true), `spill` ([start,end] 0 to 1, an oil puddle on the floor of a room scene), `title` (max 26 chars), `src` (chip text, only when that source backs the line), `items`, `chapter` (any text; plays a transition; use on 2 or 3 scenes).
 Items: `text` (max 24 chars, on-screen words), `sub` (max 34), `icon`, `val` (number), `cue` (2+ exact consecutive words from this scene's `say`; the item pops in when they are spoken; in order). Every item needs a cue, except in `source`.
 
 ### kind `room`
@@ -50,9 +50,10 @@ Items: `text` (max 24 chars, on-screen words), `sub` (max 34), `icon`, `val` (nu
 - `warning` 2-3: two products that must not mix, then the result
 - `germs` 1-2; `extractcut` 1-2 (carpet extraction cutaway); `groutcut` 1-2 (grout cutaway); `duct` 1-2 (dust in a duct; add `"act":"filter"` for a HEPA filter); `mat` 1-2 (entrance mat stopping dirt). `act: "vac"` shows a wet vacuum instead of the brush, `act: "soak"` shows dirty water drying and leaving dirt behind
 - `trap` 0-3: cutaway of a drain trap under the floor. `act`: leave out for a full trap blocking sewer gas, `dry` for water drying up and gas getting in, `fill` for a jug refilling it
+- `stain` 0-2: oil on a concrete slab. `act`: leave out for a drip making a puddle, `hose` for water spreading it, `litter` for clay litter soaking it up, `drain` for dirty water running to a storm drain
 - `balance` 2: weighing two things; `dilute` 1-2: measuring concentrate into water
 - `end`: no items
-- icons: sameknot (two vinyl boards, identical knot) mixer scrubbrush (hand brush; `pad` is a stack of floor machine pads) dumbbell cablebar weightpin bottle spray bucket mop flatmop scrubber buffer burnish pad vacuum cart cloth microfiber trash dumpster toilet urinal sink faucet soap paper towel restroom desk chair keyboard computer monitor office door window glass building school kitchen stove hood gym medical van plant clipboard checklist inspect contract quote proposal money coin cost phone calendar schedule clock time crew team janitor porter manager owner client tenant germ virus bacteria shield star quality check cross no warn danger glove hand drop water sun heat temp dust dirt residue sticky leaf green bleach vinegar chemical stripper wax finish sds binder box duct vent hepa air light concrete carpet tile grout lvt vct vinyl plank insurance bond blood software sign
+- icons: oil oldspot smear sameknot (two vinyl boards, identical knot) mixer scrubbrush (hand brush; `pad` is a stack of floor machine pads) dumbbell cablebar weightpin bottle spray bucket mop flatmop scrubber buffer burnish pad vacuum cart cloth microfiber trash dumpster toilet urinal sink faucet soap paper towel restroom desk chair keyboard computer monitor office door window glass building school kitchen stove hood gym medical van plant clipboard checklist inspect contract quote proposal money coin cost phone calendar schedule clock time crew team janitor porter manager owner client tenant germ virus bacteria shield star quality check cross no warn danger glove hand drop water sun heat temp dust dirt residue sticky leaf green bleach vinegar chemical stripper wax finish sds binder box duct vent hepa air light concrete carpet tile grout lvt vct vinyl plank insurance bond blood software sign
 
 ## Rules that cannot be broken
 - Facts, numbers and sources only from FACTS.md. No invented studies, statistics, prices, laws or time frames.
@@ -63,3 +64,11 @@ Items: `text` (max 24 chars, on-screen words), `sub` (max 34), `icon`, `val` (nu
 
 ## File
 {"id","q","title" (max 70, for the post),"caption" (2-3 sentences + busybnv.com, for the post),"tags":[4-6 hashtags],"also":[2-4 related searches answered],"sources":[{"name","url"}] (every source used, from FACTS.md; at least 1),"scenes":[...]}
+
+## Picture check before rendering a month
+
+Read each line next to its scene and ask:
+- Is the thing the story is about ever on screen (the stain, the mixer, the two boards)? If not, build it.
+- Does the tool match the words (rag, brush, squeegee, wet vacuum)?
+- Does a picture contradict the line (a brush cleaning grout while the line explains how it gets dirty)?
+- Do labels clear the title and the source tag?
