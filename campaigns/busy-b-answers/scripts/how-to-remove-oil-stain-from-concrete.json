@@ -1,0 +1,302 @@
+{
+"id": "how-to-remove-oil-stain-from-concrete",
+"q": "how to remove oil stain from concrete",
+"title": "How to remove an oil stain from concrete, step by step",
+"caption": "Soak up what's wet, let a degreaser work, scrub, and catch the rinse water. Old stains can fade rather than vanish. More at busybnv.com",
+"tags": [
+"#concretecleaning",
+"#oilstain",
+"#autoshop",
+"#parkinglot",
+"#pressurewashing"
+],
+"also": [
+"how to get old oil out of concrete",
+"does kitty litter remove oil",
+"can I wash oil into the storm drain"
+],
+"sources": [
+{
+"name": "Clark County, Nevada",
+"url": "https://www.clarkcountynv.gov/"
+},
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "lot",
+"act": "worry",
+"who": "folk4",
+"dirt": [
+0.7,
+0.7
+],
+"floor": "concrete",
+"say": "How to remove oil stain from concrete? What you do in the first few minutes matters more than what you buy later."
+},
+{
+"kind": "steps",
+"title": "In order",
+"say": "Soak up the wet oil first. Then put down a degreaser, give it time, scrub it with a stiff brush, and pick up the dirty water.",
+"items": [
+{
+"text": "Soak it up",
+"cue": "Soak up",
+"icon": "towel"
+},
+{
+"text": "Degreaser",
+"cue": "a degreaser",
+"icon": "bottle"
+},
+{
+"text": "Give it time",
+"cue": "give it time",
+"icon": "clock"
+},
+{
+"text": "Scrub",
+"cue": "scrub it",
+"icon": "pad"
+},
+{
+"text": "Pick up the water",
+"cue": "pick up the dirty",
+"icon": "vacuum"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "think",
+"who": "folk4",
+"chapter": "story",
+"say": "Ray owns a two bay repair shop. A customer's truck sat out front all weekend, and it left a black puddle by the door."
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "pressure",
+"who": "folk4",
+"dirt": [
+0.7,
+0.6
+],
+"floor": "concrete",
+"say": "Monday, he hit it with a garden hose. The puddle turned into a rainbow the size of a parking space.",
+"items": [
+{
+"text": "Now it's bigger",
+"cue": "size of a parking space"
+}
+]
+},
+{
+"kind": "layers",
+"title": "Why it sticks",
+"say": "Concrete looks solid, but it's full of tiny holes. Oil sinks in. Water can't mix with it, so it only pushes it wider.",
+"items": [
+{
+"text": "Concrete",
+"cue": "Concrete",
+"icon": "concrete"
+},
+{
+"text": "Oil soaking in",
+"cue": "Oil sinks in",
+"icon": "dirt"
+},
+{
+"text": "Water on top",
+"cue": "Water",
+"icon": "water"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "sweep",
+"who": "folk4",
+"floor": "concrete",
+"dirt": [
+0.6,
+0.5
+],
+"chapter": "soak first",
+"say": "So he started over, dry. He poured plain clay kitty litter on it, ground it in with his boot, and let it drink.",
+"items": [
+{
+"text": "Kitty litter, dry",
+"cue": "kitty litter"
+}
+]
+},
+{
+"kind": "compare",
+"say": "Blot a spill and it stays small. Rub it and you've got a bigger spill. Pull from the outside edge toward the middle.",
+"items": [
+{
+"text": "Blot",
+"cue": "Blot a spill",
+"icon": "towel"
+},
+{
+"text": "Rub",
+"cue": "Rub it",
+"icon": "warn"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "spray",
+"who": "folk4",
+"floor": "concrete",
+"dirt": [
+0.5,
+0.4
+],
+"say": "Once the litter was swept up, he spread a concrete degreaser, just the way the label told him to. Then he left it alone."
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "APPA, the facilities group, teaches four parts of cleaning. Time, action, chemical and temperature. Oil needs all four.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Time, action, chemical, heat"
+}
+]
+},
+{
+"kind": "bars",
+"title": "All four at once",
+"unit": "none",
+"say": "Time to loosen it. Action from the brush. Chemical to break the grease. And hot water, because warm oil lets go easier.",
+"items": [
+{
+"text": "Time",
+"cue": "Time to loosen",
+"icon": "clock",
+"val": 4
+},
+{
+"text": "Action",
+"cue": "Action from",
+"icon": "hand",
+"val": 3
+},
+{
+"text": "Chemical",
+"cue": "Chemical to break",
+"icon": "bottle",
+"val": 3
+},
+{
+"text": "Temperature",
+"cue": "hot water",
+"icon": "temp",
+"val": 3
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "scrub",
+"who": "folk4",
+"floor": "concrete",
+"dirt": [
+0.4,
+0.2
+],
+"say": "He scrubbed in circles until the foam went brown. Brown foam is good news. It means the oil is coming up."
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "point",
+"who": "folk4",
+"chapter": "the drain",
+"say": "Then he stopped. The storm drain was a few steps away, and that brown water was headed right for it.",
+"items": [
+{
+"text": "Not down the drain",
+"cue": "storm drain"
+}
+]
+},
+{
+"kind": "source",
+"title": "Clark County, Nevada",
+"src": "Clark County, Nevada",
+"say": "Clark County says wash water with soap or solvent may not go to the storm drain. Vacuuming it up keeps it out.",
+"items": [
+{
+"text": "Wash water rules",
+"sub": "No soap or solvent in the drain"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "extract",
+"who": "folk4",
+"floor": "concrete",
+"dirt": [
+0.2,
+0.1
+],
+"say": "Ray borrowed a wet vacuum. Two more rounds, and the black spot was a pale shadow you had to look for.",
+"items": [
+{
+"text": "A pale shadow",
+"cue": "pale shadow"
+}
+]
+},
+{
+"kind": "balance",
+"say": "Be fair with yourself on old stains. Fresh oil can come out. Oil that's soaked in for years may only get lighter.",
+"items": [
+{
+"text": "Fresh oil",
+"cue": "Fresh oil",
+"icon": "drop"
+},
+{
+"text": "Years old",
+"cue": "for years",
+"icon": "residue"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "inspect",
+"who": "folk4",
+"say": "Do one thing today. Put a bag of litter and a stiff brush by the door, so the next drip gets caught while it's wet.",
+"items": [
+{
+"text": "Litter and a brush",
+"cue": "bag of litter"
+}
+]
+},
+{
+"kind": "end",
+"say": "Busy B cleans concrete all over Las Vegas. If your stain has a longer story, start at busybnv dot com."
+}
+]
+}

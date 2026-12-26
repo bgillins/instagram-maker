@@ -1,0 +1,263 @@
+{
+"id": "how-to-clean-windows-without-streaks",
+"q": "how to clean windows without streaks",
+"title": "How to clean windows without streaks (what pros do)",
+"caption": "Streaks are leftover soap and dirt that dried on the glass. Less product, a clean blade and some shade fix most of it. More at busybnv.com",
+"tags": [
+"#windowcleaning",
+"#streakfree",
+"#commercialcleaning",
+"#storefront",
+"#smallbusinesstips"
+],
+"also": [
+"why are my windows streaky",
+"best way to clean windows",
+"can you clean windows in the sun"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "retail",
+"act": "glass",
+"who": "folk2",
+"dirt": [
+0.3,
+0.3
+],
+"say": "How to clean windows without streaks? First, know what a streak is. It's dirty soap that dried before you got it off."
+},
+{
+"kind": "steps",
+"title": "No streaks",
+"say": "So use a little soap, scrub the glass, pull it off with a clean squeegee, and wipe the edges dry. In the shade, if you can.",
+"items": [
+{
+"text": "A little soap",
+"cue": "a little soap",
+"icon": "drop"
+},
+{
+"text": "Scrub",
+"cue": "scrub the glass",
+"icon": "cloth"
+},
+{
+"text": "Squeegee",
+"cue": "clean squeegee",
+"icon": "window"
+},
+{
+"text": "Dry the edges",
+"cue": "wipe the edges",
+"icon": "microfiber"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "worry",
+"who": "folk2",
+"chapter": "story",
+"say": "Owen owns a barbershop with one huge front window. Every afternoon the sun came through and showed every swipe he'd made."
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "glass",
+"who": "folk2",
+"dirt": [
+0.5,
+0.4
+],
+"say": "He'd been out there at two o'clock with glass spray and a wad of paper towels. The harder he rubbed, the worse it looked."
+},
+{
+"kind": "compare",
+"say": "He blamed the spray. He had two other problems. The glass was hot, and the towel was already dirty.",
+"items": [
+{
+"text": "Hot glass",
+"cue": "glass was hot",
+"icon": "sun"
+},
+{
+"text": "Dirty towel",
+"cue": "the towel",
+"icon": "towel"
+}
+]
+},
+{
+"kind": "stat",
+"title": "On hot glass",
+"say": "On hot glass, cleaner can dry in seconds. Whatever dirt was floating in it lands right back on the window.",
+"items": [
+{
+"text": "Dries too fast",
+"cue": "dry in seconds",
+"icon": "sun"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "talk",
+"who": "crew2",
+"say": "A window cleaner two doors down gave him a tip. Go early, go shady, and use way less soap than you think.",
+"items": [
+{
+"text": "Way less soap",
+"cue": "way less soap"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"chapter": "why",
+"say": "Too much soap is a known problem. APPA, the facilities group, says wrong mixing can leave residue behind.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Wrong mixing leaves residue"
+}
+]
+},
+{
+"kind": "dilute",
+"say": "So measure it the way the label says. A few extra squirts feel helpful. On glass, that's just more film to dry.",
+"items": [
+{
+"text": "Follow the label",
+"cue": "the label says"
+},
+{
+"text": "Extra = film",
+"cue": "more film"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "glass",
+"who": "crew2",
+"dirt": [
+0.4,
+0.1
+],
+"say": "Then watch the hands. Wet the glass and scrub it edge to edge. The scrubbing does the cleaning. The squeegee only takes it away."
+},
+{
+"kind": "cycle",
+"title": "Every pull",
+"say": "Pull the blade across, wipe the rubber dry, and overlap the last stroke a little. A dirty blade draws its own lines.",
+"items": [
+{
+"text": "Pull",
+"cue": "Pull the blade",
+"icon": "window"
+},
+{
+"text": "Wipe the rubber",
+"cue": "wipe the rubber",
+"icon": "cloth"
+},
+{
+"text": "Overlap",
+"cue": "overlap the last",
+"icon": "check"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "wipe",
+"who": "folk2",
+"dirt": [
+0.2,
+0.05
+],
+"say": "Water still hides along the frame. Run a dry microfiber cloth around the edges, and leave the middle alone.",
+"items": [
+{
+"text": "Edges only",
+"cue": "around the edges"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "think",
+"who": "folk2",
+"chapter": "still there?",
+"say": "If a mark is still there after all that, it may not be a streak. In Las Vegas, hard water leaves mineral spots on glass."
+},
+{
+"kind": "compare",
+"say": "Easy test. A streak moves when you rub it with a damp cloth. A mineral spot stays right where it is.",
+"items": [
+{
+"text": "Streak moves",
+"cue": "streak moves",
+"icon": "cloth"
+},
+{
+"text": "Spot stays",
+"cue": "mineral spot",
+"icon": "water"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "glass",
+"who": "folk2",
+"dirt": [
+0.3,
+0.0
+],
+"say": "Owen does his window before he opens now. Cool glass, small bucket, one squeegee. The afternoon sun can shine all it wants."
+},
+{
+"kind": "checklist",
+"title": "Try one pane",
+"say": "Try it on one pane tomorrow morning. Cool glass, measured soap, clean blade, dry edges. Then check it from both sides.",
+"items": [
+{
+"text": "Cool glass",
+"cue": "Cool glass"
+},
+{
+"text": "Measured soap",
+"cue": "measured soap"
+},
+{
+"text": "Clean blade",
+"cue": "clean blade"
+},
+{
+"text": "Dry edges",
+"cue": "dry edges"
+}
+]
+},
+{
+"kind": "end",
+"say": "Glass is one of the things we do all week at Busy B. Get more straight answers at busybnv dot com."
+}
+]
+}

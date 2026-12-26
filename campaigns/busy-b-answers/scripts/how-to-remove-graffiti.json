@@ -1,0 +1,294 @@
+{
+"id": "how-to-remove-graffiti",
+"q": "how to remove graffiti",
+"title": "How to remove graffiti without wrecking the wall",
+"caption": "Photograph it, act fast, know your surface and test a small spot first. Here's how to get tags off brick, metal, glass and paint. busybnv.com",
+"tags": [
+"#graffitiremoval",
+"#propertymanagement",
+"#storefront",
+"#commercialcleaning",
+"#pressurewashing"
+],
+"also": [
+"how to remove spray paint from brick",
+"does pressure washing remove graffiti",
+"graffiti ghosting"
+],
+"sources": [
+{
+"name": "OSHA, Protecting Workers Who Use Cleaning Chemicals",
+"url": "https://www.osha.gov/sites/default/files/publications/OSHA3512.pdf"
+},
+{
+"name": "Clark County, Nevada",
+"url": "https://www.clarkcountynv.gov/"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "exterior",
+"act": "worry",
+"who": "folk5",
+"dirt": [
+0.6,
+0.6
+],
+"say": "How to remove graffiti? Fast, but not so fast that you ruin the wall. Luis nearly learned that on his own brick."
+},
+{
+"kind": "steps",
+"title": "Before you scrub",
+"say": "Take photos first. Work out what the wall's made of. Test a remover on a small hidden spot. Then rinse and repeat.",
+"items": [
+{
+"text": "Take photos",
+"cue": "Take photos",
+"icon": "phone"
+},
+{
+"text": "Know the wall",
+"cue": "what the wall's",
+"icon": "concrete"
+},
+{
+"text": "Test a spot",
+"cue": "Test a remover",
+"icon": "drop"
+},
+{
+"text": "Rinse, repeat",
+"cue": "rinse and repeat",
+"icon": "water"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "point",
+"who": "folk5",
+"dirt": [
+0.6,
+0.6
+],
+"chapter": "story",
+"say": "Luis runs a corner market. Monday at six, there was a big silver tag across the side wall, still a little sticky.",
+"items": [
+{
+"text": "Still sticky",
+"cue": "still a little sticky"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "inspect",
+"who": "folk5",
+"say": "He went right for the back closet and grabbed paint thinner and a wire brush. His cashier asked if he'd taken a picture yet."
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "type",
+"who": "folk5",
+"dirt": [
+0.6,
+0.6
+],
+"say": "Good question. The police report needs one, and so might his insurance company or landlord. So he took six, up close and far away.",
+"items": [
+{
+"text": "Photos first",
+"cue": "took six"
+}
+]
+},
+{
+"kind": "compare",
+"chapter": "why speed matters",
+"say": "Fresh paint sits closer to the surface. Give it time in the hot sun and it cures hard, and that's a tougher fight.",
+"items": [
+{
+"text": "Fresh",
+"cue": "Fresh paint",
+"icon": "drop"
+},
+{
+"text": "Baked by the sun",
+"cue": "hot sun",
+"icon": "sun"
+}
+]
+},
+{
+"kind": "layers",
+"title": "Paint on brick",
+"say": "Brick makes it worse because it's full of pores. Paint slips down inside, so wiping the top only gets the top.",
+"items": [
+{
+"text": "Brick",
+"cue": "Brick",
+"icon": "concrete"
+},
+{
+"text": "Paint in the pores",
+"cue": "Paint slips",
+"icon": "dirt"
+},
+{
+"text": "Paint on top",
+"cue": "the top",
+"icon": "print"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "spray",
+"who": "crew2",
+"dirt": [
+0.6,
+0.5
+],
+"say": "A cleaner came by with a remover made for brick. They tried one small patch down low, waited, and checked the color of the wall."
+},
+{
+"kind": "plan",
+"title": "Match the surface",
+"chapter": "match the wall",
+"say": "Every surface has its own rules. Glass and bare metal are the easy ones. Painted walls and plastic signs are touchy.",
+"items": [
+{
+"text": "Glass",
+"cue": "Glass",
+"icon": "glass"
+},
+{
+"text": "Bare metal",
+"cue": "bare metal",
+"icon": "door"
+},
+{
+"text": "Painted wall",
+"cue": "Painted walls",
+"icon": "building"
+},
+{
+"text": "Plastic sign",
+"cue": "plastic signs",
+"icon": "sign"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "talk",
+"who": "crew2",
+"say": "On a painted wall, remover can take off your paint along with theirs. Sometimes the smart fix is a fresh coat of matching paint.",
+"items": [
+{
+"text": "Repaint may win",
+"cue": "matching paint"
+}
+]
+},
+{
+"kind": "source",
+"title": "OSHA",
+"src": "OSHA",
+"say": "These removers are strong. OSHA's cleaning chemical guide says to label containers and keep fresh air moving.",
+"items": [
+{
+"text": "Cleaning chemical guide",
+"sub": "Label it and ventilate"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "pressure",
+"who": "crew2",
+"dirt": [
+0.5,
+0.15
+],
+"say": "After the soak came warm water at a gentle setting. Too much pressure up close can eat into brick and the mortar around it.",
+"items": [
+{
+"text": "Gentle setting",
+"cue": "a gentle setting"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "extract",
+"who": "crew2",
+"dirt": [
+0.15,
+0.1
+],
+"src": "Clark County, Nevada",
+"say": "They vacuumed up the rinse water too. Clark County doesn't allow wash water with solvent in it to reach a storm drain.",
+"items": [
+{
+"text": "Out of the drain",
+"cue": "storm drain"
+}
+]
+},
+{
+"kind": "stat",
+"title": "What's left",
+"say": "One pass left a faint outline. People call that a ghost. A second round got most of it, and the sun may fade the rest.",
+"items": [
+{
+"text": "The ghost",
+"cue": "a ghost"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "inspect",
+"who": "folk5",
+"dirt": [
+0.1,
+0.05
+],
+"chapter": "stay ready",
+"say": "Luis asked how to make the next one easier. A clear coating made for graffiti can help, and so can a brighter light on that wall."
+},
+{
+"kind": "checklist",
+"title": "Keep this handy",
+"say": "So get ready before Monday. Know what each wall is made of, save a cleaner's number, and keep leftover wall paint.",
+"items": [
+{
+"text": "Know each wall",
+"cue": "what each wall"
+},
+{
+"text": "Save a number",
+"cue": "cleaner's number"
+},
+{
+"text": "Keep wall paint",
+"cue": "leftover wall paint"
+}
+]
+},
+{
+"kind": "end",
+"say": "From all of us at Busy B, may your walls stay boring. If they don't, come see busybnv dot com."
+}
+]
+}

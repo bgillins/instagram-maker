@@ -1,0 +1,264 @@
+{
+"id": "how-to-clean-construction-dust",
+"q": "how to clean construction dust",
+"title": "How to clean construction dust so it doesn't come back",
+"caption": "Sweeping sends fine dust back into the air. Go top down, use a HEPA vacuum, finish damp, and look at the air filter. More at busybnv.com",
+"tags": [
+"#constructiondust",
+"#postconstructioncleaning",
+"#schoolfacilities",
+"#commercialcleaning",
+"#hepavacuum"
+],
+"also": [
+"why does construction dust keep coming back",
+"best vacuum for drywall dust",
+"how to clean drywall dust"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "classroom",
+"act": "sweep",
+"who": "folk3",
+"dirt": [
+0.8,
+0.7
+],
+"say": "How to clean construction dust? Put the broom down first. That broom is the reason it keeps coming back."
+},
+{
+"kind": "steps",
+"title": "The order that works",
+"say": "Work from the ceiling down. Vacuum it with a HEPA filter, wipe with a damp cloth, do the floor last, then check the air filter.",
+"items": [
+{
+"text": "Ceiling down",
+"cue": "ceiling down",
+"icon": "light"
+},
+{
+"text": "HEPA vacuum",
+"cue": "HEPA filter",
+"icon": "vacuum"
+},
+{
+"text": "Damp wipe",
+"cue": "damp cloth",
+"icon": "cloth"
+},
+{
+"text": "Floor last",
+"cue": "floor last",
+"icon": "mop"
+},
+{
+"text": "Air filter",
+"cue": "air filter",
+"icon": "air"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "worry",
+"who": "folk3",
+"chapter": "story",
+"say": "Howard runs a small private school. They took out a wall over summer break, and he had one week before the kids came back.",
+"items": [
+{
+"text": "One week left",
+"cue": "one week"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "sweep",
+"who": "folk3",
+"night": true,
+"dirt": [
+0.7,
+0.7
+],
+"say": "He and two teachers swept that room three nights in a row. Every morning, the desks were white again."
+},
+{
+"kind": "duct",
+"title": "Where it went",
+"say": "Drywall dust is so light it just floats. Sweep it and it goes up, rides the air conditioning, and lands someplace new.",
+"items": [
+{
+"text": "Up and around",
+"cue": "it goes up"
+}
+]
+},
+{
+"kind": "room",
+"set": "corridor",
+"act": "inspect",
+"who": "folk3",
+"dirt": [
+0.5,
+0.5
+],
+"say": "Howard found it in the hallway. Then the library. Then on the trophies in the front office, two doors away."
+},
+{
+"kind": "room",
+"set": "corridor",
+"act": "talk",
+"who": "crew0",
+"chapter": "contain it",
+"say": "A cleaner he called asked an odd first question. Is the air still running in there? It was. They shut it off to that room.",
+"items": [
+{
+"text": "Is the air running?",
+"cue": "air still running"
+}
+]
+},
+{
+"kind": "plan",
+"title": "Seal the room",
+"say": "They closed the door, hung plastic over it, and put a damp mat outside. The dust had one place to be, and they could go get it.",
+"items": [
+{
+"text": "Dusty room",
+"cue": "closed the door",
+"icon": "dust"
+},
+{
+"text": "Plastic at the door",
+"cue": "hung plastic",
+"icon": "door"
+},
+{
+"text": "Damp mat outside",
+"cue": "damp mat",
+"icon": "pad"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "vacuum",
+"who": "crew0",
+"dirt": [
+0.7,
+0.3
+],
+"say": "Next came the vacuum. Light covers, tops of cabinets, window ledges, walls, then desks. Slow passes, with a soft brush on the end."
+},
+{
+"kind": "duct",
+"act": "filter",
+"title": "Why HEPA",
+"say": "A regular shop vacuum can blow the finest dust right out the back. A HEPA filter is made to trap it.",
+"items": [
+{
+"text": "Traps fine dust",
+"cue": "made to trap"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "wipe",
+"who": "crew0",
+"dirt": [
+0.3,
+0.1
+],
+"say": "Then damp cloths, and lots of them. Fold, wipe, flip to a clean side. A muddy cloth only paints the dust around.",
+"items": [
+{
+"text": "Flip to a clean side",
+"cue": "flip to a clean side"
+}
+]
+},
+{
+"kind": "stat",
+"say": "Not too wet, either. Drywall dust and a lot of water make a thin paste, and it dries into a gray film.",
+"items": [
+{
+"text": "Damp, never soaked",
+"cue": "Not too wet"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "Microfiber cloths help here. APPA, the facilities group, says microfiber cleans better without harsher chemicals.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Microfiber, no harsher chemicals"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "talk",
+"who": "crew0",
+"chapter": "stay safe",
+"say": "And ask your builder what got cut. Dust from concrete, brick or tile can harm lungs. That job needs trained people.",
+"items": [
+{
+"text": "Concrete dust? Trained",
+"cue": "needs trained people"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "mop",
+"who": "crew0",
+"floor": "vct",
+"dirt": [
+0.2,
+0.0
+],
+"say": "The floor came last, rinsed twice. They changed the filter for that room, and only then turned the air back on."
+},
+{
+"kind": "checklist",
+"title": "The morning test",
+"say": "Do Howard's test. Wipe a desk clean at night, and run a finger over it in the morning. Then check the hall and the vents.",
+"items": [
+{
+"text": "Wipe it at night",
+"cue": "Wipe a desk"
+},
+{
+"text": "Finger test",
+"cue": "run a finger"
+},
+{
+"text": "Hall and vents",
+"cue": "the hall"
+}
+]
+},
+{
+"kind": "end",
+"say": "Howard's desks passed. This answer came from Busy B in Las Vegas, and the rest are at busybnv dot com."
+}
+]
+}

@@ -1,0 +1,299 @@
+{
+"id": "how-to-remove-gum-from-concrete",
+"q": "how to remove gum from concrete",
+"title": "How to remove gum from concrete without smearing it",
+"caption": "Those black dots are gum. Heat softens it, a scraper lifts it, and a rinse finishes the job. Here's the order that works. More at busybnv.com",
+"tags": [
+"#gumremoval",
+"#sidewalkcleaning",
+"#movietheater",
+"#propertymaintenance",
+"#pressurewashing"
+],
+"also": [
+"what are the black spots on the sidewalk",
+"does ice remove gum",
+"how to get old gum off a sidewalk"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+},
+{
+"name": "Clark County, Nevada",
+"url": "https://www.clarkcountynv.gov/"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "night_ext",
+"act": "inspect",
+"who": "folk3",
+"night": true,
+"dirt": [
+0.6,
+0.6
+],
+"say": "How to remove gum from concrete? Start by counting it, because those black dots on your sidewalk aren't oil."
+},
+{
+"kind": "steps",
+"title": "Gum, in four moves",
+"say": "Scrape off what's thick. Heat what's left until it goes soft. Lift it with a scraper, then rinse away the film.",
+"items": [
+{
+"text": "Scrape",
+"cue": "Scrape off",
+"icon": "plank"
+},
+{
+"text": "Heat",
+"cue": "Heat what's left",
+"icon": "heat"
+},
+{
+"text": "Lift",
+"cue": "Lift it",
+"icon": "hand"
+},
+{
+"text": "Rinse",
+"cue": "rinse away",
+"icon": "water"
+}
+]
+},
+{
+"kind": "room",
+"set": "night_ext",
+"act": "worry",
+"who": "folk3",
+"night": true,
+"dirt": [
+0.6,
+0.6
+],
+"chapter": "story",
+"say": "Tasha manages a movie theater. She counted the dots between the ticket window and the curb, and quit when she got to two hundred.",
+"items": [
+{
+"text": "Quit at 200",
+"cue": "two hundred"
+}
+]
+},
+{
+"kind": "room",
+"set": "night_ext",
+"act": "scrub",
+"who": "crew0",
+"night": true,
+"dirt": [
+0.6,
+0.55
+],
+"say": "Her closing crew had tried a mop. Then a stiff brush. The dots didn't budge, but they did get shinier."
+},
+{
+"kind": "layers",
+"title": "A black dot up close",
+"chapter": "why it sticks",
+"say": "Gum gets pressed down into tiny holes in the concrete. Then shoes grind dirt on top until it's as flat and black as tar.",
+"items": [
+{
+"text": "Concrete",
+"cue": "tiny holes",
+"icon": "concrete"
+},
+{
+"text": "Pressed-in gum",
+"cue": "the concrete",
+"icon": "adhesive"
+},
+{
+"text": "Ground-in dirt",
+"cue": "grind dirt",
+"icon": "dirt"
+}
+]
+},
+{
+"kind": "room",
+"set": "lobby",
+"act": "think",
+"who": "folk3",
+"say": "Somebody in the office said ice. That does work, on a fresh piece. It goes hard and you can pop it off in one chunk.",
+"items": [
+{
+"text": "Ice: fresh gum only",
+"cue": "on a fresh piece"
+}
+]
+},
+{
+"kind": "compare",
+"say": "So there are two ways in. Freeze a fresh one so it snaps. Heat an old one so it lets go. Pick by age.",
+"items": [
+{
+"text": "Fresh: freeze",
+"cue": "Freeze a fresh",
+"icon": "drop"
+},
+{
+"text": "Old: heat",
+"cue": "Heat an old",
+"icon": "heat"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "Heat matters more than you'd guess. APPA lists temperature as one of four things that make cleaning work.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Time, action, chemical, heat"
+}
+]
+},
+{
+"kind": "room",
+"set": "night_ext",
+"act": "pressure",
+"who": "crew1",
+"night": true,
+"dirt": [
+0.6,
+0.2
+],
+"chapter": "the fix",
+"say": "Tasha brought in a crew with hot water and steam. They went dot by dot, a few seconds on each, and the gum turned to putty."
+},
+{
+"kind": "room",
+"set": "night_ext",
+"act": "sweep",
+"who": "crew1",
+"night": true,
+"dirt": [
+0.2,
+0.1
+],
+"say": "Then they picked it up while it was still warm. That's the step people miss. Leave it there and it just sets again two feet away.",
+"items": [
+{
+"text": "Pick it up warm",
+"cue": "while it was still warm"
+}
+]
+},
+{
+"kind": "stat",
+"say": "A pale ring may stay behind where the dot was. The concrete under it hasn't seen daylight in years. Traffic can even it out.",
+"items": [
+{
+"text": "A pale ring",
+"cue": "A pale ring"
+}
+]
+},
+{
+"kind": "room",
+"set": "night_ext",
+"act": "extract",
+"who": "crew1",
+"night": true,
+"dirt": [
+0.1,
+0.05
+],
+"src": "Clark County, Nevada",
+"say": "If they use a gum remover, they need to catch the rinse. Clark County keeps solvent wash water out of storm drains.",
+"items": [
+{
+"text": "Catch the rinse",
+"cue": "catch the rinse"
+}
+]
+},
+{
+"kind": "plan",
+"title": "Gum follows people",
+"chapter": "keep it off",
+"say": "Gum shows up where people stop. The ticket line, the front doors, the bench, the crosswalk. That's where a trash can helps.",
+"items": [
+{
+"text": "Ticket line",
+"cue": "ticket line",
+"icon": "sign"
+},
+{
+"text": "Front doors",
+"cue": "front doors",
+"icon": "door"
+},
+{
+"text": "Bench",
+"cue": "the bench",
+"icon": "chair"
+},
+{
+"text": "Crosswalk",
+"cue": "the crosswalk",
+"icon": "team"
+}
+]
+},
+{
+"kind": "room",
+"set": "night_ext",
+"act": "trash",
+"who": "crew0",
+"night": true,
+"say": "She moved two bins right up to the line. Then she gave her closer a scraper, for anything that landed that night."
+},
+{
+"kind": "checklist",
+"title": "Tonight's list",
+"say": "You can do the same tonight. Scraper, ice for the fresh ones, and a bin by the line. Leave the old dots for hot water.",
+"items": [
+{
+"text": "Scraper",
+"cue": "Scraper"
+},
+{
+"text": "Ice for fresh",
+"cue": "ice for the fresh"
+},
+{
+"text": "Bin by the line",
+"cue": "a bin by"
+},
+{
+"text": "Hot water for old",
+"cue": "hot water"
+}
+]
+},
+{
+"kind": "room",
+"set": "night_ext",
+"act": "wave",
+"who": "folk3",
+"night": true,
+"dirt": [
+0.05,
+0.0
+],
+"say": "Last weekend she counted again on her way out. She got to six, scraped them up herself, and locked the doors."
+},
+{
+"kind": "end",
+"say": "Yes, Busy B does gum. Dots, drips, and other sidewalk trouble are all covered at busybnv dot com."
+}
+]
+}

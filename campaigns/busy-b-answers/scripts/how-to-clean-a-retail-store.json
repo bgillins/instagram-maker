@@ -1,0 +1,290 @@
+{
+"id": "how-to-clean-a-retail-store",
+"q": "how to clean a retail store",
+"title": "How to clean a retail store: follow the customer's path",
+"caption": "Shoppers judge a store from the door in. Here's the order to clean it, what to do during the day and what to leave for closing. More at busybnv.com",
+"tags": [
+"#retailcleaning",
+"#storemanager",
+"#commercialcleaning",
+"#shopowner",
+"#lasvegasbusiness"
+],
+"also": [
+"retail store cleaning checklist",
+"how often should a retail store be cleaned",
+"store closing cleaning duties"
+],
+"sources": [
+{
+"name": "RFCI, Maintenance Guide 2024",
+"url": "https://rfci.com/wp-content/uploads/2026/04/Final-Maintenance-Guide_2_27_2024_w-APPENDIX-A.pdf"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "retail",
+"act": "think",
+"who": "folk1",
+"say": "How to clean a retail store? Start where your customers start, at the front door, and follow their eyes."
+},
+{
+"kind": "plan",
+"title": "The customer's path",
+"say": "Glass at the entry comes first. Then the entry floor, the displays, the mirrors, and last of all the checkout.",
+"items": [
+{
+"text": "Entry glass",
+"cue": "Glass at the entry",
+"icon": "glass"
+},
+{
+"text": "Entry floor",
+"cue": "entry floor",
+"icon": "mop"
+},
+{
+"text": "Displays",
+"cue": "the displays",
+"icon": "building"
+},
+{
+"text": "Mirrors",
+"cue": "the mirrors",
+"icon": "window"
+},
+{
+"text": "Checkout",
+"cue": "the checkout",
+"icon": "desk"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "worry",
+"who": "folk1",
+"chapter": "story",
+"say": "Priya manages a shoe store. Her closing team mopped every night, and shoppers still told her the place looked tired.",
+"items": [
+{
+"text": "\"Looked tired\"",
+"cue": "looked tired"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "walk",
+"who": "folk1",
+"say": "So one morning she stayed out of the back door. She parked, walked up front, and came in like a stranger."
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "inspect",
+"who": "folk1",
+"dirt": [
+0.5,
+0.5
+],
+"say": "Handprints on the door. Gray dust on the top shelf. And at the try-on bench, smudges all over the low mirror.",
+"items": [
+{
+"text": "Handprints",
+"cue": "Handprints on the door"
+},
+{
+"text": "Smudged low mirror",
+"cue": "low mirror"
+}
+]
+},
+{
+"kind": "compare",
+"say": "Her team cleaned what they could see from behind the register. Her customers were seeing the store from a bench.",
+"items": [
+{
+"text": "From the register",
+"cue": "the register",
+"icon": "desk"
+},
+{
+"text": "From the bench",
+"cue": "a bench",
+"icon": "chair"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "dust",
+"who": "crew1",
+"night": true,
+"dirt": [
+0.5,
+0.1
+],
+"chapter": "the order",
+"say": "They changed the order that night. High shelves and signs got dusted first, because dust falls on whatever's below."
+},
+{
+"kind": "steps",
+"title": "Closing order",
+"say": "Dust from the top down. Then wipe glass and mirrors. Then touch points at checkout. The floor goes last.",
+"items": [
+{
+"text": "Dust top down",
+"cue": "Dust from the top",
+"icon": "dust"
+},
+{
+"text": "Glass and mirrors",
+"cue": "wipe glass",
+"icon": "glass"
+},
+{
+"text": "Checkout",
+"cue": "touch points",
+"icon": "desk"
+},
+{
+"text": "Floor last",
+"cue": "floor goes last",
+"icon": "mop"
+}
+]
+},
+{
+"kind": "mat",
+"say": "The floor problem really started at the door. A good entrance mat catches grit before it rides in on people's shoes.",
+"items": [
+{
+"text": "Grit stops here",
+"cue": "catches grit"
+}
+]
+},
+{
+"kind": "source",
+"title": "RFCI",
+"src": "RFCI",
+"say": "The flooring institute, RFCI, puts walk-off mats at entries. It also says a shiny floor isn't necessarily a clean floor.",
+"items": [
+{
+"text": "Maintenance Guide 2024",
+"sub": "Mats at entries, clean over shiny"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "vacuum",
+"who": "crew1",
+"night": true,
+"dirt": [
+0.4,
+0.1
+],
+"floor": "lvt",
+"say": "So vacuum those mats every night, and get the grit off the hard floor before anybody brings out a wet mop.",
+"items": [
+{
+"text": "Grit first, then mop",
+"cue": "get the grit"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "wipe",
+"who": "folk2",
+"dirt": [
+0.3,
+0.05
+],
+"say": "Closing can't do it all, though. Door glass and the card reader get dirty again by lunch, so daytime staff need a small list."
+},
+{
+"kind": "checklist",
+"title": "During the day",
+"chapter": "daytime",
+"say": "Priya's fits on an index card. Door glass, card reader, try-on bench, mirror, and any spill right away.",
+"items": [
+{
+"text": "Door glass",
+"cue": "Door glass"
+},
+{
+"text": "Card reader",
+"cue": "card reader"
+},
+{
+"text": "Try-on bench",
+"cue": "bench"
+},
+{
+"text": "Mirror",
+"cue": "mirror"
+},
+{
+"text": "Spills right away",
+"cue": "any spill"
+}
+]
+},
+{
+"kind": "room",
+"set": "restroom",
+"act": "inspect",
+"who": "folk1",
+"dirt": [
+0.4,
+0.2
+],
+"say": "One more stop. If shoppers can use your restroom, it belongs on the path too. They notice it, and they remember it."
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "point",
+"who": "folk1",
+"say": "Try her walk tomorrow. Come in the front, sit where customers sit, look up, look down, and write down five things.",
+"items": [
+{
+"text": "Write down five things",
+"cue": "write down five"
+}
+]
+},
+{
+"kind": "doc",
+"title": "Closing list",
+"say": "Put those five at the top of your closing list, with a name next to each one. Then walk it again next week.",
+"items": [
+{
+"text": "Your five things",
+"cue": "Put those five"
+},
+{
+"text": "A name on each",
+"cue": "a name next"
+},
+{
+"text": "Walk it again",
+"cue": "walk it again"
+}
+]
+},
+{
+"kind": "end",
+"say": "Busy B put this one together for store managers around Las Vegas. Find more answers at busybnv dot com."
+}
+]
+}

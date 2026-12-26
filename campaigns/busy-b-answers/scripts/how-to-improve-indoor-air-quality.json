@@ -1,0 +1,279 @@
+{
+"id": "how-to-improve-indoor-air-quality",
+"q": "how to improve indoor air quality",
+"title": "How to improve indoor air quality at work, in the right order",
+"caption": "Get rid of the source, bring in fresh air, then filter what's left. Here's what helps, and one thing the EPA says to skip unless you need it. busybnv.com",
+"tags": [
+"#indoorairquality",
+"#iaq",
+"#officemanager",
+"#facilitymanagement",
+"#commercialcleaning"
+],
+"also": [
+"how to improve air quality in an office",
+"does cleaning improve indoor air quality",
+"do air ducts need cleaning"
+],
+"sources": [
+{
+"name": "EPA, Should you have the air ducts in your home cleaned?",
+"url": "https://www.epa.gov/indoor-air-quality-iaq/should-you-have-air-ducts-your-home-cleaned"
+},
+{
+"name": "EPA, Sick Building Syndrome fact sheet",
+"url": "https://www.epa.gov/sites/default/files/2014-08/documents/sick_building_factsheet.pdf"
+},
+{
+"name": "OSHA, Protecting Workers Who Use Cleaning Chemicals",
+"url": "https://www.osha.gov/sites/default/files/publications/OSHA3512.pdf"
+},
+{
+"name": "Carpet and Rug Institute, CRI 204",
+"url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-204-Commercial.pdf"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "office",
+"act": "worry",
+"who": "folk4",
+"dirt": [
+0.4,
+0.4
+],
+"say": "How to improve indoor air quality? Most people buy something that smells nice. That can add to the problem."
+},
+{
+"kind": "steps",
+"title": "In this order",
+"say": "Go in order. Get rid of what's causing it, bring in outside air, filter what's left, and clean so dust leaves the building.",
+"items": [
+{
+"text": "Remove the source",
+"cue": "Get rid",
+"icon": "trash"
+},
+{
+"text": "Fresh air",
+"cue": "outside air",
+"icon": "air"
+},
+{
+"text": "Filter",
+"cue": "filter what's left",
+"icon": "hepa"
+},
+{
+"text": "Clean the dust out",
+"cue": "so dust leaves",
+"icon": "vacuum"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "talk",
+"who": "folk4",
+"chapter": "story",
+"say": "Jorge manages a call center, and his people talk all day. By spring there were four air fresheners, two fans, and a lot of coughing."
+},
+{
+"kind": "room",
+"set": "office",
+"act": "tour",
+"who": "folk4",
+"say": "He was ready to spend his whole budget on duct cleaning. His building engineer asked him to take one lap around the floor first."
+},
+{
+"kind": "plan",
+"title": "One lap around the floor",
+"say": "They found plenty. A copier in a tiny room. A wet ceiling tile. Boxes against a vent. Carpet that hadn't been vacuumed under desks.",
+"items": [
+{
+"text": "Copier room",
+"cue": "copier",
+"icon": "computer"
+},
+{
+"text": "Wet ceiling tile",
+"cue": "wet ceiling tile",
+"icon": "water"
+},
+{
+"text": "Blocked vent",
+"cue": "against a vent",
+"icon": "vent"
+},
+{
+"text": "Carpet under desks",
+"cue": "under desks",
+"icon": "desk"
+}
+]
+},
+{
+"kind": "source",
+"title": "EPA",
+"src": "EPA",
+"chapter": "what about ducts",
+"say": "And the ducts? This is written for homes, but the EPA says it doesn't recommend cleaning them on a routine schedule.",
+"items": [
+{
+"text": "Air duct guidance (homes)",
+"sub": "Only as needed"
+}
+]
+},
+{
+"kind": "duct",
+"title": "When ducts do need it",
+"src": "EPA",
+"say": "It says to do it when there's a real reason, like mold you can see, pests, or ducts clogged with dust. Jorge had none of those.",
+"items": [
+{
+"text": "A real reason first",
+"cue": "real reason"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "trash",
+"who": "crew0",
+"chapter": "source first",
+"say": "So they began with sources. Out went the air fresheners and the old boxes. The leak above that wet tile got fixed, and the tile replaced."
+},
+{
+"kind": "room",
+"set": "office",
+"act": "point",
+"who": "folk4",
+"say": "Next was air. They moved a file cabinet off a vent, and asked the engineer how much outside air the system was set to bring in.",
+"items": [
+{
+"text": "Ask about outside air",
+"cue": "how much outside air"
+}
+]
+},
+{
+"kind": "stat",
+"src": "EPA",
+"say": "Inadequate ventilation is one of the causes the EPA lists when people feel sick in a building. So that's a question worth asking.",
+"items": [
+{
+"text": "Ventilation counts",
+"cue": "Inadequate ventilation"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "vacuum",
+"who": "crew0",
+"dirt": [
+0.4,
+0.1
+],
+"floor": "carpet",
+"src": "Carpet and Rug Institute",
+"say": "Then the floor. The carpet institute says busy areas need vacuuming daily or more, and quieter offices two or three times a week.",
+"items": [
+{
+"text": "Busy areas: daily",
+"cue": "daily or more"
+}
+]
+},
+{
+"kind": "duct",
+"act": "filter",
+"say": "They switched to a vacuum with a HEPA filter, so fine dust stayed in the machine and didn't come back out the exhaust.",
+"items": [
+{
+"text": "Dust stays inside",
+"cue": "stayed in the machine"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "wipe",
+"who": "crew0",
+"night": true,
+"dirt": [
+0.3,
+0.1
+],
+"say": "The night crew swapped feather dusters for damp cloths. They used less spray, and sprayed the cloth, not the air.",
+"items": [
+{
+"text": "Spray the cloth",
+"cue": "sprayed the cloth"
+}
+]
+},
+{
+"kind": "compare",
+"src": "OSHA",
+"chapter": "read past the label",
+"say": "One caution. Green on a label doesn't guarantee it's safe, OSHA says. Low scent and good airflow matter more than a leaf.",
+"items": [
+{
+"text": "A leaf on the label",
+"cue": "Green on a label",
+"icon": "leaf"
+},
+{
+"text": "Good airflow",
+"cue": "good airflow",
+"icon": "air"
+}
+]
+},
+{
+"kind": "checklist",
+"title": "Take your own lap",
+"say": "Do Jorge's lap today. Look up for stains, feel each vent, sniff the copier room, and check for dust under one desk.",
+"items": [
+{
+"text": "Look up",
+"cue": "Look up"
+},
+{
+"text": "Feel each vent",
+"cue": "feel each vent"
+},
+{
+"text": "Sniff the copier room",
+"cue": "copier room"
+},
+{
+"text": "Under one desk",
+"cue": "under one desk"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "wave",
+"who": "folk4",
+"dirt": [
+0.1,
+0.05
+],
+"say": "He never did buy the duct cleaning. The room smells like nothing now, and he says that's the best smell an office can have."
+},
+{
+"kind": "end",
+"say": "Busy B handles the dust part of this list. See how at busybnv dot com, and take a deep breath."
+}
+]
+}

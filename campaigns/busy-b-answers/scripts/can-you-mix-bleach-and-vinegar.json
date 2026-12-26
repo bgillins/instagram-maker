@@ -1,0 +1,269 @@
+{
+"id": "can-you-mix-bleach-and-vinegar",
+"q": "can you mix bleach and vinegar",
+"title": "Can you mix bleach and vinegar? No, and here's what to do instead",
+"caption": "Together they can make chlorine gas. Here's why people try it, how it happens by accident, and the safe way to do both jobs. More at busybnv.com",
+"tags": [
+"#bleachsafety",
+"#chemicalsafety",
+"#officemanager",
+"#workplacesafety",
+"#commercialcleaning"
+],
+"also": [
+"what happens if you mix bleach and vinegar",
+"can you use vinegar after bleach",
+"is bleach and vinegar toxic"
+],
+"sources": [
+{
+"name": "CDC, Cleaning and Disinfecting with Bleach",
+"url": "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html"
+},
+{
+"name": "OSHA, Protecting Workers Who Use Cleaning Chemicals",
+"url": "https://www.osha.gov/sites/default/files/publications/OSHA3512.pdf"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "restroom",
+"act": "think",
+"who": "folk1",
+"dirt": [
+0.5,
+0.5
+],
+"say": "Can you mix bleach and vinegar? No. Not in a bucket, not in a bottle, and not in a toilet bowl."
+},
+{
+"kind": "warning",
+"say": "Vinegar is an acid. When an acid hits bleach, it can let off chlorine gas, and that can burn your eyes and lungs.",
+"items": [
+{
+"text": "Vinegar",
+"cue": "Vinegar is an acid",
+"icon": "vinegar"
+},
+{
+"text": "Bleach",
+"cue": "hits bleach",
+"icon": "bleach"
+},
+{
+"text": "Chlorine gas",
+"cue": "chlorine gas",
+"icon": "danger"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "type",
+"who": "folk1",
+"chapter": "story",
+"say": "Kim had just taken over as office manager at a vet clinic. She found a tip online that said the two together clean twice as well.",
+"items": [
+{
+"text": "\"Twice as well\"",
+"cue": "twice as well"
+}
+]
+},
+{
+"kind": "room",
+"set": "restroom",
+"act": "inspect",
+"who": "folk1",
+"dirt": [
+0.6,
+0.6
+],
+"say": "It almost made sense. The staff toilet had a crusty brown ring, and there'd been a bug going around. She had two problems."
+},
+{
+"kind": "compare",
+"say": "Vinegar works on the ring, because the ring is minerals. Bleach works on germs. So why not both? She had the jugs in her hands.",
+"items": [
+{
+"text": "Ring: vinegar",
+"cue": "the ring",
+"icon": "vinegar"
+},
+{
+"text": "Germs: bleach",
+"cue": "works on germs",
+"icon": "bleach"
+}
+]
+},
+{
+"kind": "room",
+"set": "corridor",
+"act": "talk",
+"who": "nurse",
+"say": "One of the vet techs walked by and stopped her. She'd smelled that mix once at an old job, and she'd never forgotten it."
+},
+{
+"kind": "source",
+"title": "CDC",
+"src": "CDC",
+"chapter": "the rule",
+"say": "The CDC keeps it simple. Never mix bleach with ammonia, or with any other cleaner. Vinegar used for cleaning counts.",
+"items": [
+{
+"text": "Cleaning with bleach",
+"sub": "Never mix with other cleaners"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "inspect",
+"who": "folk1",
+"say": "Then Kim got curious and read the other labels in the closet. The toilet bowl cleaner was an acid as well, a much stronger one.",
+"items": [
+{
+"text": "Bowl cleaner is acid",
+"cue": "was an acid"
+}
+]
+},
+{
+"kind": "plan",
+"title": "How accidents happen",
+"say": "That's how it goes wrong by accident. A bowl cleaner, then bleach. A mop bucket nobody rinsed. A spray bottle with no label.",
+"items": [
+{
+"text": "Toilet bowl",
+"cue": "bowl cleaner",
+"icon": "toilet"
+},
+{
+"text": "Mop bucket",
+"cue": "mop bucket",
+"icon": "bucket"
+},
+{
+"text": "Mystery bottle",
+"cue": "spray bottle",
+"icon": "spray"
+}
+]
+},
+{
+"kind": "room",
+"set": "restroom",
+"act": "toilet",
+"who": "crew1",
+"dirt": [
+0.6,
+0.2
+],
+"chapter": "do this instead",
+"say": "So split it into two jobs. Get the ring off first, with one product. Flush, and rinse until none of it is left."
+},
+{
+"kind": "timer",
+"title": "Then the germs",
+"unit": "min",
+"src": "CDC",
+"say": "Another day, put five tablespoons of bleach in a gallon of plain water. The CDC says keep the surface wet at least one minute.",
+"items": [
+{
+"text": "At least 1 minute",
+"cue": "at least one minute",
+"icon": "clock",
+"val": 1
+}
+]
+},
+{
+"kind": "room",
+"set": "restroom",
+"act": "wipe",
+"who": "crew1",
+"dirt": [
+0.2,
+0.05
+],
+"say": "You could also skip bleach. Plenty of disinfectants don't use it. Pick one, follow its label, and use only that one.",
+"items": [
+{
+"text": "Pick one product",
+"cue": "use only that one"
+}
+]
+},
+{
+"kind": "steps",
+"title": "If it ever happens",
+"chapter": "if it happens",
+"say": "If you ever smell a sharp pool smell, don't try to clean it up. Get out, get everyone else out, and call for help.",
+"items": [
+{
+"text": "Get out",
+"cue": "Get out",
+"icon": "door"
+},
+{
+"text": "Everyone out",
+"cue": "everyone else out",
+"icon": "team"
+},
+{
+"text": "Call for help",
+"cue": "call for help",
+"icon": "phone"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "talk",
+"who": "folk1",
+"say": "From fresh air, call Poison Control. If anybody's having trouble breathing, call nine one one. Nobody goes back in for the bucket.",
+"items": [
+{
+"text": "Fresh air first",
+"cue": "From fresh air"
+}
+]
+},
+{
+"kind": "doc",
+"title": "On the closet door",
+"src": "OSHA",
+"say": "Kim taped a sheet inside the closet door. One product at a time. Label every bottle, like OSHA says. Never top off a jug.",
+"items": [
+{
+"text": "One at a time",
+"cue": "One product"
+},
+{
+"text": "Label every bottle",
+"cue": "Label every bottle"
+},
+{
+"text": "Never top off",
+"cue": "Never top off"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "point",
+"who": "folk1",
+"say": "Take two minutes today. Look for bleach sitting next to an acid cleaner, and move them to different shelves."
+},
+{
+"kind": "end",
+"say": "Stay safe out there. That's from Busy B in Las Vegas, with more plain answers at busybnv dot com."
+}
+]
+}

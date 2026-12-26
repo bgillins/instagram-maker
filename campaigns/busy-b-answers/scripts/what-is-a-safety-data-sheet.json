@@ -1,0 +1,242 @@
+{
+"id": "what-is-a-safety-data-sheet",
+"q": "what is a safety data sheet",
+"title": "What is a safety data sheet, and does your business need them?",
+"caption": "It's the instruction sheet for when a chemical goes wrong. Here's what it tells you, who has to have them and how to test your own. More at busybnv.com",
+"tags": [
+"#safetydatasheet",
+"#sds",
+"#oshacompliance",
+"#workplacesafety",
+"#smallbusiness"
+],
+"also": [
+"what does SDS stand for",
+"where should safety data sheets be kept",
+"do small businesses need safety data sheets"
+],
+"sources": [
+{
+"name": "OSHA, Hazard Communication, 29 CFR 1910.1200",
+"url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200"
+},
+{
+"name": "OSHA, Protecting Workers Who Use Cleaning Chemicals",
+"url": "https://www.osha.gov/sites/default/files/publications/OSHA3512.pdf"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "closet",
+"act": "inspect",
+"who": "folk3",
+"say": "What is a safety data sheet? You find out how much you need one about ten seconds after something splashes."
+},
+{
+"kind": "stat",
+"title": "SDS",
+"say": "It's a document from the maker of a chemical. It tells you what's in it, how it can hurt you, and what to do if it does.",
+"items": [
+{
+"text": "What to do if it hurts",
+"cue": "what to do"
+}
+]
+},
+{
+"kind": "room",
+"set": "warehouse",
+"act": "worry",
+"who": "folk3",
+"chapter": "story",
+"say": "Terrence runs a small print shop. On a busy Thursday, a new hire was pouring degreaser, and some of it hit her in the eye."
+},
+{
+"kind": "room",
+"set": "warehouse",
+"act": "talk",
+"who": "folk3",
+"say": "Everybody yelled something different. Use milk. Don't rinse it. Rinse it. Terrence grabbed the jug and tried to read tiny print.",
+"items": [
+{
+"text": "\"Use milk!\"",
+"cue": "Use milk"
+}
+]
+},
+{
+"kind": "room",
+"set": "breakroom",
+"act": "wave",
+"who": "folk3",
+"say": "Then the woman who ran the cutter pulled a binder off the wall and read out loud. Rinse with water. How long. When to call a doctor."
+},
+{
+"kind": "steps",
+"title": "What she found fast",
+"say": "She went to the product name, then to first aid, then to eye contact. Three stops, and nobody was guessing anymore.",
+"items": [
+{
+"text": "Product name",
+"cue": "product name",
+"icon": "bottle"
+},
+{
+"text": "First aid",
+"cue": "first aid",
+"icon": "medical"
+},
+{
+"text": "Eye contact",
+"cue": "eye contact",
+"icon": "drop"
+}
+]
+},
+{
+"kind": "room",
+"set": "breakroom",
+"act": "think",
+"who": "folk3",
+"say": "The new hire was okay. But it bugged Terrence that only one person in the building had known where that binder was.",
+"items": [
+{
+"text": "One person knew",
+"cue": "only one person"
+}
+]
+},
+{
+"kind": "source",
+"title": "OSHA",
+"src": "OSHA",
+"chapter": "the rule",
+"say": "OSHA covers this in its Hazard Communication standard. Sheets have to be readily accessible to employees.",
+"items": [
+{
+"text": "29 CFR 1910.1200",
+"sub": "Sheets where workers can get them"
+}
+]
+},
+{
+"kind": "compare",
+"say": "A sheet locked in the boss's office doesn't do much good. A binder by the chemicals, or a tablet anyone can open, does.",
+"items": [
+{
+"text": "Locked office",
+"cue": "locked in the boss's",
+"icon": "door"
+},
+{
+"text": "By the chemicals",
+"cue": "by the chemicals",
+"icon": "binder"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "point",
+"who": "folk3",
+"src": "OSHA",
+"say": "The same rule says people get trained before they use a hazardous chemical. Not after the splash. Before the first pour.",
+"items": [
+{
+"text": "Train before use",
+"cue": "trained before"
+}
+]
+},
+{
+"kind": "compare",
+"say": "A label and a sheet do different jobs. The label is the quick warning on the bottle. The sheet is the whole story behind it.",
+"items": [
+{
+"text": "Label: quick warning",
+"cue": "quick warning",
+"icon": "bottle"
+},
+{
+"text": "Sheet: whole story",
+"cue": "whole story",
+"icon": "sds"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "stock",
+"who": "crew3",
+"chapter": "your cleaning crew",
+"say": "Don't forget your cleaning company. They bring chemicals into your building too, so ask for sheets on whatever's in your closet.",
+"items": [
+{
+"text": "Ask your cleaners too",
+"cue": "ask for sheets"
+}
+]
+},
+{
+"kind": "checklist",
+"title": "Fix it in an afternoon",
+"say": "Terrence walked the shop and wrote down every product. He got each sheet from its maker, and threw out four jugs nobody could name.",
+"items": [
+{
+"text": "List every product",
+"cue": "every product"
+},
+{
+"text": "Get each sheet",
+"cue": "each sheet"
+},
+{
+"text": "Toss the mystery jugs",
+"cue": "threw out"
+}
+]
+},
+{
+"kind": "room",
+"set": "warehouse",
+"act": "walk",
+"who": "folk3",
+"say": "Then he hung a second binder by the ink, and showed everyone both spots. It took one short meeting with donuts.",
+"items": [
+{
+"text": "Two binders now",
+"cue": "a second binder"
+}
+]
+},
+{
+"kind": "timer",
+"title": "The one minute drill",
+"unit": "min",
+"chapter": "try it",
+"say": "Now try his drill. Pick a bottle, hand it to somebody, and ask for the sheet. See if they can find it in one minute.",
+"items": [
+{
+"text": "Find the sheet",
+"cue": "in one minute",
+"icon": "clock",
+"val": 1
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "point",
+"who": "folk3",
+"say": "If they can, good. If they look at you funny, you know what this afternoon is for."
+},
+{
+"kind": "end",
+"say": "Busy B made this for the person who just got handed the binder. More help is at busybnv dot com."
+}
+]
+}

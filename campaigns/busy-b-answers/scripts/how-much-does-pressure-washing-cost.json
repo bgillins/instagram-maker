@@ -1,0 +1,301 @@
+{
+"id": "how-much-does-pressure-washing-cost",
+"q": "how much does pressure washing cost",
+"title": "How much does pressure washing cost for a small business?",
+"caption": "Nobody can price your sidewalk without knowing five things. Measure these first and your quotes will finally line up. More at busybnv.com",
+"tags": [
+"#pressurewashing",
+"#smallbusiness",
+"#storefront",
+"#sidewalkcleaning",
+"#lasvegasbusiness"
+],
+"also": [
+"pressure washing cost per square foot",
+"what affects pressure washing price",
+"how to get a pressure washing quote"
+],
+"sources": [
+{
+"name": "Clark County, Nevada",
+"url": "https://www.clarkcountynv.gov/"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "exterior",
+"act": "type",
+"who": "folk0",
+"dirt": [
+0.6,
+0.6
+],
+"say": "How much does pressure washing cost? Nadia called three companies on a Tuesday, and got three numbers that made no sense together."
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "point",
+"who": "folk0",
+"dirt": [
+0.6,
+0.6
+],
+"say": "She owns a bakery. All she wanted was the sidewalk out front washed, where years of coffee drips had turned it brown.",
+"items": [
+{
+"text": "Just the sidewalk",
+"cue": "the sidewalk out front"
+}
+]
+},
+{
+"kind": "bars",
+"title": "What sets the number",
+"unit": "none",
+"say": "The price mostly comes down to size, what's on the ground, how you get water to it, and where that water goes after.",
+"items": [
+{
+"text": "Size",
+"cue": "size",
+"icon": "building",
+"val": 4
+},
+{
+"text": "What's on it",
+"cue": "on the ground",
+"icon": "dirt",
+"val": 3
+},
+{
+"text": "Water supply",
+"cue": "get water",
+"icon": "faucet",
+"val": 2
+},
+{
+"text": "Where it drains",
+"cue": "where that water",
+"icon": "water",
+"val": 2
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "talk",
+"who": "folk0",
+"chapter": "story",
+"say": "So she called them all back and asked each one the same thing. What did you think I was asking for?",
+"items": [
+{
+"text": "\"What did you price?\"",
+"cue": "What did you think"
+}
+]
+},
+{
+"kind": "compare",
+"say": "One had priced her front walk. Another had priced the walk, the back alley, and the dumpster pad. Of course they didn't match.",
+"items": [
+{
+"text": "Front walk",
+"cue": "her front walk",
+"icon": "concrete"
+},
+{
+"text": "Walk, alley and pad",
+"cue": "the back alley",
+"icon": "dumpster"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "walk",
+"who": "folk0",
+"say": "That was her fault as much as theirs. She'd never told anybody the size. So she went outside and measured.",
+"items": [
+{
+"text": "Measure it first",
+"cue": "went outside and measured"
+}
+]
+},
+{
+"kind": "formula",
+"title": "Square feet",
+"chapter": "measure",
+"say": "It's easy. The length of the walk times how wide it is gives you square feet. Write that number down before you call.",
+"items": [
+{
+"text": "Length",
+"cue": "length",
+"icon": "plank"
+},
+{
+"text": "x",
+"cue": "times"
+},
+{
+"text": "Width",
+"cue": "how wide",
+"icon": "plank"
+},
+{
+"text": "=",
+"cue": "gives you"
+},
+{
+"text": "Square feet",
+"cue": "square feet",
+"icon": "concrete"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "inspect",
+"who": "folk0",
+"dirt": [
+0.6,
+0.6
+],
+"say": "Next, look down. Dust washes off quick. Grease, gum and rust take extra steps, like a degreaser, hot water, or work by hand."
+},
+{
+"kind": "plan",
+"title": "Things that slow it down",
+"say": "Then look around. Is there a working faucet? Are there steps? Tables to move? Customers walking through all day?",
+"items": [
+{
+"text": "Faucet",
+"cue": "working faucet",
+"icon": "faucet"
+},
+{
+"text": "Steps",
+"cue": "steps",
+"icon": "concrete"
+},
+{
+"text": "Tables",
+"cue": "Tables",
+"icon": "desk"
+},
+{
+"text": "Foot traffic",
+"cue": "Customers walking",
+"icon": "team"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "pressure",
+"who": "crew3",
+"night": true,
+"dirt": [
+0.6,
+0.2
+],
+"say": "Nadia bakes from four in the morning, so her sidewalk had to be done at night. That can change a quote as well."
+},
+{
+"kind": "source",
+"title": "Clark County, Nevada",
+"src": "Clark County, Nevada",
+"chapter": "the water",
+"say": "And ask about the water. Clark County says wash water with soap or solvent may not go to the storm drain.",
+"items": [
+{
+"text": "Wash water rules",
+"sub": "Keep soap out of the drain"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "extract",
+"who": "crew3",
+"night": true,
+"dirt": [
+0.3,
+0.1
+],
+"say": "So the crew may need to vacuum it back up. If one quote covers that and another skips it, you're comparing two different jobs."
+},
+{
+"kind": "doc",
+"title": "What Nadia sent",
+"say": "She put it all in one short email. Square feet, stains, faucet, hours, and a photo. Everyone got the same one.",
+"items": [
+{
+"text": "Square feet",
+"cue": "Square feet"
+},
+{
+"text": "Stains",
+"cue": "stains"
+},
+{
+"text": "Faucet",
+"cue": "faucet"
+},
+{
+"text": "Hours",
+"cue": "hours"
+},
+{
+"text": "A photo",
+"cue": "a photo"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "tour",
+"who": "folk0",
+"say": "The new numbers came in much closer. She picked the company that came by, looked at the drain, and asked what time she opened."
+},
+{
+"kind": "balance",
+"title": "One visit or several",
+"say": "One more thing to weigh. A single wash now, or a few a year. Regular visits can keep the stains from getting old and stubborn.",
+"items": [
+{
+"text": "One wash",
+"cue": "A single wash",
+"icon": "drop"
+},
+{
+"text": "A few a year",
+"cue": "a few a year",
+"icon": "calendar"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "wave",
+"who": "folk0",
+"dirt": [
+0.05,
+0.0
+],
+"say": "Grab a tape measure before you make your first call. Five minutes on the sidewalk can save you a week of confusing quotes."
+},
+{
+"kind": "end",
+"say": "Busy B will come look at the concrete before giving you a number. You can reach us at busybnv dot com."
+}
+]
+}

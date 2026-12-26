@@ -1,0 +1,289 @@
+{
+"id": "what-is-power-washing",
+"q": "what is power washing",
+"title": "What is power washing? The one difference that matters",
+"caption": "Power washing and pressure washing get used like the same word. The difference is heat, and it matters most on grease. More at busybnv.com",
+"tags": [
+"#powerwashing",
+"#pressurewashing",
+"#restaurantowner",
+"#commercialcleaning",
+"#concretecleaning"
+],
+"also": [
+"power washing vs pressure washing",
+"is power washing hot water",
+"when do you need hot water pressure washing"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+},
+{
+"name": "Clark County, Nevada",
+"url": "https://www.clarkcountynv.gov/"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "exterior",
+"act": "pressure",
+"who": "crew1",
+"dirt": [
+0.7,
+0.3
+],
+"say": "What is power washing? Ask two companies and you may get two answers, and the difference between them is heat."
+},
+{
+"kind": "compare",
+"say": "Both spray water hard enough to knock dirt loose. Pressure washing uses it cold. Power washing, strictly speaking, uses it hot.",
+"items": [
+{
+"text": "Pressure: cold",
+"cue": "Pressure washing",
+"icon": "water"
+},
+{
+"text": "Power: hot",
+"cue": "Power washing",
+"icon": "heat"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "worry",
+"who": "folk1",
+"dirt": [
+0.8,
+0.8
+],
+"chapter": "story",
+"say": "Beth has a burger place. Behind it, from the back door to the grease bin, the ground was black and slick.",
+"items": [
+{
+"text": "Black and slick",
+"cue": "black and slick"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "pressure",
+"who": "crew3",
+"dirt": [
+0.8,
+0.6
+],
+"say": "She'd paid for a wash in the spring. The dust came off, and it looked great wet. Once it dried, the black path was still there."
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "think",
+"who": "folk1",
+"say": "Then one night she was at the dish sink with a greasy pan. Cold water just rolled off it. She turned the handle to hot.",
+"items": [
+{
+"text": "Turn it to hot",
+"cue": "to hot"
+}
+]
+},
+{
+"kind": "layers",
+"title": "Cold water on grease",
+"chapter": "why heat",
+"say": "It's the same outside. Grease grabs the concrete and holds dirt on top. Cold water slides right over the pair of them.",
+"items": [
+{
+"text": "Concrete",
+"cue": "concrete",
+"icon": "concrete"
+},
+{
+"text": "Grease and dirt",
+"cue": "holds dirt",
+"icon": "dirt"
+},
+{
+"text": "Cold water",
+"cue": "Cold water",
+"icon": "water"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "APPA, the facilities group, teaches that temperature is one of the four things that make cleaning work.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Time, action, chemical, heat"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "talk",
+"who": "crew1",
+"say": "So when Beth called around again, she had a better question. Does your machine heat the water, or does it only push it?",
+"items": [
+{
+"text": "\"Does it heat?\"",
+"cue": "Does your machine heat"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "spray",
+"who": "crew1",
+"night": true,
+"dirt": [
+0.8,
+0.7
+],
+"say": "The company she picked put a degreaser down first and let it sit. Then they brought out the hot water, after closing time."
+},
+{
+"kind": "steps",
+"title": "On a greasy pad",
+"say": "That's the usual order on a greasy pad. Sweep, degrease, wait, wash it hot, and collect the water.",
+"items": [
+{
+"text": "Sweep",
+"cue": "Sweep",
+"icon": "dust"
+},
+{
+"text": "Degrease",
+"cue": "degrease",
+"icon": "bottle"
+},
+{
+"text": "Wait",
+"cue": "wait",
+"icon": "clock"
+},
+{
+"text": "Wash it hot",
+"cue": "wash it hot",
+"icon": "heat"
+},
+{
+"text": "Collect the water",
+"cue": "collect the water",
+"icon": "vacuum"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "extract",
+"who": "crew1",
+"night": true,
+"dirt": [
+0.4,
+0.1
+],
+"src": "Clark County, Nevada",
+"say": "Collecting it isn't optional with soap in the mix. Clark County says that water may not go to the storm drain.",
+"items": [
+{
+"text": "Not down the drain",
+"cue": "storm drain"
+}
+]
+},
+{
+"kind": "plan",
+"title": "Hot or cold?",
+"chapter": "do you need it",
+"say": "You won't need heat everywhere. Dusty sidewalks can do fine with cold. Save hot for the kitchen door, the dumpster, and gum.",
+"items": [
+{
+"text": "Dusty sidewalk",
+"cue": "Dusty sidewalks",
+"icon": "dust"
+},
+{
+"text": "Kitchen door",
+"cue": "kitchen door",
+"icon": "kitchen"
+},
+{
+"text": "Dumpster pad",
+"cue": "the dumpster",
+"icon": "dumpster"
+},
+{
+"text": "Gum",
+"cue": "gum",
+"icon": "sticky"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "point",
+"who": "crew1",
+"say": "And some things shouldn't get either one up close. Old paint, soft wood, window seals and stucco can all be damaged.",
+"items": [
+{
+"text": "Keep it back",
+"cue": "shouldn't get"
+}
+]
+},
+{
+"kind": "balance",
+"say": "Plenty of good companies mix up the two names, so don't grade them on that. Ask what the job needs, and what they'll bring.",
+"items": [
+{
+"text": "The name",
+"cue": "two names",
+"icon": "sign"
+},
+{
+"text": "The method",
+"cue": "what they'll bring",
+"icon": "heat"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "inspect",
+"who": "folk1",
+"dirt": [
+0.1,
+0.05
+],
+"say": "Beth checked her pad the next afternoon, bone dry. Gray concrete, and shoes that didn't stick. She'd forgotten it was gray."
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "wave",
+"who": "folk1",
+"say": "Go look at yours when it's dry. If it's dark in a path from the kitchen, ask for hot water by name."
+},
+{
+"kind": "end",
+"say": "Busy B washes greasy pads and dusty walks around Las Vegas. Read up on both at busybnv dot com."
+}
+]
+}

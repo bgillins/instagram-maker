@@ -1,0 +1,271 @@
+{
+"id": "what-happens-when-you-mix-bleach-and-ammonia",
+"q": "what happens when you mix bleach and ammonia",
+"title": "What happens when you mix bleach and ammonia (and what to do)",
+"caption": "It makes toxic gases called chloramines, and it usually happens by accident. Here's where ammonia hides and what to do if you smell it. busybnv.com",
+"tags": [
+"#chemicalsafety",
+"#bleachsafety",
+"#workplacesafety",
+"#barmanager",
+"#restaurantsafety"
+],
+"also": [
+"is bleach and ammonia dangerous",
+"what to do if you mix bleach and ammonia",
+"what cleaners contain ammonia"
+],
+"sources": [
+{
+"name": "OSHA, Protecting Workers Who Use Cleaning Chemicals",
+"url": "https://www.osha.gov/sites/default/files/publications/OSHA3512.pdf"
+},
+{
+"name": "CDC, Cleaning and Disinfecting with Bleach",
+"url": "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "kitchen",
+"act": "mop",
+"who": "folk2",
+"night": true,
+"dirt": [
+0.5,
+0.4
+],
+"say": "What happens when you mix bleach and ammonia? You make a toxic gas, and you may not know it until you're breathing it."
+},
+{
+"kind": "warning",
+"say": "The gases are called chloramines. They can sting your eyes, make you cough, and at worst, badly hurt your lungs.",
+"items": [
+{
+"text": "Bleach",
+"cue": "gases",
+"icon": "bleach"
+},
+{
+"text": "Ammonia",
+"cue": "called chloramines",
+"icon": "chemical"
+},
+{
+"text": "Toxic gas",
+"cue": "hurt your lungs",
+"icon": "danger"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "mop",
+"who": "folk2",
+"night": true,
+"dirt": [
+0.5,
+0.4
+],
+"chapter": "11:40 p.m.",
+"say": "Derek managed a sports bar. At eleven forty on a Saturday night, he was mopping up behind the line with a good splash of bleach."
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "spray",
+"who": "crew0",
+"night": true,
+"say": "A new busser was trying to help. The floor by the cooler was sticky, so he sprayed it with the glass cleaner.",
+"items": [
+{
+"text": "Glass cleaner",
+"cue": "glass cleaner"
+}
+]
+},
+{
+"kind": "compare",
+"chapter": "where it hides",
+"say": "Neither one had done anything crazy. But some glass cleaners have ammonia in them. Bleach and ammonia had met on the tile.",
+"items": [
+{
+"text": "Bleach mop",
+"cue": "done anything crazy",
+"icon": "mop"
+},
+{
+"text": "Ammonia spray",
+"cue": "ammonia in them",
+"icon": "spray"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "worry",
+"who": "folk2",
+"night": true,
+"say": "Derek's eyes started to water. He thought it was onions. Then the busser coughed, and kept on coughing.",
+"items": [
+{
+"text": "Not onions",
+"cue": "thought it was onions"
+}
+]
+},
+{
+"kind": "steps",
+"title": "Get out first",
+"say": "He did the right thing. He left the mop where it was, got everyone out the back door, and shut the door behind them.",
+"items": [
+{
+"text": "Drop it",
+"cue": "left the mop",
+"icon": "mop"
+},
+{
+"text": "Everyone out",
+"cue": "everyone out",
+"icon": "team"
+},
+{
+"text": "Shut the door",
+"cue": "shut the door",
+"icon": "door"
+}
+]
+},
+{
+"kind": "room",
+"set": "night_ext",
+"act": "talk",
+"who": "folk2",
+"night": true,
+"say": "Outside, he called Poison Control and told them what was in each bottle. They told him what to watch for, and when to get help.",
+"items": [
+{
+"text": "Call Poison Control",
+"cue": "called Poison Control"
+}
+]
+},
+{
+"kind": "stat",
+"title": "Trouble breathing?",
+"say": "If anyone's having trouble breathing, call nine one one right away. Don't go back in to open a window or save the mop.",
+"items": [
+{
+"text": "Call 911",
+"cue": "call nine one one"
+}
+]
+},
+{
+"kind": "source",
+"title": "OSHA",
+"src": "OSHA",
+"chapter": "the rule",
+"say": "It's one of the clearest rules in OSHA's cleaning chemical guide. Never mix bleach and ammonia. The CDC says so too.",
+"items": [
+{
+"text": "Cleaning chemical guide",
+"sub": "Never mix bleach and ammonia"
+}
+]
+},
+{
+"kind": "plan",
+"title": "Where ammonia turns up",
+"say": "Ammonia turns up in places you wouldn't think. Some glass cleaners, some floor strippers, and even urine around a toilet.",
+"items": [
+{
+"text": "Glass cleaner",
+"cue": "glass cleaners",
+"icon": "window"
+},
+{
+"text": "Floor stripper",
+"cue": "floor strippers",
+"icon": "stripper"
+},
+{
+"text": "Around a toilet",
+"cue": "around a toilet",
+"icon": "toilet"
+}
+]
+},
+{
+"kind": "room",
+"set": "restroom",
+"act": "mop",
+"who": "crew0",
+"dirt": [
+0.5,
+0.2
+],
+"say": "So around a dirty urinal, wash with plain cleaner and rinse before any bleach goes down. And keep the door open and the fan on.",
+"items": [
+{
+"text": "Wash and rinse first",
+"cue": "rinse before any bleach"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "meet",
+"who": "folk2",
+"chapter": "monday",
+"say": "On Monday, Derek pulled the staff together. No blame. He just put both bottles on the table and had everybody read the labels."
+},
+{
+"kind": "doc",
+"title": "New closing rules",
+"say": "Then he set three rules. One person does the floor. One product goes on it. And nobody sprays what somebody else just mopped.",
+"items": [
+{
+"text": "One person",
+"cue": "One person"
+},
+{
+"text": "One product",
+"cue": "One product"
+},
+{
+"text": "No spraying over it",
+"cue": "nobody sprays"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "stock",
+"who": "folk2",
+"say": "He also moved the glass cleaner out front, with the menus and the mirrors. The bleach stayed in back on its own shelf.",
+"items": [
+{
+"text": "Separate shelves",
+"cue": "its own shelf"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "inspect",
+"who": "folk2",
+"say": "Go read the back of your glass cleaner tonight. If you see the word ammonia, keep it far from the mop bucket."
+},
+{
+"kind": "end",
+"say": "Please share this one with whoever closes. It's from Busy B, and there's more at busybnv dot com."
+}
+]
+}

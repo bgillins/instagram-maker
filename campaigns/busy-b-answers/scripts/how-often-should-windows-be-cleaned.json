@@ -1,0 +1,264 @@
+{
+"id": "how-often-should-windows-be-cleaned",
+"q": "how often should windows be cleaned",
+"title": "How often should windows be cleaned at a business?",
+"caption": "There's no single number. The door glass, the street side and the second floor all get dirty at different speeds. Here's a simple way to set your own schedule. busybnv.com",
+"tags": [
+"#windowcleaning",
+"#propertymanager",
+"#storefront",
+"#facilitymanagement",
+"#lasvegasbusiness"
+],
+"also": [
+"commercial window cleaning frequency",
+"how often to clean storefront windows",
+"office window cleaning schedule"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "exterior",
+"act": "inspect",
+"who": "folk5",
+"dirt": [
+0.4,
+0.4
+],
+"say": "How often should windows be cleaned? Carla had been paying for every window, every visit, and half of them weren't even dirty."
+},
+{
+"kind": "calendar",
+"title": "Different glass",
+"say": "The short answer is, split them up. Clean the front door glass daily, and let the rest earn their spot on the schedule.",
+"items": [
+{
+"text": "Door glass",
+"cue": "front door glass",
+"val": 1
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "walk",
+"who": "folk5",
+"chapter": "story",
+"say": "Carla manages a two story office building on a busy corner. There's a bus stop on one side and a quiet lot on the other."
+},
+{
+"kind": "room",
+"set": "office",
+"act": "worry",
+"who": "folk5",
+"say": "A tenant sent her a photo. You could barely see the street through the glass. The windows had been cleaned the week before.",
+"items": [
+{
+"text": "Cleaned last week",
+"cue": "the week before"
+}
+]
+},
+{
+"kind": "plan",
+"title": "One building, four speeds",
+"say": "So she drew the building on paper. Front doors. Bus stop side. Sprinkler side. Quiet side. Then she marked the dirt on each.",
+"items": [
+{
+"text": "Front doors",
+"cue": "Front doors",
+"icon": "door"
+},
+{
+"text": "Bus stop side",
+"cue": "Bus stop side",
+"icon": "van"
+},
+{
+"text": "Sprinkler side",
+"cue": "Sprinkler side",
+"icon": "water"
+},
+{
+"text": "Quiet side",
+"cue": "Quiet side",
+"icon": "leaf"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "point",
+"who": "folk5",
+"dirt": [
+0.6,
+0.6
+],
+"say": "The bus side was gray all the way across. The quiet side looked fine from ten feet away. Same building, same week."
+},
+{
+"kind": "bars",
+"title": "What dirties glass",
+"chapter": "why",
+"unit": "none",
+"say": "Hands are the fastest. Then traffic dust, then sprinkler spots, and then plain old weather. Every side gets its own mix.",
+"items": [
+{
+"text": "Hands",
+"cue": "Hands",
+"icon": "hand",
+"val": 4
+},
+{
+"text": "Traffic dust",
+"cue": "traffic dust",
+"icon": "dust",
+"val": 3
+},
+{
+"text": "Sprinklers",
+"cue": "sprinkler spots",
+"icon": "water",
+"val": 2
+},
+{
+"text": "Weather",
+"cue": "weather",
+"icon": "sun",
+"val": 1
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "sweep",
+"who": "crew0",
+"say": "Desert dust makes it worse out here. One windy afternoon in Las Vegas can undo a window you paid for that morning.",
+"items": [
+{
+"text": "One windy afternoon",
+"cue": "One windy afternoon"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "How clean is clean enough? APPA, the facilities group, calls its second level Ordinary Tidiness.",
+"items": [
+{
+"text": "Cleanliness levels",
+"sub": "Level 2, Ordinary Tidiness"
+}
+]
+},
+{
+"kind": "stat",
+"title": "Level 2 allows",
+"say": "That level allows up to two days of dust, dirt or streaks. So a few specks on a side window is not an emergency.",
+"items": [
+{
+"text": "Up to two days",
+"cue": "up to two days"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "think",
+"who": "folk5",
+"say": "A bank lobby might want better than that. A storage office might not care. You pick the standard before you pick the schedule.",
+"items": [
+{
+"text": "Pick the standard",
+"cue": "pick the standard"
+}
+]
+},
+{
+"kind": "steps",
+"title": "Set your own schedule",
+"chapter": "do this",
+"say": "Here's how Carla set hers. Clean it all once, look every week, and write down the day each side starts to bother you.",
+"items": [
+{
+"text": "Clean it all once",
+"cue": "Clean it all once",
+"icon": "window"
+},
+{
+"text": "Look every week",
+"cue": "look every week",
+"icon": "inspect"
+},
+{
+"text": "Write the day",
+"cue": "write down the day",
+"icon": "clipboard"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "glass",
+"who": "crew3",
+"dirt": [
+0.4,
+0.05
+],
+"say": "The bus side came up first. The quiet side took far longer. Now each one gets washed on its own schedule."
+},
+{
+"kind": "compare",
+"say": "She didn't ask for more cleaning. She moved it, off the glass nobody minded and onto the glass everyone saw.",
+"items": [
+{
+"text": "Quiet side: less",
+"cue": "nobody minded",
+"icon": "leaf"
+},
+{
+"text": "Bus side: more",
+"cue": "everyone saw",
+"icon": "window"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "talk",
+"who": "crew3",
+"say": "One caution. Upper floors need trained people with the right gear. Don't send your maintenance guy up a ladder to save a visit.",
+"items": [
+{
+"text": "Upper floors: trained",
+"cue": "need trained people"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "walk",
+"who": "folk5",
+"say": "You can start with a phone. Take one picture of each side today, from the same spot, and compare them again in a month."
+},
+{
+"kind": "end",
+"say": "That's one from Busy B, out here cleaning glass in the desert. Look up more of these at busybnv dot com."
+}
+]
+}

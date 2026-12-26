@@ -1,0 +1,283 @@
+{
+"id": "what-does-post-construction-cleaning-include",
+"q": "what does post construction cleaning include",
+"title": "What does post construction cleaning include? Room by room",
+"caption": "From the light fixtures to the inside of the drawers, here's what belongs in a post construction clean, and what usually doesn't. More at busybnv.com",
+"tags": [
+"#postconstructioncleaning",
+"#punchlist",
+"#generalcontractor",
+"#officebuildout",
+"#commercialcleaning"
+],
+"also": [
+"post construction cleaning checklist",
+"final clean scope of work",
+"does construction cleaning include windows"
+],
+"sources": [
+{
+"name": "RFCI, Maintenance Guide 2024",
+"url": "https://rfci.com/wp-content/uploads/2026/04/Final-Maintenance-Guide_2_27_2024_w-APPENDIX-A.pdf"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "office",
+"act": "tour",
+"who": "folk4",
+"dirt": [
+0.5,
+0.5
+],
+"say": "What does post construction cleaning include? Everyone on the job thinks they know, until the final walk with the client."
+},
+{
+"kind": "checklist",
+"title": "The short list",
+"say": "At the least, it's dust off every surface, glass, stickers and labels, restrooms, the insides of cabinets, and the floors.",
+"items": [
+{
+"text": "Every surface",
+"cue": "dust off every"
+},
+{
+"text": "Glass",
+"cue": "glass"
+},
+{
+"text": "Stickers and labels",
+"cue": "stickers"
+},
+{
+"text": "Restrooms",
+"cue": "restrooms"
+},
+{
+"text": "Inside cabinets",
+"cue": "insides of cabinets"
+},
+{
+"text": "Floors",
+"cue": "the floors"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "point",
+"who": "folk4",
+"chapter": "story",
+"say": "Gabe runs small office build-outs. On his last one, the client opened a drawer during the walk and found a handful of screws.",
+"items": [
+{
+"text": "Screws in the drawer",
+"cue": "handful of screws"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "think",
+"who": "folk4",
+"say": "Nobody had lied to him. His cleaners said they'd do a final clean, and to them, drawers weren't part of that."
+},
+{
+"kind": "room",
+"set": "office",
+"act": "tour",
+"who": "folk4",
+"dirt": [
+0.4,
+0.3
+],
+"chapter": "walk the room",
+"say": "So Gabe quit using the words final clean by themselves. Now he walks each room from the ceiling to the floor with a list."
+},
+{
+"kind": "steps",
+"title": "Ceiling to floor",
+"say": "Up top, there's dust on lights and vents. In the middle, frames, walls and glass. At the bottom, base trim and floor.",
+"items": [
+{
+"text": "Lights and vents",
+"cue": "lights and vents",
+"icon": "light"
+},
+{
+"text": "Walls and glass",
+"cue": "frames",
+"icon": "glass"
+},
+{
+"text": "Trim and floor",
+"cue": "base trim",
+"icon": "plank"
+}
+]
+},
+{
+"kind": "room",
+"set": "corridor",
+"act": "dust",
+"who": "crew3",
+"dirt": [
+0.5,
+0.1
+],
+"say": "High dusting comes first. Light covers, vent covers, the tops of door frames. Nobody looks there until the sun does.",
+"items": [
+{
+"text": "Tops of door frames",
+"cue": "tops of door frames"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "glass",
+"who": "crew1",
+"dirt": [
+0.5,
+0.1
+],
+"say": "Then glass. Stickers come off, along with paint specks and tape glue. Ask first about scraping, because a blade can scratch some glass.",
+"items": [
+{
+"text": "Ask before scraping",
+"cue": "Ask first"
+}
+]
+},
+{
+"kind": "plan",
+"title": "Rooms people miss",
+"say": "Some spaces fall off the list. The electrical closet, the janitor closet, the elevator track, and the outside entry.",
+"items": [
+{
+"text": "Electrical closet",
+"cue": "electrical closet",
+"icon": "light"
+},
+{
+"text": "Janitor closet",
+"cue": "janitor closet",
+"icon": "bucket"
+},
+{
+"text": "Elevator track",
+"cue": "elevator track",
+"icon": "door"
+},
+{
+"text": "Outside entry",
+"cue": "outside entry",
+"icon": "building"
+}
+]
+},
+{
+"kind": "room",
+"set": "restroom",
+"act": "wipe",
+"who": "crew3",
+"dirt": [
+0.6,
+0.1
+],
+"say": "Restrooms get a full detail. Grout haze off the tile, film off the new fixtures, and the paper holders wiped and filled."
+},
+{
+"kind": "source",
+"title": "RFCI",
+"src": "RFCI",
+"chapter": "the floor",
+"say": "Floors need care by type. The flooring institute, RFCI, says vinyl tile and vinyl plank are maintained differently.",
+"items": [
+{
+"text": "Maintenance Guide 2024",
+"sub": "VCT and LVT differ"
+}
+]
+},
+{
+"kind": "compare",
+"say": "So one may need finish put down, and the other may only need a wash. That's a separate line, with its own price.",
+"items": [
+{
+"text": "Finish coat",
+"cue": "finish put down",
+"icon": "finish"
+},
+{
+"text": "Just a wash",
+"cue": "only need a wash",
+"icon": "mop"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "talk",
+"who": "folk4",
+"chapter": "not included",
+"say": "Here's what's often left out. Hauling big debris, outside windows, air ducts, and fixing anything. Gabe asks about all four.",
+"items": [
+{
+"text": "Ask about these four",
+"cue": "all four"
+}
+]
+},
+{
+"kind": "doc",
+"title": "Final clean scope",
+"say": "His list is now one page. Each room, each surface, who's doing it, and a blank space for the client to sign.",
+"items": [
+{
+"text": "Each room",
+"cue": "Each room"
+},
+{
+"text": "Each surface",
+"cue": "each surface"
+},
+{
+"text": "Who's doing it",
+"cue": "who's doing it"
+},
+{
+"text": "Client signs",
+"cue": "client to sign"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "inspect",
+"who": "folk4",
+"dirt": [
+0.05,
+0.0
+],
+"say": "Next job, same kind of client. She went straight for the drawers, of course. They were spotless, and she signed the page."
+},
+{
+"kind": "room",
+"set": "office",
+"act": "wave",
+"who": "folk4",
+"say": "If you've got a walk coming up, do it yourself the day before. Open every door, and bring a flashlight and some tape."
+},
+{
+"kind": "end",
+"say": "Busy B cleans up after builders across the Las Vegas valley. For more answers like this one, visit busybnv dot com."
+}
+]
+}

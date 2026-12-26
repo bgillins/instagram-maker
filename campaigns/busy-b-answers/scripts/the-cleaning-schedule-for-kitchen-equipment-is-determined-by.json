@@ -1,0 +1,274 @@
+{
+"id": "the-cleaning-schedule-for-kitchen-equipment-is-determined-by",
+"q": "the cleaning schedule for kitchen equipment is determined by",
+"title": "What sets the cleaning schedule for kitchen equipment?",
+"caption": "Four things decide how often kitchen equipment gets cleaned: what it touches, how hard it works, the maker's manual and your local code. Here's how to build the list. busybnv.com",
+"tags": [
+"#commercialkitchen",
+"#restaurantmanager",
+"#kitchencleaning",
+"#foodsafety",
+"#restaurantowner"
+],
+"also": [
+"kitchen equipment cleaning schedule",
+"how often should kitchen equipment be cleaned",
+"who decides hood cleaning frequency"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "kitchen",
+"act": "think",
+"who": "chef",
+"say": "The cleaning schedule for kitchen equipment is determined by what? Plenty of kitchens would say, by whoever has time."
+},
+{
+"kind": "bars",
+"title": "What sets the schedule",
+"unit": "none",
+"say": "Four things should decide it. What food it touches, how hard it's used, the maker's manual, and your local health code.",
+"items": [
+{
+"text": "Food contact",
+"cue": "What food",
+"icon": "hand",
+"val": 4
+},
+{
+"text": "How hard it's used",
+"cue": "how hard",
+"icon": "heat",
+"val": 3
+},
+{
+"text": "Maker's manual",
+"cue": "maker's manual",
+"icon": "binder",
+"val": 3
+},
+{
+"text": "Local code",
+"cue": "health code",
+"icon": "clipboard",
+"val": 3
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "inspect",
+"who": "chef",
+"dirt": [
+0.6,
+0.6
+],
+"chapter": "story",
+"say": "Marcus took over a busy diner kitchen. Taped to the cooler was a cleaning chart with one word on every line. Weekly.",
+"items": [
+{
+"text": "Everything: \"Weekly\"",
+"cue": "Weekly"
+}
+]
+},
+{
+"kind": "compare",
+"say": "So the meat slicer and the top of the storage rack were on the same schedule. One touches lunch. One touches dust.",
+"items": [
+{
+"text": "Slicer",
+"cue": "meat slicer",
+"icon": "kitchen"
+},
+{
+"text": "Top of the rack",
+"cue": "storage rack",
+"icon": "dust"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "cook",
+"who": "chef",
+"say": "He started over, and he started with contact. Slicers, cutting boards and prep tables touch food, so they go by use, not by the week."
+},
+{
+"kind": "cycle",
+"title": "Food contact gear",
+"say": "Anything that touches food gets washed, rinsed, and sanitized, then left to air dry. Then it's ready for the next job.",
+"items": [
+{
+"text": "Wash",
+"cue": "gets washed",
+"icon": "soap"
+},
+{
+"text": "Rinse",
+"cue": "rinsed",
+"icon": "water"
+},
+{
+"text": "Sanitize",
+"cue": "sanitized",
+"icon": "spray"
+},
+{
+"text": "Air dry",
+"cue": "air dry",
+"icon": "air"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "talk",
+"who": "folk3",
+"say": "How often, exactly? Your health department sets that, so Marcus called his inspector instead of guessing.",
+"items": [
+{
+"text": "Ask your inspector",
+"cue": "called his inspector"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "wipe",
+"who": "chef",
+"dirt": [
+0.6,
+0.2
+],
+"chapter": "how hard",
+"say": "Next question, how hard does it work? His flat top ran from open to close. His second oven came on for Sunday brunch."
+},
+{
+"kind": "balance",
+"say": "A fryer that runs all day builds up grease faster than one that runs on Fridays. Same machine, different schedule.",
+"items": [
+{
+"text": "Runs all day",
+"cue": "runs all day",
+"icon": "heat"
+},
+{
+"text": "Runs on Fridays",
+"cue": "runs on Fridays",
+"icon": "calendar"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "type",
+"who": "folk1",
+"say": "Then he pulled the manuals. The ice machine, the coffee brewer, the dishwasher. Each maker says how to clean it, and what never to use."
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "APPA, the facilities group, says cleaning cost depends on the task, how often, the time, the space and the equipment.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Task, frequency, time, space"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "point",
+"who": "chef",
+"chapter": "the hood",
+"say": "One line he took off the chart completely. The hood over the stove. That's a fire risk, and it needs trained people.",
+"items": [
+{
+"text": "Trained people only",
+"cue": "trained people"
+}
+]
+},
+{
+"kind": "steps",
+"title": "Hood schedule",
+"say": "Fire code sets how often hoods get inspected and cleaned, based on how much you cook and what kind. Ask your fire inspector.",
+"items": [
+{
+"text": "How much you cook",
+"cue": "how much",
+"icon": "stove"
+},
+{
+"text": "What kind",
+"cue": "what kind",
+"icon": "heat"
+},
+{
+"text": "Ask the inspector",
+"cue": "Ask your fire",
+"icon": "clipboard"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "wipe",
+"who": "chef",
+"dirt": [
+0.3,
+0.05
+],
+"say": "The new chart has the same machines on it. But the slicer says after use, and the rack says when dusty, checked on Mondays."
+},
+{
+"kind": "doc",
+"title": "New equipment chart",
+"say": "Every line has four parts now. The machine, how often, which product, and who did it. Blank box, no credit.",
+"items": [
+{
+"text": "The machine",
+"cue": "The machine"
+},
+{
+"text": "How often",
+"cue": "how often"
+},
+{
+"text": "Which product",
+"cue": "which product"
+},
+{
+"text": "Who did it",
+"cue": "who did it"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "inspect",
+"who": "chef",
+"say": "Look at your own chart today. If every line says the same thing, pick your three hardest working machines and start there."
+},
+{
+"kind": "end",
+"say": "This one's from Busy B, a commercial cleaner in Las Vegas. More kitchen answers are waiting at busybnv dot com."
+}
+]
+}

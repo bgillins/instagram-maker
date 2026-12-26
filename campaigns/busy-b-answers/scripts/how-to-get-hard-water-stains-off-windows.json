@@ -1,0 +1,281 @@
+{
+"id": "how-to-get-hard-water-stains-off-windows",
+"q": "how to get hard water stains off windows",
+"title": "How to get hard water stains off windows safely",
+"caption": "Those white dots are minerals, so soap won't touch them. Start mild, test a corner, and stop the water that's causing it. More at busybnv.com",
+"tags": [
+"#hardwater",
+"#windowcleaning",
+"#lasvegas",
+"#storefront",
+"#commercialcleaning"
+],
+"also": [
+"does vinegar remove hard water stains",
+"white spots on windows from sprinklers",
+"how to prevent hard water spots"
+],
+"sources": [
+{
+"name": "CDC, Cleaning and Disinfecting with Bleach",
+"url": "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "exterior",
+"act": "glass",
+"who": "folk1",
+"dirt": [
+0.5,
+0.5
+],
+"say": "How to get hard water stains off windows? You've scrubbed, you've sprayed, and the white dots haven't moved at all."
+},
+{
+"kind": "compare",
+"say": "Glass cleaner takes off grease and dust. Those dots are minerals, so you need a mild acid, like plain white vinegar.",
+"items": [
+{
+"text": "Grease and dust",
+"cue": "grease and dust",
+"icon": "spray"
+},
+{
+"text": "Minerals",
+"cue": "mild acid",
+"icon": "vinegar"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "worry",
+"who": "folk1",
+"chapter": "story",
+"say": "Ines has a flower shop in Henderson. The bottom of her front window looked like somebody had flicked white paint on it."
+},
+{
+"kind": "cycle",
+"title": "How a spot forms",
+"say": "Every morning the sprinklers hit the glass. The water dried in the sun, and the minerals in it stayed behind. Day after day.",
+"items": [
+{
+"text": "Sprinkler hits",
+"cue": "sprinklers hit",
+"icon": "water"
+},
+{
+"text": "Sun dries it",
+"cue": "dried in the sun",
+"icon": "sun"
+},
+{
+"text": "Minerals stay",
+"cue": "minerals",
+"icon": "residue"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "think",
+"who": "folk1",
+"say": "Her nephew said to use a razor blade. A friend said steel wool. She was one minute away from a very scratched window.",
+"items": [
+{
+"text": "Put the blade down",
+"cue": "razor blade"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "talk",
+"who": "crew1",
+"chapter": "start mild",
+"say": "The cleaner who does the shop next door stopped by. He told her to start with the mildest thing and test one bottom corner.",
+"items": [
+{
+"text": "Test one corner",
+"cue": "test one bottom corner"
+}
+]
+},
+{
+"kind": "steps",
+"title": "Soften, then wipe",
+"say": "Wet a cloth with vinegar and lay it on the spots. Let it soak a few minutes. Rub gently, rinse well, and dry it off.",
+"items": [
+{
+"text": "Lay it on",
+"cue": "lay it on",
+"icon": "cloth"
+},
+{
+"text": "Let it soak",
+"cue": "Let it soak",
+"icon": "clock"
+},
+{
+"text": "Rub gently",
+"cue": "Rub gently",
+"icon": "hand"
+},
+{
+"text": "Rinse and dry",
+"cue": "rinse well",
+"icon": "water"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "wipe",
+"who": "folk1",
+"dirt": [
+0.5,
+0.25
+],
+"say": "It worked, mostly. The newer dots wiped right off. The old ones down by the sill got lighter, so she did it again."
+},
+{
+"kind": "layers",
+"title": "Keep the acid on the glass",
+"say": "Watch the drips. Acid can hurt natural stone and some metal, so cover the sill and rinse whatever it lands on.",
+"items": [
+{
+"text": "Stone sill",
+"cue": "natural stone",
+"icon": "tile"
+},
+{
+"text": "Vinegar drip",
+"cue": "cover the sill",
+"icon": "water"
+},
+{
+"text": "Rinse",
+"cue": "rinse whatever",
+"icon": "water"
+}
+]
+},
+{
+"kind": "source",
+"title": "CDC",
+"src": "CDC",
+"chapter": "never",
+"say": "And keep it away from bleach. The CDC says never mix bleach with any other cleaner, and vinegar counts as one.",
+"items": [
+{
+"text": "Cleaning with bleach",
+"sub": "Never mix with other cleaners"
+}
+]
+},
+{
+"kind": "warning",
+"say": "Vinegar poured on leftover bleach can make a toxic gas. If a bucket held bleach yesterday, wash it well or grab another one.",
+"items": [
+{
+"text": "Vinegar",
+"cue": "Vinegar",
+"icon": "vinegar"
+},
+{
+"text": "Leftover bleach",
+"cue": "leftover bleach",
+"icon": "bleach"
+},
+{
+"text": "Toxic gas",
+"cue": "toxic gas",
+"icon": "danger"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "inspect",
+"who": "crew1",
+"say": "What if the glass still looks cloudy? Minerals left for a long time can mark the glass itself. That needs a pro with polishing gear.",
+"items": [
+{
+"text": "May need polishing",
+"cue": "polishing gear"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "point",
+"who": "folk1",
+"chapter": "stop it",
+"say": "Then Ines did the part most people skip. She watched the sprinklers run. One head was aimed straight at her window.",
+"items": [
+{
+"text": "Aim it away",
+"cue": "One head"
+}
+]
+},
+{
+"kind": "compare",
+"say": "Her landlord turned it. Now the plants get the water, and the window gets a quick wipe when a few drops drift over.",
+"items": [
+{
+"text": "Water on plants",
+"cue": "the plants",
+"icon": "leaf"
+},
+{
+"text": "Quick wipe",
+"cue": "quick wipe",
+"icon": "cloth"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "glass",
+"who": "folk1",
+"dirt": [
+0.1,
+0.0
+],
+"say": "The glass is clear again, and her roses are easy to see from the sidewalk. That was the whole point of having a window."
+},
+{
+"kind": "checklist",
+"title": "This week",
+"say": "So this week, find where the water comes from, test one corner, and dry any new drops before the sun does.",
+"items": [
+{
+"text": "Find the water",
+"cue": "where the water"
+},
+{
+"text": "Test one corner",
+"cue": "test one corner"
+},
+{
+"text": "Dry new drops",
+"cue": "dry any new drops"
+}
+]
+},
+{
+"kind": "end",
+"say": "Hard water keeps us busy at Busy B too. Have a look around busybnv dot com if you're fighting it."
+}
+]
+}

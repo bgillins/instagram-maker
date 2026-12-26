@@ -1,0 +1,304 @@
+{
+"id": "does-pressure-washing-damage-concrete",
+"q": "does pressure washing damage concrete",
+"title": "Does pressure washing damage concrete? What causes the stripes",
+"caption": "It can, when the tip is too narrow, too close or the concrete is too new. Here's how to spot careful work and test your slab first. busybnv.com",
+"tags": [
+"#pressurewashing",
+"#concretecare",
+"#selfstorage",
+"#propertymaintenance",
+"#commercialcleaning"
+],
+"also": [
+"can pressure washing ruin concrete",
+"how to avoid pressure washing marks",
+"how long to wait to pressure wash new concrete"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "lot",
+"act": "inspect",
+"who": "folk4",
+"dirt": [
+0.3,
+0.3
+],
+"floor": "concrete",
+"say": "Does pressure washing damage concrete? It can. Phil has the stripes to prove it, right down the middle of his driveway."
+},
+{
+"kind": "bars",
+"title": "What does the harm",
+"unit": "none",
+"say": "Good concrete can take a proper wash. Damage usually comes from a tip that's too narrow, held too close, for too long.",
+"items": [
+{
+"text": "Too narrow",
+"cue": "too narrow",
+"icon": "drop",
+"val": 3
+},
+{
+"text": "Too close",
+"cue": "too close",
+"icon": "warn",
+"val": 4
+},
+{
+"text": "Too long",
+"cue": "too long",
+"icon": "clock",
+"val": 3
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "pressure",
+"who": "folk4",
+"dirt": [
+0.6,
+0.3
+],
+"floor": "concrete",
+"chapter": "story",
+"say": "Phil owns a self storage place. He rented a washer one weekend, picked the tip with the skinniest jet, and got right down on it."
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "think",
+"who": "folk4",
+"floor": "concrete",
+"dirt": [
+0.3,
+0.3
+],
+"say": "Wet, it looked fantastic. On Monday it dried, and there were light lines everywhere, like somebody had mowed the concrete.",
+"items": [
+{
+"text": "Lines everywhere",
+"cue": "light lines everywhere"
+}
+]
+},
+{
+"kind": "layers",
+"title": "What he took off",
+"chapter": "why",
+"say": "Concrete has stone down deep, then sand and cement, then a thin top skin that's smooth and fine. He'd carved off some of that skin.",
+"items": [
+{
+"text": "Stone",
+"cue": "stone down deep",
+"icon": "concrete"
+},
+{
+"text": "Sand and cement",
+"cue": "sand and cement",
+"icon": "foam"
+},
+{
+"text": "Smooth top skin",
+"cue": "top skin",
+"icon": "finish"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "point",
+"who": "folk4",
+"floor": "concrete",
+"say": "You can feel it with your hand. The clean parts are rough, like sandpaper. Rough concrete grabs dirt, so it can get dirty faster.",
+"items": [
+{
+"text": "Rough like sandpaper",
+"cue": "like sandpaper"
+}
+]
+},
+{
+"kind": "compare",
+"say": "A skinny jet puts all the force on one tiny line. A fan tip spreads the same water over a wide strip.",
+"items": [
+{
+"text": "Skinny jet",
+"cue": "skinny jet",
+"icon": "drop"
+},
+{
+"text": "Fan tip",
+"cue": "fan tip",
+"icon": "spray"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "pressure",
+"who": "crew2",
+"dirt": [
+0.5,
+0.1
+],
+"floor": "concrete",
+"chapter": "how pros do it",
+"say": "The company Phil called used a flat round tool, like a floor machine. It keeps the spray at one height, so there's nothing to stripe.",
+"items": [
+{
+"text": "One steady height",
+"cue": "at one height"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "They used a cleaner too. APPA teaches that time, action, chemical and temperature all share the work. So pressure can do less.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Four parts share the work"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "spray",
+"who": "crew2",
+"dirt": [
+0.5,
+0.4
+],
+"floor": "concrete",
+"say": "They put it down, let it loosen the grime, and only then turned on the water. Low and even beats close and angry."
+},
+{
+"kind": "plan",
+"title": "Go easy here",
+"say": "Some spots need extra care. New concrete, old crumbly concrete, cracks, painted lines, and the joints between slabs.",
+"items": [
+{
+"text": "New concrete",
+"cue": "New concrete",
+"icon": "concrete"
+},
+{
+"text": "Crumbly spots",
+"cue": "crumbly",
+"icon": "warn"
+},
+{
+"text": "Cracks",
+"cue": "cracks",
+"icon": "danger"
+},
+{
+"text": "Painted lines",
+"cue": "painted lines",
+"icon": "sign"
+},
+{
+"text": "Joints",
+"cue": "the joints",
+"icon": "grout"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "talk",
+"who": "crew2",
+"say": "How new is too new? Ask whoever poured it. Concrete keeps hardening after it looks dry, and they know the mix they used.",
+"items": [
+{
+"text": "Ask who poured it",
+"cue": "Ask whoever poured"
+}
+]
+},
+{
+"kind": "steps",
+"title": "The corner test",
+"chapter": "test it",
+"say": "Before any wash, do one test. Pick a corner behind something. Start far back with a wide tip. Let it dry, then look.",
+"items": [
+{
+"text": "Pick a corner",
+"cue": "Pick a corner",
+"icon": "concrete"
+},
+{
+"text": "Far and wide",
+"cue": "Start far back",
+"icon": "spray"
+},
+{
+"text": "Let it dry",
+"cue": "Let it dry",
+"icon": "sun"
+},
+{
+"text": "Then look",
+"cue": "then look",
+"icon": "inspect"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "sweep",
+"who": "folk4",
+"floor": "concrete",
+"say": "And ask if you even need the pressure. For plain desert dust, a stiff broom and a hose may be plenty."
+},
+{
+"kind": "balance",
+"say": "Can the stripes be fixed? Sometimes an even wash blends them in. If they're deep, the surface may need to be ground or coated.",
+"items": [
+{
+"text": "Light lines",
+"cue": "blends them in",
+"icon": "check"
+},
+{
+"text": "Deep lines",
+"cue": "they're deep",
+"icon": "warn"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "walk",
+"who": "folk4",
+"floor": "concrete",
+"dirt": [
+0.1,
+0.05
+],
+"say": "Phil's came out better, though he can still find two of them. Now the rental shop's coupon goes straight in the trash."
+},
+{
+"kind": "end",
+"say": "A little know-how from Busy B, before you rent the machine. We've got lots more at busybnv dot com."
+}
+]
+}

@@ -1,0 +1,267 @@
+{
+"id": "how-much-does-commercial-pressure-washing-cost",
+"q": "how much does commercial pressure washing cost",
+"title": "How much does commercial pressure washing cost for a property?",
+"caption": "For a shopping center or office park, the schedule and the water matter as much as the square feet. Here's how to write a scope you can compare. busybnv.com",
+"tags": [
+"#commercialpressurewashing",
+"#propertymanager",
+"#shoppingcenter",
+"#facilitymanagement",
+"#lasvegasbusiness"
+],
+"also": [
+"commercial pressure washing rates",
+"pressure washing contract for property managers",
+"how often to pressure wash a shopping center"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+},
+{
+"name": "ISSA, How to calculate cleaning times",
+"url": "https://www.issa.com/articles/how-to-calculate-cleaning-times/"
+},
+{
+"name": "Clark County, Nevada",
+"url": "https://www.clarkcountynv.gov/"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "office",
+"act": "type",
+"who": "folk3",
+"say": "How much does commercial pressure washing cost? If you manage a property, somebody upstairs wants that number by Friday."
+},
+{
+"kind": "doc",
+"title": "What you're paying for",
+"say": "You're buying four things. The area, how often it's done, the hours they can work, and what happens to the water.",
+"items": [
+{
+"text": "The area",
+"cue": "The area"
+},
+{
+"text": "How often",
+"cue": "how often"
+},
+{
+"text": "Work hours",
+"cue": "the hours"
+},
+{
+"text": "The water",
+"cue": "the water"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "walk",
+"who": "folk3",
+"dirt": [
+0.6,
+0.6
+],
+"chapter": "story",
+"say": "Monique runs a shopping center with twelve storefronts. Her budget line said pressure washing, and one flat number from years ago."
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "worry",
+"who": "folk3",
+"dirt": [
+0.6,
+0.6
+],
+"say": "It bought her a wash of everything, once a year. For a month it looked great. For the rest, tenants sent her photos of gum."
+},
+{
+"kind": "plan",
+"title": "Not all concrete is equal",
+"say": "She printed the site map and marked it up. The food court walk, the dumpster pads, the main entry, and the far end by the bank.",
+"items": [
+{
+"text": "Food court walk",
+"cue": "food court",
+"icon": "kitchen"
+},
+{
+"text": "Dumpster pads",
+"cue": "dumpster pads",
+"icon": "dumpster"
+},
+{
+"text": "Main entry",
+"cue": "main entry",
+"icon": "door"
+},
+{
+"text": "Far end",
+"cue": "the far end",
+"icon": "money"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "point",
+"who": "folk3",
+"say": "The far end was basically clean. The walk outside the pizza place had a year of soda on it. Both were getting the same single wash."
+},
+{
+"kind": "calendar",
+"title": "Split the schedule",
+"chapter": "frequency",
+"say": "So she asked for bids by zone. The worst spots every month. The middle ones less often. The far end only when it needs it.",
+"items": [
+{
+"text": "Worst spots",
+"cue": "every month",
+"val": 30
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "It fits how APPA, the facilities group, explains cost. Task, frequency, time, type of space, and equipment.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "What cleaning cost depends on"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "pressure",
+"who": "crew1",
+"night": true,
+"dirt": [
+0.6,
+0.2
+],
+"say": "Hours matter too. Stores close at nine and the bakery truck comes at four. That's the window, and a tight one may need more people."
+},
+{
+"kind": "balance",
+"chapter": "the water",
+"say": "Now the part that hides in the fine print. Some bids include picking up the wash water. Some never bring it up.",
+"items": [
+{
+"text": "Water picked up",
+"cue": "include picking up",
+"icon": "vacuum"
+},
+{
+"text": "Not mentioned",
+"cue": "never bring it up",
+"icon": "warn"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "extract",
+"who": "crew1",
+"night": true,
+"dirt": [
+0.3,
+0.1
+],
+"src": "Clark County, Nevada",
+"say": "Clark County says wash water with soap or solvent may not go to the storm drain. Catching it takes gear and time.",
+"items": [
+{
+"text": "Catch the water",
+"cue": "storm drain"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "talk",
+"who": "folk3",
+"say": "One bidder quoted her off a satellite photo, using an average speed. He'd never seen the gum, the slope, or the one working faucet."
+},
+{
+"kind": "stat",
+"src": "ISSA",
+"say": "ISSA, the cleaning trade group, says averages like that are a starting point. The real rate has to fit your site.",
+"items": [
+{
+"text": "Starting point",
+"cue": "starting point"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "tour",
+"who": "folk3",
+"say": "She put the other two on the same walk, at the same time, with the same map. Nobody could say later that they hadn't seen it.",
+"items": [
+{
+"text": "Same walk, same map",
+"cue": "the same walk"
+}
+]
+},
+{
+"kind": "checklist",
+"title": "Put it in the scope",
+"say": "Her scope sheet lists zones, visits, hours, water pickup, gum, and a photo after each visit. Copy that one.",
+"items": [
+{
+"text": "Zones",
+"cue": "zones"
+},
+{
+"text": "Visits",
+"cue": "visits"
+},
+{
+"text": "Hours",
+"cue": "hours"
+},
+{
+"text": "Water pickup",
+"cue": "water pickup"
+},
+{
+"text": "Gum",
+"cue": "gum"
+},
+{
+"text": "Photos after",
+"cue": "a photo after"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "meet",
+"who": "folk3",
+"say": "On Friday she had a number for upstairs, and a map that showed why. They asked about two zones, and then they signed it."
+},
+{
+"kind": "end",
+"say": "Busy B washes concrete for property managers in the Las Vegas valley. Start with a walkthrough at busybnv dot com."
+}
+]
+}

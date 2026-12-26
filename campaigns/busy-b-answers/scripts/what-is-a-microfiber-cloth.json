@@ -1,0 +1,260 @@
+{
+"id": "what-is-a-microfiber-cloth",
+"q": "what is a microfiber cloth",
+"title": "What is a microfiber cloth? Why it grabs what a rag misses",
+"caption": "Same size, same color, very different job. Here's what makes microfiber work, how to fold it and how to tell a good one. More at busybnv.com",
+"tags": [
+"#microfiber",
+"#cleaningtips",
+"#commercialcleaning",
+"#officecleaning",
+"#facilitymanagement"
+],
+"also": [
+"what is microfiber made of",
+"microfiber vs cotton",
+"is microfiber better than paper towels"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "medical",
+"act": "wipe",
+"who": "folk5",
+"dirt": [
+0.3,
+0.25
+],
+"say": "What is a microfiber cloth? Put one next to a cotton rag and they look like cousins. Then wipe something."
+},
+{
+"kind": "stat",
+"say": "It's a cloth woven from very thin man-made fibers, much finer than cotton thread, so it can grab dust instead of pushing it.",
+"items": [
+{
+"text": "Very thin fibers",
+"cue": "very thin"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "worry",
+"who": "folk5",
+"dirt": [
+0.3,
+0.3
+],
+"chapter": "story",
+"say": "Elaine is an optician. She sells glasses, so she has a wall of mirrors and display glass, and every bit of dust shows."
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "talk",
+"who": "crew2",
+"say": "Her cleaner said she was going through paper towels like crazy. Elaine thought the fancy blue cloths were just a fad."
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "wipe",
+"who": "crew2",
+"dirt": [
+0.4,
+0.1
+],
+"say": "So the cleaner made her a deal. One shelf, two halves. Cotton rag on the left, microfiber on the right. Nothing sprayed on either.",
+"items": [
+{
+"text": "Left: cotton",
+"cue": "Cotton rag on the left"
+},
+{
+"text": "Right: microfiber",
+"cue": "microfiber on the right"
+}
+]
+},
+{
+"kind": "compare",
+"chapter": "what they saw",
+"say": "On the left, the dust got moved into a neat gray line. On the right, it was gone, and the cloth had turned gray.",
+"items": [
+{
+"text": "Dust moved",
+"cue": "gray line",
+"icon": "dust"
+},
+{
+"text": "Dust picked up",
+"cue": "the cloth had",
+"icon": "microfiber"
+}
+]
+},
+{
+"kind": "layers",
+"title": "Up close",
+"say": "Here's why. Each fiber is split into tiny wedges. The edges scrape up the film, and the gaps in between hold it.",
+"items": [
+{
+"text": "Cloth",
+"cue": "each fiber",
+"icon": "backing"
+},
+{
+"text": "Split fibers",
+"cue": "tiny wedges",
+"icon": "carpet"
+},
+{
+"text": "Trapped dirt",
+"cue": "hold it",
+"icon": "dirt"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "inspect",
+"who": "folk5",
+"say": "Cotton threads are round and smooth next to that. They're fine for soaking up a spill. They're not much for fine dust."
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "APPA, the facilities group, says microfiber improves cleaning without needing harsher chemicals.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Better cleaning, milder products"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "dust",
+"who": "crew2",
+"dirt": [
+0.4,
+0.1
+],
+"chapter": "how to use it",
+"say": "So use less stuff. Dry or barely damp is plenty for dust. For a sticky desk, a little water or mild cleaner."
+},
+{
+"kind": "steps",
+"title": "Fold it right",
+"say": "Fold it in half, then in half again. Now you've got eight clean sides. Use one, flip it, and use the next.",
+"items": [
+{
+"text": "Fold in half",
+"cue": "Fold it in half",
+"icon": "cloth"
+},
+{
+"text": "Half again",
+"cue": "in half again",
+"icon": "cloth"
+},
+{
+"text": "Eight clean sides",
+"cue": "eight clean sides",
+"icon": "check"
+}
+]
+},
+{
+"kind": "room",
+"set": "medical",
+"act": "glass",
+"who": "crew2",
+"dirt": [
+0.3,
+0.0
+],
+"say": "There are kinds, too. A fluffy one is good for dust. A flat, tight one is better for glass, since it leaves less behind.",
+"items": [
+{
+"text": "Fluffy: dust",
+"cue": "good for dust"
+},
+{
+"text": "Flat: glass",
+"cue": "better for glass"
+}
+]
+},
+{
+"kind": "balance",
+"say": "It has limits. A cloth lifts a lot of dirt, but it doesn't disinfect by itself. And a dirty one just hands the dirt back.",
+"items": [
+{
+"text": "Lifts dirt",
+"cue": "lifts a lot",
+"icon": "microfiber"
+},
+{
+"text": "Won't disinfect alone",
+"cue": "doesn't disinfect",
+"icon": "germ"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "talk",
+"who": "folk5",
+"say": "Elaine asked how to tell a good one. The cleaner told her to drag it across a dry palm. It should catch a little on the skin.",
+"items": [
+{
+"text": "It should catch",
+"cue": "catch a little"
+}
+]
+},
+{
+"kind": "checklist",
+"title": "Try her test",
+"chapter": "your turn",
+"say": "You can run her test at lunch. One dusty shelf, two cloths, no spray. Look at the shelf, then look at the cloths.",
+"items": [
+{
+"text": "One dusty shelf",
+"cue": "One dusty shelf"
+},
+{
+"text": "Two cloths",
+"cue": "two cloths"
+},
+{
+"text": "No spray",
+"cue": "no spray"
+}
+]
+},
+{
+"kind": "room",
+"set": "retail",
+"act": "wave",
+"who": "folk5",
+"say": "She still keeps cotton under the sink for spilled coffee. The mirrors get the blue ones now, and she can see her customers clearly."
+},
+{
+"kind": "end",
+"say": "If you like small answers to small mysteries, Busy B keeps a pile of them at busybnv dot com."
+}
+]
+}

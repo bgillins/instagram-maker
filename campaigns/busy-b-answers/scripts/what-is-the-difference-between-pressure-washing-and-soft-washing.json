@@ -1,0 +1,287 @@
+{
+"id": "what-is-the-difference-between-pressure-washing-and-soft-washing",
+"q": "what is the difference between pressure washing and soft washing",
+"title": "Pressure washing vs soft washing: which one your building needs",
+"caption": "One uses force, one uses a cleaning solution and a gentle rinse. Pick wrong and you can strip paint. Here's how to choose. busybnv.com",
+"tags": [
+"#softwashing",
+"#pressurewashing",
+"#propertymanager",
+"#exteriorcleaning",
+"#stucco"
+],
+"also": [
+"is soft washing better than pressure washing",
+"can you pressure wash stucco",
+"soft washing for painted walls"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+},
+{
+"name": "Clark County, Nevada",
+"url": "https://www.clarkcountynv.gov/"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "exterior",
+"act": "point",
+"who": "folk2",
+"dirt": [
+0.5,
+0.5
+],
+"say": "What is the difference between pressure washing and soft washing? For Walter, it was a strip of missing paint as tall as he was."
+},
+{
+"kind": "compare",
+"say": "Pressure washing lets hard water do the work. Soft washing lets a cleaning solution do it, then rinses at low pressure.",
+"items": [
+{
+"text": "Pressure: force",
+"cue": "hard water",
+"icon": "water"
+},
+{
+"text": "Soft: solution",
+"cue": "cleaning solution",
+"icon": "bottle"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "pressure",
+"who": "crew3",
+"dirt": [
+0.5,
+0.3
+],
+"chapter": "story",
+"say": "Walter manages a small motel with painted stucco walls. He hired a guy with a big machine to freshen it up before the busy season."
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "worry",
+"who": "folk2",
+"dirt": [
+0.4,
+0.4
+],
+"say": "The driveway came out beautiful. Then the guy turned the same wand on the wall, and the paint came off with the dirt.",
+"items": [
+{
+"text": "Same wand, wrong wall",
+"cue": "the same wand"
+}
+]
+},
+{
+"kind": "layers",
+"title": "What's behind the paint",
+"say": "Behind that wall is wood. Then stucco, which can crack and chip. Then paint. Hit it too hard and water can get behind all of it.",
+"items": [
+{
+"text": "Wood",
+"cue": "wood",
+"icon": "wood"
+},
+{
+"text": "Stucco",
+"cue": "stucco",
+"icon": "foam"
+},
+{
+"text": "Paint",
+"cue": "paint",
+"icon": "finish"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "talk",
+"who": "crew0",
+"say": "The next company Walter called didn't unload anything. They walked around first and put a hand on each surface."
+},
+{
+"kind": "plan",
+"title": "Two methods, one property",
+"chapter": "which goes where",
+"say": "They split the place in two. Force for the driveway and the curb. Soft for the stucco, the wood trim and the signs.",
+"items": [
+{
+"text": "Driveway",
+"cue": "the driveway",
+"icon": "concrete"
+},
+{
+"text": "Curb",
+"cue": "the curb",
+"icon": "concrete"
+},
+{
+"text": "Stucco",
+"cue": "the stucco",
+"icon": "building"
+},
+{
+"text": "Wood trim",
+"cue": "wood trim",
+"icon": "plank"
+},
+{
+"text": "Signs",
+"cue": "the signs",
+"icon": "sign"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "spray",
+"who": "crew0",
+"dirt": [
+0.5,
+0.4
+],
+"say": "For the walls, they sprayed on a mild cleaner and waited. No roaring engine. It looked like they were watering the building."
+},
+{
+"kind": "bars",
+"title": "What does the work",
+"src": "APPA",
+"unit": "none",
+"say": "APPA teaches four parts of cleaning, and you can trade them. Soft washing uses more time and chemical, and a lot less force.",
+"items": [
+{
+"text": "Time",
+"cue": "more time",
+"icon": "clock",
+"val": 4
+},
+{
+"text": "Chemical",
+"cue": "chemical",
+"icon": "bottle",
+"val": 3
+},
+{
+"text": "Force",
+"cue": "less force",
+"icon": "hand",
+"val": 1
+}
+]
+},
+{
+"kind": "stat",
+"title": "Let it sit",
+"say": "So the waiting is part of the job. The solution needs a few minutes to loosen grime, and the label says how many.",
+"items": [
+{
+"text": "Per the label",
+"cue": "the label says",
+"icon": "clock",
+"val": 10
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "pressure",
+"who": "crew0",
+"dirt": [
+0.4,
+0.05
+],
+"say": "Then a rinse, about like a strong garden hose. The dirt ran down the wall. The paint stayed right where it was.",
+"items": [
+{
+"text": "Paint stayed put",
+"cue": "paint stayed"
+}
+]
+},
+{
+"kind": "balance",
+"chapter": "not risk free",
+"say": "Soft washing has its own catch. The solution can hurt plants and spot metal, so they get wet down and covered first.",
+"items": [
+{
+"text": "Easy on walls",
+"cue": "Soft washing",
+"icon": "check"
+},
+{
+"text": "Hard on plants",
+"cue": "hurt plants",
+"icon": "leaf"
+}
+]
+},
+{
+"kind": "source",
+"title": "Clark County, Nevada",
+"src": "Clark County, Nevada",
+"say": "And the rinse water has soap in it. Clark County says that may not go to the storm drain, so ask how they'll catch it.",
+"items": [
+{
+"text": "Wash water rules",
+"sub": "Soapy water stays out"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "pressure",
+"who": "crew0",
+"dirt": [
+0.6,
+0.1
+],
+"floor": "concrete",
+"say": "They saved the loud machine for the driveway, where it belonged. One property, one day, two very different tools."
+},
+{
+"kind": "checklist",
+"title": "Ask before they start",
+"say": "Before anyone washes your building, ask three things. Which method on which surface? Can you test a corner? Who covers the plants?",
+"items": [
+{
+"text": "Method by surface",
+"cue": "Which method"
+},
+{
+"text": "Test a corner",
+"cue": "test a corner"
+},
+{
+"text": "Cover the plants",
+"cue": "covers the plants"
+}
+]
+},
+{
+"kind": "room",
+"set": "exterior",
+"act": "walk",
+"who": "folk2",
+"say": "Walter paid a painter for one wall. Now that patch is a little brighter than the rest, and he points it out to new managers."
+},
+{
+"kind": "end",
+"say": "Busy B will walk your building and tell you which walls want the gentle treatment. We're at busybnv dot com."
+}
+]
+}

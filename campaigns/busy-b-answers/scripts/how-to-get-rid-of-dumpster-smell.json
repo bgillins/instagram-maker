@@ -1,0 +1,296 @@
+{
+"id": "how-to-get-rid-of-dumpster-smell",
+"q": "how to get rid of dumpster smell",
+"title": "How to get rid of dumpster smell at the source",
+"caption": "Perfume won't fix it. The smell lives in the liquid at the bottom and on the pad. Here's how to clean it and keep it from coming back. busybnv.com",
+"tags": [
+"#dumpsterpad",
+"#propertymanagement",
+"#restaurantowner",
+"#pressurewashing",
+"#commercialcleaning"
+],
+"also": [
+"how to clean a dumpster pad",
+"why does my dumpster smell",
+"how to stop flies around a dumpster"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+},
+{
+"name": "Clark County, Nevada",
+"url": "https://www.clarkcountynv.gov/"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "lot",
+"act": "worry",
+"who": "folk1",
+"dirt": [
+0.8,
+0.8
+],
+"say": "How to get rid of dumpster smell? Follow your nose, and it'll take you to the ground, not the bags."
+},
+{
+"kind": "steps",
+"title": "Get rid of it",
+"say": "Empty it, scrape out what's stuck, wash the inside and the ground with a degreaser, and catch the water. Then keep the lid shut.",
+"items": [
+{
+"text": "Empty it",
+"cue": "Empty it",
+"icon": "dumpster"
+},
+{
+"text": "Scrape",
+"cue": "scrape out",
+"icon": "hand"
+},
+{
+"text": "Degrease and wash",
+"cue": "wash the inside",
+"icon": "spray"
+},
+{
+"text": "Catch the water",
+"cue": "catch the water",
+"icon": "vacuum"
+},
+{
+"text": "Lid shut",
+"cue": "lid shut",
+"icon": "check"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "walk",
+"who": "folk1",
+"chapter": "story",
+"say": "Angela manages a small plaza with a sushi place, a nail salon, and a tax office. In July, the tax office called her every day."
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "spray",
+"who": "crew3",
+"dirt": [
+0.8,
+0.8
+],
+"say": "Her first try was a deodorizer, a big jug of something called spring meadow. By noon it smelled like fish in a meadow.",
+"items": [
+{
+"text": "Fish in a meadow",
+"cue": "fish in a meadow"
+}
+]
+},
+{
+"kind": "cycle",
+"title": "How the smell gets made",
+"chapter": "why it stinks",
+"say": "A bag tears and drips. The drips sit in the heat. Germs feed on them and give off the smell. Then the next bag lands on top.",
+"items": [
+{
+"text": "Bag drips",
+"cue": "tears and drips",
+"icon": "trash"
+},
+{
+"text": "Heat",
+"cue": "the heat",
+"icon": "sun"
+},
+{
+"text": "Germs feed",
+"cue": "Germs feed",
+"icon": "bacteria"
+},
+{
+"text": "Next bag",
+"cue": "next bag",
+"icon": "trash"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "inspect",
+"who": "folk1",
+"dirt": [
+0.8,
+0.8
+],
+"floor": "concrete",
+"say": "She waited for the truck, then looked inside. An inch of brown soup on the bottom, and a dark trail running out the corner.",
+"items": [
+{
+"text": "Soup at the bottom",
+"cue": "brown soup"
+}
+]
+},
+{
+"kind": "layers",
+"title": "The other half",
+"say": "That trail was half the problem. The concrete under a dumpster soaks up the drips, so the smell stays even when it's gone.",
+"items": [
+{
+"text": "Concrete pad",
+"cue": "The concrete",
+"icon": "concrete"
+},
+{
+"text": "Soaked-in drips",
+"cue": "the drips",
+"icon": "dirt"
+},
+{
+"text": "Smell",
+"cue": "the smell",
+"icon": "print"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "It's a warning sign, too. In APPA's cleanliness levels, sour trash containers show up at Level 4, Moderate Dinginess.",
+"items": [
+{
+"text": "Cleanliness levels",
+"sub": "Level 4: sour trash containers"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "pressure",
+"who": "crew2",
+"dirt": [
+0.8,
+0.2
+],
+"floor": "concrete",
+"chapter": "clean it",
+"say": "A crew rolled the dumpster aside, put down degreaser, and washed that pad with hot water. The smell lifted with the grease."
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "extract",
+"who": "crew2",
+"dirt": [
+0.2,
+0.1
+],
+"floor": "concrete",
+"src": "Clark County, Nevada",
+"say": "Then they vacuumed up every bit of it. Clark County says soapy wash water may not go to the storm drain.",
+"items": [
+{
+"text": "Vacuum it up",
+"cue": "vacuumed up"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "talk",
+"who": "folk1",
+"say": "Next she called the trash company. If the box leaks or the lid won't close, ask them to swap it. Many can do that.",
+"items": [
+{
+"text": "Ask for a swap",
+"cue": "swap it"
+}
+]
+},
+{
+"kind": "doc",
+"title": "Tenant rules",
+"chapter": "keep it gone",
+"say": "Then came a one page note to the tenants. Tie every bag. Drain liquids first. Break down boxes. Close the lid.",
+"items": [
+{
+"text": "Tie every bag",
+"cue": "Tie every bag"
+},
+{
+"text": "Drain liquids",
+"cue": "Drain liquids"
+},
+{
+"text": "Flatten boxes",
+"cue": "Break down boxes"
+},
+{
+"text": "Close the lid",
+"cue": "Close the lid"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "trash",
+"who": "chef",
+"say": "The sushi chef helped most. He started double bagging the fish and taking it out right before pickup, instead of the night before."
+},
+{
+"kind": "compare",
+"say": "An open lid lets in flies, sun, and somebody else's garbage. A closed one costs nothing. It's the cheapest fix on the list.",
+"items": [
+{
+"text": "Lid open",
+"cue": "open lid",
+"icon": "warn"
+},
+{
+"text": "Lid closed",
+"cue": "closed one",
+"icon": "check"
+}
+]
+},
+{
+"kind": "room",
+"set": "lot",
+"act": "point",
+"who": "folk1",
+"dirt": [
+0.1,
+0.1
+],
+"say": "She added the pad to the monthly wash for the summer. In winter it can probably go longer. Her nose gets the final vote."
+},
+{
+"kind": "stat",
+"title": "Look today",
+"say": "So here's today's job. After the next pickup, open the lid and look at the bottom. If it's wet in there, you've found it.",
+"items": [
+{
+"text": "Is the bottom wet?",
+"cue": "look at the bottom"
+}
+]
+},
+{
+"kind": "end",
+"say": "Nobody loves this job, but Busy B does it anyway. Catch us, upwind, at busybnv dot com."
+}
+]
+}

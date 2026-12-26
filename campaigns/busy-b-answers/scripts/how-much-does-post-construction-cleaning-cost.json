@@ -1,0 +1,280 @@
+{
+"id": "how-much-does-post-construction-cleaning-cost",
+"q": "how much does post construction cleaning cost",
+"title": "How much does post construction cleaning cost? What moves it",
+"caption": "Two bids for the same space can be far apart because they cover different work. Here's what moves the number and how to compare bids fairly. busybnv.com",
+"tags": [
+"#postconstructioncleaning",
+"#cleaningquote",
+"#officebuildout",
+"#commercialcleaning",
+"#facilitymanagement"
+],
+"also": [
+"post construction cleaning price per square foot",
+"why are construction cleaning quotes different",
+"construction cleaning bid"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+},
+{
+"name": "ISSA, How to calculate cleaning times",
+"url": "https://www.issa.com/articles/how-to-calculate-cleaning-times/"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "medical",
+"act": "think",
+"who": "folk2",
+"dirt": [
+0.6,
+0.6
+],
+"say": "How much does post construction cleaning cost? If somebody gives you a price over the phone, they're guessing with your money."
+},
+{
+"kind": "bars",
+"title": "What moves the price",
+"unit": "none",
+"say": "An honest number comes from four things. The size of the space, how dirty it is, how much detail, and how fast you need it.",
+"items": [
+{
+"text": "Size",
+"cue": "The size",
+"icon": "building",
+"val": 4
+},
+{
+"text": "How dirty",
+"cue": "how dirty",
+"icon": "dust",
+"val": 3
+},
+{
+"text": "Detail work",
+"cue": "how much detail",
+"icon": "window",
+"val": 3
+},
+{
+"text": "Rush",
+"cue": "how fast",
+"icon": "clock",
+"val": 2
+}
+]
+},
+{
+"kind": "room",
+"set": "medical",
+"act": "worry",
+"who": "folk2",
+"chapter": "story",
+"say": "Victor is a dentist building his second office. He had two bids on his desk, and one was about double the other."
+},
+{
+"kind": "room",
+"set": "office",
+"act": "type",
+"who": "folk2",
+"say": "His first thought was that somebody was ripping him off. So he laid the bids side by side and read every line."
+},
+{
+"kind": "compare",
+"say": "The low bid said, clean the suite. The high bid was a full page, right down to the inside of the cabinets.",
+"items": [
+{
+"text": "\"Clean the suite\"",
+"cue": "clean the suite",
+"icon": "quote"
+},
+{
+"text": "A full page",
+"cue": "a full page",
+"icon": "proposal"
+}
+]
+},
+{
+"kind": "room",
+"set": "medical",
+"act": "inspect",
+"who": "folk2",
+"dirt": [
+0.5,
+0.5
+],
+"say": "Victor counted his cabinets. Forty two doors and drawers, and every one had sawdust in it. The low bid never mentioned them.",
+"items": [
+{
+"text": "42 doors and drawers",
+"cue": "Forty two doors"
+}
+]
+},
+{
+"kind": "formula",
+"say": "He'd have paid the low price, plus the extras, and that's his real total. Suddenly the two bids looked a lot closer.",
+"items": [
+{
+"text": "Low bid",
+"cue": "the low price",
+"icon": "quote"
+},
+{
+"text": "+",
+"cue": "plus the extras"
+},
+{
+"text": "Extras",
+"cue": "the extras",
+"icon": "coin"
+},
+{
+"text": "=",
+"cue": "real total"
+},
+{
+"text": "Real total",
+"cue": "real total",
+"icon": "money"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"chapter": "why it varies",
+"say": "APPA, the facilities group, says cleaning cost depends on the task, frequency, time, type of space and equipment.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "What cleaning cost depends on"
+}
+]
+},
+{
+"kind": "room",
+"set": "medical",
+"act": "glass",
+"who": "crew2",
+"dirt": [
+0.5,
+0.2
+],
+"say": "Labor is the big piece. Peeling stickers off glass is slow. So is wiping paint specks off a new door, one by one."
+},
+{
+"kind": "room",
+"set": "office",
+"act": "talk",
+"who": "folk3",
+"src": "ISSA",
+"say": "ISSA, the cleaning trade group, says published cleaning times are only averages. Real numbers come from your site.",
+"items": [
+{
+"text": "Averages only",
+"cue": "only averages"
+}
+]
+},
+{
+"kind": "plan",
+"title": "Slow rooms",
+"say": "Some rooms eat hours. Restrooms with new tile, a lab full of cabinets, a wall of glass. An empty storage room goes fast.",
+"items": [
+{
+"text": "Restroom tile",
+"cue": "Restrooms with new",
+"icon": "tile"
+},
+{
+"text": "Lab cabinets",
+"cue": "full of cabinets",
+"icon": "medical"
+},
+{
+"text": "Wall of glass",
+"cue": "wall of glass",
+"icon": "window"
+},
+{
+"text": "Empty storage",
+"cue": "storage room",
+"icon": "box"
+}
+]
+},
+{
+"kind": "room",
+"set": "medical",
+"act": "tour",
+"who": "folk2",
+"say": "So he asked both companies to come walk the space with him. One said yes that afternoon. The other said a photo was plenty."
+},
+{
+"kind": "balance",
+"chapter": "ask this",
+"say": "Timing matters too. A crew that comes once, after the trades are done, can cost less than one that has to come back and redo it.",
+"items": [
+{
+"text": "One visit",
+"cue": "comes once",
+"icon": "check"
+},
+{
+"text": "Coming back",
+"cue": "come back",
+"icon": "warn"
+}
+]
+},
+{
+"kind": "doc",
+"title": "Ask for this in writing",
+"say": "Get four things on paper. Which rooms, what's included, how many visits, and what counts as an extra.",
+"items": [
+{
+"text": "Which rooms",
+"cue": "Which rooms"
+},
+{
+"text": "What's included",
+"cue": "what's included"
+},
+{
+"text": "How many visits",
+"cue": "how many visits"
+},
+{
+"text": "What's an extra",
+"cue": "an extra"
+}
+]
+},
+{
+"kind": "room",
+"set": "medical",
+"act": "shake",
+"who": "folk2",
+"say": "Victor hired the one who walked it. The number hadn't been the lowest. It was the only one he could explain to his partner."
+},
+{
+"kind": "room",
+"set": "office",
+"act": "inspect",
+"who": "folk2",
+"say": "If you've got bids in front of you, find the shortest one tonight. Then ask that company what they left out."
+},
+{
+"kind": "end",
+"say": "Brought to you by Busy B. We walk a space before we quote it, and there's more on that at busybnv dot com."
+}
+]
+}

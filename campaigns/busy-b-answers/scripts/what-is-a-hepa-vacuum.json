@@ -1,0 +1,277 @@
+{
+"id": "what-is-a-hepa-vacuum",
+"q": "what is a hepa vacuum",
+"title": "What is a HEPA vacuum, and do you need one?",
+"caption": "It's about where the dust goes after the vacuum picks it up. Here's what HEPA does, how to spot a leaky one and who needs it most. More at busybnv.com",
+"tags": [
+"#hepavacuum",
+"#daycarecleaning",
+"#commercialcleaning",
+"#indoorairquality",
+"#carpetcare"
+],
+"also": [
+"HEPA vacuum vs regular vacuum",
+"do I need a HEPA vacuum for my office",
+"what does HEPA filter remove"
+],
+"sources": [
+{
+"name": "Carpet and Rug Institute, CRI 204",
+"url": "https://carpet-rug.org/wp-content/uploads/2019/03/CRI-204-Commercial.pdf"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "classroom",
+"act": "vacuum",
+"who": "crew3",
+"dirt": [
+0.4,
+0.3
+],
+"floor": "carpet",
+"say": "What is a HEPA vacuum? To see why anybody cares, stand behind a regular one while the sun's coming through the window."
+},
+{
+"kind": "duct",
+"act": "filter",
+"title": "HEPA filter",
+"say": "It's a vacuum with a very fine filter that all the air has to pass through, so tiny dust gets trapped and doesn't blow back out.",
+"items": [
+{
+"text": "Tiny dust gets trapped",
+"cue": "tiny dust"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "worry",
+"who": "folk1",
+"chapter": "story",
+"say": "Mei runs a preschool. She came in one evening while the cleaning was going on, and saw a beam of light full of floating specks."
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "inspect",
+"who": "folk1",
+"say": "The carpet looked great. But the toy shelf she'd wiped that afternoon had a new gray coat on it. And the room had that vacuum smell.",
+"items": [
+{
+"text": "A new gray coat",
+"cue": "new gray coat"
+}
+]
+},
+{
+"kind": "cycle",
+"title": "Where the dust went",
+"chapter": "why",
+"say": "A vacuum pulls in air and dirt together. The bag catches the big stuff. The air has to go out somewhere, and fine dust can go with it.",
+"items": [
+{
+"text": "Air and dirt in",
+"cue": "pulls in",
+"icon": "vacuum"
+},
+{
+"text": "Bag stops the big",
+"cue": "bag catches",
+"icon": "trash"
+},
+{
+"text": "Fine dust out",
+"cue": "go out somewhere",
+"icon": "dust"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "think",
+"who": "folk1",
+"say": "So every night, some of the finest dust took a ride from the rug to the shelf. In a room where kids sit on the floor.",
+"items": [
+{
+"text": "From rug to shelf",
+"cue": "the rug to the shelf"
+}
+]
+},
+{
+"kind": "compare",
+"say": "HEPA stands for high efficiency particulate air. A plain filter is like a chain fence. This one's more like a tight knit sweater.",
+"items": [
+{
+"text": "Plain filter",
+"cue": "chain fence",
+"icon": "vent"
+},
+{
+"text": "HEPA",
+"cue": "tight knit",
+"icon": "hepa"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "inspect",
+"who": "crew3",
+"chapter": "watch the word",
+"say": "Now, look closely at the box. Words like HEPA type or HEPA style can mean almost anything. Ask for a true HEPA filter.",
+"items": [
+{
+"text": "\"HEPA type\"",
+"cue": "HEPA type"
+},
+{
+"text": "Ask: true HEPA?",
+"cue": "true HEPA"
+}
+]
+},
+{
+"kind": "layers",
+"title": "The filter is half of it",
+"say": "The filter's only half of it. If air leaks around the housing, dust skips the filter. You want a sealed machine.",
+"items": [
+{
+"text": "Filter",
+"cue": "The filter's",
+"icon": "foam"
+},
+{
+"text": "Loose housing",
+"cue": "the housing",
+"icon": "print"
+},
+{
+"text": "Leaking dust",
+"cue": "dust skips",
+"icon": "dirt"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "talk",
+"who": "crew3",
+"say": "Mei's cleaner had a decent vacuum, it turned out. The filter was just caked solid, and nobody could say when it was last changed.",
+"items": [
+{
+"text": "Caked solid",
+"cue": "caked solid"
+}
+]
+},
+{
+"kind": "source",
+"title": "Carpet and Rug Institute",
+"src": "Carpet and Rug Institute",
+"say": "How often you run it still counts. The carpet institute says to vacuum entries and corridors daily or more.",
+"items": [
+{
+"text": "CRI Standard 204",
+"sub": "Entries and corridors: daily+"
+}
+]
+},
+{
+"kind": "room",
+"set": "corridor",
+"act": "vacuum",
+"who": "crew3",
+"dirt": [
+0.4,
+0.1
+],
+"floor": "carpet",
+"say": "The best filter in the world does nothing in a closet. Slow passes, twice over the busy spots, and get under the cubbies.",
+"items": [
+{
+"text": "Slow passes",
+"cue": "Slow passes"
+}
+]
+},
+{
+"kind": "plan",
+"title": "Who needs it most",
+"chapter": "do you need one",
+"say": "Who should ask for one? Child care, clinics, offices with allergy complaints, and anyplace that just had construction.",
+"items": [
+{
+"text": "Child care",
+"cue": "Child care",
+"icon": "school"
+},
+{
+"text": "Clinics",
+"cue": "clinics",
+"icon": "medical"
+},
+{
+"text": "Allergy complaints",
+"cue": "allergy complaints",
+"icon": "office"
+},
+{
+"text": "After construction",
+"cue": "had construction",
+"icon": "dust"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "vacuum",
+"who": "crew3",
+"night": true,
+"dirt": [
+0.2,
+0.05
+],
+"floor": "carpet",
+"say": "A small shop with hard floors may be fine without it. A room full of toddlers on a rug is a pretty easy yes."
+},
+{
+"kind": "checklist",
+"title": "Ask your cleaner",
+"say": "Ask your cleaner three things this week. Is it a true HEPA filter? Is the machine sealed? When was that filter changed?",
+"items": [
+{
+"text": "True HEPA filter?",
+"cue": "true HEPA filter"
+},
+{
+"text": "Sealed machine?",
+"cue": "machine sealed"
+},
+{
+"text": "Last changed?",
+"cue": "that filter changed"
+}
+]
+},
+{
+"kind": "room",
+"set": "classroom",
+"act": "wave",
+"who": "folk1",
+"say": "Then do what Mei did. Turn off the lights, shine a flashlight behind the vacuum, and see what's in the beam."
+},
+{
+"kind": "end",
+"say": "Busy B put this together for anyone who's ever sneezed at a clean carpet. The rest is at busybnv dot com."
+}
+]
+}

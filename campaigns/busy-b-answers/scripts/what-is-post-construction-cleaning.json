@@ -1,0 +1,260 @@
+{
+"id": "what-is-post-construction-cleaning",
+"q": "what is post construction cleaning",
+"title": "What is post construction cleaning? Why a mop isn't enough",
+"caption": "Built isn't the same as ready to open. Here's what post construction cleaning is, the stages it goes through and when to book it. More at busybnv.com",
+"tags": [
+"#postconstructioncleaning",
+"#constructioncleanup",
+"#tenantimprovement",
+"#commercialcleaning",
+"#lasvegasbusiness"
+],
+"also": [
+"construction cleaning stages",
+"rough clean vs final clean",
+"when to schedule post construction cleaning"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "gym",
+"act": "empty",
+"dirt": [
+0.8,
+0.8
+],
+"floor": "vct",
+"say": "What is post construction cleaning? It's the job between the builders going home and your first customer walking in."
+},
+{
+"kind": "compare",
+"say": "Regular cleaning keeps a finished place nice. This takes off what building leaves behind, like fine dust, stickers, glue and paint.",
+"items": [
+{
+"text": "Regular cleaning",
+"cue": "Regular cleaning",
+"icon": "mop"
+},
+{
+"text": "After a build",
+"cue": "fine dust",
+"icon": "dust"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "wave",
+"who": "folk0",
+"chapter": "story",
+"say": "Renee was opening a dance studio. New floor, new mirrors, new lights. Her first class was on a Saturday morning."
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "mop",
+"who": "folk0",
+"night": true,
+"dirt": [
+0.7,
+0.6
+],
+"say": "On Thursday night she got a mop and a bucket. By Friday morning, a white haze was back on every inch of that floor.",
+"items": [
+{
+"text": "The haze came back",
+"cue": "white haze was back"
+}
+]
+},
+{
+"kind": "layers",
+"title": "Where the haze came from",
+"say": "She'd cleaned the floor, but dust was still up on the light fixtures, the vents and the tops of the mirrors.",
+"items": [
+{
+"text": "Studio floor",
+"cue": "the floor",
+"icon": "lvt"
+},
+{
+"text": "Mop water",
+"cue": "floor",
+"icon": "water"
+},
+{
+"text": "New dust on top",
+"cue": "dust was still",
+"icon": "dirt"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "think",
+"who": "folk0",
+"dirt": [
+0.6,
+0.6
+],
+"say": "Construction dust is very fine. Every time the air came on, a little more of it drifted down. Water just turned it to paste."
+},
+{
+"kind": "steps",
+"title": "Usual stages",
+"chapter": "the stages",
+"say": "Most projects clean in stages. A rough clean gets the debris out. A final clean does the detail. Then a touch up before opening.",
+"items": [
+{
+"text": "Rough clean",
+"cue": "rough clean",
+"icon": "trash"
+},
+{
+"text": "Final clean",
+"cue": "final clean",
+"icon": "microfiber"
+},
+{
+"text": "Touch up",
+"cue": "touch up",
+"icon": "check"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "trash",
+"who": "crew1",
+"dirt": [
+0.8,
+0.5
+],
+"say": "The rough clean can happen while trades are still around. Scraps, boxes, tape and piles of dust. It's not pretty yet, and that's fine."
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "dust",
+"who": "crew2",
+"dirt": [
+0.5,
+0.2
+],
+"say": "The final clean waits until the trades are done. Lights, vents, ledges, frames, glass, and then the floor, in that order.",
+"items": [
+{
+"text": "Top to bottom",
+"cue": "in that order"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "It takes longer than nightly cleaning. APPA says cost depends on the task, the time and the type of space.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Task, time, space type"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "talk",
+"who": "folk3",
+"say": "Now, a question people forget. Who's hired to do it? Some builders only leave the place swept, and call that clean.",
+"items": [
+{
+"text": "Who's doing it?",
+"cue": "Who's hired"
+}
+]
+},
+{
+"kind": "doc",
+"title": "Builder's contract",
+"chapter": "check it",
+"say": "So look in your contract for the words final clean. See who does it, what's covered, and what day it happens.",
+"items": [
+{
+"text": "Final clean",
+"cue": "final clean"
+},
+{
+"text": "Who does it",
+"cue": "who does it"
+},
+{
+"text": "What's covered",
+"cue": "what's covered"
+},
+{
+"text": "What day",
+"cue": "what day"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "glass",
+"who": "crew1",
+"dirt": [
+0.3,
+0.05
+],
+"say": "Renee got lucky. A crew had Friday open. They started at the ceiling, did the mirrors, and touched the floor last."
+},
+{
+"kind": "calendar",
+"title": "Leave a gap",
+"say": "Don't count on luck. Leave a couple of days between the last worker and the first customer, and put it on the calendar now.",
+"items": [
+{
+"text": "Leave a gap",
+"cue": "a couple of days",
+"val": 2
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "wave",
+"who": "folk0",
+"dirt": [
+0.05,
+0.0
+],
+"say": "Saturday morning, she ran one finger along the top of a mirror. Clean. Then she unlocked the door."
+},
+{
+"kind": "stat",
+"say": "You can use that test too. One finger, up high. If it comes back white, the job isn't finished yet.",
+"items": [
+{
+"text": "One finger",
+"cue": "One finger"
+}
+]
+},
+{
+"kind": "end",
+"say": "Busy B made this for anyone about to open a new space in Las Vegas. There's plenty more at busybnv dot com."
+}
+]
+}

@@ -1,0 +1,274 @@
+{
+"id": "how-to-wash-microfiber-cloth",
+"q": "how to wash microfiber cloth",
+"title": "How to wash a microfiber cloth so it keeps working",
+"caption": "Wash them alone, skip the softener and bleach, and dry them on low. Here's why your cloths stopped picking things up. More at busybnv.com",
+"tags": [
+"#microfiber",
+"#gymowner",
+"#cleaningtips",
+"#laundry",
+"#commercialcleaning"
+],
+"also": [
+"can you use fabric softener on microfiber",
+"how to dry microfiber cloths",
+"why does my microfiber cloth leave lint"
+],
+"sources": [
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "gym",
+"act": "wipe",
+"who": "folk0",
+"dirt": [
+0.4,
+0.35
+],
+"say": "How to wash microfiber cloth? Probably not the way you've been doing it, if yours just push the dirt around."
+},
+{
+"kind": "checklist",
+"title": "The rules",
+"say": "Wash them with other microfiber only. Use a little detergent. No fabric softener, no bleach, and dry on low heat.",
+"items": [
+{
+"text": "Only with microfiber",
+"cue": "other microfiber only"
+},
+{
+"text": "A little detergent",
+"cue": "little detergent"
+},
+{
+"text": "No softener",
+"cue": "No fabric softener"
+},
+{
+"text": "No bleach",
+"cue": "no bleach"
+},
+{
+"text": "Low heat",
+"cue": "low heat"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "worry",
+"who": "folk0",
+"chapter": "story",
+"say": "Nick owns a gym. He bought a big stack of blue cloths to wipe the mirrors and machines. For a month, he loved them."
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "glass",
+"who": "folk0",
+"dirt": [
+0.3,
+0.4
+],
+"say": "Then one morning the mirrors had fuzz all over them. And water just beaded up and ran down the glass. The cloths wouldn't soak it in.",
+"items": [
+{
+"text": "Fuzz on the mirrors",
+"cue": "fuzz all over"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "think",
+"who": "folk0",
+"say": "So he looked at how they got washed. They went in with the gym towels, on hot, with a big pour of softener.",
+"items": [
+{
+"text": "In with the towels",
+"cue": "with the gym towels"
+}
+]
+},
+{
+"kind": "compare",
+"chapter": "why it matters",
+"say": "The fuzz was easy to explain. Cotton towels shed lint. Microfiber is built to grab lint. In one washer, guess who wins.",
+"items": [
+{
+"text": "Cotton sheds",
+"cue": "Cotton towels shed",
+"icon": "towel"
+},
+{
+"text": "Microfiber grabs",
+"cue": "Microfiber is built",
+"icon": "microfiber"
+}
+]
+},
+{
+"kind": "layers",
+"title": "A softened cloth",
+"say": "The softener was the bigger problem. It leaves a slick coating on the fibers, and a coated fiber can't grab anything.",
+"items": [
+{
+"text": "Cloth",
+"cue": "The softener",
+"icon": "backing"
+},
+{
+"text": "Fibers",
+"cue": "the fibers",
+"icon": "carpet"
+},
+{
+"text": "Slick coating",
+"cue": "coated fiber",
+"icon": "finish"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "inspect",
+"who": "folk0",
+"say": "High heat does harm of its own. Those fibers are a kind of plastic. Get them too hot and the tips can melt and go stiff.",
+"items": [
+{
+"text": "Heat can melt them",
+"cue": "can melt"
+}
+]
+},
+{
+"kind": "source",
+"title": "APPA",
+"src": "APPA",
+"say": "It's worth the care. APPA, the facilities group, says microfiber improves cleaning without harsher chemicals.",
+"items": [
+{
+"text": "Cleaning Operations",
+"sub": "Better cleaning, milder products"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "stock",
+"who": "crew0",
+"chapter": "a better routine",
+"say": "Nick fixed it with a mesh bag and a sign. Used cloths go in the bag. The bag gets its own load, and nothing else goes in."
+},
+{
+"kind": "steps",
+"title": "One load",
+"say": "Shake them out first. Wash them warm with a little plain detergent. Tumble on low, or hang them. Then fold them away from the towels.",
+"items": [
+{
+"text": "Shake out",
+"cue": "Shake them out",
+"icon": "dust"
+},
+{
+"text": "Wash warm",
+"cue": "Wash them warm",
+"icon": "water"
+},
+{
+"text": "Dry on low",
+"cue": "Tumble on low",
+"icon": "temp"
+},
+{
+"text": "Store apart",
+"cue": "fold them away",
+"icon": "box"
+}
+]
+},
+{
+"kind": "room",
+"set": "restroom",
+"act": "wipe",
+"who": "crew0",
+"dirt": [
+0.3,
+0.1
+],
+"say": "Sort them by job, too. A cloth that did the toilets should never end up on a water fountain. Color makes that easy."
+},
+{
+"kind": "plan",
+"title": "One color per place",
+"say": "Pick a color for each area. One for restrooms, one for machines, one for glass. Keep the restroom ones in their own wash.",
+"items": [
+{
+"text": "Restrooms",
+"cue": "for restrooms",
+"icon": "toilet"
+},
+{
+"text": "Machines",
+"cue": "for machines",
+"icon": "gym"
+},
+{
+"text": "Glass",
+"cue": "for glass",
+"icon": "window"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "talk",
+"who": "folk0",
+"say": "Can you save a cloth that's had softener? Sometimes. Run it a couple of times with detergent only, and see if it drinks water again.",
+"items": [
+{
+"text": "Try to save it",
+"cue": "detergent only"
+}
+]
+},
+{
+"kind": "stat",
+"title": "The water test",
+"chapter": "try this",
+"say": "Here's the test. Spill a spoonful of water on a counter and set the cloth on it. A good one pulls it right up.",
+"items": [
+{
+"text": "Does it drink?",
+"cue": "pulls it right up"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "glass",
+"who": "folk0",
+"dirt": [
+0.2,
+0.0
+],
+"say": "Half of Nick's passed. The rest became rags for the parking lot door. And his mirrors went back to showing people, not fuzz."
+},
+{
+"kind": "end",
+"say": "Laundry advice, of all things, from Busy B. The rest of what we know about cleaning is at busybnv dot com."
+}
+]
+}
