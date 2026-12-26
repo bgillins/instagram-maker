@@ -48,7 +48,7 @@ Items: `text` (max 24 chars, on-screen words), `sub` (max 34), `icon`, `val` (nu
 - `plan` 2-5: rooms on a floor plan, with icons
 - `doc` 2-5: lines on a contract or proposal; title = document name
 - `warning` 2-3: two products that must not mix, then the result
-- `germs` 1-2; `extractcut` 1-2 (carpet extraction cutaway); `groutcut` 1-2 (grout cutaway); `duct` 1-2 (dust in a duct; add `"act":"filter"` for a HEPA filter); `mat` 1-2 (entrance mat stopping dirt). `act: "vac"` shows a wet vacuum instead of the brush
+- `germs` 1-2; `extractcut` 1-2 (carpet extraction cutaway); `groutcut` 1-2 (grout cutaway); `duct` 1-2 (dust in a duct; add `"act":"filter"` for a HEPA filter); `mat` 1-2 (entrance mat stopping dirt). `act: "vac"` shows a wet vacuum instead of the brush, `act: "soak"` shows dirty water drying and leaving dirt behind
 - `trap` 0-3: cutaway of a drain trap under the floor. `act`: leave out for a full trap blocking sewer gas, `dry` for water drying up and gas getting in, `fill` for a jug refilling it
 - `balance` 2: weighing two things; `dilute` 1-2: measuring concentrate into water
 - `end`: no items
