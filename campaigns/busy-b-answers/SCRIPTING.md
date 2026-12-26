@@ -33,7 +33,7 @@ Items: `text` (max 24 chars, on-screen words), `sub` (max 34), `icon`, `val` (nu
 - items (0 to 2): big on-screen words.
 
 ### Explainer kinds (items needed)
-- `layers` 3-5: a cutaway, bottom first. icon from: concrete adhesive vct lvt core print finish dirt water carpet backing foam tile wood
+- `layers` 3-5: a cutaway, bottom first. icon from: concrete adhesive vct lvt core print finish dirt water carpet backing foam tile wood skin (black vinyl)
 - `timer` 1: a clock counting to `val`; set scene `unit` to "min", "sec" or "hr"
 - `compare` 2: two things side by side with icons
 - `steps` 3-5: ordered steps with icons
@@ -52,7 +52,7 @@ Items: `text` (max 24 chars, on-screen words), `sub` (max 34), `icon`, `val` (nu
 - `trap` 0-3: cutaway of a drain trap under the floor. `act`: leave out for a full trap blocking sewer gas, `dry` for water drying up and gas getting in, `fill` for a jug refilling it
 - `balance` 2: weighing two things; `dilute` 1-2: measuring concentrate into water
 - `end`: no items
-- icons: bottle spray bucket mop flatmop scrubber buffer burnish pad vacuum cart cloth microfiber trash dumpster toilet urinal sink faucet soap paper towel restroom desk chair keyboard computer monitor office door window glass building school kitchen stove hood gym medical van plant clipboard checklist inspect contract quote proposal money coin cost phone calendar schedule clock time crew team janitor porter manager owner client tenant germ virus bacteria shield star quality check cross no warn danger glove hand drop water sun heat temp dust dirt residue sticky leaf green bleach vinegar chemical stripper wax finish sds binder box duct vent hepa air light concrete carpet tile grout lvt vct vinyl plank insurance bond blood software sign
+- icons: dumbbell cablebar weightpin bottle spray bucket mop flatmop scrubber buffer burnish pad vacuum cart cloth microfiber trash dumpster toilet urinal sink faucet soap paper towel restroom desk chair keyboard computer monitor office door window glass building school kitchen stove hood gym medical van plant clipboard checklist inspect contract quote proposal money coin cost phone calendar schedule clock time crew team janitor porter manager owner client tenant germ virus bacteria shield star quality check cross no warn danger glove hand drop water sun heat temp dust dirt residue sticky leaf green bleach vinegar chemical stripper wax finish sds binder box duct vent hepa air light concrete carpet tile grout lvt vct vinyl plank insurance bond blood software sign
 
 ## Rules that cannot be broken
 - Facts, numbers and sources only from FACTS.md. No invented studies, statistics, prices, laws or time frames.

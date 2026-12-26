@@ -183,7 +183,7 @@
 {
 "kind": "room",
 "set": "retail",
-"act": "wipe",
+"act": "glass",
 "who": "folk2",
 "dirt": [
 0.2,
