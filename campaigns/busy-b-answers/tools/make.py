@@ -61,7 +61,7 @@ def voice(i):
         if its: sc['items']=its
         words+=ws
     for k,c in enumerate(out): c['t1']=out[k+1]['t0'] if k<len(out)-1 else round(t,3)
-    q=s['q'];q=q[0].upper()+q[1:];q+='' if q.endswith('?') else '?'
+    q=s['q'];q=q[0].upper()+q[1:];q+='' if q.endswith('?') else '?';q=re.sub(r'\b(lvt|lvp|vct|sds|osha|epa|hepa|appa|msds|ph|atp|issa|cdc|usa)\b',lambda m:'pH' if m[0]=='ph' else m[0].upper(),q)
     B.mkdir(exist_ok=True);(B/f'{i}.json').write_text(json.dumps(dict(id=i,question=q,dur=round(t,3),scenes=out,words=words),indent=1))
     f=';'.join(f'[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st={max(b-a-.03,0):.3f}:d=0.03,apad=pad_dur={GAP if n<len(cuts)-1 else 1.9}[a{n}]' for n,(a,b) in enumerate(cuts))
     f+=f";aevalsrc=0:d={LEAD}:s=44100[l];[l]"+''.join(f'[a{n}]' for n in range(len(cuts)))+f'concat=n={len(cuts)+1}:v=0:a=1[o]'

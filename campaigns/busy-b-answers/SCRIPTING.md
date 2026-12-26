@@ -25,7 +25,8 @@ Items: `text` (max 24 chars, on-screen words), `sub` (max 34), `icon`, `val` (nu
 
 ### kind `room`
 - set: office lobby corridor restroom kitchen medical warehouse gym classroom conference breakroom retail closet exterior lot night_ext
-- act: mop flatmop sweep vacuum scrub buff wipe spray glass trash inspect talk think worry wave point meet shake tour walk cart toilet fog extract pressure dust type stock cook empty
+- act: mop flatmop sweep vacuum scrub buff wipe spray glass trash inspect talk think worry wave point meet shake tour walk cart toilet fog extract pressure dust type stock cook empty rag brush
+  - rag: crouched, wiping the baseboard (corridor) or a floor spot. brush: scrubbing a floor with a long brush. scrub is the big scrubber machine: use it in lobby, corridor, warehouse, retail, gym. Give every `stat` item an icon, or the logo shows.
   - toilet: restroom only. cook: kitchen only. pressure: exterior or lot. talk/point/meet/shake/tour: two or more people or speaking to us. empty: no people, camera moves through the room.
 - who: crew0 crew1 crew2 crew3 (cleaning staff) folk0..folk5 (building people) nurse chef. The story's person must be the same `who` every time.
 - floor (optional): vct lvt carpet tile terrazzo concrete polished epoxy marble rubber quarry
