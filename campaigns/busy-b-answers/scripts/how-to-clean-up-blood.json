@@ -34,7 +34,7 @@
 "kind": "room",
 "set": "warehouse",
 "act": "worry",
-"who": "folk5",
+"who": "folk0",
 "floor": "concrete",
 "say": "How to clean up blood? At work, start by stopping whoever's about to grab the paper towels."
 },
@@ -64,7 +64,7 @@
 "kind": "room",
 "set": "warehouse",
 "act": "stock",
-"who": "folk4",
+"who": "folk0",
 "floor": "concrete",
 "chapter": "story",
 "say": "Wes supervises a warehouse. One of his packers slipped with a box cutter. It was a bad cut to the hand, and it dripped down an aisle."
@@ -73,7 +73,7 @@
 "kind": "room",
 "set": "warehouse",
 "act": "talk",
-"who": "folk5",
+"who": "folk0",
 "floor": "concrete",
 "say": "They wrapped the hand and got him to a clinic. Then Wes turned around, and a kid from receiving was coming with a mop.",
 "items": [
@@ -130,7 +130,7 @@
 "kind": "room",
 "set": "warehouse",
 "act": "point",
-"who": "folk5",
+"who": "folk0",
 "floor": "concrete",
 "say": "So Wes parked a forklift across each end of the aisle, put up a sign, and called a company with trained people.",
 "items": [
@@ -228,7 +228,7 @@
 "kind": "room",
 "set": "office",
 "act": "talk",
-"who": "folk5",
+"who": "folk0",
 "chapter": "before it happens",
 "say": "Afterward, Wes asked himself a hard question. What if it had been two in the morning? There'd been no plan at all."
 },
@@ -259,7 +259,7 @@
 "kind": "room",
 "set": "warehouse",
 "act": "meet",
-"who": "folk5",
+"who": "folk0",
 "floor": "concrete",
 "say": "The packer came back with a bandage and better gloves. The kid with the mop signed up for the training."
 },

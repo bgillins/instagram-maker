@@ -82,6 +82,7 @@ def build(name):
     # hands touching hips and shoes touching each other come out fused: cut them apart
     gl,sl=grp[lab][F],side[lab][F];fyw=u[F].mean(1)[:,1];cut=((gl.max(1)!=gl.min(1))&(fyw<min(j[3][1],j[7][1])-.17))|((gl==0).all(1)&((sl==1).any(1)&(sl==2).any(1))&(fyw<j[12][1]+.12));f=f[~cut];F=F[~cut];hairF=hairF[~cut]
     E=np.vstack([F[:,[0,1]],F[:,[1,2]],F[:,[2,0]]]);G=coo_matrix((np.ones(len(E)*2),(np.r_[E[:,0],E[:,1]],np.r_[E[:,1],E[:,0]])),shape=(len(u),)*2).tocsr();G.data[:]=1
+    nc,cc=connected_components(G);fc_=np.bincount(cc[F[:,0]],minlength=nc);ok=fc_[cc[F[:,0]]]>400;f=f[ok];F=F[ok];hairF=hairF[ok]
     W=np.eye(15)[lab];y=u[:,1];tr=np.isin(lab,(0,1));k=np.clip((y-j[0][1]+.02)/.28,0,1);k=k*k*(3-2*k);W[tr]=0;W[tr,0]=1-k[tr];W[tr,1]=k[tr]
     dg=np.maximum(np.asarray(G.sum(1)).ravel(),1)
     for _ in range(9): W=.4*W+.6*(diags(1/dg)@(G@W))

@@ -26,7 +26,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "type",
-"who": "folk0",
+"who": "folk3",
 "dirt": [
 0.6,
 0.6
@@ -37,7 +37,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "point",
-"who": "folk0",
+"who": "folk3",
 "dirt": [
 0.6,
 0.6
@@ -86,7 +86,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "talk",
-"who": "folk0",
+"who": "folk3",
 "chapter": "story",
 "say": "So she called them all back and asked each one the same thing. What did you think I was asking for?",
 "items": [
@@ -116,7 +116,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "walk",
-"who": "folk0",
+"who": "folk3",
 "say": "That was her fault as much as theirs. She'd never told anybody the size. So she went outside and measured.",
 "items": [
 {
@@ -160,7 +160,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "inspect",
-"who": "folk0",
+"who": "folk3",
 "dirt": [
 0.6,
 0.6
@@ -262,7 +262,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "tour",
-"who": "folk0",
+"who": "folk3",
 "say": "The new numbers came in much closer. She picked the company that came by, looked at the drain, and asked what time she opened."
 },
 {
@@ -286,7 +286,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "wave",
-"who": "folk0",
+"who": "folk3",
 "dirt": [
 0.05,
 0.0

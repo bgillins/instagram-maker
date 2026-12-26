@@ -57,7 +57,7 @@ def voice(i):
                 if hit is None and k!=None: print('  cue not found',i,k,cue)
             if hit is None: at=.3+q*(ws[-1]['b']-s0-.6)/max(len(sc['items']),1)
             else: at=ws[hit]['a']-s0-.12;last=hit
-            it['at']=round(max(at,.12),3);its.append(it)
+            at=min(at,.6) if q==0 and sc['kind'] in('steps','cycle','compare','ladder','layers','plan') else at;it['at']=round(max(at,.12),3);its.append(it)
         if its: sc['items']=its
         words+=ws
     for k,c in enumerate(out): c['t1']=out[k+1]['t0'] if k<len(out)-1 else round(t,3)

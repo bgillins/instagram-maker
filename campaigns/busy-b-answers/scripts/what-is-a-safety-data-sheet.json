@@ -26,7 +26,7 @@
 "kind": "room",
 "set": "closet",
 "act": "inspect",
-"who": "folk3",
+"who": "folk2",
 "say": "What is a safety data sheet? You find out how much you need one about ten seconds after something splashes."
 },
 {
@@ -44,7 +44,7 @@
 "kind": "room",
 "set": "warehouse",
 "act": "worry",
-"who": "folk3",
+"who": "folk2",
 "chapter": "story",
 "say": "Terrence runs a small print shop. On a busy Thursday, a new hire was pouring degreaser, and some of it hit her in the eye."
 },
@@ -52,7 +52,7 @@
 "kind": "room",
 "set": "warehouse",
 "act": "talk",
-"who": "folk3",
+"who": "folk2",
 "say": "Everybody yelled something different. Use milk. Don't rinse it. Rinse it. Terrence grabbed the jug and tried to read tiny print.",
 "items": [
 {
@@ -65,7 +65,7 @@
 "kind": "room",
 "set": "breakroom",
 "act": "wave",
-"who": "folk3",
+"who": "folk5",
 "say": "Then the woman who ran the cutter pulled a binder off the wall and read out loud. Rinse with water. How long. When to call a doctor."
 },
 {
@@ -94,7 +94,7 @@
 "kind": "room",
 "set": "breakroom",
 "act": "think",
-"who": "folk3",
+"who": "folk2",
 "say": "The new hire was okay. But it bugged Terrence that only one person in the building had known where that binder was.",
 "items": [
 {
@@ -136,7 +136,7 @@
 "kind": "room",
 "set": "conference",
 "act": "point",
-"who": "folk3",
+"who": "folk2",
 "src": "OSHA",
 "say": "The same rule says people get trained before they use a hazardous chemical. Not after the splash. Before the first pour.",
 "items": [
@@ -199,7 +199,7 @@
 "kind": "room",
 "set": "warehouse",
 "act": "walk",
-"who": "folk3",
+"who": "folk2",
 "say": "Then he hung a second binder by the ink, and showed everyone both spots. It took one short meeting with donuts.",
 "items": [
 {
@@ -227,7 +227,7 @@
 "kind": "room",
 "set": "closet",
 "act": "point",
-"who": "folk3",
+"who": "folk2",
 "say": "If they can, good. If they look at you funny, you know what this afternoon is for."
 },
 {

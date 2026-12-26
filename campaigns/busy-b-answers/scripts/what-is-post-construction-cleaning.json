@@ -53,7 +53,7 @@
 "kind": "room",
 "set": "gym",
 "act": "wave",
-"who": "folk0",
+"who": "folk1",
 "chapter": "story",
 "say": "Renee was opening a dance studio. New floor, new mirrors, new lights. Her first class was on a Saturday morning."
 },
@@ -61,7 +61,7 @@
 "kind": "room",
 "set": "gym",
 "act": "mop",
-"who": "folk0",
+"who": "folk1",
 "night": true,
 "dirt": [
 0.7,
@@ -101,7 +101,7 @@
 "kind": "room",
 "set": "gym",
 "act": "think",
-"who": "folk0",
+"who": "folk1",
 "dirt": [
 0.6,
 0.6
@@ -235,7 +235,7 @@
 "kind": "room",
 "set": "gym",
 "act": "wave",
-"who": "folk0",
+"who": "folk1",
 "dirt": [
 0.05,
 0.0

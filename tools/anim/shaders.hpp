@@ -39,7 +39,7 @@ float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*ns(p);p=p*2.03+7.1;a
 vec3 env(vec3 d,float r){ float a=atan(d.z,d.x)+hk.y; vec2 u=vec2(a*.159155+.5,acos(clamp(d.y,-1.,1.))*.31831); vec3 c=min(textureLod(hdr,u,r*(1.7-.7*r)*7.).rgb*hk.x,vec3(9.));
  if(d.y>.02&&lampOn>0.){ vec2 q=(wp.xz+d.xz/d.y*(max(ceilH-wp.y,.3))); vec2 f=abs(fract(q/vec2(1.8,2.4))-.5); float s=.04+r*.35; float l=smoothstep(.17+s,.17-s,f.x)*smoothstep(.27+s,.27-s,f.y); c+=l*lampOn*1.1*(1.-r*.75);} return c; }
 vec3 irr(vec3 n){ float c=cos(hk.y),s=sin(hk.y); n=vec3(n.x*c-n.z*s,n.y,n.x*s+n.z*c); return max(sh9[0]*.282095+.488603*(sh9[1]*n.y+sh9[2]*n.z+sh9[3]*n.x)+1.092548*(sh9[4]*n.x*n.y+sh9[5]*n.y*n.z+sh9[7]*n.x*n.z)+sh9[6]*.315392*(3.*n.z*n.z-1.)+sh9[8]*.546274*(n.x*n.x-n.y*n.y),0.)*hk.x; }
-float shade(vec3 p,vec3 n){ vec4 q=SVP*vec4(p+n*.016,1); q.xyz=q.xyz*.5+.5; if(q.x<0.||q.y<0.||q.x>1.||q.y>1.||q.z>1.)return 1.; float a=fract(52.98*fract(dot(gl_FragCoord.xy,vec2(.0671,.00584))))*6.283;
+float shade(vec3 p,vec3 n){ bool sk=uT==8&&(mf&48)!=0; vec4 q=SVP*vec4(p+n*(sk?.05:.016)+kd*(sk?.03:0.),1); q.xyz=q.xyz*.5+.5; if(q.x<0.||q.y<0.||q.x>1.||q.y>1.||q.z>1.)return 1.; float a=fract(52.98*fract(dot(gl_FragCoord.xy,vec2(.0671,.00584))))*6.283;
  float bz=0.,bn=0.; for(int i=0;i<SB;i++){ float r=sqrt((float(i)+.5)/float(SB)); float t=a+float(i)*2.4; float z=textureLod(shz,q.xy+vec2(cos(t),sin(t))*r*.30/(2.*shR),0.).r; if(z<q.z-.0007){bz+=z;bn+=1.;} } if(bn<.5)return 1.;
  float pen=clamp((q.z-bz/bn)*31.*.075,.006,.22)/(2.*shR); float s=0.; for(int i=0;i<SP;i++){ float r=sqrt((float(i)+.5)/float(SP)); float t=a*1.7+float(i)*2.4; s+=texture(sh,vec3(q.xy+vec2(cos(t),sin(t))*r*pen,q.z-.0006-pen*.05)); } return s/float(SP); }
 float gls0(float a,float b){return 0.;}

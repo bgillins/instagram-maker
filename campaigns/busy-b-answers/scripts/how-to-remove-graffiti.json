@@ -30,7 +30,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "worry",
-"who": "folk5",
+"who": "folk4",
 "dirt": [
 0.6,
 0.6
@@ -68,7 +68,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "point",
-"who": "folk5",
+"who": "folk4",
 "dirt": [
 0.6,
 0.6
@@ -86,14 +86,14 @@
 "kind": "room",
 "set": "closet",
 "act": "inspect",
-"who": "folk5",
+"who": "folk4",
 "say": "He went right for the back closet and grabbed paint thinner and a wire brush. His cashier asked if he'd taken a picture yet."
 },
 {
 "kind": "room",
 "set": "exterior",
 "act": "type",
-"who": "folk5",
+"who": "folk4",
 "dirt": [
 0.6,
 0.6
@@ -259,7 +259,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "inspect",
-"who": "folk5",
+"who": "folk4",
 "dirt": [
 0.1,
 0.05

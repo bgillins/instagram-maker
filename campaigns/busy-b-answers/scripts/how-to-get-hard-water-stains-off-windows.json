@@ -96,7 +96,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "talk",
-"who": "crew1",
+"who": "crew3",
 "chapter": "start mild",
 "say": "The cleaner who does the shop next door stopped by. He told her to start with the mildest thing and test one bottom corner.",
 "items": [
@@ -204,7 +204,7 @@
 "kind": "room",
 "set": "exterior",
 "act": "inspect",
-"who": "crew1",
+"who": "crew3",
 "say": "What if the glass still looks cloudy? Minerals left for a long time can mark the glass itself. That needs a pro with polishing gear.",
 "items": [
 {
