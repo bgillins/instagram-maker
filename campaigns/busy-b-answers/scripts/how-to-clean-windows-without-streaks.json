@@ -71,7 +71,7 @@
 {
 "kind": "room",
 "set": "exterior",
-"act": "glass",
+"act": "wipeglass",
 "who": "folk2",
 "dirt": [
 0.5,
@@ -183,7 +183,7 @@
 {
 "kind": "room",
 "set": "retail",
-"act": "glass",
+"act": "edges",
 "who": "folk2",
 "dirt": [
 0.2,

@@ -3,7 +3,7 @@
 import json,re,sys,os
 H=os.path.dirname(os.path.abspath(__file__));Q={x['id']:x for x in json.load(open(H+'/questions.json'))}
 S=set('office lobby corridor restroom kitchen medical warehouse gym classroom conference breakroom retail closet exterior lot night_ext'.split())
-A=set('mop flatmop sweep vacuum scrub buff wipe spray glass trash inspect talk think worry wave point meet shake tour walk cart toilet fog extract pressure dust type stock cook empty rag brush'.split())
+A=set('mop flatmop sweep vacuum scrub buff wipe spray glass trash inspect talk think worry wave point meet shake tour walk cart toilet fog extract pressure dust type stock cook empty rag brush wipeglass edges'.split())
 W=set('crew0 crew1 crew2 crew3 folk0 folk1 folk2 folk3 folk4 folk5 nurse chef'.split())
 F=set('vct lvt carpet tile terrazzo concrete polished epoxy marble rubber quarry'.split())
 N=dict(layers=(3,5),timer=(1,1),compare=(2,2),steps=(3,5),cycle=(3,4),ladder=(5,5),calendar=(1,3),bars=(2,4),checklist=(3,6),stat=(1,1),source=(1,1),formula=(3,5),plan=(2,5),doc=(2,5),warning=(2,3),germs=(1,2),extractcut=(1,2),groutcut=(1,2),duct=(1,2),mat=(1,2),trap=(0,3),balance=(2,2),dilute=(1,2),end=(0,0),room=(0,2))
