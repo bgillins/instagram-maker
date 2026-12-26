@@ -1,0 +1,273 @@
+{
+"id": "what-is-a-ph-neutral-floor-cleaner",
+"q": "what is a ph neutral floor cleaner",
+"title": "What is a pH neutral floor cleaner, and when do you need one?",
+"caption": "It sits in the middle of the scale, so it's gentle on stone, finish and vinyl. Here's when to use it, and when it isn't enough. More at busybnv.com",
+"tags": [
+"#floorcare",
+"#phneutral",
+"#marblefloor",
+"#vinylfloor",
+"#commercialcleaning"
+],
+"also": [
+"what floors need pH neutral cleaner",
+"is vinegar safe on marble floors",
+"pH neutral cleaner for vinyl plank"
+],
+"sources": [
+{
+"name": "RFCI, Maintenance Guide 2024",
+"url": "https://rfci.com/wp-content/uploads/2026/04/Final-Maintenance-Guide_2_27_2024_w-APPENDIX-A.pdf"
+},
+{
+"name": "APPA, Cleaning Operations (Body of Knowledge)",
+"url": "https://www.appa.org/cleaning-operations"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "lobby",
+"act": "mop",
+"who": "crew3",
+"floor": "marble",
+"dirt": [
+0.3,
+0.3
+],
+"say": "What is a pH neutral floor cleaner? It's what the bank should have been using before its marble went dull."
+},
+{
+"kind": "balance",
+"say": "Picture a scale. Acids like vinegar on one end, strong degreasers on the other. Neutral cleaner sits in the middle, near plain water.",
+"items": [
+{
+"text": "Acids",
+"cue": "Acids",
+"icon": "vinegar"
+},
+{
+"text": "Strong degreasers",
+"cue": "strong degreasers",
+"icon": "stripper"
+}
+]
+},
+{
+"kind": "room",
+"set": "lobby",
+"act": "worry",
+"who": "folk0",
+"floor": "marble",
+"dirt": [
+0.3,
+0.3
+],
+"chapter": "story",
+"say": "Stan manages the branch. The lobby floor used to shine like glass. Now there was a cloudy path from the door to the tellers."
+},
+{
+"kind": "room",
+"set": "lobby",
+"act": "talk",
+"who": "crew3",
+"floor": "marble",
+"say": "He figured it was dirty, so he asked for more mopping. More mopping made it worse. That's when he asked what was in the bucket.",
+"items": [
+{
+"text": "What's in the bucket?",
+"cue": "in the bucket"
+}
+]
+},
+{
+"kind": "compare",
+"say": "Vinegar and water. It's cheap, it smells clean, and it eats marble. Every pass was taking a tiny bit off the surface.",
+"items": [
+{
+"text": "Smells clean",
+"cue": "smells clean",
+"icon": "vinegar"
+},
+{
+"text": "Eats marble",
+"cue": "eats marble",
+"icon": "warn"
+}
+]
+},
+{
+"kind": "layers",
+"title": "Etched marble",
+"chapter": "why it dulls",
+"say": "Polished stone shines because the top is perfectly smooth. Acid leaves tiny pits, and the light scatters in every direction.",
+"items": [
+{
+"text": "Marble",
+"cue": "Polished stone",
+"icon": "tile"
+},
+{
+"text": "Smooth top",
+"cue": "perfectly smooth",
+"icon": "finish"
+},
+{
+"text": "Acid on it",
+"cue": "Acid leaves",
+"icon": "water"
+}
+]
+},
+{
+"kind": "room",
+"set": "lobby",
+"act": "inspect",
+"who": "folk0",
+"floor": "marble",
+"say": "Stan had been staring at a floor that was perfectly clean. It was scuffed on a scale too small to see."
+},
+{
+"kind": "plan",
+"title": "Floors that like neutral",
+"say": "Marble isn't the only one. Terrazzo, sealed concrete, waxed tile and vinyl plank usually do well with a neutral cleaner.",
+"items": [
+{
+"text": "Terrazzo",
+"cue": "Terrazzo",
+"icon": "tile"
+},
+{
+"text": "Sealed concrete",
+"cue": "sealed concrete",
+"icon": "concrete"
+},
+{
+"text": "Waxed tile",
+"cue": "waxed tile",
+"icon": "vct"
+},
+{
+"text": "Vinyl plank",
+"cue": "vinyl plank",
+"icon": "lvt"
+}
+]
+},
+{
+"kind": "source",
+"title": "RFCI",
+"src": "RFCI",
+"say": "For vinyl, the flooring institute, RFCI, says to follow the floor's manufacturer. So check what your maker allows.",
+"items": [
+{
+"text": "Maintenance Guide 2024",
+"sub": "Follow the floor maker"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "inspect",
+"who": "crew3",
+"chapter": "how to use it",
+"say": "Strong stuff can hurt a finish as well. A heavy degreaser can soften floor wax, and then the shine walks out on people's shoes."
+},
+{
+"kind": "dilute",
+"src": "APPA",
+"say": "Even the right cleaner can go wrong. APPA says bad mixing can leave residue and sticky surfaces, so measure it.",
+"items": [
+{
+"text": "Measure every time",
+"cue": "measure it"
+}
+]
+},
+{
+"kind": "room",
+"set": "lobby",
+"act": "flatmop",
+"who": "crew3",
+"floor": "marble",
+"dirt": [
+0.2,
+0.05
+],
+"say": "Stan's crew switched. Dust mop first to pick up the grit. Then a neutral cleaner, measured, on a damp pad. Then let it dry."
+},
+{
+"kind": "compare",
+"chapter": "when it's not enough",
+"say": "It won't do every job. A greasy kitchen floor may need a degreaser. Hard water in a restroom may need a mild acid cleaner.",
+"items": [
+{
+"text": "Kitchen grease",
+"cue": "greasy kitchen",
+"icon": "kitchen"
+},
+{
+"text": "Hard water",
+"cue": "Hard water",
+"icon": "water"
+}
+]
+},
+{
+"kind": "room",
+"set": "restroom",
+"act": "mop",
+"who": "crew3",
+"floor": "tile",
+"dirt": [
+0.4,
+0.2
+],
+"say": "On tile that can take it, use the stronger one, rinse it off, and go back to neutral for the everyday mopping.",
+"items": [
+{
+"text": "Then back to neutral",
+"cue": "back to neutral"
+}
+]
+},
+{
+"kind": "room",
+"set": "lobby",
+"act": "buff",
+"who": "crew2",
+"floor": "marble",
+"night": true,
+"dirt": [
+0.2,
+0.0
+],
+"say": "Now, neutral cleaner stops the harm, but it can't undo it. That cloudy path had to be polished out by a stone crew."
+},
+{
+"kind": "checklist",
+"title": "Look in your closet",
+"say": "So go find the bottle tonight. Look for the word neutral, check it lists your floor, and ask if anyone's adding vinegar.",
+"items": [
+{
+"text": "Says \"neutral\"",
+"cue": "word neutral"
+},
+{
+"text": "Lists your floor",
+"cue": "lists your floor"
+},
+{
+"text": "No vinegar added",
+"cue": "adding vinegar"
+}
+]
+},
+{
+"kind": "end",
+"say": "Floors are a big part of what Busy B does. If yours has gone cloudy, take a look at busybnv dot com."
+}
+]
+}

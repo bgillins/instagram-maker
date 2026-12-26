@@ -1,0 +1,279 @@
+{
+"id": "where-can-cleaning-chemicals-or-other-toxic-materials-be-stored",
+"q": "where can cleaning chemicals or other toxic materials be stored",
+"title": "Where can cleaning chemicals or other toxic materials be stored?",
+"caption": "Away from food, dishes and prep areas, in labeled containers, in a spot of their own. Here's how to set it up in a small kitchen. More at busybnv.com",
+"tags": [
+"#chemicalstorage",
+"#foodsafety",
+"#restaurantowner",
+"#kitchensafety",
+"#commercialcleaning"
+],
+"also": [
+"how to store chemicals in a restaurant",
+"can you store chemicals above food",
+"how to store cleaning supplies at work"
+],
+"sources": [
+{
+"name": "OSHA, Protecting Workers Who Use Cleaning Chemicals",
+"url": "https://www.osha.gov/sites/default/files/publications/OSHA3512.pdf"
+},
+{
+"name": "OSHA, Hazard Communication, 29 CFR 1910.1200",
+"url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200"
+},
+{
+"name": "CDC, Cleaning and Disinfecting with Bleach",
+"url": "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "kitchen",
+"act": "inspect",
+"who": "folk1",
+"say": "Where can cleaning chemicals or other toxic materials be stored? Grace had a shelf that answered that the wrong way."
+},
+{
+"kind": "plan",
+"title": "Keep them apart",
+"say": "They go in their own marked spot, away from food, dishes, prep tables, and anything that touches food. Never above any of it.",
+"items": [
+{
+"text": "Chemicals: own spot",
+"cue": "own marked spot",
+"icon": "bottle"
+},
+{
+"text": "Food",
+"cue": "away from food",
+"icon": "kitchen"
+},
+{
+"text": "Dishes",
+"cue": "dishes",
+"icon": "sink"
+},
+{
+"text": "Prep tables",
+"cue": "prep tables",
+"icon": "desk"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "point",
+"who": "folk1",
+"chapter": "story",
+"say": "Grace owns a deli with a kitchen the size of a parking space. She had a jug of degreaser on the shelf right over the flour.",
+"items": [
+{
+"text": "Degreaser over flour",
+"cue": "right over the flour"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "worry",
+"who": "folk1",
+"say": "It had been there for years. Then one night the cap cracked, and in the morning there was a sticky green ring on the flour bin."
+},
+{
+"kind": "layers",
+"title": "Why never above",
+"chapter": "why it matters",
+"say": "Things drip down. A leak from the bottom shelf hits the floor. A leak from the top shelf hits everything on the way.",
+"items": [
+{
+"text": "Floor",
+"cue": "hits the floor",
+"icon": "concrete"
+},
+{
+"text": "Food shelf",
+"cue": "the top shelf",
+"icon": "wood"
+},
+{
+"text": "Leak from above",
+"cue": "hits everything",
+"icon": "water"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "trash",
+"who": "folk1",
+"say": "She threw out the flour, the sugar next to it, and a stack of clean trays. Then she went looking for a better place."
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "stock",
+"who": "folk1",
+"chapter": "a better spot",
+"say": "The mop closet had one empty wall. She put up a low shelf, hung a sign, and moved every bottle out of the kitchen.",
+"items": [
+{
+"text": "One spot, one sign",
+"cue": "hung a sign"
+}
+]
+},
+{
+"kind": "compare",
+"say": "If you don't have a closet, use a cabinet with a door, down low, and well away from the prep line. A lock is a good idea.",
+"items": [
+{
+"text": "Cabinet with a door",
+"cue": "a cabinet",
+"icon": "door"
+},
+{
+"text": "Away from prep",
+"cue": "prep line",
+"icon": "kitchen"
+}
+]
+},
+{
+"kind": "warning",
+"src": "CDC",
+"say": "Now split that shelf. The CDC says never mix bleach with other cleaners, so keep it away from ammonia and acids.",
+"items": [
+{
+"text": "Bleach",
+"cue": "never mix bleach",
+"icon": "bleach"
+},
+{
+"text": "Ammonia, acids",
+"cue": "ammonia and acids",
+"icon": "chemical"
+},
+{
+"text": "Keep them apart",
+"cue": "acids",
+"icon": "danger"
+}
+]
+},
+{
+"kind": "source",
+"title": "OSHA",
+"src": "OSHA",
+"say": "Then check the bottles. OSHA's cleaning chemical guide says to label containers. That includes the little spray bottles.",
+"items": [
+{
+"text": "Cleaning chemical guide",
+"sub": "Label every container"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "inspect",
+"who": "folk1",
+"say": "Grace found a water bottle with something blue in it. Nobody knew what it was. In a deli, that's a scary thing to find.",
+"items": [
+{
+"text": "No food containers",
+"cue": "a water bottle"
+}
+]
+},
+{
+"kind": "steps",
+"title": "Three easy rules",
+"say": "Keep things in the bottle they came in when you can. Label anything you pour. And never use a drink or food container.",
+"items": [
+{
+"text": "Original bottle",
+"cue": "they came in",
+"icon": "bottle"
+},
+{
+"text": "Label it",
+"cue": "Label anything",
+"icon": "sign"
+},
+{
+"text": "No food containers",
+"cue": "never use a drink",
+"icon": "no"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "talk",
+"who": "crew0",
+"src": "OSHA",
+"say": "She hung the safety data sheets on a hook by the door. OSHA says workers have to be able to get to those easily.",
+"items": [
+{
+"text": "Sheets by the door",
+"cue": "safety data sheets"
+}
+]
+},
+{
+"kind": "balance",
+"say": "Air and heat count as well. A closet with some airflow is good. The spot beside the water heater or the stove isn't.",
+"items": [
+{
+"text": "Some airflow",
+"cue": "some airflow",
+"icon": "air"
+},
+{
+"text": "Next to heat",
+"cue": "the stove",
+"icon": "heat"
+}
+]
+},
+{
+"kind": "room",
+"set": "kitchen",
+"act": "talk",
+"who": "folk1",
+"chapter": "check yours",
+"say": "Your health department has the exact wording for your kitchen, so ask your inspector. They'd much rather answer now than write it up."
+},
+{
+"kind": "checklist",
+"title": "Two minute look",
+"say": "Tonight, look at your shelves. Is anything toxic above food? Is every bottle labeled? Is bleach sitting by itself?",
+"items": [
+{
+"text": "Nothing above food",
+"cue": "above food"
+},
+{
+"text": "Every bottle labeled",
+"cue": "every bottle labeled"
+},
+{
+"text": "Bleach by itself",
+"cue": "bleach sitting"
+}
+]
+},
+{
+"kind": "end",
+"say": "This has been Busy B, on what belongs in the closet. More for kitchens and shops at busybnv dot com."
+}
+]
+}

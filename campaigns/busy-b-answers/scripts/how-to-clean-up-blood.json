@@ -1,0 +1,271 @@
+{
+"id": "how-to-clean-up-blood",
+"q": "how to clean up blood",
+"title": "How to clean up blood at work safely",
+"caption": "Keep people away, call someone trained, and don't grab the mop. Here's what a safe cleanup looks like and what to set up before you need it. busybnv.com",
+"tags": [
+"#bloodcleanup",
+"#bloodbornepathogens",
+"#workplacesafety",
+"#warehousesafety",
+"#oshacompliance"
+],
+"also": [
+"who can clean up blood at work",
+"how to clean up a blood spill in the workplace",
+"blood spill kit"
+],
+"sources": [
+{
+"name": "OSHA, Bloodborne Pathogens, 29 CFR 1910.1030",
+"url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030"
+},
+{
+"name": "EPA, disinfect, sanitize and clean",
+"url": "https://www.epa.gov/coronavirus/whats-difference-between-products-disinfect-sanitize-and-clean-surfaces"
+},
+{
+"name": "CDC, Cleaning and Disinfecting with Bleach",
+"url": "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "warehouse",
+"act": "worry",
+"who": "folk5",
+"floor": "concrete",
+"say": "How to clean up blood? At work, start by stopping whoever's about to grab the paper towels."
+},
+{
+"kind": "steps",
+"title": "First few minutes",
+"say": "Help the hurt person. Keep everybody else away from the spot. Then get someone who's trained and has the right gear.",
+"items": [
+{
+"text": "Help the person",
+"cue": "Help the hurt",
+"icon": "medical"
+},
+{
+"text": "Block it off",
+"cue": "Keep everybody else",
+"icon": "sign"
+},
+{
+"text": "Call trained help",
+"cue": "someone who's trained",
+"icon": "shield"
+}
+]
+},
+{
+"kind": "room",
+"set": "warehouse",
+"act": "stock",
+"who": "folk4",
+"floor": "concrete",
+"chapter": "story",
+"say": "Wes supervises a warehouse. One of his packers slipped with a box cutter. It was a bad cut to the hand, and it dripped down an aisle."
+},
+{
+"kind": "room",
+"set": "warehouse",
+"act": "talk",
+"who": "folk5",
+"floor": "concrete",
+"say": "They wrapped the hand and got him to a clinic. Then Wes turned around, and a kid from receiving was coming with a mop.",
+"items": [
+{
+"text": "Put the mop back",
+"cue": "with a mop"
+}
+]
+},
+{
+"kind": "germs",
+"chapter": "why it's different",
+"say": "He meant well. But blood can carry germs you can't see, and some can make a person very sick. A mop just spreads it down the aisle.",
+"items": [
+{
+"text": "Can't see it",
+"cue": "germs you can't see"
+}
+]
+},
+{
+"kind": "source",
+"title": "OSHA",
+"src": "OSHA",
+"say": "OSHA has a standard just for this. It covers workers whose job can bring them into contact with blood.",
+"items": [
+{
+"text": "Bloodborne Pathogens",
+"sub": "29 CFR 1910.1030"
+}
+]
+},
+{
+"kind": "doc",
+"title": "What the standard covers",
+"src": "OSHA",
+"say": "Those workers need training, protective equipment, and a written exposure control plan. A mop and good intentions don't count.",
+"items": [
+{
+"text": "Training",
+"cue": "training"
+},
+{
+"text": "Protective equipment",
+"cue": "protective equipment"
+},
+{
+"text": "Written plan",
+"cue": "exposure control plan"
+}
+]
+},
+{
+"kind": "room",
+"set": "warehouse",
+"act": "point",
+"who": "folk5",
+"floor": "concrete",
+"say": "So Wes parked a forklift across each end of the aisle, put up a sign, and called a company with trained people.",
+"items": [
+{
+"text": "Close the aisle",
+"cue": "each end of the aisle"
+}
+]
+},
+{
+"kind": "room",
+"set": "warehouse",
+"act": "wipe",
+"who": "crew1",
+"floor": "concrete",
+"dirt": [
+0.4,
+0.2
+],
+"chapter": "what they do",
+"say": "Here's what he watched them do. Gloves, eye protection and gowns on first. Then they soaked it up and bagged everything.",
+"items": [
+{
+"text": "Gear on first",
+"cue": "on first"
+}
+]
+},
+{
+"kind": "compare",
+"src": "CDC",
+"title": "Then two passes",
+"say": "Next, they cleaned the floor, then disinfected it. Two separate steps. Dirt and dried blood can get in a disinfectant's way.",
+"items": [
+{
+"text": "Clean",
+"cue": "cleaned the floor",
+"icon": "soap"
+},
+{
+"text": "Disinfect",
+"cue": "disinfected it",
+"icon": "spray"
+}
+]
+},
+{
+"kind": "stat",
+"title": "Contact time",
+"src": "EPA",
+"say": "The disinfectant has to stay visibly wet for the time on its label. The EPA calls that contact time. They set a timer for it.",
+"items": [
+{
+"text": "Per the label",
+"cue": "time on its label",
+"icon": "clock"
+}
+]
+},
+{
+"kind": "room",
+"set": "warehouse",
+"act": "inspect",
+"who": "crew1",
+"floor": "concrete",
+"dirt": [
+0.1,
+0.0
+],
+"say": "They checked the shelf legs, the box cutter, and the bottom of a pallet. Blood lands in places nobody thinks to look.",
+"items": [
+{
+"text": "Check around it",
+"cue": "places nobody thinks"
+}
+]
+},
+{
+"kind": "compare",
+"say": "The waste didn't go in the lunchroom trash, either. Some of it has its own disposal rules, and a trained crew knows them.",
+"items": [
+{
+"text": "Regular trash",
+"cue": "lunchroom trash",
+"icon": "trash"
+},
+{
+"text": "Follows its own rules",
+"cue": "own disposal rules",
+"icon": "danger"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "talk",
+"who": "folk5",
+"chapter": "before it happens",
+"say": "Afterward, Wes asked himself a hard question. What if it had been two in the morning? There'd been no plan at all."
+},
+{
+"kind": "checklist",
+"title": "Set this up today",
+"say": "So set yours up today. Pick who's trained on each shift, buy a spill kit, post a number to call, and tell everyone to stay back.",
+"items": [
+{
+"text": "Trained on each shift",
+"cue": "trained on each shift"
+},
+{
+"text": "Spill kit",
+"cue": "spill kit"
+},
+{
+"text": "Number to call",
+"cue": "number to call"
+},
+{
+"text": "Everyone stays back",
+"cue": "stay back"
+}
+]
+},
+{
+"kind": "room",
+"set": "warehouse",
+"act": "meet",
+"who": "folk5",
+"floor": "concrete",
+"say": "The packer came back with a bandage and better gloves. The kid with the mop signed up for the training."
+},
+{
+"kind": "end",
+"say": "We hope you never need this one. Busy B has more on keeping a workplace safe at busybnv dot com."
+}
+]
+}

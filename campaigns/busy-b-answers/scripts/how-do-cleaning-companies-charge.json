@@ -4,7 +4,7 @@
 "caption":"One quote was monthly, one by the square foot, one by the hour. Here's how each one works and how to turn them into the same thing. More at busybnv.com",
 "tags":["#cleaningquote", "#coworking", "#cleaningcost", "#commercialcleaning", "#lasvegasbusiness"],
 "also":["cleaning pricing models", "price per square foot cleaning", "flat rate vs hourly cleaning"],
-"sources":[{"name": "APPA, Cleaning Operations (Body of Knowledge)", "url": "https://www.appa.org/cleaning-operations"}, {"name": "ISSA, How to Calculate Cleaning Times", "url": "https://www.issa.com/articles/how-to-calculate-cleaning-times/"}],
+"sources":[{"name": "ISSA, How to Calculate Cleaning Times", "url": "https://www.issa.com/articles/how-to-calculate-cleaning-times/"}],
 "scenes":[
 {"kind": "room", "set": "office", "act": "think", "who": "folk2", "say": "How do cleaning companies charge? Sam got three quotes in one afternoon, and no two were even speaking the same language."},
 {"kind": "doc", "title": "Sam's three quotes", "say": "One was a flat price per month. One was by the square foot. One was by the hour. All for the same coworking space.", "items": [{"text": "Quote 1: per month", "cue": "per month"}, {"text": "Quote 2: per sq ft", "cue": "square foot"}, {"text": "Quote 3: per hour", "cue": "the hour"}]},

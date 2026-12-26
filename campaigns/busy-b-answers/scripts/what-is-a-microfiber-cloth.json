@@ -60,7 +60,7 @@
 "set": "retail",
 "act": "talk",
 "who": "crew2",
-"say": "Her cleaner said she was going through paper towels like crazy. Elaine thought the fancy blue cloths were just a fad."
+"say": "Her cleaner, Rosa, was going through paper towels like crazy, and asked for microfiber. Elaine figured the blue cloths were a fad."
 },
 {
 "kind": "room",
@@ -71,7 +71,7 @@
 0.4,
 0.1
 ],
-"say": "So the cleaner made her a deal. One shelf, two halves. Cotton rag on the left, microfiber on the right. Nothing sprayed on either.",
+"say": "So Rosa made her a deal. One shelf, two halves. Cotton rag on the left, microfiber on the right. Nothing sprayed on either.",
 "items": [
 {
 "text": "Left: cotton",
@@ -217,7 +217,7 @@
 "set": "retail",
 "act": "talk",
 "who": "folk5",
-"say": "Elaine asked how to tell a good one. The cleaner told her to drag it across a dry palm. It should catch a little on the skin.",
+"say": "Elaine asked how to tell a good one. Rosa told her to drag it across a dry palm. It should catch a little on the skin.",
 "items": [
 {
 "text": "It should catch",

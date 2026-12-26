@@ -15,7 +15,7 @@
 {"kind":"warning","say":"Skip these on plank floors. Wax and polish unless the maker asks for it, a soaking wet mop, and stiff scrub pads.","items":[{"text":"Wax or polish","icon":"wax","cue":"Wax and polish"},{"text":"Soaking mop","icon":"bucket","cue":"a soaking wet mop"},{"text":"Stiff pads","icon":"pad","cue":"stiff scrub pads"}]},
 {"kind":"room","set":"lobby","act":"stock","who":"folk1","floor":"lvt","dirt":[0.2,0.15],"say":"Amy also put felt pads under the chairs and a washable mat by the scale, where the dogs like to dig in."},
 {"kind":"checklist","title":"The paper towel test","chapter":"check","say":"Try this on yours. Mop one plank, count to sixty, and press a paper towel on the seam. If it comes up wet, wring harder.","items":[{"text":"Mop one plank","cue":"Mop one plank"},{"text":"Count to sixty","cue":"count to sixty"},{"text":"Press a paper towel","cue":"press a paper towel"}]},
-{"kind":"room","set":"lobby","act":"talk","who":"folk1","floor":"lvt","say":"If your crew mops, show them the seam, not the floor. It's the quickest way to explain what you're asking for."},
+{"kind":"room","set":"lobby","act":"talk","who":"folk1","floor":"lvt","say":"If your crew mops, show them the seam, not the floor. It explains what you're asking for in about two seconds."},
 {"kind":"room","set":"lobby","act":"wave","who":"folk1","floor":"lvt","dirt":[0.05,0.05],"say":"The black outlines are gone. There's a golden retriever lying on the floor right now who seems very happy with it."},
 {"kind":"end","say":"Busy B made this one for floors with a lot of feet on them. We're at busybnv dot com."}
 ]}

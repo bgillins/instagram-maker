@@ -4,7 +4,7 @@
 "caption":"Many do, some don't, and \"fully insured\" on a van proves nothing. Here's what to ask for, and who to call to confirm it. More at busybnv.com",
 "tags":["#cleaninginsurance", "#certificateofinsurance", "#artgallery", "#commercialcleaning", "#smallbusinessowner"],
 "also":["certificate of insurance for cleaning company", "what insurance should a cleaning company have", "bonded and insured meaning"],
-"sources":[{"name": "OSHA, Hazard Communication 29 CFR 1910.1200", "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200"}, {"name": "Bureau of Labor Statistics, Janitors and Building Cleaners", "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/janitors-and-building-cleaners.htm"}],
+"sources":[{"name": "OSHA, Hazard Communication 29 CFR 1910.1200", "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200"}],
 "scenes":[
 {"kind": "room", "set": "retail", "act": "worry", "who": "folk5", "dirt": [0.4, 0.4], "say": "Do janitorial services have insurance? Leo asked that with a towel in each hand and water spreading across his gallery floor."},
 {"kind": "compare", "say": "Many do. Some don't, and some had it once and let it lapse. You can't tell from a van or a website. You have to ask for paper.", "items": [{"text": "Says it on a van", "icon": "van", "cue": "from a van"}, {"text": "Shows you paper", "icon": "insurance", "cue": "ask for paper"}]},

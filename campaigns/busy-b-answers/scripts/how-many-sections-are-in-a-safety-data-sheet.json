@@ -1,0 +1,267 @@
+{
+"id": "how-many-sections-are-in-a-safety-data-sheet",
+"q": "how many sections are in a safety data sheet",
+"title": "How many sections are in a safety data sheet? 16, and here's the map",
+"caption": "Sixteen sections, always in the same order, so you can find first aid fast. Here's how to read one without reading it all. More at busybnv.com",
+"tags": [
+"#safetydatasheet",
+"#sds",
+"#hazcom",
+"#workplacesafety",
+"#custodian"
+],
+"also": [
+"what are the 16 sections of an SDS",
+"how to read a safety data sheet",
+"what order are SDS sections in"
+],
+"sources": [
+{
+"name": "OSHA, Hazard Communication, 29 CFR 1910.1200",
+"url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "closet",
+"act": "stock",
+"who": "crew1",
+"say": "How many sections are in a safety data sheet? Sixteen. The good news is that in a hurry, you only need a few of them."
+},
+{
+"kind": "source",
+"title": "OSHA",
+"src": "OSHA",
+"say": "OSHA sets that number in its Hazard Communication standard. Every maker uses the same sections, in the same order.",
+"items": [
+{
+"text": "29 CFR 1910.1200",
+"sub": "16 sections"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "mop",
+"who": "crew1",
+"floor": "vct",
+"dirt": [
+0.4,
+0.4
+],
+"chapter": "story",
+"say": "Paula leads the custodians at a rec center. She was training a new guy named Will when he knocked over a jug of floor stripper.",
+"items": [
+{
+"text": "Floor stripper",
+"cue": "floor stripper"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "worry",
+"who": "crew0",
+"dirt": [
+0.6,
+0.6
+],
+"say": "It ran toward the bleachers. He pulled up the sheet on his phone, saw page after page of small type, and froze."
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "point",
+"who": "crew1",
+"say": "Don't read it, she told him. Use it like a map. It's laid out in the order you'd ask questions on a bad day."
+},
+{
+"kind": "steps",
+"title": "The front of the sheet",
+"chapter": "the map",
+"say": "It opens with what the product is, how it can hurt you, and what's in it. After those come first aid, fire, and spills.",
+"items": [
+{
+"text": "What it is",
+"cue": "what the product is",
+"icon": "bottle"
+},
+{
+"text": "How it can hurt",
+"cue": "how it can hurt",
+"icon": "warn"
+},
+{
+"text": "What's in it",
+"cue": "what's in it",
+"icon": "chemical"
+},
+{
+"text": "First aid",
+"cue": "first aid",
+"icon": "medical"
+},
+{
+"text": "Fire and spills",
+"cue": "fire",
+"icon": "danger"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "talk",
+"who": "crew0",
+"say": "Will scrolled to the spill part and read it out loud. Keep people back. What to wear. How to soak it up. Now he had a plan.",
+"items": [
+{
+"text": "Find the spill part",
+"cue": "the spill part"
+}
+]
+},
+{
+"kind": "plan",
+"title": "The middle",
+"say": "The middle part is for normal days. How to store it, what gloves and goggles you need, and what it reacts badly with.",
+"items": [
+{
+"text": "How to store it",
+"cue": "store it",
+"icon": "box"
+},
+{
+"text": "Gloves and goggles",
+"cue": "gloves and goggles",
+"icon": "glove"
+},
+{
+"text": "What it reacts with",
+"cue": "reacts badly",
+"icon": "warn"
+}
+]
+},
+{
+"kind": "room",
+"set": "closet",
+"act": "inspect",
+"who": "crew1",
+"say": "That's the part Paula likes best. She'd read it before the jug was ever opened, so she knew which gloves to toss him."
+},
+{
+"kind": "doc",
+"title": "The back pages",
+"say": "The back pages get technical. Health data, the environment, getting rid of it, shipping it, and the date it was last revised.",
+"items": [
+{
+"text": "Health data",
+"cue": "Health data"
+},
+{
+"text": "Environment",
+"cue": "the environment"
+},
+{
+"text": "Disposal",
+"cue": "getting rid of it"
+},
+{
+"text": "Shipping",
+"cue": "shipping it"
+},
+{
+"text": "Last revised",
+"cue": "last revised"
+}
+]
+},
+{
+"kind": "stat",
+"chapter": "save this",
+"say": "So sixteen is the answer on the quiz. On the job, remember four. Hazards, first aid, spills, and gloves.",
+"items": [
+{
+"text": "Remember four",
+"cue": "remember four"
+}
+]
+},
+{
+"kind": "room",
+"set": "gym",
+"act": "extract",
+"who": "crew0",
+"dirt": [
+0.5,
+0.05
+],
+"floor": "vct",
+"say": "They blocked off the floor, geared up, and picked it up the way the sheet said. The bleachers were fine. So was Will."
+},
+{
+"kind": "compare",
+"say": "Watch for a sheet that doesn't fit. Same brand, different product, is a common mix up. Match the name on the jug exactly.",
+"items": [
+{
+"text": "Name on the jug",
+"cue": "Same brand",
+"icon": "bottle"
+},
+{
+"text": "Name on the sheet",
+"cue": "Match the name",
+"icon": "sds"
+}
+]
+},
+{
+"kind": "room",
+"set": "corridor",
+"act": "walk",
+"who": "crew1",
+"src": "OSHA",
+"say": "And make sure people can get to it. OSHA says sheets have to be readily accessible to the folks who use the chemical.",
+"items": [
+{
+"text": "Easy to reach",
+"cue": "readily accessible"
+}
+]
+},
+{
+"kind": "checklist",
+"title": "A five minute drill",
+"say": "Here's a drill for your next staff meeting. Hand out one sheet. Say, it's in my eye. Then, it's on the floor. Time them.",
+"items": [
+{
+"text": "Hand out one sheet",
+"cue": "Hand out one sheet"
+},
+{
+"text": "\"It's in my eye\"",
+"cue": "in my eye"
+},
+{
+"text": "\"It's on the floor\"",
+"cue": "on the floor"
+}
+]
+},
+{
+"kind": "room",
+"set": "breakroom",
+"act": "meet",
+"who": "crew1",
+"say": "Will runs that drill now. He opens it with the story about the bleachers, and nobody's ever bored."
+},
+{
+"kind": "end",
+"say": "Sixteen sections, one short video, from Busy B. You'll find the others at busybnv dot com."
+}
+]
+}

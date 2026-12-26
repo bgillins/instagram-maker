@@ -1,0 +1,245 @@
+{
+"id": "what-is-sick-building-syndrome",
+"q": "what is sick building syndrome",
+"title": "What is sick building syndrome? How to tell if it's your office",
+"caption": "People feel bad at work, better at home, and nobody can name the cause. Here's how the EPA describes it and how to track it down. More at busybnv.com",
+"tags": [
+"#sickbuildingsyndrome",
+"#indoorairquality",
+"#hrmanager",
+"#officehealth",
+"#facilitymanagement"
+],
+"also": [
+"sick building syndrome symptoms",
+"can a building make you sick",
+"what causes sick building syndrome"
+],
+"sources": [
+{
+"name": "EPA, Sick Building Syndrome fact sheet",
+"url": "https://www.epa.gov/sites/default/files/2014-08/documents/sick_building_factsheet.pdf"
+}
+],
+"scenes": [
+{
+"kind": "room",
+"set": "office",
+"act": "worry",
+"who": "folk5",
+"say": "What is sick building syndrome? It might be the reason your team feels lousy at two in the afternoon and fine by dinner."
+},
+{
+"kind": "source",
+"title": "EPA",
+"src": "EPA",
+"say": "The EPA uses the name when people have symptoms tied to time spent in a building, and no specific cause can be found.",
+"items": [
+{
+"text": "Sick building fact sheet",
+"sub": "Tied to time in the building"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "type",
+"who": "folk5",
+"chapter": "story",
+"say": "Alicia runs HR at an accounting firm. One Monday she had three emails about headaches, and all three came from the third floor."
+},
+{
+"kind": "room",
+"set": "office",
+"act": "think",
+"who": "folk5",
+"say": "Tax season, she thought. Tired people and bad coffee. Then a woman from that floor worked at home for a week, and felt great."
+},
+{
+"kind": "calendar",
+"title": "Alicia's notebook",
+"chapter": "look for the pattern",
+"say": "So Alicia started a notebook. Every day, she wrote down who felt bad, where they sat, what time it began, and when it let up.",
+"items": [
+{
+"text": "Write it down daily",
+"cue": "Every day",
+"val": 1
+}
+]
+},
+{
+"kind": "plan",
+"title": "Third floor, two weeks",
+"say": "After two weeks she put it on a floor plan. The window desks were fine. The trouble was the copy room, and the desks beside it.",
+"items": [
+{
+"text": "Window desks: fine",
+"cue": "window desks",
+"icon": "window"
+},
+{
+"text": "Copy room",
+"cue": "copy room",
+"icon": "computer"
+},
+{
+"text": "Desks beside it",
+"cue": "desks beside",
+"icon": "desk"
+}
+]
+},
+{
+"kind": "room",
+"set": "corridor",
+"act": "walk",
+"who": "folk5",
+"say": "That was worth more than any gadget she could've bought. Now she could take the building engineer to one exact spot."
+},
+{
+"kind": "bars",
+"title": "Causes the EPA lists",
+"src": "EPA",
+"chapter": "what causes it",
+"unit": "none",
+"say": "The EPA names a few likely causes. Poor ventilation, chemicals from inside, chemicals from outside, and things like mold.",
+"items": [
+{
+"text": "Poor ventilation",
+"cue": "Poor ventilation",
+"icon": "vent",
+"val": 4
+},
+{
+"text": "Indoor chemicals",
+"cue": "from inside",
+"icon": "chemical",
+"val": 3
+},
+{
+"text": "Outdoor chemicals",
+"cue": "from outside",
+"icon": "van",
+"val": 3
+},
+{
+"text": "Mold and the like",
+"cue": "like mold",
+"icon": "virus",
+"val": 3
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "point",
+"who": "crew2",
+"say": "The engineer held a tissue up to the vent by the copy room. It hung there and didn't move. Somebody had closed it over the winter."
+},
+{
+"kind": "duct",
+"title": "A closed vent",
+"say": "With no fresh air going in, everything that room gave off just stayed put. Toner, boxes, cleaning spray, and warm stale air.",
+"items": [
+{
+"text": "Nothing moving",
+"cue": "no fresh air"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "wipe",
+"who": "crew2",
+"night": true,
+"dirt": [
+0.4,
+0.1
+],
+"say": "Cleaning was part of it too. The night crew had been using a strong scented spray in there, with the door shut. That stopped."
+},
+{
+"kind": "compare",
+"say": "Be careful with the name, though. This is for when no cause turns up. If a doctor finds an illness, that's a different path.",
+"items": [
+{
+"text": "No cause found",
+"cue": "no cause turns up",
+"icon": "building"
+},
+{
+"text": "Doctor finds illness",
+"cue": "a doctor finds",
+"icon": "medical"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "talk",
+"who": "folk5",
+"chapter": "what to do",
+"say": "So tell people with symptoms to see a doctor. Tell your landlord in writing. And if you see mold, bring in trained people.",
+"items": [
+{
+"text": "See a doctor",
+"cue": "see a doctor"
+},
+{
+"text": "Tell the landlord",
+"cue": "landlord in writing"
+}
+]
+},
+{
+"kind": "steps",
+"title": "Follow the clues",
+"say": "Then work it like Alicia did. Write it down, map it, check the vents, and change one thing at a time.",
+"items": [
+{
+"text": "Write it down",
+"cue": "Write it down",
+"icon": "clipboard"
+},
+{
+"text": "Map it",
+"cue": "map it",
+"icon": "office"
+},
+{
+"text": "Check vents",
+"cue": "check the vents",
+"icon": "vent"
+},
+{
+"text": "One change at a time",
+"cue": "one thing",
+"icon": "check"
+}
+]
+},
+{
+"kind": "room",
+"set": "office",
+"act": "inspect",
+"who": "folk5",
+"say": "One at a time matters. Fix five things at once and you may never learn which one it was."
+},
+{
+"kind": "room",
+"set": "breakroom",
+"act": "talk",
+"who": "folk5",
+"say": "On her floor, the emails slowed down once that vent was open. She still keeps the notebook. The last entry is about the coffee."
+},
+{
+"kind": "end",
+"say": "This was Busy B, on buildings that don't feel right. There's more to read at busybnv dot com."
+}
+]
+}

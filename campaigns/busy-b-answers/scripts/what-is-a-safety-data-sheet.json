@@ -19,10 +19,6 @@
 {
 "name": "OSHA, Hazard Communication, 29 CFR 1910.1200",
 "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200"
-},
-{
-"name": "OSHA, Protecting Workers Who Use Cleaning Chemicals",
-"url": "https://www.osha.gov/sites/default/files/publications/OSHA3512.pdf"
 }
 ],
 "scenes": [
@@ -138,7 +134,7 @@
 },
 {
 "kind": "room",
-"set": "classroom",
+"set": "conference",
 "act": "point",
 "who": "folk3",
 "src": "OSHA",
