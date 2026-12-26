@@ -5,7 +5,7 @@
 - (702) 330-1300, info@busybnv.com, https://www.busybnv.com, 1711 S Highland Ave, Suite K, Las Vegas, NV 89102
 - Serves Las Vegas, Henderson, Summerlin, North Las Vegas, Spring Valley, Paradise, Boulder City.
 - Brand: amber `#fab314` (rendered as `#f0990a`), near-black `#171717`, cream `#faf5ea`, teal `#8fd3cb`, Rubik, bee-in-shield logo, honeycomb motif.
-- Voice: ElevenLabs "Chris" (`iP95p4xoKVk53GoZ742B`, eleven_turbo_v2_5). Proposed, not yet approved. About 0.22 credits per character, so about 400 to 480 credits per video.
+- Voice: ElevenLabs "Chris" (`iP95p4xoKVk53GoZ742B`, eleven_turbo_v2_5). Approved by Brandon at Bowtie Effect 2026-12-26; the owner has not heard it yet. About 0.22 credits per character, so about 400 to 480 credits per video.
 - Campaign: `campaigns/busy-b-answers` (150 questions, one year).
 
 ## Review page
