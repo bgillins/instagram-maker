@@ -15,6 +15,7 @@ inline void shield3(Engine&E,M4 M,float s){TX.img(M*T(0,0,.03f*s),"shield.png",s
 // named prop, ~1 unit tall, base at origin
 inline void prop(Engine&E,const string&n,M4 M,float t){
  auto is=[&](const char*k){return n.find(k)!=string::npos;};
+ if(is("mixer")){mixer(E,M*T(0,.02f,-.1f)*RY(.75f+.25f*sinf(t*.7f))*S(2.1f),t*.4f,true);return;}
  if(is("scrubbrush")){M4 m=M*T(.10f*sinf(t*2.6f),.30f,0)*RY(.55f)*RX(-.10f);Mat w(0xf0990a,.35f);E.box(m,V3(.40f,.055f,.15f),.05f,w);E.cap(xf(m,V3(-.24f,.16f,0)),xf(m,V3(.24f,.16f,0)),.045f,.045f,w);for(int q=-1;q<=1;q+=2)E.cap(xf(m,V3(q*.24f,.16f,0)),xf(m,V3(q*.32f,.03f,0)),.045f,.05f,w);for(int i=0;i<15;i++)for(int j=0;j<6;j++){V3 a(-.35f+i*.05f,-.05f,-.115f+j*.046f);E.cap(xf(m,a),xf(m,a+V3(-.03f*cosf(t*2.6f),-.21f,0)),.017f,.013f,Mat(0xf7f4ea,.8f));}for(int i=0;i<14;i++)E.bubble(xf(M,V3((hsh(i)-.5f)*.9f,.05f+.05f*hsh(i+2),(hsh(i+5)-.5f)*.45f)),.03f+.03f*hsh(i),V3(1),.5f);return;}
  if(is("dumbbell")){dumbbell(E,M*T(0,.24f,0)*RY(.5f+.2f*sinf(t)),3.4f);return;}
  if(is("cablebar")){Mat c(0xc9ced3,.25f,.95f),g(0x23262a,.6f);float w=.03f*sinf(t*1.6f);E.rod(xf(M,V3(0,1.05f,0)),xf(M,V3(w,.62f,0)),.012f,c);for(int s=-1;s<=1;s+=2){E.rod(xf(M,V3(w,.62f,0)),xf(M,V3(s*.38f+w,.50f,0)),.030f,c);E.rod(xf(M,V3(s*.20f+w,.557f,0)),xf(M,V3(s*.42f+w,.487f,0)),.048f,g,.01f);}return;}
