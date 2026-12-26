@@ -92,17 +92,20 @@ def build(name):
     fu=uv[f].mean(1);fc=tex[np.clip(((1-fu[:,1])*sh[0]).astype(int),0,sh[0]-1),np.clip((fu[:,0]*sh[1]).astype(int),0,sh[1]-1)];skf=SK(fc)&(lum(fc)>70 if b!='cleaner_m' else lum(fc)>45)
     fy=v[f].mean(1)[:,1];arms=hb(3,4,5,6,7,8);hand=np.isin(hard,(5,8)).all(1);neckF=(fy>j[1][1]-.06)&skf;skinF=(arms&skf)|hand|neckF
     if b.startswith('cleaner'): skinF|=np.isin(hard,(4,5,7,8)).all(1)|(np.isin(hard,(3,4,5,6,7,8)).all(1)&(fy<(j[4][1]+j[8][1])/2+.07))
+    # where a hand rested on the trousers, paint cloth back over the print it left
+    fm=v[f].mean(1);nh=np.minimum(segd(fm,j[5],j[6]),segd(fm,j[9],j[10]));tr=(~arms)&(fy<j[0][1]+.02)&(fy>.35);pr=tr&(nh<.10)&(b not in('nurse','chef'))
+    if pr.any(): m=mask(f,uv,pr,sh,3);tx=tx*(1-m)+np.median(fc[tr&(nh>.12)&(fy>.5)],0)*m
     px=tex;isP=dict(cleaner_m=px[...,2]>px[...,0]*1.28+3,cleaner_f=px[...,2]>px[...,0]*1.30+3,owner_m=(px[...,0]>px[...,2]*1.18),manager_f=lum(px)<128).get(b,np.zeros(sh[:2],bool))
     isP=np.asarray(Image.fromarray((isP*255).astype(np.uint8)).filter(ImageFilter.MedianFilter(9)).filter(ImageFilter.GaussianBlur(1))).astype(np.float32)[...,None]/255
-    isP=isP*mask(f,uv,(~arms)&(fy<j[0][1]+.22),sh)
+    isP=np.maximum(isP,mask(f,uv,pr,sh))*mask(f,uv,(~arms)&(fy<j[0][1]+.22),sh)
     if shirt: tx=tint(tx,mask(f,uv,(~skinF)&(np.isin(hard,(0,1,2,3,4,6,7,9,12)).all(1))&(~hairF)&((fy>j[0][1]-.12)|arms),sh)*(1-isP*(b not in('owner_m',))),shirt)
     if pant: tx=tint(tx,mask(f,uv,(~arms)&(~skinF)&(fy<=j[0][1]+.20)&(fy>.09),sh)*isP,pant)
     hvs,hf,huv,htex=load('head_'+hd);skh=SK(htex)&(lum(htex)>40);hc=hvs[hf].mean(1);hu=huv[hf].mean(1);ck=(hc[:,1]>.3)&(hc[:,1]<.62)&(hc[:,2]>.12);cc=htex[np.clip(((1-hu[ck,1])*htex.shape[0]).astype(int),0,htex.shape[0]-1),np.clip((hu[ck,0]*htex.shape[1]).astype(int),0,htex.shape[1]-1)];cc=cc[SK(cc)];target=np.percentile(cc,62,axis=0)
     tx=tint(tx,mask(f,uv,skinF,sh),target)
     hcol=np.array((44,30,24))
     if hairF.any(): tx=tint(tx,mask(f,uv,hairF,sh,2),hcol)
-    L_=lum(htex);q=np.clip(L_/max(lum(target),1),1,9);skm=np.asarray(Image.fromarray(((SK(htex)|(L_>150))*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(4))).astype(np.float32)[...,None]/255*mask(hf,huv,(hvs[hf].mean(1)[:,1]>.0),htex.shape,2)
-    soft=htex*(q**-.55)[...,None];soft=soft*.8+.2*target*(lum(soft)/max(lum(target),1))[...,None];htex=htex*(1-skm)+soft*skm
+    L_=lum(htex);q=np.clip(L_/max(lum(target),1),1,9);skm=np.asarray(Image.fromarray(((SK(htex)|(L_>lum(target)*1.08))*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(4))).astype(np.float32)[...,None]/255*mask(hf,huv,(hvs[hf].mean(1)[:,1]>.0),htex.shape,2)
+    soft=htex*(q**-.72)[...,None];w=np.clip((q-1.05)/.5,0,1)[...,None]*.6+.2;soft=soft*(1-w)+w*target*(lum(soft)/max(lum(target),1))[...,None];htex=htex*(1-skm)+soft*skm
     if hair:
         hy=hvs[hf].mean(1);m=mask(hf,huv,(hy[:,1]>.55),htex.shape,2,11);d=np.clip((70-lum(htex))/25,0,1);d=np.asarray(Image.fromarray((d*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2))).astype(np.float32)/255;m=m*d[...,None];L_=lum(htex);htex=htex*(1-m)+np.clip(np.array(hair,np.float32)*(.75+L_/90)[...,None],0,255)*m
     # skin highlights baked into the head picture are pulled back a little
@@ -123,7 +126,7 @@ def build(name):
         for a in range(ns): t=a/ns*2*np.pi;tv.append(ce+[np.cos(t)*rr,0,np.sin(t)*rr*1.02]);tn.append([np.cos(t),-.1,np.sin(t)])
     tf=[(r*ns+a,r*ns+(a+1)%ns,(r+1)*ns+a) for r in range(nr-1) for a in range(ns)]+[(r*ns+(a+1)%ns,(r+1)*ns+(a+1)%ns,(r+1)*ns+a) for r in range(nr-1) for a in range(ns)]
     dd=np.abs(cc-target).sum(1);best=hu[ck][SK(htex[np.clip(((1-hu[ck,1])*htex.shape[0]).astype(int),0,htex.shape[0]-1),np.clip((hu[ck,0]*htex.shape[1]).astype(int),0,htex.shape[1]-1)])][dd.argmin()] if not hair else hu[ck][0]
-    yy,xx=int((1-best[1])*htex.shape[0]),int(best[0]*htex.shape[1]);htex[max(yy-3,0):yy+4,max(xx-3,0):xx+4]=target*.93
+    yy,xx=int((1-best[1])*htex.shape[0]),int(best[0]*htex.shape[1]);htex[max(yy-3,0):yy+4,max(xx-3,0):xx+4]=np.clip(target*1.14,0,255)
     tv=np.array(tv);tn=np.array(tn);TW=np.zeros((len(tv),15));q=np.clip((tv[:,1]-j[1][1]+.03)/.10,0,1);TW[:,2]=q;TW[:,1]=1-q
     hf=np.vstack([hf,np.array(tf)+len(hvv)]);hvv=np.vstack([hvv,tv]);hn=np.vstack([hn,tn/np.linalg.norm(tn,axis=1,keepdims=True)]);huv=np.vstack([huv,np.tile(best,(len(tv),1))]);HW=np.vstack([HW,TW])
     k=.89/j[0][1];parts=[(v,N,uv,W[wi],f[~hand],0),(v,N,uv,W[wi],f[hand],0),(hvv,hn,huv,HW,hf,1)]

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Busy B Answers: year plan</title>
+<meta name="claude:search" content="A one-year video plan for Busy B, a commercial cleaning company in Las Vegas. Shows before and after frames of the animation style, a finished pilot video, and a searchable content calendar of 150 cleaning questions with full scripts, captions and sources.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#191a1c);--ink:light-dark(#171717,#f5f1e8);--soft:light-dark(#5b5850,#b9b4a8);--line:light-dark(#e2dccd,#3a3a3c);--band:light-dark(#fab314,#fab314);--on:#171717;--field:light-dark(#faf5ea,#242527);--link:light-dark(#0d6b63,#8fd3cb)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+section>div,header>div{max-width:1200px;margin:auto;padding:40px 16px}
+header{background:var(--band);color:var(--on)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 12px;font-weight:800;text-wrap:balance}h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 12px;font-weight:800}
+p{max-width:68ch;margin:0 0 14px}a{color:var(--link)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:36px;align-items:center}
+.cmp{position:relative;aspect-ratio:9/15;overflow:hidden;border-radius:10px;background:#171717}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cmp .a{clip-path:inset(0 calc(100% - var(--x,65%)) 0 0)}.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.ends{display:flex;justify-content:space-between;font-weight:500;font-size:15px;margin-top:8px}
+.cmp i{position:absolute;top:0;bottom:0;left:var(--x,65%);width:4px;margin-left:-2px;background:#fff}
+input[type=range]{width:100%;height:44px;accent-color:#171717;margin:0}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px 36px;margin:24px 0 0}dt{font-weight:700;font-size:18px}dd{margin:4px 0 0}
+.alt{background:var(--field)}.pilot{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:36px;align-items:center}video{width:100%;border-radius:12px;background:#000;display:block;aspect-ratio:9/16}
+.nums{display:flex;flex-wrap:wrap;gap:12px 40px;margin:20px 0}.nums b{display:block;font-size:34px;font-weight:800;line-height:1.1}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.tools input,.tools select{font:16px Rubik,sans-serif;height:46px;padding:0 14px;border:1px solid var(--soft);border-radius:8px;background:var(--bg);color:var(--ink);flex:1 1 220px}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h3{font-size:22px;margin:30px 0 4px}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:12px 0;display:grid;grid-template-columns:92px minmax(0,1fr) 110px;gap:12px;align-items:baseline;list-style:none}summary::-webkit-details-marker{display:none}
+summary b{font-weight:500}summary span{color:var(--soft);font-size:14px}summary span:last-child{text-align:right}summary:hover b{text-decoration:underline}
+.body{padding:4px 0 26px 104px;max-width:900px}.body p{margin-bottom:10px}.body small{font-size:14px;color:var(--soft);display:block;margin-top:12px;max-width:80ch}
+@media(max-width:800px){.hero,.pilot{grid-template-columns:minmax(0,1fr)}.body{padding-left:0}summary{grid-template-columns:62px minmax(0,1fr) 72px;gap:8px}video{max-width:340px;margin:auto}}
+</style></head><body>
+<header><div class="hero"><div><h1>The animation now looks like real people in real buildings</h1><p>The same three scenes, first version against new version. Drag the slider to compare. Everything on screen is still animation drawn in C++, with no photos used as footage.</p></div>
+<div><div class="tri" id="cmp"><div class="cmp"><img src="buff-before.jpg" alt="First version: a worker buffing a corridor floor"><img class="a" src="buff-after.jpg" alt="New version: a worker buffing a corridor floor"><i></i></div><div class="cmp"><img src="toilet-before.jpg" alt="First version: a worker cleaning a toilet"><img class="a" src="toilet-after.jpg" alt="New version: a worker cleaning a toilet"><i></i></div><div class="cmp"><img src="meet-before.jpg" alt="First version: two people meeting in an office"><img class="a" src="meet-after.jpg" alt="New version: two people meeting in an office"><i></i></div></div><div class="ends"><span>New version</span><span>First version</span></div><input type="range" id="sl" min="0" max="100" value="65" aria-label="Compare first and new version"></div></div></header>
+<section><div><h2>What changed</h2>
+<dl><div><dt>Textures</dt><dd>Flat colours became scanned real materials: tile, carpet, wood, plaster, brick, concrete and rubber, each with its own grain, bumps and shine.</dd></div>
+<div><dt>Shadows</dt><dd>Shadows are sharp where an object touches the floor and soften with distance. Corners and undersides darken naturally, so nothing floats.</dd></div>
+<div><dt>Light</dt><dd>Rooms are lit from measured light of real interiors. Coloured walls and floors now tint what's next to them.</dd></div>
+<div><dt>People</dt><dd>The cartoon figures are gone. Twelve realistic characters have proper faces, skin, fabric folds and hands that close around a handle.</dd></div>
+<div><dt>Equipment</dt><dd>The floor scrubber, buffer, cart, toilet, urinal, exam table, treadmills, chairs, plants and van are now detailed models.</dd></div>
+<div><dt>Still not perfect</dt><dd>Mouths don't move with the words because a narrator tells the story. Clothing can look slightly rough at the armpit in tight close-ups.</dd></div></dl></div></section>
+<section class="alt"><div class="pilot"><video controls playsinline preload="metadata" poster="poster.jpg" src="what-is-dwell-time.mp4"></video><div><h2>The pilot: what is dwell time?</h2><p>A finished video, from script to end card. It opens on the exact question people search, tells the story of an office manager finding out why her team keeps getting sick, then shows how to check your own building.</p><p>Judge three things: the look, the narrator's voice and the pace. Those three get repeated across the whole year.</p></div></div></section>
+<section><div><h2>150 questions, one year</h2><p>Questions come from Ahrefs (United States, December 2026) and are ones a business would search. Anything about starting a cleaning company was left out. Open any row for the full script, caption and sources.</p>
+<div class="nums"><div><b>150</b>videos</div><div><b>165,060</b>combined searches a month</div><div><b>3 a week</b>January 4 to December 17, 2027</div></div>
+<div class="tools"><input id="q" type="search" placeholder="Search questions and scripts" aria-label="Search questions and scripts"><select id="c" aria-label="Topic"><option value="">All topics</option></select></div><div id="list"><p>Loading the calendar…</p></div></div></section>
+<script>{
+const $=i=>document.getElementById(i),el=(t,x,k)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(k)e.className=k;return e};
+$('sl').addEventListener('input',e=>$('cmp').style.setProperty('--x',e.target.value+'%'));
+let D=[];const day=s=>new Date(s+'T12:00:00');
+function draw(){const q=$('q').value.trim().toLowerCase(),c=$('c').value,L=$('list');L.textContent='';let m='',n=0;
+for(const v of D){if(c&&v.cluster!==c)continue;if(q&&!(v.q+' '+v.title+' '+v.also.join(' ')+' '+v.say.join(' ')).toLowerCase().includes(q))continue;n++;
+const mm=day(v.date).toLocaleDateString('en-US',{month:'long',year:'numeric'});if(mm!==m){m=mm;L.append(el('h3',mm))}
+const d=el('details'),s=el('summary');s.append(el('span',day(v.date).toLocaleDateString('en-US',{month:'short',day:'numeric'})),el('b',v.q[0].toUpperCase()+v.q.slice(1)+'?'),el('span',v.vol.toLocaleString()+'/mo'));d.append(s);
+d.addEventListener('toggle',()=>{if(!d.open||d.children.length>1)return;const b=el('div',null,'body');for(const p of v.say)b.append(el('p',p));b.append(el('small','Topic: '+v.cluster+'. Keyword difficulty: '+(v.kd??'not scored')+'. Also answers: '+v.also.join('; ')+'.'),el('small','Caption: '+v.caption+' '+v.tags.join(' ')));const r=el('small','Sources: ');v.sources.forEach((x,i)=>{if(i)r.append('; ');const a=el('a',x.name);if(/^https:/.test(x.url))a.href=x.url;r.append(a)});b.append(r);d.append(b)});L.append(d)}
+if(!n)L.append(el('p','No question matches that search.'))}
+fetch('library.json').then(r=>r.json()).then(j=>{D=j;[...new Set(D.map(v=>v.cluster))].sort().forEach(c=>{const o=el('option',c);o.value=c;$('c').append(o)});draw()}).catch(()=>{$('list').textContent='The calendar could not load. Reload the page to try again.'});
+$('q').addEventListener('input',draw);$('c').addEventListener('change',draw);
+}</script></body></html>

@@ -1,0 +1,1352 @@
+[
+ {
+  "n": 1,
+  "date": "2027-01-04",
+  "id": "what-is-dwell-time",
+  "q": "what is dwell time",
+  "vol": 800,
+  "kd": 8,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 2,
+  "date": "2027-01-06",
+  "id": "what-is-meant-by-janitorial-services",
+  "q": "what is meant by janitorial services",
+  "vol": 1900,
+  "kd": 2,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 3,
+  "date": "2027-01-08",
+  "id": "why-does-my-bathroom-smell-like-sewage",
+  "q": "why does my bathroom smell like sewage",
+  "vol": 3000,
+  "kd": 0,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 4,
+  "date": "2027-01-11",
+  "id": "how-to-clean-gym-equipment",
+  "q": "how to clean gym equipment",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Industries"
+ },
+ {
+  "n": 5,
+  "date": "2027-01-13",
+  "id": "how-to-clean-baseboards",
+  "q": "how to clean baseboards",
+  "vol": 43000,
+  "kd": 2,
+  "cluster": "Offices"
+ },
+ {
+  "n": 6,
+  "date": "2027-01-15",
+  "id": "can-you-mix-bleach-and-vinegar",
+  "q": "can you mix bleach and vinegar",
+  "vol": 2200,
+  "kd": 8,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 7,
+  "date": "2027-01-18",
+  "id": "is-it-good-to-wax-your-floors",
+  "q": "is it good to wax your floors",
+  "vol": 250,
+  "kd": null,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 8,
+  "date": "2027-01-20",
+  "id": "what-information-should-a-master-cleaning-schedule-contain",
+  "q": "what information should a master cleaning schedule contain",
+  "vol": 100,
+  "kd": 0,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 9,
+  "date": "2027-01-22",
+  "id": "what-is-lvt-flooring",
+  "q": "what is lvt flooring",
+  "vol": 3700,
+  "kd": 2,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 10,
+  "date": "2027-01-25",
+  "id": "how-to-clean-grout-on-tile-floor",
+  "q": "how to clean grout on tile floor",
+  "vol": 1700,
+  "kd": 6,
+  "cluster": "Tile, concrete and mopping"
+ },
+ {
+  "n": 11,
+  "date": "2027-01-27",
+  "id": "how-to-remove-oil-stain-from-concrete",
+  "q": "how to remove oil stain from concrete",
+  "vol": 600,
+  "kd": 1,
+  "cluster": "Exterior and pressure washing"
+ },
+ {
+  "n": 12,
+  "date": "2027-01-29",
+  "id": "how-to-clean-windows-without-streaks",
+  "q": "how to clean windows without streaks",
+  "vol": 2200,
+  "kd": 7,
+  "cluster": "Glass, dust and construction"
+ },
+ {
+  "n": 13,
+  "date": "2027-02-01",
+  "id": "what-is-commercial-cleaning",
+  "q": "what is commercial cleaning",
+  "vol": 1100,
+  "kd": 5,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 14,
+  "date": "2027-02-03",
+  "id": "how-much-does-professional-carpet-cleaning-cost",
+  "q": "how much does professional carpet cleaning cost",
+  "vol": 300,
+  "kd": 4,
+  "cluster": "Carpet"
+ },
+ {
+  "n": 15,
+  "date": "2027-02-05",
+  "id": "how-to-deep-clean-bathroom",
+  "q": "how to deep clean bathroom",
+  "vol": 350,
+  "kd": 1,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 16,
+  "date": "2027-02-08",
+  "id": "what-is-disinfection",
+  "q": "what is disinfection",
+  "vol": 250,
+  "kd": 39,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 17,
+  "date": "2027-02-10",
+  "id": "what-is-a-janitorial-bond",
+  "q": "what is a janitorial bond",
+  "vol": 70,
+  "kd": 0,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 18,
+  "date": "2027-02-12",
+  "id": "the-cleaning-schedule-for-kitchen-equipment-is-determined-by",
+  "q": "the cleaning schedule for kitchen equipment is determined by",
+  "vol": 50,
+  "kd": 0,
+  "cluster": "Industries"
+ },
+ {
+  "n": 19,
+  "date": "2027-02-15",
+  "id": "how-to-clean-an-office-professionally",
+  "q": "how to clean an office professionally",
+  "vol": 150,
+  "kd": 2,
+  "cluster": "Offices"
+ },
+ {
+  "n": 20,
+  "date": "2027-02-17",
+  "id": "what-happens-when-you-mix-bleach-and-ammonia",
+  "q": "what happens when you mix bleach and ammonia",
+  "vol": 500,
+  "kd": 29,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 21,
+  "date": "2027-02-19",
+  "id": "how-to-burnish-a-floor",
+  "q": "how to burnish a floor",
+  "vol": 70,
+  "kd": 0,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 22,
+  "date": "2027-02-22",
+  "id": "what-is-a-day-porter",
+  "q": "what is a day porter",
+  "vol": 700,
+  "kd": 0,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 23,
+  "date": "2027-02-24",
+  "id": "how-to-clean-vct-flooring",
+  "q": "how to clean vct flooring",
+  "vol": 50,
+  "kd": 0,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 24,
+  "date": "2027-02-26",
+  "id": "how-to-clean-polished-concrete-floors",
+  "q": "how to clean polished concrete floors",
+  "vol": 250,
+  "kd": 4,
+  "cluster": "Tile, concrete and mopping"
+ },
+ {
+  "n": 25,
+  "date": "2027-03-01",
+  "id": "how-much-does-commercial-pressure-washing-cost",
+  "q": "how much does commercial pressure washing cost",
+  "vol": 100,
+  "kd": 4,
+  "cluster": "Exterior and pressure washing"
+ },
+ {
+  "n": 26,
+  "date": "2027-03-03",
+  "id": "what-does-a-day-porter-do",
+  "q": "what does a day porter do",
+  "vol": 70,
+  "kd": 0,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 27,
+  "date": "2027-03-05",
+  "id": "how-to-clean-a-toilet",
+  "q": "how to clean a toilet",
+  "vol": 2900,
+  "kd": 3,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 28,
+  "date": "2027-03-08",
+  "id": "is-vinegar-a-disinfectant",
+  "q": "is vinegar a disinfectant",
+  "vol": 2300,
+  "kd": 31,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 29,
+  "date": "2027-03-10",
+  "id": "why-is-cleaning-important-in-healthcare",
+  "q": "why is cleaning important in healthcare",
+  "vol": 100,
+  "kd": 3,
+  "cluster": "Industries"
+ },
+ {
+  "n": 30,
+  "date": "2027-03-12",
+  "id": "how-much-do-cleaning-services-cost",
+  "q": "how much do cleaning services cost",
+  "vol": 600,
+  "kd": 11,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 31,
+  "date": "2027-03-15",
+  "id": "how-to-clean-a-keyboard",
+  "q": "how to clean a keyboard",
+  "vol": 38000,
+  "kd": 5,
+  "cluster": "Offices"
+ },
+ {
+  "n": 32,
+  "date": "2027-03-17",
+  "id": "what-is-a-safety-data-sheet",
+  "q": "what is a safety data sheet",
+  "vol": 1500,
+  "kd": 25,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 33,
+  "date": "2027-03-19",
+  "id": "how-to-use-a-floor-scrubber",
+  "q": "how to use a floor scrubber",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 34,
+  "date": "2027-03-22",
+  "id": "what-does-post-construction-cleaning-include",
+  "q": "what does post construction cleaning include",
+  "vol": 100,
+  "kd": 4,
+  "cluster": "Glass, dust and construction"
+ },
+ {
+  "n": 35,
+  "date": "2027-03-24",
+  "id": "how-long-does-professional-carpet-cleaning-take",
+  "q": "how long does professional carpet cleaning take",
+  "vol": 80,
+  "kd": 0,
+  "cluster": "Carpet"
+ },
+ {
+  "n": 36,
+  "date": "2027-03-26",
+  "id": "what-does-janitorial-services-include",
+  "q": "what does janitorial services include",
+  "vol": 70,
+  "kd": 0,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 37,
+  "date": "2027-03-29",
+  "id": "how-to-clean-lvp-flooring",
+  "q": "how to clean lvp flooring",
+  "vol": 2700,
+  "kd": 2,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 38,
+  "date": "2027-03-31",
+  "id": "why-does-my-bathroom-smell-like-urine-even-after-cleaning",
+  "q": "why does my bathroom smell like urine even after cleaning",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 39,
+  "date": "2027-04-02",
+  "id": "does-steam-cleaning-disinfect",
+  "q": "does steam cleaning disinfect",
+  "vol": 200,
+  "kd": 1,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 40,
+  "date": "2027-04-05",
+  "id": "what-does-a-custodian-do",
+  "q": "what does a custodian do",
+  "vol": 300,
+  "kd": 2,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 41,
+  "date": "2027-04-07",
+  "id": "how-much-does-restaurant-hood-cleaning-cost",
+  "q": "how much does restaurant hood cleaning cost",
+  "vol": 40,
+  "kd": 1,
+  "cluster": "Industries"
+ },
+ {
+  "n": 42,
+  "date": "2027-04-09",
+  "id": "how-to-mop-a-floor",
+  "q": "how to mop a floor",
+  "vol": 1200,
+  "kd": 1,
+  "cluster": "Tile, concrete and mopping"
+ },
+ {
+  "n": 43,
+  "date": "2027-04-12",
+  "id": "how-much-does-pressure-washing-cost",
+  "q": "how much does pressure washing cost",
+  "vol": 500,
+  "kd": 11,
+  "cluster": "Exterior and pressure washing"
+ },
+ {
+  "n": 44,
+  "date": "2027-04-14",
+  "id": "how-to-clean-ceiling-tiles",
+  "q": "how to clean ceiling tiles",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Offices"
+ },
+ {
+  "n": 45,
+  "date": "2027-04-16",
+  "id": "what-is-sick-building-syndrome",
+  "q": "what is sick building syndrome",
+  "vol": 400,
+  "kd": 29,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 46,
+  "date": "2027-04-19",
+  "id": "how-do-cleaning-companies-charge",
+  "q": "how do cleaning companies charge",
+  "vol": 60,
+  "kd": 7,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 47,
+  "date": "2027-04-21",
+  "id": "how-to-use-floor-stripper",
+  "q": "how to use floor stripper",
+  "vol": 70,
+  "kd": 0,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 48,
+  "date": "2027-04-23",
+  "id": "is-lvt-flooring-waterproof",
+  "q": "is lvt flooring waterproof",
+  "vol": 50,
+  "kd": 1,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 49,
+  "date": "2027-04-26",
+  "id": "what-is-post-construction-cleaning",
+  "q": "what is post construction cleaning",
+  "vol": 250,
+  "kd": 5,
+  "cluster": "Glass, dust and construction"
+ },
+ {
+  "n": 50,
+  "date": "2027-04-28",
+  "id": "what-tasks-does-commercial-cleaning-include",
+  "q": "what tasks does commercial cleaning include",
+  "vol": 250,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 51,
+  "date": "2027-04-30",
+  "id": "how-to-remove-hard-water-stains-from-toilet",
+  "q": "how to remove hard water stains from toilet",
+  "vol": 1000,
+  "kd": 0,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 52,
+  "date": "2027-05-03",
+  "id": "is-hydrogen-peroxide-a-disinfectant",
+  "q": "is hydrogen peroxide a disinfectant",
+  "vol": 1000,
+  "kd": 24,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 53,
+  "date": "2027-05-05",
+  "id": "how-to-clean-restaurant-hoods",
+  "q": "how to clean restaurant hoods",
+  "vol": 100,
+  "kd": 0,
+  "cluster": "Industries"
+ },
+ {
+  "n": 54,
+  "date": "2027-05-07",
+  "id": "what-is-hot-water-extraction-carpet-cleaning",
+  "q": "what is hot water extraction carpet cleaning",
+  "vol": 150,
+  "kd": 2,
+  "cluster": "Carpet"
+ },
+ {
+  "n": 55,
+  "date": "2027-05-10",
+  "id": "how-to-create-a-cleaning-schedule",
+  "q": "how to create a cleaning schedule",
+  "vol": 60,
+  "kd": 24,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 56,
+  "date": "2027-05-12",
+  "id": "how-to-clean-blinds",
+  "q": "how to clean blinds",
+  "vol": 28000,
+  "kd": 3,
+  "cluster": "Offices"
+ },
+ {
+  "n": 57,
+  "date": "2027-05-14",
+  "id": "what-is-a-microfiber-cloth",
+  "q": "what is a microfiber cloth",
+  "vol": 1200,
+  "kd": 13,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 58,
+  "date": "2027-05-17",
+  "id": "how-to-strip-and-wax-floors",
+  "q": "how to strip and wax floors",
+  "vol": 100,
+  "kd": 0,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 59,
+  "date": "2027-05-19",
+  "id": "why-hire-a-commercial-cleaner",
+  "q": "why hire a commercial cleaner",
+  "vol": 250,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 60,
+  "date": "2027-05-21",
+  "id": "why-are-my-floors-sticky-after-mopping",
+  "q": "why are my floors sticky after mopping",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Tile, concrete and mopping"
+ },
+ {
+  "n": 61,
+  "date": "2027-05-24",
+  "id": "does-pressure-washing-damage-concrete",
+  "q": "does pressure washing damage concrete",
+  "vol": 80,
+  "kd": 0,
+  "cluster": "Exterior and pressure washing"
+ },
+ {
+  "n": 62,
+  "date": "2027-05-26",
+  "id": "how-to-clean-linoleum-floors",
+  "q": "how to clean linoleum floors",
+  "vol": 700,
+  "kd": 0,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 63,
+  "date": "2027-05-28",
+  "id": "how-does-a-waterless-urinal-work",
+  "q": "how does a waterless urinal work",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 64,
+  "date": "2027-05-31",
+  "id": "how-much-does-janitorial-services-cost",
+  "q": "how much does janitorial services cost",
+  "vol": 50,
+  "kd": 6,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 65,
+  "date": "2027-06-02",
+  "id": "what-is-an-electrostatic-sprayer",
+  "q": "what is an electrostatic sprayer",
+  "vol": 200,
+  "kd": 5,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 66,
+  "date": "2027-06-04",
+  "id": "how-can-i-verify-a-hood-cleaning-companys-work",
+  "q": "how can i verify a hood cleaning company\u2019s work",
+  "vol": 20,
+  "kd": null,
+  "cluster": "Industries"
+ },
+ {
+  "n": 67,
+  "date": "2027-06-07",
+  "id": "how-many-sections-are-in-a-safety-data-sheet",
+  "q": "how many sections are in a safety data sheet",
+  "vol": 350,
+  "kd": 10,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 68,
+  "date": "2027-06-09",
+  "id": "what-is-porter-service",
+  "q": "what is porter service",
+  "vol": 250,
+  "kd": 1,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 69,
+  "date": "2027-06-11",
+  "id": "how-to-clean-an-office",
+  "q": "how to clean an office",
+  "vol": 100,
+  "kd": 2,
+  "cluster": "Offices"
+ },
+ {
+  "n": 70,
+  "date": "2027-06-14",
+  "id": "what-does-a-floor-buffer-do",
+  "q": "what does a floor buffer do",
+  "vol": 60,
+  "kd": 0,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 71,
+  "date": "2027-06-16",
+  "id": "how-often-should-windows-be-cleaned",
+  "q": "how often should windows be cleaned",
+  "vol": 100,
+  "kd": 0,
+  "cluster": "Glass, dust and construction"
+ },
+ {
+  "n": 72,
+  "date": "2027-06-18",
+  "id": "how-to-clean-carpet-tiles",
+  "q": "how to clean carpet tiles",
+  "vol": 70,
+  "kd": 0,
+  "cluster": "Carpet"
+ },
+ {
+  "n": 73,
+  "date": "2027-06-21",
+  "id": "how-much-does-office-cleaning-cost",
+  "q": "how much does office cleaning cost",
+  "vol": 50,
+  "kd": 6,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 74,
+  "date": "2027-06-23",
+  "id": "how-to-clean-porcelain-tile",
+  "q": "how to clean porcelain tile",
+  "vol": 900,
+  "kd": 2,
+  "cluster": "Tile, concrete and mopping"
+ },
+ {
+  "n": 75,
+  "date": "2027-06-25",
+  "id": "how-often-should-you-clean-your-bathroom",
+  "q": "how often should you clean your bathroom",
+  "vol": 800,
+  "kd": 0,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 76,
+  "date": "2027-06-28",
+  "id": "how-to-disinfect-carpet",
+  "q": "how to disinfect carpet",
+  "vol": 800,
+  "kd": 0,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 77,
+  "date": "2027-06-30",
+  "id": "what-is-terminal-cleaning",
+  "q": "what is terminal cleaning",
+  "vol": 90,
+  "kd": 1,
+  "cluster": "Industries"
+ },
+ {
+  "n": 78,
+  "date": "2027-07-02",
+  "id": "how-to-clean-lvp-floors-after-construction",
+  "q": "how to clean lvp floors after construction",
+  "vol": 50,
+  "kd": 0,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 79,
+  "date": "2027-07-05",
+  "id": "what-is-facilities-maintenance",
+  "q": "what is facilities maintenance",
+  "vol": 250,
+  "kd": 2,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 80,
+  "date": "2027-07-07",
+  "id": "how-to-remove-graffiti",
+  "q": "how to remove graffiti",
+  "vol": 200,
+  "kd": 4,
+  "cluster": "Exterior and pressure washing"
+ },
+ {
+  "n": 81,
+  "date": "2027-07-09",
+  "id": "how-to-wash-microfiber-cloth",
+  "q": "how to wash microfiber cloth",
+  "vol": 900,
+  "kd": 3,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 82,
+  "date": "2027-07-12",
+  "id": "how-to-clean-office-chair",
+  "q": "how to clean office chair",
+  "vol": 600,
+  "kd": 1,
+  "cluster": "Offices"
+ },
+ {
+  "n": 83,
+  "date": "2027-07-14",
+  "id": "how-to-switch-commercial-cleaning-companies",
+  "q": "how to switch commercial cleaning companies",
+  "vol": 30,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 84,
+  "date": "2027-07-16",
+  "id": "how-long-does-floor-wax-take-to-dry",
+  "q": "how long does floor wax take to dry",
+  "vol": 100,
+  "kd": 0,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 85,
+  "date": "2027-07-19",
+  "id": "what-are-bathroom-stalls-made-of",
+  "q": "what are bathroom stalls made of",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 86,
+  "date": "2027-07-21",
+  "id": "how-to-disinfect-public-areas",
+  "q": "how to disinfect public areas",
+  "vol": 200,
+  "kd": 3,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 87,
+  "date": "2027-07-23",
+  "id": "how-to-choose-a-commercial-cleaning-company",
+  "q": "how to choose a commercial cleaning company",
+  "vol": 150,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 88,
+  "date": "2027-07-26",
+  "id": "how-to-clean-a-classroom",
+  "q": "how to clean a classroom",
+  "vol": 20,
+  "kd": 0,
+  "cluster": "Industries"
+ },
+ {
+  "n": 89,
+  "date": "2027-07-28",
+  "id": "how-to-clean-lvt-flooring",
+  "q": "how to clean lvt flooring",
+  "vol": 250,
+  "kd": 4,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 90,
+  "date": "2027-07-30",
+  "id": "how-to-clean-terrazzo-floors",
+  "q": "how to clean terrazzo floors",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Tile, concrete and mopping"
+ },
+ {
+  "n": 91,
+  "date": "2027-08-02",
+  "id": "how-to-remove-gum-from-concrete",
+  "q": "how to remove gum from concrete",
+  "vol": 60,
+  "kd": 0,
+  "cluster": "Exterior and pressure washing"
+ },
+ {
+  "n": 92,
+  "date": "2027-08-04",
+  "id": "what-is-a-commercial-cleaning-contract-like",
+  "q": "what is a commercial cleaning contract like",
+  "vol": 30,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 93,
+  "date": "2027-08-06",
+  "id": "what-is-a-ph-neutral-floor-cleaner",
+  "q": "what is a ph neutral floor cleaner",
+  "vol": 200,
+  "kd": 0,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 94,
+  "date": "2027-08-09",
+  "id": "how-to-clean-up-chemical-spills-in-the-workplace",
+  "q": "how to clean up chemical spills in the workplace",
+  "vol": 70,
+  "kd": 8,
+  "cluster": "Offices"
+ },
+ {
+  "n": 95,
+  "date": "2027-08-11",
+  "id": "how-many-coats-of-wax-on-floor",
+  "q": "how many coats of wax on floor",
+  "vol": 30,
+  "kd": 0,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 96,
+  "date": "2027-08-13",
+  "id": "how-to-get-hard-water-stains-off-windows",
+  "q": "how to get hard water stains off windows",
+  "vol": 200,
+  "kd": 2,
+  "cluster": "Glass, dust and construction"
+ },
+ {
+  "n": 97,
+  "date": "2027-08-16",
+  "id": "what-do-janitors-do",
+  "q": "what do janitors do",
+  "vol": 150,
+  "kd": 1,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 98,
+  "date": "2027-08-18",
+  "id": "is-professional-carpet-cleaning-worth-it",
+  "q": "is professional carpet cleaning worth it",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Carpet"
+ },
+ {
+  "n": 99,
+  "date": "2027-08-20",
+  "id": "how-to-clean-bathroom-exhaust-fan",
+  "q": "how to clean bathroom exhaust fan",
+  "vol": 800,
+  "kd": 3,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 100,
+  "date": "2027-08-23",
+  "id": "what-is-the-difference-between-cleaning-and-sanitizing",
+  "q": "what is the difference between cleaning and sanitizing",
+  "vol": 700,
+  "kd": 38,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 101,
+  "date": "2027-08-25",
+  "id": "how-to-deep-clean-a-restaurant-kitchen",
+  "q": "how to deep clean a restaurant kitchen",
+  "vol": 70,
+  "kd": 1,
+  "cluster": "Industries"
+ },
+ {
+  "n": 102,
+  "date": "2027-08-27",
+  "id": "how-to-compare-commercial-cleaning-quotes",
+  "q": "how to compare commercial cleaning quotes",
+  "vol": 30,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 103,
+  "date": "2027-08-30",
+  "id": "how-to-remove-scuff-marks-from-floor-vinyl",
+  "q": "how to remove scuff marks from floor vinyl",
+  "vol": 50,
+  "kd": 0,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 104,
+  "date": "2027-09-01",
+  "id": "how-to-improve-indoor-air-quality",
+  "q": "how to improve indoor air quality",
+  "vol": 600,
+  "kd": 48,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 105,
+  "date": "2027-09-03",
+  "id": "how-to-clean-air-vents",
+  "q": "how to clean air vents",
+  "vol": 350,
+  "kd": 3,
+  "cluster": "Offices"
+ },
+ {
+  "n": 106,
+  "date": "2027-09-06",
+  "id": "when-should-a-master-cleaning-schedule-be-reviewed",
+  "q": "when should a master cleaning schedule be reviewed",
+  "vol": 150,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 107,
+  "date": "2027-09-08",
+  "id": "how-to-use-a-floor-buffer",
+  "q": "how to use a floor buffer",
+  "vol": 100,
+  "kd": 0,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 108,
+  "date": "2027-09-10",
+  "id": "how-to-clean-epoxy-floor",
+  "q": "how to clean epoxy floor",
+  "vol": 400,
+  "kd": 0,
+  "cluster": "Tile, concrete and mopping"
+ },
+ {
+  "n": 109,
+  "date": "2027-09-13",
+  "id": "what-is-power-washing",
+  "q": "what is power washing",
+  "vol": 200,
+  "kd": 5,
+  "cluster": "Exterior and pressure washing"
+ },
+ {
+  "n": 110,
+  "date": "2027-09-15",
+  "id": "how-to-clean-a-bathroom-checklist",
+  "q": "how to clean a bathroom checklist",
+  "vol": 100,
+  "kd": 1,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 111,
+  "date": "2027-09-17",
+  "id": "do-janitorial-services-have-insurance",
+  "q": "do janitorial services have insurance",
+  "vol": 20,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 112,
+  "date": "2027-09-20",
+  "id": "what-is-the-difference-between-cleaning-disinfecting-and-sterilizing",
+  "q": "what is the difference between cleaning disinfecting and sterilizing",
+  "vol": 150,
+  "kd": 12,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 113,
+  "date": "2027-09-22",
+  "id": "how-to-clean-a-retail-store",
+  "q": "how to clean a retail store",
+  "vol": 20,
+  "kd": null,
+  "cluster": "Industries"
+ },
+ {
+  "n": 114,
+  "date": "2027-09-24",
+  "id": "what-is-vct-tile",
+  "q": "what is vct tile",
+  "vol": 250,
+  "kd": 6,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 115,
+  "date": "2027-09-27",
+  "id": "how-to-choose-a-janitorial-company",
+  "q": "how to choose a janitorial company",
+  "vol": 100,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 116,
+  "date": "2027-09-29",
+  "id": "how-much-does-post-construction-cleaning-cost",
+  "q": "how much does post construction cleaning cost",
+  "vol": 150,
+  "kd": 2,
+  "cluster": "Glass, dust and construction"
+ },
+ {
+  "n": 117,
+  "date": "2027-10-01",
+  "id": "how-to-clean-commercial-carpet",
+  "q": "how to clean commercial carpet",
+  "vol": 80,
+  "kd": 0,
+  "cluster": "Carpet"
+ },
+ {
+  "n": 118,
+  "date": "2027-10-04",
+  "id": "how-to-clean-up-blood",
+  "q": "how to clean up blood",
+  "vol": 150,
+  "kd": 2,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 119,
+  "date": "2027-10-06",
+  "id": "how-to-keep-an-office-clean",
+  "q": "how to keep an office clean",
+  "vol": 50,
+  "kd": null,
+  "cluster": "Offices"
+ },
+ {
+  "n": 120,
+  "date": "2027-10-08",
+  "id": "how-long-does-it-take-to-clean-an-office",
+  "q": "how long does it take to clean an office",
+  "vol": 20,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 121,
+  "date": "2027-10-11",
+  "id": "what-is-floor-finish",
+  "q": "what is floor finish",
+  "vol": 20,
+  "kd": 0,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 122,
+  "date": "2027-10-13",
+  "id": "how-to-get-rid-of-urine-smell-in-bathroom",
+  "q": "how to get rid of urine smell in bathroom",
+  "vol": 500,
+  "kd": 0,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 123,
+  "date": "2027-10-15",
+  "id": "what-disinfectant-kills-norovirus",
+  "q": "what disinfectant kills norovirus",
+  "vol": 350,
+  "kd": 14,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 124,
+  "date": "2027-10-18",
+  "id": "how-to-clean-warehouse-floors",
+  "q": "how to clean warehouse floors",
+  "vol": 70,
+  "kd": null,
+  "cluster": "Industries"
+ },
+ {
+  "n": 125,
+  "date": "2027-10-20",
+  "id": "how-much-does-commercial-cleaning-cost",
+  "q": "how much does commercial cleaning cost",
+  "vol": 100,
+  "kd": 11,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 126,
+  "date": "2027-10-22",
+  "id": "how-to-clean-rubber-gym-floor",
+  "q": "how to clean rubber gym floor",
+  "vol": 300,
+  "kd": 0,
+  "cluster": "Tile, concrete and mopping"
+ },
+ {
+  "n": 127,
+  "date": "2027-10-25",
+  "id": "what-is-the-difference-between-pressure-washing-and-soft-washing",
+  "q": "what is the difference between pressure washing and soft washing",
+  "vol": 100,
+  "kd": 4,
+  "cluster": "Exterior and pressure washing"
+ },
+ {
+  "n": 128,
+  "date": "2027-10-27",
+  "id": "can-you-wax-vinyl-flooring",
+  "q": "can you wax vinyl flooring",
+  "vol": 80,
+  "kd": 0,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 129,
+  "date": "2027-10-29",
+  "id": "how-a-clean-office-can-boost-productivity",
+  "q": "how a clean office can boost productivity",
+  "vol": 20,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 130,
+  "date": "2027-11-01",
+  "id": "what-is-a-hepa-vacuum",
+  "q": "what is a hepa vacuum",
+  "vol": 500,
+  "kd": 3,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 131,
+  "date": "2027-11-03",
+  "id": "what-does-deep-cleaning-include",
+  "q": "what does deep cleaning include",
+  "vol": 200,
+  "kd": 2,
+  "cluster": "Offices"
+ },
+ {
+  "n": 132,
+  "date": "2027-11-05",
+  "id": "what-is-the-best-commercial-floor-scrubber",
+  "q": "what is the best commercial floor scrubber",
+  "vol": 100,
+  "kd": 4,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 133,
+  "date": "2027-11-08",
+  "id": "what-is-a-urinal-cake",
+  "q": "what is a urinal cake",
+  "vol": 500,
+  "kd": 0,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 134,
+  "date": "2027-11-10",
+  "id": "is-bleach-a-disinfectant",
+  "q": "is bleach a disinfectant",
+  "vol": 300,
+  "kd": 36,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 135,
+  "date": "2027-11-12",
+  "id": "how-much-do-commercial-cleaners-charge-per-hour",
+  "q": "how much do commercial cleaners charge per hour",
+  "vol": 100,
+  "kd": 10,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 136,
+  "date": "2027-11-15",
+  "id": "janitorial-staff-can-handle-regulated-medical-waste",
+  "q": "janitorial staff can handle regulated medical waste",
+  "vol": 50,
+  "kd": 1,
+  "cluster": "Industries"
+ },
+ {
+  "n": 137,
+  "date": "2027-11-17",
+  "id": "how-to-clean-construction-dust",
+  "q": "how to clean construction dust",
+  "vol": 70,
+  "kd": 0,
+  "cluster": "Glass, dust and construction"
+ },
+ {
+  "n": 138,
+  "date": "2027-11-19",
+  "id": "what-is-encapsulation-carpet-cleaning",
+  "q": "what is encapsulation carpet cleaning",
+  "vol": 70,
+  "kd": 3,
+  "cluster": "Carpet"
+ },
+ {
+  "n": 139,
+  "date": "2027-11-22",
+  "id": "how-to-measure-cleaning-contractor-performance",
+  "q": "how to measure cleaning contractor performance",
+  "vol": 10,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 140,
+  "date": "2027-11-24",
+  "id": "how-to-get-rid-of-dumpster-smell",
+  "q": "how to get rid of dumpster smell",
+  "vol": 50,
+  "kd": 0,
+  "cluster": "Exterior and pressure washing"
+ },
+ {
+  "n": 141,
+  "date": "2027-11-26",
+  "id": "how-often-should-you-mop-the-floor",
+  "q": "how often should you mop the floor",
+  "vol": 40,
+  "kd": 0,
+  "cluster": "Tile, concrete and mopping"
+ },
+ {
+  "n": 142,
+  "date": "2027-11-29",
+  "id": "what-is-the-difference-between-lvt-and-vct-flooring",
+  "q": "what is the difference between lvt and vct flooring",
+  "vol": 20,
+  "kd": 1,
+  "cluster": "Vinyl floors"
+ },
+ {
+  "n": 143,
+  "date": "2027-12-01",
+  "id": "what-is-a-deep-cleaning-service",
+  "q": "what is a deep cleaning service",
+  "vol": 100,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ },
+ {
+  "n": 144,
+  "date": "2027-12-03",
+  "id": "where-can-cleaning-chemicals-or-other-toxic-materials-be-stored",
+  "q": "where can cleaning chemicals or other toxic materials be stored",
+  "vol": 150,
+  "kd": 0,
+  "cluster": "Safety, air and tools"
+ },
+ {
+  "n": 145,
+  "date": "2027-12-06",
+  "id": "how-often-should-i-deep-clean-my-office",
+  "q": "how often should i deep clean my office",
+  "vol": 30,
+  "kd": null,
+  "cluster": "Offices"
+ },
+ {
+  "n": 146,
+  "date": "2027-12-08",
+  "id": "why-do-schools-wax-floors",
+  "q": "why do schools wax floors",
+  "vol": 20,
+  "kd": null,
+  "cluster": "Floor finish and machines"
+ },
+ {
+  "n": 147,
+  "date": "2027-12-10",
+  "id": "how-to-clean-a-urinal",
+  "q": "how to clean a urinal",
+  "vol": 100,
+  "kd": 0,
+  "cluster": "Restrooms"
+ },
+ {
+  "n": 148,
+  "date": "2027-12-13",
+  "id": "how-to-disinfect-vinyl-floors",
+  "q": "how to disinfect vinyl floors",
+  "vol": 100,
+  "kd": 1,
+  "cluster": "Disinfecting"
+ },
+ {
+  "n": 149,
+  "date": "2027-12-15",
+  "id": "how-to-clean-a-medical-office",
+  "q": "how to clean a medical office",
+  "vol": 10,
+  "kd": null,
+  "cluster": "Industries"
+ },
+ {
+  "n": 150,
+  "date": "2027-12-17",
+  "id": "what-is-the-difference-between-janitorial-and-cleaning-services",
+  "q": "what is the difference between janitorial and cleaning services",
+  "vol": 10,
+  "kd": null,
+  "cluster": "Hiring a cleaning company"
+ }
+]
