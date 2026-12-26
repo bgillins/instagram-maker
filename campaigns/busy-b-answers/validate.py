@@ -6,7 +6,7 @@ S=set('office lobby corridor restroom kitchen medical warehouse gym classroom co
 A=set('mop flatmop sweep vacuum scrub buff wipe spray glass trash inspect talk think worry wave point meet shake tour walk cart toilet fog extract pressure dust type stock cook empty rag brush'.split())
 W=set('crew0 crew1 crew2 crew3 folk0 folk1 folk2 folk3 folk4 folk5 nurse chef'.split())
 F=set('vct lvt carpet tile terrazzo concrete polished epoxy marble rubber quarry'.split())
-N=dict(layers=(3,5),timer=(1,1),compare=(2,2),steps=(3,5),cycle=(3,4),ladder=(5,5),calendar=(1,3),bars=(2,4),checklist=(3,6),stat=(1,1),source=(1,1),formula=(3,5),plan=(2,5),doc=(2,5),warning=(2,3),germs=(1,2),extractcut=(1,2),groutcut=(1,2),duct=(1,2),mat=(1,2),balance=(2,2),dilute=(1,2),end=(0,0),room=(0,2))
+N=dict(layers=(3,5),timer=(1,1),compare=(2,2),steps=(3,5),cycle=(3,4),ladder=(5,5),calendar=(1,3),bars=(2,4),checklist=(3,6),stat=(1,1),source=(1,1),formula=(3,5),plan=(2,5),doc=(2,5),warning=(2,3),germs=(1,2),extractcut=(1,2),groutcut=(1,2),duct=(1,2),mat=(1,2),trap=(0,3),balance=(2,2),dilute=(1,2),end=(0,0),room=(0,2))
 I=set('bottle spray bucket mop flatmop scrubber buffer burnish pad vacuum cart cloth microfiber trash dumpster toilet urinal sink faucet soap paper towel restroom desk chair keyboard computer monitor office door window glass building school kitchen stove hood gym medical van plant clipboard checklist inspect contract quote proposal money coin cost phone calendar schedule clock time crew team janitor porter manager owner client tenant germ virus bacteria shield star quality check cross no warn danger glove hand drop water sun heat temp dust dirt residue sticky leaf green bleach vinegar chemical stripper wax finish sds binder box duct vent hepa air light concrete carpet tile grout lvt vct vinyl plank insurance bond blood software sign'.split())
 L=set('concrete adhesive vct lvt core print finish dirt water carpet backing foam tile wood'.split())
 SRC={'APPA','EPA','CDC','OSHA','Carpet and Rug Institute','RFCI','ISSA','Bureau of Labor Statistics','Clark County, Nevada'}
@@ -52,7 +52,7 @@ def check(i):
             if run>3:e.append(p+'4 rooms in a row')
         else:
             run=0
-            if k==pk:e.append(p+'same explainer twice in a row')
+            if k==pk and k!='trap':e.append(p+'same explainer twice in a row')
         pk=k;pos=0;w=nw(say)
         for t in it:
             if len(t.get('text',''))>(30 if k=='source' else 24):e.append(p+'text too long: '+t['text'])
