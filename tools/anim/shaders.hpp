@@ -81,10 +81,10 @@ void main(){
  float wrap=max((dot(N,kd)+.35)/1.35,0.); vec3 L=kc*(nl*s+wrap*wrap*.10*mix(.4,1.,s));
  vec3 amb=irr(N); vec3 c=dif*(L+amb);
  for(int i=0;i<4;i++){ if(pl[i].w<=0.)continue; vec3 d=pl[i].xyz-wp; float r2=dot(d,d); d/=sqrt(r2); float at=pl[i].w/(1.+r2*plc[i].w); c+=dif*plc[i].rgb*at*max(dot(N,d)*.7+.3,0.); vec3 H=normalize(d+V); c+=plc[i].rgb*at*pow(max(dot(N,H),0.),mix(120.,6.,ro))*(1.-ro)*.6; }
- vec3 H=normalize(kd+V); float a2=max(ro*ro,.02);a2*=a2; float nh=max(dot(N,H),0.); float D=a2/(3.1416*pow(nh*nh*(a2-1.)+1.,2.)); float nv=max(dot(N,V),.03); vec3 F=F0+(1.-F0)*pow(1.-max(dot(V,H),0.),5.); c+=kc*s*nl*min(D,30.)*F*.25;
- vec3 Fr=F0+(max(vec3(1.-ro),F0)-F0)*pow(1.-nv,5.); vec3 R=reflect(-V,N); vec3 e=env(R,ro); 
+ vec3 H=normalize(kd+V); float a2=max(ro*ro,.02);a2*=a2; float nh=max(dot(N,H),0.); float D=a2/(3.1416*pow(nh*nh*(a2-1.)+1.,2.)); float nv=max(dot(N,V),.03); vec3 F=F0+(1.-F0)*pow(1.-max(dot(V,H),0.),5.); c+=kc*s*nl*min(D,30.)*F*.25*(uT==8&&(mf&48)!=0?.45:1.);
+ float clo=uT==8?((mf&16)==16?.22:((mf&32)==32?.6:1.)):1.; vec3 Fr=F0+(max(vec3(1.-ro),F0)-F0)*pow(1.-nv,5.); vec3 R=reflect(-V,N); vec3 e=env(R,ro); 
  if(fl&&abs(N.y)>.9&&pass==0){ vec2 suv=gl_FragCoord.xy/res; float lod=mix(5.,.6,gls)+ro*1.; vec2 j=(vec2(ns(wp.xz*14.),ns(wp.xz*14.+9.))-.5)*.010*(1.2-gls); vec3 rc=textureLod(refl,suv+j,lod).rgb; float f=.05+.55*pow(1.-nv,3.); c=mix(c,rc,clamp(gls*(f+.16),0.,.8)); }
- else c+=e*Fr*mix(1.,.45,ro);
+ else c+=e*Fr*mix(1.,.45,ro)*clo;
   c+=pow(max(col.rgb,0.),vec3(2.2))*em;
  if(hasTex==1&&em>0.) c=al*em;
  float dc=max(length(cam-wp)-5.5,0.); c=mix(c,fogc,1.-exp(-dc*fogd));

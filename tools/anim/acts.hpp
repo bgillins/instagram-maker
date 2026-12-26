@@ -2,10 +2,11 @@
 #include "sets.hpp"
 // What the characters do. Each act draws people + tools at the middle of a set and returns the camera focus.
 struct Act{V3 foc{0,1.1f,0};float yaw=0;float size=1;}; // yaw: side the camera should favour
-static const Look CREW[4]={[]{Look l;l.cap=l.badge=true;l.shirt=hex(0x202327);return l;}(),[]{Look l;l.cap=l.badge=true;l.style=1;l.skin=hex(0x9a6644);l.hair=hex(0x1c1310);l.h=.95f;return l;}(),[]{Look l;l.badge=true;l.style=3;l.skin=hex(0x6e4630);l.hair=hex(0x17110e);l.h=1.03f;return l;}(),[]{Look l;l.badge=true;l.style=2;l.skin=hex(0xf0c4a0);l.hair=hex(0x7a4a28);l.h=.94f;return l;}()};
-static const Look FOLK[6]={[]{Look l;l.shirt=hex(0x3f7f86);l.style=1;l.skin=hex(0xf0c4a0);l.hair=hex(0x5b3520);l.h=.95f;l.pant=hex(0x2a2d31);return l;}(),[]{Look l;l.shirt=hex(0xf2f0ea);l.tie=true;l.style=0;l.skin=hex(0xd9a47c);l.hair=hex(0x33241b);l.pant=hex(0x3b4350);return l;}(),[]{Look l;l.shirt=hex(0x7a4e8a);l.style=3;l.skin=hex(0x7b5038);l.hair=hex(0x17110e);l.h=.96f;return l;}(),[]{Look l;l.shirt=hex(0xa9c4d6);l.style=4;l.skin=hex(0xe6b48e);l.hair=hex(0x9a948c);l.stout=true;return l;}(),[]{Look l;l.shirt=hex(0xc9553f);l.style=5;l.skin=hex(0xb87c54);l.hair=hex(0x20160f);l.stout=true;return l;}(),[]{Look l;l.shirt=hex(0xe9b9a0);l.style=2;l.skin=hex(0xc68a62);l.hair=hex(0x20160f);l.h=.94f;return l;}()};
-static const Look NURSE=[]{Look l;l.shirt=hex(0x4aa3a0);l.pant=hex(0x4aa3a0);l.style=2;l.skin=hex(0xd9a47c);l.hair=hex(0x2b1d16);l.h=.96f;l.mask=true;l.glove=true;l.shoe=hex(0xf0f0f0);return l;}();
-static const Look CHEF=[]{Look l;l.shirt=hex(0xf6f4ef);l.style=5;l.skin=hex(0xd9a47c);l.hair=hex(0x2b1d16);l.stout=true;l.pant=hex(0x33363a);return l;}();
+static Look mk(const char*w,float h,bool g=false){Look l;l.who=w;l.h=h;l.glove=g;return l;}
+static const Look CREW[4]={mk("crew0",1.0f),mk("crew1",.95f),mk("crew2",.96f),mk("crew3",1.01f)};
+static const Look FOLK[6]={mk("folk0",1.0f),mk("folk1",.95f),mk("folk2",1.02f),mk("folk3",.96f),mk("folk4",.99f),mk("folk5",.94f)};
+static const Look NURSE=[]{Look l=mk("nurse",.96f,true);l.mask=false;return l;}();
+static const Look CHEF=mk("chef",1.0f);
 inline Look who(const string&w,int sd){if(w=="nurse")return NURSE;if(w=="chef")return CHEF;if(w.rfind("folk",0)==0)return FOLK[(w.size()>4?w[4]-'0':sd)%6];if(w.rfind("crew",0)==0&&w.size()>4)return CREW[(w[4]-'0')%4];return CREW[sd%4];}
 inline V3 loc(const Pose&p,const Look&L,V3 w){return xf(inverse(p.root*S(L.h)),w);}
 inline void grime(Engine&E,M4 M,float w,float h,float prog,int n,V3 c=hex(0x7d6a4e),float a=.55f,float sd=0){for(int i=0;i<n;i++){float x=hsh(i+sd),y=hsh(i+sd+40);float k=1-ss(x*.85f,x*.85f+.12f,prog*1.05f);if(k<.02f)continue;E.ell(M*T((x-.5f)*w,(y-.5f)*h,.002f)*RZ(i*1.3f),V3(.02f+.05f*hsh(i+9),.014f+.035f*hsh(i+5),.0025f),Mat(mix(c,c*1.4f,hsh(i+2)),.9f).A(a*k));}}
