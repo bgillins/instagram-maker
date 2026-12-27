@@ -28,9 +28,9 @@ def main(campaign):
         src = c / "out" / f"{v['id']}{cfg.get('review_suffix', '')}.mp4"
         if not src.exists():
             missing.append(src.name); continue
-        if cfg.get("review_width"):  # lighter copies for the page; out/ keeps the full-size files
+        if cfg.get("review_width"):  # lighter copies for the page (limits: 32 MB a file, 256 MB in all); out/ keeps the full-size files
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", f"scale={cfg['review_width']}:-2",
-                            "-c:v", "libx264", "-crf", "24", "-preset", "medium", "-threads", "2", "-pix_fmt", "yuv420p", "-c:a", "copy",
+                            "-c:v", "libx264", "-crf", "25", "-maxrate", "1050k", "-bufsize", "2100k", "-preset", "medium", "-threads", "2", "-pix_fmt", "yuv420p", "-c:a", "copy",
                             "-movflags", "+faststart", str(dist / f"{v['id']}.mp4")], check=True)
         else:
             shutil.copy(src, dist / f"{v['id']}.mp4")

@@ -38,7 +38,7 @@ review-kit/           template.html + build.py: the reusable client review page
 ### 3. Build and publish the review page
 
 1. Write `campaigns/<campaign>/review.json`. Copy the last one; the fields are `client, client_slug, month (YYYY-MM), title, intro, meta[], accent, contact, videos[{id,title,length,job,audience,tags[],primary,headline,poster_at?}], compliance{doneTitle,done[],todoTitle,todo[]}, copyNote, footer`.
-2. Run `python3 review-kit/build.py campaigns/<campaign>`. This writes `review-dist/` (index.html, review.json, MP4s, posters).
+2. Run `python3 review-kit/build.py campaigns/<campaign>`. Limits: 32 MB a file, 256 MB for the whole page, 64 MB per `publish_files` call (`"review_width": 720` makes copies that fit 12 two-minute videos). This writes `review-dist/` (index.html, review.json, MP4s, posters).
 3. Publish it as an artifact:
    - **New client page:** `publish_files` with every file in `review-dist/`. Then `read_declaration`, then `declare_capabilities` with
      `{"db": {}, "user": {"scopes": ["profile"]}, "comments": {"composer_only": true}}`.
