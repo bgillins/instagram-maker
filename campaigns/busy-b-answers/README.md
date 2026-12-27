@@ -19,7 +19,7 @@
 2. `python3 tools/make.py voice <id> ...`, about 400 to 480 ElevenLabs credits each, cached.
 3. `JOBS=3 python3 tools/make.py render <id> ...`
 
-Nothing on screen is a photo or generated clip. Everything is drawn by the C++ engine in `tools/anim`. Characters and some equipment are 3D models made from generated reference images; other models, materials and room lighting are CC0 from Poly Haven.
+January 2027 is realistic AI footage (Muse Video 2.0) with a drawn end card, marked "Dramatization"; see `muse/january.md`. The finished files are `out/<id>.muse.mp4`. The older `out/<id>.mp4` files are the C++ versions Brandon rejected; don't send them.
 
 ## Owner sign-off before publishing
 
