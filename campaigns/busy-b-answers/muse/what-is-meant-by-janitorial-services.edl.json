@@ -1,0 +1,231 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 3.73,
+   "clip": "1",
+   "speed": 0.882,
+   "from": 4.05
+  },
+  {
+   "at": 7.46,
+   "clip": "1",
+   "speed": 0.94,
+   "from": 7.55
+  },
+  {
+   "at": 11.49,
+   "clip": "1",
+   "speed": 1,
+   "from": 11.55
+  },
+  {
+   "at": 15.53,
+   "clip": "2",
+   "speed": 0.86,
+   "from": 0.09
+  },
+  {
+   "at": 19.31,
+   "clip": "2",
+   "speed": 0.881,
+   "from": 3.55
+  },
+  {
+   "at": 23.09,
+   "clip": "2",
+   "speed": 1,
+   "from": 7.09
+  },
+  {
+   "at": 26.27,
+   "clip": "2",
+   "speed": 1,
+   "from": 10.51
+  },
+  {
+   "at": 29.45,
+   "clip": "3",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 32.76,
+   "clip": "3",
+   "speed": 1,
+   "from": 3.67
+  },
+  {
+   "at": 36.07,
+   "clip": "3",
+   "speed": 0.787,
+   "from": 7.38
+  },
+  {
+   "at": 40.62,
+   "clip": "3",
+   "speed": 1,
+   "from": 11.17
+  },
+  {
+   "at": 45.17,
+   "clip": "4",
+   "speed": 0.987,
+   "from": 0.09
+  },
+  {
+   "at": 48.97,
+   "clip": "4",
+   "speed": 0.855,
+   "from": 4.05
+  },
+  {
+   "at": 52.77,
+   "clip": "4",
+   "speed": 0.912,
+   "from": 7.51
+  },
+  {
+   "at": 56.65,
+   "clip": "4",
+   "speed": 1,
+   "from": 11.26
+  },
+  {
+   "at": 60.53,
+   "clip": "5",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 64.75,
+   "clip": "5",
+   "speed": 0.768,
+   "from": 4.63
+  },
+  {
+   "at": 68.98,
+   "clip": "5",
+   "speed": 0.917,
+   "from": 8.09
+  },
+  {
+   "at": 74.16,
+   "clip": "5",
+   "speed": 1,
+   "from": 13.05
+  },
+  {
+   "at": 79.34,
+   "clip": "6",
+   "speed": 0.922,
+   "from": 0.09
+  },
+  {
+   "at": 83.95,
+   "clip": "6",
+   "speed": 1,
+   "from": 4.55
+  },
+  {
+   "at": 88.55,
+   "clip": "6",
+   "speed": 0.823,
+   "from": 9.38
+  },
+  {
+   "at": 92.5,
+   "clip": "6",
+   "speed": 1,
+   "from": 12.84
+  },
+  {
+   "at": 96.44,
+   "clip": "7",
+   "speed": 0.931,
+   "from": 0.09
+  },
+  {
+   "at": 100.33,
+   "clip": "7b",
+   "speed": 1,
+   "from": 0.9
+  },
+  {
+   "at": 104.22,
+   "clip": "7",
+   "speed": 0.842,
+   "from": 7.55
+  },
+  {
+   "at": 107.88,
+   "clip": "7",
+   "speed": 1,
+   "from": 10.84
+  },
+  {
+   "at": 111.53,
+   "clip": "8",
+   "speed": 0.943,
+   "from": 0.09
+  },
+  {
+   "at": 115.55,
+   "clip": "8",
+   "speed": 0.944,
+   "from": 4.09
+  },
+  {
+   "at": 119.56,
+   "clip": "8",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 4.09
+  }
+ ],
+ "terms": [
+  {
+   "a": 7.96,
+   "b": 15.28,
+   "text": "Routine cleaning, on repeat",
+   "y": 1190
+  },
+  {
+   "a": 29.95,
+   "b": 35.82,
+   "text": "Inside the door: yours",
+   "y": 300
+  },
+  {
+   "a": 36.57,
+   "b": 44.92,
+   "text": "Bureau of Labor Statistics",
+   "y": 300
+  },
+  {
+   "a": 53.27,
+   "b": 60.28,
+   "text": "Project work: priced on its own",
+   "y": 300
+  },
+  {
+   "a": 79.84,
+   "b": 88.3,
+   "text": "Room by room",
+   "y": 1190
+  },
+  {
+   "a": 96.94,
+   "b": 103.97,
+   "text": "Rooms, tasks, how often, supplies",
+   "y": 1190
+  }
+ ]
+}

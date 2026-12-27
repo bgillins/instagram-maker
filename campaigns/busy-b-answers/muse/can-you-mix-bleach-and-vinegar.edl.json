@@ -1,0 +1,285 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 0.973,
+   "from": 0.09
+  },
+  {
+   "at": 3.34,
+   "clip": "1",
+   "speed": 0.847,
+   "from": 3.55
+  },
+  {
+   "at": 6.68,
+   "clip": "1",
+   "speed": 0.873,
+   "from": 6.59
+  },
+  {
+   "at": 10.54,
+   "clip": "1",
+   "speed": 0.753,
+   "from": 10.2
+  },
+  {
+   "at": 14.39,
+   "clip": "2",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 18.08,
+   "clip": "2",
+   "speed": 0.894,
+   "from": 4.09
+  },
+  {
+   "at": 21.76,
+   "clip": "2",
+   "speed": 0.787,
+   "from": 7.59
+  },
+  {
+   "at": 26.04,
+   "clip": "2",
+   "speed": 1,
+   "from": 11.17
+  },
+  {
+   "at": 30.32,
+   "clip": "3",
+   "speed": 0.903,
+   "from": 0.09
+  },
+  {
+   "at": 35.07,
+   "clip": "3",
+   "speed": 0.918,
+   "from": 4.59
+  },
+  {
+   "at": 39.83,
+   "clip": "3",
+   "speed": 0.928,
+   "from": 9.17
+  },
+  {
+   "at": 43.7,
+   "clip": "3",
+   "speed": 1,
+   "from": 12.97
+  },
+  {
+   "at": 47.56,
+   "clip": "4",
+   "speed": 0.9,
+   "from": 0.09
+  },
+  {
+   "at": 52.28,
+   "clip": "4",
+   "speed": 0.936,
+   "from": 4.55
+  },
+  {
+   "at": 56.99,
+   "clip": "4",
+   "speed": 0.903,
+   "from": 9.17
+  },
+  {
+   "at": 61.33,
+   "clip": "4",
+   "speed": 1,
+   "from": 13.3
+  },
+  {
+   "at": 65.66,
+   "clip": "5",
+   "speed": 0.966,
+   "from": 0.09
+  },
+  {
+   "at": 70.36,
+   "clip": "5",
+   "speed": 1,
+   "from": 4.84
+  },
+  {
+   "at": 75.06,
+   "clip": "5",
+   "speed": 0.898,
+   "from": 9.84
+  },
+  {
+   "at": 79.75,
+   "clip": "5",
+   "speed": 0.984,
+   "from": 14.26
+  },
+  {
+   "at": 84.45,
+   "clip": "6",
+   "speed": 0.975,
+   "from": 0.09
+  },
+  {
+   "at": 88.85,
+   "clip": "6",
+   "speed": 0.916,
+   "from": 4.59
+  },
+  {
+   "at": 93.26,
+   "clip": "6",
+   "speed": 0.898,
+   "from": 8.84
+  },
+  {
+   "at": 97.57,
+   "clip": "6",
+   "speed": 1,
+   "from": 12.92
+  },
+  {
+   "at": 101.88,
+   "clip": "7",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 106.12,
+   "clip": "7",
+   "speed": 0.892,
+   "from": 4.59
+  },
+  {
+   "at": 110.37,
+   "clip": "7",
+   "speed": 0.912,
+   "from": 8.59
+  },
+  {
+   "at": 115.03,
+   "clip": "7",
+   "speed": 1,
+   "from": 13.05
+  },
+  {
+   "at": 119.69,
+   "clip": "8",
+   "speed": 0.829,
+   "from": 0.09
+  },
+  {
+   "at": 124.61,
+   "clip": "8",
+   "speed": 0.787,
+   "from": 4.38
+  },
+  {
+   "at": 129.54,
+   "clip": "8",
+   "speed": 1,
+   "from": 8.47
+  },
+  {
+   "at": 133.13,
+   "clip": "8",
+   "speed": 1,
+   "from": 12.3
+  },
+  {
+   "at": 136.73,
+   "clip": "8",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 12.3
+  }
+ ],
+ "terms": [
+  {
+   "a": 0.5,
+   "b": 6.43,
+   "text": "No. Never mix them.",
+   "y": 300
+  },
+  {
+   "a": 7.18,
+   "b": 14.14,
+   "text": "Acid + bleach = chlorine gas",
+   "y": 300
+  },
+  {
+   "a": 30.82,
+   "b": 39.58,
+   "text": "Two problems, two jobs",
+   "y": 300
+  },
+  {
+   "a": 48.06,
+   "b": 56.74,
+   "text": "CDC: bleach goes with nothing else",
+   "y": 1190
+  },
+  {
+   "a": 57.49,
+   "b": 65.41,
+   "text": "Some bowl cleaners are acids too",
+   "y": 1190
+  },
+  {
+   "a": 66.16,
+   "b": 74.81,
+   "text": "Rinse buckets. Label bottles.",
+   "y": 300
+  },
+  {
+   "a": 75.56,
+   "b": 84.2,
+   "text": "First: the ring. Then rinse.",
+   "y": 300
+  },
+  {
+   "a": 84.95,
+   "b": 93.01,
+   "text": "CDC: 5 tbsp bleach per gallon of water",
+   "y": 300
+  },
+  {
+   "a": 93.76,
+   "b": 101.63,
+   "text": "One product. Follow its label.",
+   "y": 1190
+  },
+  {
+   "a": 102.38,
+   "b": 110.12,
+   "text": "Sharp smell? Get out.",
+   "y": 1190
+  },
+  {
+   "a": 110.87,
+   "b": 119.44,
+   "text": "Poison Control: 1-800-222-1222",
+   "y": 1190
+  },
+  {
+   "a": 120.19,
+   "b": 129.29,
+   "text": "One product at a time",
+   "y": 300
+  },
+  {
+   "a": 130.04,
+   "b": 136.48,
+   "text": "Separate shelves",
+   "y": 1190
+  }
+ ]
+}

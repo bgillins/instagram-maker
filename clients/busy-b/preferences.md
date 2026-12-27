@@ -1,5 +1,9 @@
 # Busy B: what they approved, rejected and asked for (newest first)
 
+## 2026-12-27: Muse look approved by Brandon (Bowtie Effect)
+
+- After the two-minute test of "What is dwell time?" in Muse Video 2.0: "Make the other 11". Realistic AI footage is now the look for Busy B Answers. Rule: Muse footage, drawn end card, "Dramatization" label, the same crew faces every time.
+
 ## 2026-12-27: January look rejected by Brandon (Bowtie Effect)
 
 - "okay these look horrible ... use blender and improve these please". The C++ look is out. Don't render or send more of it.

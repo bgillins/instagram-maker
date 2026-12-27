@@ -1,0 +1,285 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 0.967,
+   "from": 0.09
+  },
+  {
+   "at": 3.92,
+   "clip": "1",
+   "speed": 0.831,
+   "from": 4.09
+  },
+  {
+   "at": 7.83,
+   "clip": "1",
+   "speed": 0.829,
+   "from": 7.55
+  },
+  {
+   "at": 12.05,
+   "clip": "1",
+   "speed": 1,
+   "from": 11.26
+  },
+  {
+   "at": 16.27,
+   "clip": "2",
+   "speed": 0.894,
+   "from": 0.09
+  },
+  {
+   "at": 20.51,
+   "clip": "2",
+   "speed": 0.894,
+   "from": 4.09
+  },
+  {
+   "at": 24.75,
+   "clip": "2",
+   "speed": 0.956,
+   "from": 8.09
+  },
+  {
+   "at": 28.15,
+   "clip": "2",
+   "speed": 1,
+   "from": 11.55
+  },
+  {
+   "at": 31.55,
+   "clip": "3",
+   "speed": 0.911,
+   "from": 0.09
+  },
+  {
+   "at": 36.26,
+   "clip": "3",
+   "speed": 0.972,
+   "from": 4.59
+  },
+  {
+   "at": 40.97,
+   "clip": "3",
+   "speed": 0.968,
+   "from": 9.38
+  },
+  {
+   "at": 45.66,
+   "clip": "3",
+   "speed": 1,
+   "from": 14.13
+  },
+  {
+   "at": 50.35,
+   "clip": "4",
+   "speed": 0.991,
+   "from": 0.09
+  },
+  {
+   "at": 54.68,
+   "clip": "4",
+   "speed": 0.875,
+   "from": 4.59
+  },
+  {
+   "at": 59.01,
+   "clip": "4",
+   "speed": 0.883,
+   "from": 8.59
+  },
+  {
+   "at": 63.3,
+   "clip": "4",
+   "speed": 1,
+   "from": 12.59
+  },
+  {
+   "at": 67.59,
+   "clip": "5",
+   "speed": 0.867,
+   "from": 0.09
+  },
+  {
+   "at": 72.16,
+   "clip": "5",
+   "speed": 0.939,
+   "from": 4.26
+  },
+  {
+   "at": 76.73,
+   "clip": "5",
+   "speed": 0.961,
+   "from": 8.76
+  },
+  {
+   "at": 80.54,
+   "clip": "5",
+   "speed": 1,
+   "from": 12.63
+  },
+  {
+   "at": 84.34,
+   "clip": "6",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 88.56,
+   "clip": "6",
+   "speed": 0.818,
+   "from": 4.59
+  },
+  {
+   "at": 92.79,
+   "clip": "6",
+   "speed": 0.972,
+   "from": 8.26
+  },
+  {
+   "at": 97.03,
+   "clip": "6",
+   "speed": 1,
+   "from": 12.59
+  },
+  {
+   "at": 101.27,
+   "clip": "7",
+   "speed": 0.927,
+   "from": 0.09
+  },
+  {
+   "at": 105.9,
+   "clip": "7",
+   "speed": 0.874,
+   "from": 4.59
+  },
+  {
+   "at": 110.52,
+   "clip": "7",
+   "speed": 1,
+   "from": 8.84
+  },
+  {
+   "at": 115.03,
+   "clip": "7",
+   "speed": 1,
+   "from": 13.92
+  },
+  {
+   "at": 119.53,
+   "clip": "8",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 123.18,
+   "clip": "8",
+   "speed": 0.764,
+   "from": 4.59
+  },
+  {
+   "at": 126.83,
+   "clip": "8",
+   "speed": 0.957,
+   "from": 7.59
+  },
+  {
+   "at": 131.44,
+   "clip": "8",
+   "speed": 1,
+   "from": 12.21
+  },
+  {
+   "at": 136.05,
+   "clip": "9",
+   "speed": 0.924,
+   "from": 0.09
+  },
+  {
+   "at": 139.88,
+   "clip": "9",
+   "speed": 1,
+   "from": 3.84
+  },
+  {
+   "at": 143.72,
+   "clip": "9",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 3.84
+  }
+ ],
+ "terms": [
+  {
+   "a": 8.33,
+   "b": 16.02,
+   "text": "VCT: the speckled square tile",
+   "y": 300
+  },
+  {
+   "a": 32.05,
+   "b": 40.72,
+   "text": "Four different floors",
+   "y": 300
+  },
+  {
+   "a": 41.47,
+   "b": 50.1,
+   "text": "VCT: yes",
+   "y": 300
+  },
+  {
+   "a": 50.85,
+   "b": 58.76,
+   "text": "A layer you're allowed to ruin",
+   "y": 300
+  },
+  {
+   "a": 59.51,
+   "b": 67.34,
+   "text": "LVT: check first, usually no polish",
+   "y": 300
+  },
+  {
+   "a": 68.09,
+   "b": 76.48,
+   "text": "Glazed tile: no",
+   "y": 300
+  },
+  {
+   "a": 77.23,
+   "b": 84.09,
+   "text": "One to coat. Three to clean.",
+   "y": 300
+  },
+  {
+   "a": 93.29,
+   "b": 101.02,
+   "text": "No upkeep? No wax.",
+   "y": 300
+  },
+  {
+   "a": 101.77,
+   "b": 110.27,
+   "text": "Never wax over dirt",
+   "y": 300
+  },
+  {
+   "a": 111.02,
+   "b": 119.28,
+   "text": "Shiny isn't the same as clean",
+   "y": 300
+  },
+  {
+   "a": 120.03,
+   "b": 126.58,
+   "text": "Name it. Find the care sheet.",
+   "y": 300
+  }
+ ]
+}

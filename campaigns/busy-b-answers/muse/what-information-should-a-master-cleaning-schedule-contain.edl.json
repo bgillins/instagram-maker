@@ -1,0 +1,261 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 0.94,
+   "from": 0.09
+  },
+  {
+   "at": 3.81,
+   "clip": "1",
+   "speed": 0.953,
+   "from": 3.88
+  },
+  {
+   "at": 7.61,
+   "clip": "1",
+   "speed": 0.848,
+   "from": 7.71
+  },
+  {
+   "at": 11.3,
+   "clip": "1",
+   "speed": 1,
+   "from": 11.05
+  },
+  {
+   "at": 14.99,
+   "clip": "2",
+   "speed": 0.997,
+   "from": 0.09
+  },
+  {
+   "at": 18.75,
+   "clip": "2",
+   "speed": 0.877,
+   "from": 4.05
+  },
+  {
+   "at": 22.5,
+   "clip": "2",
+   "speed": 0.992,
+   "from": 7.55
+  },
+  {
+   "at": 26.32,
+   "clip": "2",
+   "speed": 1,
+   "from": 11.55
+  },
+  {
+   "at": 30.14,
+   "clip": "3",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 33.74,
+   "clip": "3",
+   "speed": 0.939,
+   "from": 3.92
+  },
+  {
+   "at": 37.34,
+   "clip": "3",
+   "speed": 0.832,
+   "from": 7.51
+  },
+  {
+   "at": 41.69,
+   "clip": "3",
+   "speed": 1,
+   "from": 11.34
+  },
+  {
+   "at": 46.04,
+   "clip": "4",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 50.5,
+   "clip": "4",
+   "speed": 0.85,
+   "from": 5.05
+  },
+  {
+   "at": 54.96,
+   "clip": "4",
+   "speed": 0.923,
+   "from": 9.05
+  },
+  {
+   "at": 60.28,
+   "clip": "4",
+   "speed": 1,
+   "from": 14.17
+  },
+  {
+   "at": 65.59,
+   "clip": "5",
+   "speed": 0.892,
+   "from": 0.09
+  },
+  {
+   "at": 70.4,
+   "clip": "5",
+   "speed": 0.869,
+   "from": 4.59
+  },
+  {
+   "at": 75.2,
+   "clip": "5b",
+   "speed": 1,
+   "from": 0.3
+  },
+  {
+   "at": 79.1,
+   "clip": "5b",
+   "speed": 0.948,
+   "from": 5.2
+  },
+  {
+   "at": 83.0,
+   "clip": "6",
+   "speed": 0.977,
+   "from": 0.09
+  },
+  {
+   "at": 86.88,
+   "clip": "6",
+   "speed": 0.935,
+   "from": 4.09
+  },
+  {
+   "at": 90.75,
+   "clip": "6",
+   "speed": 0.869,
+   "from": 7.92
+  },
+  {
+   "at": 95.4,
+   "clip": "6",
+   "speed": 1,
+   "from": 12.17
+  },
+  {
+   "at": 100.05,
+   "clip": "7",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 104.11,
+   "clip": "7",
+   "speed": 0.8,
+   "from": 4.59
+  },
+  {
+   "at": 108.17,
+   "clip": "7",
+   "speed": 0.951,
+   "from": 8.05
+  },
+  {
+   "at": 112.28,
+   "clip": "7",
+   "speed": 1,
+   "from": 12.17
+  },
+  {
+   "at": 116.39,
+   "clip": "8",
+   "speed": 0.962,
+   "from": 0.09
+  },
+  {
+   "at": 119.81,
+   "clip": "8",
+   "speed": 0.889,
+   "from": 3.59
+  },
+  {
+   "at": 123.23,
+   "clip": "8",
+   "speed": 0.969,
+   "from": 6.84
+  },
+  {
+   "at": 127.36,
+   "clip": "8",
+   "speed": 0.927,
+   "from": 11.05
+  },
+  {
+   "at": 131.49,
+   "clip": "8",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 11.05
+  }
+ ],
+ "terms": [
+  {
+   "a": 8.11,
+   "b": 14.74,
+   "text": "What, how often, who, how, product, check",
+   "y": 300
+  },
+  {
+   "a": 37.84,
+   "b": 45.79,
+   "text": "Not \"clean mixer.\" An instruction.",
+   "y": 300
+  },
+  {
+   "a": 55.46,
+   "b": 65.34,
+   "text": "Daily. Weekly. Monthly.",
+   "y": 300
+  },
+  {
+   "a": 66.09,
+   "b": 74.95,
+   "text": "Put a name on it",
+   "y": 1190
+  },
+  {
+   "a": 75.7,
+   "b": 82.75,
+   "text": "Name and mix, measured",
+   "y": 300
+  },
+  {
+   "a": 83.5,
+   "b": 90.5,
+   "text": "How long it stays wet",
+   "y": 1190
+  },
+  {
+   "a": 91.25,
+   "b": 99.8,
+   "text": "OSHA: keep safety sheets close",
+   "y": 1190
+  },
+  {
+   "a": 100.55,
+   "b": 107.92,
+   "text": "A second person checks",
+   "y": 300
+  },
+  {
+   "a": 108.67,
+   "b": 116.14,
+   "text": "One finished line",
+   "y": 300
+  }
+ ]
+}

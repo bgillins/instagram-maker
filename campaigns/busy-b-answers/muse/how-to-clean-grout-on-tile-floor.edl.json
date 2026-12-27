@@ -1,0 +1,273 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 0.864,
+   "from": 0.09
+  },
+  {
+   "at": 3.81,
+   "clip": "1",
+   "speed": 0.866,
+   "from": 3.59
+  },
+  {
+   "at": 7.61,
+   "clip": "1",
+   "speed": 1,
+   "from": 7.09
+  },
+  {
+   "at": 11.13,
+   "clip": "1",
+   "speed": 1,
+   "from": 10.88
+  },
+  {
+   "at": 14.66,
+   "clip": "2",
+   "speed": 0.905,
+   "from": 0.09
+  },
+  {
+   "at": 18.85,
+   "clip": "2",
+   "speed": 0.902,
+   "from": 4.09
+  },
+  {
+   "at": 23.05,
+   "clip": "2",
+   "speed": 0.886,
+   "from": 8.09
+  },
+  {
+   "at": 27.0,
+   "clip": "2",
+   "speed": 1,
+   "from": 11.8
+  },
+  {
+   "at": 30.94,
+   "clip": "3",
+   "speed": 0.825,
+   "from": 0.09
+  },
+  {
+   "at": 36.09,
+   "clip": "3",
+   "speed": 0.833,
+   "from": 4.55
+  },
+  {
+   "at": 41.24,
+   "clip": "3",
+   "speed": 1,
+   "from": 9.05
+  },
+  {
+   "at": 45.42,
+   "clip": "3",
+   "speed": 1,
+   "from": 13.88
+  },
+  {
+   "at": 49.61,
+   "clip": "4",
+   "speed": 0.913,
+   "from": 0.09
+  },
+  {
+   "at": 54.31,
+   "clip": "4",
+   "speed": 0.858,
+   "from": 4.59
+  },
+  {
+   "at": 59.02,
+   "clip": "4",
+   "speed": 1,
+   "from": 8.84
+  },
+  {
+   "at": 63.0,
+   "clip": "4",
+   "speed": 1,
+   "from": 13.3
+  },
+  {
+   "at": 66.98,
+   "clip": "5",
+   "speed": 0.839,
+   "from": 0.09
+  },
+  {
+   "at": 70.9,
+   "clip": "5",
+   "speed": 0.811,
+   "from": 3.59
+  },
+  {
+   "at": 74.81,
+   "clip": "5",
+   "speed": 1,
+   "from": 6.97
+  },
+  {
+   "at": 77.89,
+   "clip": "5",
+   "speed": 1,
+   "from": 10.51
+  },
+  {
+   "at": 80.97,
+   "clip": "6",
+   "speed": 0.983,
+   "from": 0.09
+  },
+  {
+   "at": 85.59,
+   "clip": "6",
+   "speed": 0.839,
+   "from": 4.84
+  },
+  {
+   "at": 90.2,
+   "clip": "6",
+   "speed": 1,
+   "from": 8.92
+  },
+  {
+   "at": 94.78,
+   "clip": "6",
+   "speed": 1,
+   "from": 13.88
+  },
+  {
+   "at": 99.37,
+   "clip": "7",
+   "speed": 0.853,
+   "from": 0.09
+  },
+  {
+   "at": 104.4,
+   "clip": "7",
+   "speed": 0.763,
+   "from": 4.59
+  },
+  {
+   "at": 109.42,
+   "clip": "7",
+   "speed": 1,
+   "from": 8.63
+  },
+  {
+   "at": 113.01,
+   "clip": "7",
+   "speed": 1,
+   "from": 13.59
+  },
+  {
+   "at": 116.59,
+   "clip": "8",
+   "speed": 0.929,
+   "from": 0.09
+  },
+  {
+   "at": 120.4,
+   "clip": "8",
+   "speed": 0.911,
+   "from": 3.84
+  },
+  {
+   "at": 124.2,
+   "clip": "8",
+   "speed": 0.899,
+   "from": 7.51
+  },
+  {
+   "at": 127.76,
+   "clip": "8",
+   "speed": 1,
+   "from": 10.92
+  },
+  {
+   "at": 131.31,
+   "clip": "8",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 10.92
+  }
+ ],
+ "terms": [
+  {
+   "a": 15.16,
+   "b": 22.8,
+   "text": "Grout is a low, rough valley",
+   "y": 300
+  },
+  {
+   "a": 31.44,
+   "b": 40.99,
+   "text": "Time. Action. Chemical. Temperature.",
+   "y": 1190
+  },
+  {
+   "a": 41.74,
+   "b": 49.36,
+   "text": "Test one corner first",
+   "y": 1190
+  },
+  {
+   "a": 50.11,
+   "b": 58.77,
+   "text": "Sweep. Soak. Scrub.",
+   "y": 300
+  },
+  {
+   "a": 59.52,
+   "b": 66.73,
+   "text": "No wire brush",
+   "y": 300
+  },
+  {
+   "a": 67.48,
+   "b": 74.56,
+   "text": "Get the dirty water out",
+   "y": 300
+  },
+  {
+   "a": 81.47,
+   "b": 89.95,
+   "text": "Never mix products",
+   "y": 1190
+  },
+  {
+   "a": 90.7,
+   "b": 99.12,
+   "text": "Acids can eat grout and marble",
+   "y": 300
+  },
+  {
+   "a": 99.87,
+   "b": 109.17,
+   "text": "Sealer buys you time",
+   "y": 300
+  },
+  {
+   "a": 117.09,
+   "b": 123.95,
+   "text": "Own mop. Fresh water. Quick brush.",
+   "y": 300
+  },
+  {
+   "a": 124.7,
+   "b": 131.06,
+   "text": "Behind the door: your real color",
+   "y": 1190
+  }
+ ]
+}

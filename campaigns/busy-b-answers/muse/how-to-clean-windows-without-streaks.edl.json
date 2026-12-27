@@ -1,0 +1,267 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 0.969,
+   "from": 0.09
+  },
+  {
+   "at": 3.91,
+   "clip": "1",
+   "speed": 0.98,
+   "from": 4.09
+  },
+  {
+   "at": 7.82,
+   "clip": "1",
+   "speed": 0.898,
+   "from": 8.13
+  },
+  {
+   "at": 12.04,
+   "clip": "1",
+   "speed": 1,
+   "from": 12.13
+  },
+  {
+   "at": 16.26,
+   "clip": "2",
+   "speed": 0.962,
+   "from": 0.09
+  },
+  {
+   "at": 20.2,
+   "clip": "2",
+   "speed": 0.972,
+   "from": 4.09
+  },
+  {
+   "at": 24.14,
+   "clip": "2",
+   "speed": 0.973,
+   "from": 8.13
+  },
+  {
+   "at": 28.17,
+   "clip": "2",
+   "speed": 0.897,
+   "from": 12.26
+  },
+  {
+   "at": 32.21,
+   "clip": "3",
+   "speed": 0.962,
+   "from": 0.09
+  },
+  {
+   "at": 36.15,
+   "clip": "3",
+   "speed": 1,
+   "from": 4.09
+  },
+  {
+   "at": 40.1,
+   "clip": "3",
+   "speed": 0.825,
+   "from": 8.38
+  },
+  {
+   "at": 43.88,
+   "clip": "3b",
+   "speed": 0.927,
+   "from": 0.1
+  },
+  {
+   "at": 47.66,
+   "clip": "4",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 51.81,
+   "clip": "4",
+   "speed": 0.781,
+   "from": 4.59
+  },
+  {
+   "at": 55.97,
+   "clip": "4",
+   "speed": 0.891,
+   "from": 8.05
+  },
+  {
+   "at": 59.47,
+   "clip": "4",
+   "speed": 1,
+   "from": 11.38
+  },
+  {
+   "at": 62.97,
+   "clip": "5",
+   "speed": 0.955,
+   "from": 0.09
+  },
+  {
+   "at": 66.76,
+   "clip": "5",
+   "speed": 0.855,
+   "from": 3.92
+  },
+  {
+   "at": 70.56,
+   "clip": "5",
+   "speed": 0.949,
+   "from": 7.38
+  },
+  {
+   "at": 74.65,
+   "clip": "5",
+   "speed": 1,
+   "from": 11.47
+  },
+  {
+   "at": 78.75,
+   "clip": "6",
+   "speed": 0.952,
+   "from": 0.09
+  },
+  {
+   "at": 82.69,
+   "clip": "6",
+   "speed": 1,
+   "from": 4.05
+  },
+  {
+   "at": 86.63,
+   "clip": "6",
+   "speed": 0.815,
+   "from": 8.3
+  },
+  {
+   "at": 90.31,
+   "clip": "6",
+   "speed": 1,
+   "from": 11.51
+  },
+  {
+   "at": 93.99,
+   "clip": "7",
+   "speed": 0.949,
+   "from": 0.09
+  },
+  {
+   "at": 97.94,
+   "clip": "7",
+   "speed": 0.957,
+   "from": 4.05
+  },
+  {
+   "at": 101.9,
+   "clip": "7",
+   "speed": 0.854,
+   "from": 8.05
+  },
+  {
+   "at": 105.94,
+   "clip": "7",
+   "speed": 1,
+   "from": 11.71
+  },
+  {
+   "at": 109.97,
+   "clip": "8",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 115.01,
+   "clip": "8",
+   "speed": 0.875,
+   "from": 5.97
+  },
+  {
+   "at": 120.05,
+   "clip": "8",
+   "speed": 1,
+   "from": 10.59
+  },
+  {
+   "at": 125.38,
+   "clip": "8",
+   "speed": 0.791,
+   "from": 16.67
+  },
+  {
+   "at": 130.71,
+   "clip": "8",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 16.67
+  }
+ ],
+ "terms": [
+  {
+   "a": 8.32,
+   "b": 16.01,
+   "text": "Scrub. Squeegee. Dry the edges.",
+   "y": 300
+  },
+  {
+   "a": 32.71,
+   "b": 39.85,
+   "text": "Hot glass + dirty towel",
+   "y": 1190
+  },
+  {
+   "a": 48.16,
+   "b": 55.72,
+   "text": "Early. Shady. Less soap.",
+   "y": 300
+  },
+  {
+   "a": 56.47,
+   "b": 62.72,
+   "text": "Too much soap leaves residue",
+   "y": 300
+  },
+  {
+   "a": 63.47,
+   "b": 70.31,
+   "text": "Measure it",
+   "y": 300
+  },
+  {
+   "a": 79.25,
+   "b": 86.38,
+   "text": "Wipe the blade. Overlap.",
+   "y": 300
+  },
+  {
+   "a": 87.13,
+   "b": 93.74,
+   "text": "Edges only",
+   "y": 300
+  },
+  {
+   "a": 94.49,
+   "b": 101.65,
+   "text": "Hard water spots",
+   "y": 1190
+  },
+  {
+   "a": 102.4,
+   "b": 109.72,
+   "text": "Moves = streak. Stays = mineral.",
+   "y": 300
+  },
+  {
+   "a": 120.55,
+   "b": 130.46,
+   "text": "Cool. Measured. Clean blade. Dry edges.",
+   "y": 1190
+  }
+ ]
+}

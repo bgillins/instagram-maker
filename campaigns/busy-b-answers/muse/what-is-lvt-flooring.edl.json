@@ -1,0 +1,279 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 2.6,
+   "clip": "1",
+   "speed": 1,
+   "from": 3.09
+  },
+  {
+   "at": 5.21,
+   "clip": "1",
+   "speed": 0.762,
+   "from": 6.09
+  },
+  {
+   "at": 9.53,
+   "clip": "1",
+   "speed": 0.994,
+   "from": 9.59
+  },
+  {
+   "at": 13.84,
+   "clip": "2",
+   "speed": 0.97,
+   "from": 0.09
+  },
+  {
+   "at": 18.52,
+   "clip": "2",
+   "speed": 1,
+   "from": 4.84
+  },
+  {
+   "at": 23.2,
+   "clip": "2",
+   "speed": 0.982,
+   "from": 9.84
+  },
+  {
+   "at": 27.74,
+   "clip": "2",
+   "speed": 0.963,
+   "from": 14.51
+  },
+  {
+   "at": 32.28,
+   "clip": "3",
+   "speed": 0.952,
+   "from": 0.09
+  },
+  {
+   "at": 36.22,
+   "clip": "3",
+   "speed": 0.972,
+   "from": 4.05
+  },
+  {
+   "at": 40.16,
+   "clip": "3",
+   "speed": 0.929,
+   "from": 8.09
+  },
+  {
+   "at": 43.97,
+   "clip": "3",
+   "speed": 1,
+   "from": 11.84
+  },
+  {
+   "at": 47.78,
+   "clip": "4",
+   "speed": 0.954,
+   "from": 0.09
+  },
+  {
+   "at": 51.71,
+   "clip": "4",
+   "speed": 0.964,
+   "from": 4.05
+  },
+  {
+   "at": 55.64,
+   "clip": "4",
+   "speed": 0.871,
+   "from": 8.05
+  },
+  {
+   "at": 60.37,
+   "clip": "4",
+   "speed": 1,
+   "from": 12.38
+  },
+  {
+   "at": 65.1,
+   "clip": "5",
+   "speed": 0.977,
+   "from": 0.09
+  },
+  {
+   "at": 68.94,
+   "clip": "5",
+   "speed": 1,
+   "from": 4.05
+  },
+  {
+   "at": 72.78,
+   "clip": "5",
+   "speed": 0.755,
+   "from": 8.47
+  },
+  {
+   "at": 77.52,
+   "clip": "5",
+   "speed": 1,
+   "from": 12.26
+  },
+  {
+   "at": 82.26,
+   "clip": "6",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 87.52,
+   "clip": "6",
+   "speed": 0.911,
+   "from": 5.59
+  },
+  {
+   "at": 92.78,
+   "clip": "6",
+   "speed": 0.964,
+   "from": 10.59
+  },
+  {
+   "at": 98.09,
+   "clip": "6",
+   "speed": 1,
+   "from": 15.92
+  },
+  {
+   "at": 103.4,
+   "clip": "7",
+   "speed": 0.841,
+   "from": 0.09
+  },
+  {
+   "at": 107.86,
+   "clip": "7b",
+   "speed": 1,
+   "from": 0.2
+  },
+  {
+   "at": 112.32,
+   "clip": "7",
+   "speed": 0.954,
+   "from": 8.88
+  },
+  {
+   "at": 117.12,
+   "clip": "7",
+   "speed": 1,
+   "from": 13.67
+  },
+  {
+   "at": 121.91,
+   "clip": "8",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 124.56,
+   "clip": "8",
+   "speed": 0.876,
+   "from": 3.05
+  },
+  {
+   "at": 127.22,
+   "clip": "8",
+   "speed": 0.935,
+   "from": 5.59
+  },
+  {
+   "at": 130.92,
+   "clip": "8",
+   "speed": 0.975,
+   "from": 9.26
+  },
+  {
+   "at": 134.63,
+   "clip": "8",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 9.26
+  }
+ ],
+ "terms": [
+  {
+   "a": 5.71,
+   "b": 13.59,
+   "text": "Luxury vinyl tile: layers of vinyl",
+   "y": 300
+  },
+  {
+   "a": 23.7,
+   "b": 32.03,
+   "text": "Same knot, twice",
+   "y": 1190
+  },
+  {
+   "a": 32.78,
+   "b": 39.91,
+   "text": "Core. Picture. Clear wear layer.",
+   "y": 300
+  },
+  {
+   "a": 40.66,
+   "b": 47.53,
+   "text": "The wear layer takes the abuse",
+   "y": 300
+  },
+  {
+   "a": 48.28,
+   "b": 55.39,
+   "text": "Never sand it",
+   "y": 300
+  },
+  {
+   "a": 65.6,
+   "b": 72.53,
+   "text": "Handles traffic. Swap one piece.",
+   "y": 300
+  },
+  {
+   "a": 73.28,
+   "b": 82.01,
+   "text": "LVT = tiles. LVP = planks.",
+   "y": 300
+  },
+  {
+   "a": 82.76,
+   "b": 92.53,
+   "text": "RFCI: polish not required",
+   "y": 300
+  },
+  {
+   "a": 93.28,
+   "b": 103.15,
+   "text": "Dust mop first. Then damp mop.",
+   "y": 300
+  },
+  {
+   "a": 103.9,
+   "b": 112.07,
+   "text": "A good mat stops grit",
+   "y": 300
+  },
+  {
+   "a": 112.82,
+   "b": 121.66,
+   "text": "Repeat? Dull tap? Warm?",
+   "y": 1190
+  },
+  {
+   "a": 122.41,
+   "b": 126.97,
+   "text": "Maker, product line, care sheet",
+   "y": 1190
+  }
+ ]
+}

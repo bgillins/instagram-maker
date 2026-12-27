@@ -45,7 +45,9 @@ def main():
     import shutil;(R/'build/fonts').mkdir(exist_ok=True);shutil.copy(A/'Rubik-800.ttf',R/'build/fonts')
     label();card();ass();S=E['shots'];FR=E.get('fps',24);inp=[];fc=[];t=0
     for n,s in enumerate(S):
-        e=S[n+1]['at'] if n+1<len(S) else D;fr=round(e*FR)-round(s['at']*FR);sp_=s.get('speed',1);inp+=['-ss',str(s['from']),'-t',str(fr/FR*sp_+.3),'-i',str(C/f"{s['clip']}.mp4")]
+        e=S[n+1]['at'] if n+1<len(S) else D;fr=round(e*FR)-round(s['at']*FR);sp_=s.get('speed',1)
+        if s.get('blur'): sp_=min(sp_,(float(sp.check_output(['ffprobe','-v','error','-show_entries','stream=duration','-select_streams','v','-of','csv=p=0',str(C/f"{s['clip']}.mp4")]))-s['from']-.15)*FR/fr)   # the end card must outlast the voice
+        inp+=['-ss',str(s['from']),'-t',str(fr/FR*sp_+.3),'-i',str(C/f"{s['clip']}.mp4")]
         z=s.get('zoom',1);x=s.get('x',.5);y=s.get('y',.5);bl=',gblur=sigma=14' if s.get('blur') else ''
         fc.append(f"[{n}:v]setpts=(PTS-STARTPTS)/{sp_},fps={FR},scale={round(W*z/2)*2}:{round(H*z/2)*2}:flags=lanczos:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-ow)*{x}:(ih-oh)*{y},unsharp=5:5:0.45{bl},tpad=stop_mode=clone:stop_duration=1,trim=end_frame={fr},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[s{n}]")
     N=len(S);T=V['scenes'][-1]['t0'];inp+=['-loop','1','-framerate',str(FR),'-i',str(C/'label.png'),'-loop','1','-framerate',str(FR),'-i',str(C/'card.png'),'-i',str(R/'build'/f'{i}.wav'),'-stream_loop','-1','-i',str(MUS)]

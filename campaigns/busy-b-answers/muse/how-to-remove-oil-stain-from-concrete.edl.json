@@ -1,0 +1,255 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 3.66,
+   "clip": "1",
+   "speed": 1,
+   "from": 4.09
+  },
+  {
+   "at": 7.32,
+   "clip": "1",
+   "speed": 0.764,
+   "from": 8.38
+  },
+  {
+   "at": 11.85,
+   "clip": "1",
+   "speed": 1,
+   "from": 12.05
+  },
+  {
+   "at": 16.38,
+   "clip": "2",
+   "speed": 0.934,
+   "from": 0.09
+  },
+  {
+   "at": 20.48,
+   "clip": "2",
+   "speed": 0.903,
+   "from": 4.13
+  },
+  {
+   "at": 24.59,
+   "clip": "2b",
+   "speed": 1,
+   "from": 0.4
+  },
+  {
+   "at": 28.11,
+   "clip": "2",
+   "speed": 1,
+   "from": 11.8
+  },
+  {
+   "at": 31.63,
+   "clip": "3",
+   "speed": 0.929,
+   "from": 0.09
+  },
+  {
+   "at": 36.25,
+   "clip": "3",
+   "speed": 0.989,
+   "from": 4.59
+  },
+  {
+   "at": 40.88,
+   "clip": "3",
+   "speed": 0.885,
+   "from": 9.38
+  },
+  {
+   "at": 44.97,
+   "clip": "3",
+   "speed": 1,
+   "from": 13.21
+  },
+  {
+   "at": 49.05,
+   "clip": "4",
+   "speed": 0.863,
+   "from": 0.09
+  },
+  {
+   "at": 53.49,
+   "clip": "4",
+   "speed": 0.836,
+   "from": 4.13
+  },
+  {
+   "at": 57.93,
+   "clip": "4",
+   "speed": 1,
+   "from": 8.05
+  },
+  {
+   "at": 61.44,
+   "clip": "4",
+   "speed": 1,
+   "from": 12.05
+  },
+  {
+   "at": 64.94,
+   "clip": "5",
+   "speed": 0.927,
+   "from": 0.09
+  },
+  {
+   "at": 69.57,
+   "clip": "5",
+   "speed": 0.955,
+   "from": 4.59
+  },
+  {
+   "at": 74.19,
+   "clip": "5",
+   "speed": 0.914,
+   "from": 9.21
+  },
+  {
+   "at": 78.71,
+   "clip": "5",
+   "speed": 1,
+   "from": 13.55
+  },
+  {
+   "at": 83.23,
+   "clip": "6b",
+   "speed": 1,
+   "from": 0.1
+  },
+  {
+   "at": 86.71,
+   "clip": "6b",
+   "speed": 1,
+   "from": 4.2
+  },
+  {
+   "at": 90.19,
+   "clip": "6",
+   "speed": 0.899,
+   "from": 7.09
+  },
+  {
+   "at": 93.06,
+   "clip": "6",
+   "speed": 1,
+   "from": 9.88
+  },
+  {
+   "at": 95.93,
+   "clip": "7",
+   "speed": 0.956,
+   "from": 0.09
+  },
+  {
+   "at": 99.33,
+   "clip": "7",
+   "speed": 0.818,
+   "from": 3.55
+  },
+  {
+   "at": 102.74,
+   "clip": "7",
+   "speed": 1,
+   "from": 6.55
+  },
+  {
+   "at": 105.69,
+   "clip": "7",
+   "speed": 0.975,
+   "from": 10.01
+  },
+  {
+   "at": 108.64,
+   "clip": "8",
+   "speed": 0.93,
+   "from": 0.09
+  },
+  {
+   "at": 112.76,
+   "clip": "8",
+   "speed": 0.92,
+   "from": 4.13
+  },
+  {
+   "at": 116.88,
+   "clip": "8",
+   "speed": 0.815,
+   "from": 8.13
+  },
+  {
+   "at": 120.77,
+   "clip": "8",
+   "speed": 1,
+   "from": 11.51
+  },
+  {
+   "at": 124.67,
+   "clip": "8",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 11.51
+  }
+ ],
+ "terms": [
+  {
+   "a": 7.82,
+   "b": 16.12,
+   "text": "Soak up. Degrease. Scrub. Pick up.",
+   "y": 300
+  },
+  {
+   "a": 32.13,
+   "b": 40.63,
+   "text": "Full of tiny holes",
+   "y": 300
+  },
+  {
+   "a": 41.38,
+   "b": 48.8,
+   "text": "Plain clay litter",
+   "y": 300
+  },
+  {
+   "a": 49.55,
+   "b": 57.68,
+   "text": "Outside edge toward the middle",
+   "y": 300
+  },
+  {
+   "a": 65.44,
+   "b": 73.94,
+   "text": "Time. Action. Chemical. Temperature.",
+   "y": 1190
+  },
+  {
+   "a": 90.69,
+   "b": 95.68,
+   "text": "Not down the storm drain",
+   "y": 1190
+  },
+  {
+   "a": 96.43,
+   "b": 102.49,
+   "text": "Clark County: vacuum it up",
+   "y": 300
+  },
+  {
+   "a": 109.14,
+   "b": 116.63,
+   "text": "Old stains may only get lighter",
+   "y": 1190
+  }
+ ]
+}

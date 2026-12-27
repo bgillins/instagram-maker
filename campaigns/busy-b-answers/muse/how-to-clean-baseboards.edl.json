@@ -1,0 +1,279 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 0.975,
+   "from": 0.09
+  },
+  {
+   "at": 3.63,
+   "clip": "1",
+   "speed": 0.953,
+   "from": 3.84
+  },
+  {
+   "at": 7.26,
+   "clip": "1",
+   "speed": 0.839,
+   "from": 7.51
+  },
+  {
+   "at": 10.98,
+   "clip": "1b",
+   "speed": 1,
+   "from": 0.9
+  },
+  {
+   "at": 14.7,
+   "clip": "2",
+   "speed": 0.93,
+   "from": 0.09
+  },
+  {
+   "at": 18.55,
+   "clip": "2",
+   "speed": 0.977,
+   "from": 3.88
+  },
+  {
+   "at": 22.39,
+   "clip": "2",
+   "speed": 0.88,
+   "from": 7.84
+  },
+  {
+   "at": 26.32,
+   "clip": "2",
+   "speed": 1,
+   "from": 11.51
+  },
+  {
+   "at": 30.25,
+   "clip": "3",
+   "speed": 0.986,
+   "from": 0.09
+  },
+  {
+   "at": 33.84,
+   "clip": "3",
+   "speed": 0.892,
+   "from": 3.84
+  },
+  {
+   "at": 37.44,
+   "clip": "3",
+   "speed": 0.835,
+   "from": 7.26
+  },
+  {
+   "at": 41.32,
+   "clip": "3",
+   "speed": 1,
+   "from": 10.71
+  },
+  {
+   "at": 45.21,
+   "clip": "4",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 48.79,
+   "clip": "4",
+   "speed": 1,
+   "from": 4.05
+  },
+  {
+   "at": 52.38,
+   "clip": "4",
+   "speed": 0.717,
+   "from": 8.38
+  },
+  {
+   "at": 56.73,
+   "clip": "4",
+   "speed": 0.958,
+   "from": 11.71
+  },
+  {
+   "at": 61.09,
+   "clip": "5",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 64.91,
+   "clip": "5",
+   "speed": 0.937,
+   "from": 4.13
+  },
+  {
+   "at": 68.73,
+   "clip": "5",
+   "speed": 0.95,
+   "from": 7.92
+  },
+  {
+   "at": 72.72,
+   "clip": "5",
+   "speed": 0.993,
+   "from": 11.92
+  },
+  {
+   "at": 76.71,
+   "clip": "6",
+   "speed": 0.853,
+   "from": 0.09
+  },
+  {
+   "at": 81.69,
+   "clip": "6",
+   "speed": 0.703,
+   "from": 4.55
+  },
+  {
+   "at": 86.67,
+   "clip": "6",
+   "speed": 1,
+   "from": 8.26
+  },
+  {
+   "at": 89.63,
+   "clip": "6",
+   "speed": 1,
+   "from": 12.26
+  },
+  {
+   "at": 92.6,
+   "clip": "7",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 96.7,
+   "clip": "7",
+   "speed": 0.836,
+   "from": 4.63
+  },
+  {
+   "at": 100.79,
+   "clip": "7",
+   "speed": 0.923,
+   "from": 8.26
+  },
+  {
+   "at": 105.98,
+   "clip": "7",
+   "speed": 1,
+   "from": 13.26
+  },
+  {
+   "at": 111.16,
+   "clip": "8",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 114.29,
+   "clip": "8",
+   "speed": 1,
+   "from": 4.09
+  },
+  {
+   "at": 117.43,
+   "clip": "8",
+   "speed": 0.806,
+   "from": 7.55
+  },
+  {
+   "at": 122.9,
+   "clip": "8",
+   "speed": 1,
+   "from": 12.17
+  },
+  {
+   "at": 128.37,
+   "clip": "9",
+   "speed": 0.894,
+   "from": 0.09
+  },
+  {
+   "at": 131.68,
+   "clip": "9",
+   "speed": 1,
+   "from": 3.26
+  },
+  {
+   "at": 134.98,
+   "clip": "9",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 3.26
+  }
+ ],
+ "terms": [
+  {
+   "a": 7.76,
+   "b": 14.45,
+   "text": "Fluff on top. Crust on the face.",
+   "y": 300
+  },
+  {
+   "a": 30.75,
+   "b": 37.19,
+   "text": "Vacuum. Damp wipe. Dry.",
+   "y": 300
+  },
+  {
+   "a": 37.94,
+   "b": 44.96,
+   "text": "Same height all the way",
+   "y": 1190
+  },
+  {
+   "a": 45.71,
+   "b": 52.13,
+   "text": "It's a splash line",
+   "y": 1190
+  },
+  {
+   "a": 69.23,
+   "b": 76.46,
+   "text": "Corners tell you first",
+   "y": 300
+  },
+  {
+   "a": 77.21,
+   "b": 86.42,
+   "text": "Soak a minute. Soft brush.",
+   "y": 300
+  },
+  {
+   "a": 93.1,
+   "b": 100.54,
+   "text": "No rough pads. No strong stripper.",
+   "y": 300
+  },
+  {
+   "a": 101.29,
+   "b": 110.91,
+   "text": "Flat mop, wrung out, straight line",
+   "y": 300
+  },
+  {
+   "a": 111.66,
+   "b": 117.18,
+   "text": "Monthly dusting. Weekly look.",
+   "y": 300
+  },
+  {
+   "a": 117.93,
+   "b": 128.12,
+   "text": "Fluff, gray line, or peeling",
+   "y": 1190
+  }
+ ]
+}
