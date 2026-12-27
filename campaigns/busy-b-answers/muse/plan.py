@@ -40,7 +40,7 @@ SETS=dict(
  bench='a clean plumber\'s workbench with a pegboard of tools softly out of focus behind it')
 LOOK=("Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. "
 "Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.")
-NO=("Sound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable. "
+NO=("Sound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. "
 "No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots.")
 def plan():
     vids=[];v=c=None
