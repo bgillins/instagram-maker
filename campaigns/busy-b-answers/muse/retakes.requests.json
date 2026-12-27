@@ -1,0 +1,208 @@
+{
+ "requests": [
+  {
+   "index": 501,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 15,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "7380373b-1a37-44d8-b039-6efb2c174615"
+     },
+     {
+      "role": "image_references",
+      "value": "1df0a935-35a1-4dd0-ae9b-49c6d8963270"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Kim is the person in reference image 1: same face, a Korean American woman in her thirties, chin-length black bob, teal blouse, cream cardigan, black trousers, flat shoes.\nSetting (reference image 2): a small veterinary clinic with pale green walls: a staff restroom with a white toilet, and a supply closet with metal shelves of plain bottles.\nShot 1 (0.0-3.3s): Kim stands at a counter with two plain white capped jugs in front of her, set far apart, and shakes her head. Slow push-in.\nShot 2 (3.3-6.7s): Close-up of the two capped plain jugs standing far apart on the counter. Slow slide.\nShot 3 (6.7-10.5s): Close-up of clear vinegar being poured alone into a glass on a kitchen counter. Slow push-in.\nShot 4 (10.5-15.0s): Kim opens a window wide and leans toward the fresh air, concerned. Medium shot.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 804,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 18,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "bc451070-2b10-498c-9163-5470ab60e35a"
+     },
+     {
+      "role": "image_references",
+      "value": "c71d4d66-e648-47ad-a7f9-0f7558652273"
+     },
+     {
+      "role": "image_references",
+      "value": "4734f004-0fa7-4279-98d9-ccfc3bebed45"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Sofia is the person in reference image 1: same face, a Latina woman in her thirties, long wavy dark hair, round tortoiseshell glasses, mustard yellow sweater, blue jeans, white trainers; the flooring installer is the person in reference image 2: same face, a bald white man in his fifties with a thick grey moustache, tan canvas work shirt, dark work trousers with knee pads.\nSetting (reference image 3): a small street-front retail shop: warm wood-look vinyl plank floor, white walls, big shop window, simple wood shelves.\nShot 1 (-0.0-3.9s): The rental drum sander stands switched off on the wood-look floor. Low slow push-in.\nShot 2 (3.9-7.9s): Macro of a small sanded patch on a loose sample: the printed wood picture scraped away to grey plastic beneath. Slow slide.\nShot 3 (7.9-12.6s): Sofia pushes the sander aside and rubs her chin, thinking. Slow orbit.\nShot 4 (12.6-18.0s): She asks the flooring installer something, hand open toward the floor, and he smiles.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 808,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 13,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "bc451070-2b10-498c-9163-5470ab60e35a"
+     },
+     {
+      "role": "image_references",
+      "value": "4734f004-0fa7-4279-98d9-ccfc3bebed45"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Sofia is the person in reference image 1: same face, a Latina woman in her thirties, long wavy dark hair, round tortoiseshell glasses, mustard yellow sweater, blue jeans, white trainers.\nSetting (reference image 2): a small street-front retail shop: warm wood-look vinyl plank floor, white walls, big shop window, simple wood shelves.\nShot 1 (-0.0-2.6s): Close-up of Sofia turning pages of a stapled care sheet at the counter, print unreadable. Slow push-in.\nShot 2 (2.6-5.3s): She files the sheet in a folder.\nShot 3 (5.3-9.0s): Sofia rolls out a dark rug beneath a glass display case of eyeglasses. Medium tracking.\nShot 4 (9.0-13.0s): Finished eyeglass store, a customer admires the floor and Sofia smiles. Slow orbit.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 107,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 5,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "168fa938-8b89-4eff-8c01-3a48994cde04"
+     },
+     {
+      "role": "image_references",
+      "value": "5dc98cec-2964-4448-86cc-2ee3d45a7390"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Marcus is the person in reference image 1: same face, a Latino man in his mid forties, short dark beard, olive green button-up shirt with rolled sleeves, dark jeans, brown leather shoes.\nSetting (reference image 2): a small modest nonprofit office suite: white walls, grey carpet tiles, wood desks, a glass front door, a small break room with a steel sink.\nShot 1 (0.0-5.0s): Shelf in a supply closet with loose white paper rolls and plain white refill bottles, Marcus sets one more roll on it. Slow slide.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 306,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 5,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "b34d0c94-115a-493e-b66d-28cb4632fce0"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nSetting (reference image 1): an independent neighbourhood gym: black rubber floor, black vinyl benches, a rack of dumbbells, treadmills by a brick wall, big windows.\nShot 1 (0.0-5.0s): Close-up of a gloved hand with a damp cloth gently wiping a plain treadmill console, a blank dark screen in an unmarked black frame, seen from the side. Slow slide.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 401,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 5,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "50efd515-0f7d-413d-a0ea-717fa4d4e708"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nSetting (reference image 1): a long apartment building corridor: warm white walls, tall white painted baseboards, light oak-look hard floor, numberless doors, wall lamps.\nShot 1 (0.0-5.0s): Macro of a white painted wooden baseboard near the floor: a flat dried-on grey film with drip marks and splash spots along its lower face. Slow slide.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 705,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 9,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "91cd82e7-1a30-49cb-a21c-951251b966c6"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nSetting (reference image 1): a small artisan bakery kitchen: steel prep tables, a big steel mixer with a wire guard, white tiled walls, deck oven, sacks of flour.\nShot 1 (0.0-5.0s): Close-up of a hand in a blue glove pouring clear pale-blue liquid cleaner from a plain white jug into a clear measuring cup held at eye level. Slow push-in.\nShot 2 (5.0-9.0s): The blue-gloved hand tips the measuring cup of pale-blue liquid into a plastic bucket of clear water. Close-up.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 807,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 5,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4734f004-0fa7-4279-98d9-ccfc3bebed45"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nSetting (reference image 1): a small street-front retail shop: warm wood-look vinyl plank floor, white walls, big shop window, simple wood shelves.\nShot 1 (0.0-5.0s): Low close-up of two ordinary flat-soled leather shoes wiping back and forth on a thick dark entry mat at the shop door, sand falling into the fibres.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 1002,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 5,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "dde36113-6abe-4071-b43a-fce47d65c0b1"
+     },
+     {
+      "role": "image_references",
+      "value": "7bae85e3-cdde-44fa-aa1d-83ad01bbb7ac"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Ray is the person in reference image 1: same face, a white man in his fifties, brown and grey full beard, dark grey mechanic coveralls, black work boots.\nSetting (reference image 2): the front of a two-bay auto repair shop with roll-up doors, a pale concrete apron and a steel storm drain grate near the curb, bright desert daylight.\nShot 1 (0.0-5.0s): Ray stands holding one single garden hose and sprays water on the black puddle in one steady stream. Medium shot, slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 1006,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 8,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "dde36113-6abe-4071-b43a-fce47d65c0b1"
+     },
+     {
+      "role": "image_references",
+      "value": "7bae85e3-cdde-44fa-aa1d-83ad01bbb7ac"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Ray is the person in reference image 1: same face, a white man in his fifties, brown and grey full beard, dark grey mechanic coveralls, black work boots.\nSetting (reference image 2): the front of a two-bay auto repair shop with roll-up doors, a pale concrete apron and a steel storm drain grate near the curb, bright desert daylight.\nShot 1 (0.0-4.0s): Ray scrubs the concrete ground with a long-handled stiff broom in circles, brown foam spreading around the bristles, he nods. Slow orbit.\nShot 2 (4.0-8.0s): Extreme close-up of the broom bristles on the concrete, thick with brown foam. Low angle.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 1103,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 5,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "1db2b787-43d9-4581-938a-80b507be5aab"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nSetting (reference image 1): a classic barbershop on a quiet shopping street with one huge front window, two leather barber chairs inside, wood and brass details.\nShot 1 (0.0-5.0s): Extreme close-up of a flat vertical window pane backlit by low sun, a hazy dried film with fine dust specks stuck on the glass, street blurred behind. Slow slide.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  }
+ ]
+}
