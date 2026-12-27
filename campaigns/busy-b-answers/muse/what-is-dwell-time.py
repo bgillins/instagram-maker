@@ -3,7 +3,7 @@
 import json,os,re
 H=os.path.dirname(os.path.abspath(__file__));VO=json.load(open(H+'/../build/what-is-dwell-time.json'))['scenes']
 S={i:s for i,s in enumerate(json.load(open(H+'/../scripts/what-is-dwell-time.json'))['scenes'])}
-REF=dict(dana='10ab8318-0f47-438c-9897-2d1f12d78058',cleaner='0a10eaf1-2c0b-47f4-a343-de434be04710',coworker='d301911d-be4f-44bf-8d93-09837374a9b2',cart='2e6dadfe-e758-43c9-9a0d-6d96210576a2')
+REF=dict(dana='210f6782-d78e-41a9-9dc3-9b3baab37ba2',cleaner='2ba25e99-6a44-4874-858b-378a45765dd5',coworker='3a78b0eb-e84d-4066-8dd2-bc66034f1c4d',cart='b90a45a3-7544-42b4-9c66-6ade91ab9d04')
 WHO=dict(dana='Dana, the woman in reference image {n}: same face, long brown hair, light blue button-up shirt, grey trousers',
  cleaner='the cleaner, the woman in reference image {n}: same face, dark hair tied back, black polo, navy work trousers, wearing blue nitrile gloves',
  coworker='the second cleaner, the man in reference image {n}: same face, short hair, black polo, navy work trousers, wearing blue nitrile gloves',

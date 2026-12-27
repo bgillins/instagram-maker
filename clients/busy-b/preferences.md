@@ -4,6 +4,7 @@
 
 - "okay these look horrible ... use blender and improve these please". The C++ look is out. Don't render or send more of it.
 - Then: test the first video ("What is dwell time?") in Higgsfield's Muse Video 2.0, split into sections, "make sure it looks realistic too". This allows generated footage, which replaces the earlier "everything is drawn in C++" rule for this test. Label it "Dramatization".
+- Higgsfield work is billed to the Bowtie Effect (bowtieeffect.co) account. Check the balance matches that account before generating.
 - Rule: show a short sample and get a yes before rendering a month. Realistic people matter most.
 
 ## 2026-12-26 (Brandon at Bowtie Effect, after the pilot)

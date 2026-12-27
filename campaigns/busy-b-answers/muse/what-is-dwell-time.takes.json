@@ -1,0 +1,20 @@
+{
+ "note": "Muse Video 2.0 takes used by what-is-dwell-time.edl.json. Clips 8 and 9 are retakes: 6 had a ghost bottle reflected in the counter, 7 had bent fingers and a bare hand in disinfectant.",
+ "credits": 133,
+ "jobs": {
+  "1": "9a6cc4ca-65ba-4834-9214-b0367fe2503e",
+  "2": "14d8fbb1-0ad9-4a56-84fa-c2be82461bbe",
+  "3": "ee4c1c1e-05e2-44c7-8267-2d2eeaeea4cc",
+  "4": "e15b59c8-e248-4a5c-b8ca-1014877b0a58",
+  "5": "91c74e78-f089-40ce-b2c3-adda74f8851b",
+  "6": "2c29debb-16fa-4066-89ea-3f2b51eec335",
+  "7": "6be0a3e5-9373-4673-9b26-d134db07dc7f",
+  "8": "af84f363-2e96-4253-90c3-9828925348f9",
+  "9": "536090e4-cc7b-4f83-bb72-372022b94732"
+ },
+ "lessons": [
+  "Ask for a matte counter and one bottle only; glossy counters grow ghost reflections.",
+  "Keep hands simple: one gloved hand, one action.",
+  "Never show bare skin touching disinfectant."
+ ]
+}
