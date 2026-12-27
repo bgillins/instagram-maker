@@ -1,0 +1,278 @@
+=== what-is-meant-by-janitorial-services | office
+@ 0-1
+0: {marcus} stands in the suite doorway holding a stapled lease, reading it with a frown. Slow push-in / Close-up of his hand turning a page of the lease, thumb running down a paragraph
+1: {cleaner} lifts a full liner out of an office bin and ties it. Tracking shot / {coworker} mops the hallway floor in smooth overlapping strokes. Camera glides backward ## Routine cleaning, on repeat
+@ 2-3
+2: {marcus} at a desk turns and shrugs at a colleague, who shrugs back, both unsure. Slow orbit / Through a glass wall, the busy little office at work, coats on chairs. Slow slide
+3: Low close-up of an overflowing office bin, coffee cups sliding off the top. Slow push-in / {marcus} leans over the break room sink full of dirty dishes and pulls back, nose wrinkled
+@ 4-5
+4: {marcus} sits at his desk at night under a lamp, lease spread out, and puts his finger on one line. Push-in / Looking out from inside the suite's glass front door to a shared hallway. Slow dolly toward the door ## Inside the door: yours
+5: {coworker} squeegees an interior glass partition in one clean pull. Close tracking shot / {cleaner} crouches at a dripping tap under a sink, looks closely and writes on a small notepad ## Bureau of Labor Statistics
+@ 6-7
+6: Tidy office restroom, {cleaner} wipes the vanity in calm even strokes. Slow slide sideways / Close-up of a fresh roll of paper being slid onto a holder by gloved hands
+7: {coworker} guides a carpet extraction machine over an office carpet, leaving a clean damp stripe. Low tracking shot / A floor buffer glides across a corridor floor in slow arcs, seen at floor height ## Project work: priced on its own
+@ 8-9
+8: {marcus} at his desk looks from one printed quote to another, puzzled. Slow push-in / Low shot down a long dull corridor floor with scuffs. Slow glide forward
+9: {marcus} walks through the suite with {cleaner} and points at the break room sink. Handheld follow / Close-up of a smudged glass office door, his finger pointing at handprints, focus shifting to the smudges
+@ 10-11
+10: {marcus} and {cleaner} walk past the restroom door and into a break room, she takes notes on a clipboard. Camera moves backward ahead of them / A quiet row of tidy desks in evening light. Slow slide ## Room by room
+11: Close-up of a desk with neat stacks of paper, gloved hands dust around the stack without moving it. Slow push-in / A used coffee mug sits alone on a desk, light moving over it. Slow orbit
+@ 12-13
+12: {marcus} at a table ticks four boxes on a clipboard list, one after another. Close over-the-shoulder / Shelf stocked with paper towels and soap refills, his hand sets one more pack on it. Slow slide ## Rooms, tasks, how often, supplies
+13: Night, {cleaner} scrubs the break room sink, water running, suds draining away. Close tracking shot / Morning sun on the same sink, now empty and shining. Slow push-in
+@ 14-14
+14: {marcus} opens a laptop at his desk, scrolls and leans in. Slow push-in / He stands at the suite's front door in the hallway, looks at both sides of it and nods. Slow orbit
+=== why-does-my-bathroom-smell-like-sewage | restroom2
+@ 0-1
+0: {greg} pushes open a restroom door, stops and covers his nose with the back of his hand. Push-in / Low shot across the tile to a round chrome floor drain in the middle of the floor. Slow glide forward
+1: Empty half-dark office floor with bare desks, {greg} walks through it. Tracking shot / A woman in a business suit walks briskly out of the restroom hallway shaking her head as {greg} watches
+@ 2-3
+2: Spotless restroom, shining sinks and mirror, empty bin. Slow dolly along the sinks / {greg} looks around the spotless room, baffled, sniffing the air
+3: {coworker} mops the restroom tile around the floor drain. Low tracking shot / Close-up of a plain white air freshener can spraying a fine mist into the air. Slow push-in
+@ 4-5 | bench
+4: Restroom floor, extreme close-up of the round chrome drain grate, dark holes, dust on the metal. Slow push straight down toward it / {greg} kneels beside the drain and looks into it with a small flashlight ## It's coming up through the drain
+5: On a plumber's workbench stands a clear acrylic demonstration drain pipe with a U-shaped bend, the bend holding clear blue-tinted water. Slow orbit / Extreme close-up of the still water filling the lowest part of the clear bend. Slow slide ## The water in the bend is a plug
+@ 6-7 | bench
+6: The same clear acrylic pipe on the workbench, water pours in from the top and the bend stays full. Close-up / The same clear pipe now completely dry and empty, dust inside the bend, light passing through. Slow push-in ## Dry bend = open pipe
+7: A row of dry unused restroom sinks, a thin layer of dust on the taps. Slow slide / Low close-up of the dry floor drain in the empty restroom, a dust ball beside it. Slow glide
+@ 8-9
+8: {coworker} slowly pours clean water from a plain white jug into the round floor drain, water swirling down. Close-up from floor height / He turns on the taps along a row of sinks one by one, water running. Tracking shot
+9: Close-up of a urinal flushing, water sheeting down clean porcelain. Slow push-in / {coworker} opens a janitor closet and runs water into a floor-level mop sink ## Drains, sinks, toilets, urinals, mop sink
+@ 10-11
+10: Ceiling vent grille with a strip of tissue fluttering gently. Slow tilt down to the clean restroom / {greg} walks back in, breathes in carefully and relaxes into a smile. Push-in
+11: {coworker} fills a jug at a sink and carries it to the floor drain. Tracking shot / Bright dry desert sunlight through a high-rise window onto an empty office floor. Slow slide ## Run the water once a week
+@ 12-13
+12: {greg} stands over the floor drain with a jug in hand, frowns and sniffs. Slow push-in / A plumber in blue coveralls with a tool bag walks in and kneels by the drain. Tracking shot
+13: The plumber checks the base of a toilet with a wrench, gently testing the bolts. Close-up / On a flat rooftop in sun, the plumber looks into the top of a short vent pipe. Slow orbit ## Leaky trap, worn seal, blocked vent
+@ 14-15
+14: {coworker} in the corridor points toward the restroom door and {greg} listens and nods. Slow orbit / Close-up of gloved hand writing a short note on a clipboard, writing blurred
+15: {greg} sets the air freshener can back on a shelf and picks up a jug of water instead. Slow push-in / Close-up from floor height as water pours from the jug into the round floor drain and swirls away
+=== how-to-clean-gym-equipment | gym
+@ 0-1
+0: {cleaner} wipes a black vinyl weight bench with a cloth in one long stroke. Slow tracking shot / Extreme close-up of a gloved hand wiping a dumbbell handle with a damp cloth
+1: Before dawn, {malik} unlocks the glass door of his gym and switches on the lights. Follow shot / Close-up of his fingers touching a long split in a black vinyl bench pad, yellow foam showing. Slow push-in
+@ 2-3
+2: A staff member in a grey t-shirt soaks a bench with a spray bottle, liquid pooling on the vinyl. Close-up / {malik} watches from across the gym, arms folded, confused. Slow push-in
+3: In a supply closet, {cleaner} turns a plain white jug to read the back label, eyebrows raised, while {malik} looks over her shoulder. Slow orbit / Close-up of concentrated blue liquid being poured carelessly into a spray bottle, far too much
+@ 4-5
+4: Close-up of a small clear measuring cup being filled with half an ounce of blue liquid, eye level, steady hand in a glove. Slow push-in / The small cup stands beside a full clear gallon jug of water on a counter, tiny next to it. Slow slide ## 1/2 ounce per gallon
+5: On a workbench, a cutaway sample of a gym bench pad: wood board, thick yellow foam, thin black vinyl on top, seen from the side. Slow orbit / Extreme close-up of the black vinyl skin, drying white residue and tiny hairline cracks. Slow slide ## Wood, foam, thin vinyl skin
+@ 6-7
+6: Extreme close-up of a cracked vinyl pad, sweat drops running into the crack and soaking the foam. Slow push-in / {malik} presses the cracked pad with his thumb and shakes his head
+7: {cleaner} wipes sweat from a bench with a cloth. Close tracking shot / She sprays a light even coat on the bench, leaves it wet, then a second dry cloth in her hand waits. Slow slide ## Clean. Disinfect. Then wipe.
+@ 8-9
+8: Low close-up of the wet black bench glistening untouched while people move out of focus behind it. Slow slide / {cleaner} checks her wristwatch beside the wet bench and waits. Slow push-in ## Stay wet as long as the label says
+9: A gym member in a red t-shirt gives a machine seat one quick swipe with a paper towel and walks off. Handheld follow / Another member hangs a towel on her shoulder and sets a spray bottle back on a stand, smiling
+@ 10-11
+10: Row of dumbbells, a gloved hand wipes the handles one after another. Close tracking shot / Close-up of gloved fingers wiping a metal weight stack pin, then a treadmill hand rail ## The parts people grip
+11: {cleaner} sprays onto a folded cloth held away from the treadmill, not at the machine. Medium close-up / Close-up of the damp cloth gently wiping a treadmill console with a dark blank screen ## Spray the cloth, not the screen
+@ 12-13
+12: Night in the gym, {cleaner} and {coworker} roll a light exercise bike aside. Low tracking shot / Low close-up under a treadmill, a vacuum nozzle pulls up grey dust and hair. Slow push-in
+13: {cleaner} wipes down a bench in the morning. Slow slide / {coworker} wipes the steel frame of a cable machine from top to bottom. Slow tilt down ## Grips daily. Frames weekly.
+@ 14-15
+14: {malik} sits at the front desk on the phone with an open equipment manual in front of him, nodding. Slow push-in / Close-up of his finger moving down a manual page, print unreadable
+15: {malik} runs an open hand slowly over a smooth black bench. Close tracking shot / He picks up a spray bottle and looks at it thoughtfully, gym waking up behind him. Slow orbit
+=== how-to-clean-baseboards | corridor2
+@ 0-1
+0: Low shot along a white baseboard in a long apartment corridor, dusty top edge. Slow glide forward / {andre} crouches and looks at the baseboard, tilting his head. Slow push-in
+1: Extreme close-up of grey fluffy dust along the top edge of a white baseboard. Slow slide / Extreme close-up of a hard grey crust stuck to the lower face of the same baseboard. Slow slide ## Fluff on top. Crust on the face.
+@ 2-3 | lobby
+2: {andre} stands proudly in a bright polished apartment lobby, hands on hips. Slow orbit / He looks down and his smile fades. Camera tilts down to a grubby baseboard
+3: In the corridor {andre} on his knees drags a wet rag along the baseboard, leaving a grey smear on the wall. Close tracking shot / He holds up the dirty grey rag and sighs. Push-in
+@ 4-5
+4: A vacuum brush attachment glides along the dusty top edge, leaving clean white paint. Extreme close-up tracking / Gloved hands wipe the baseboard with a damp cloth, then follow with a dry one. Close tracking ## Vacuum. Damp wipe. Dry.
+5: {andre} rubs the grey crust with a cloth and nothing changes. Close-up / Low shot down the corridor, a grey stain at one even height along both baseboards. Slow glide ## Same height all the way
+@ 6-7
+6: Extreme close-up of dirty grey water drops hitting the white baseboard and running down. Slow motion / {andre} squats, eyes narrowing as he follows the straight grey line with a fingertip. Slow push-in ## It's a splash line
+7: Extreme close-up of dirty water drying on white paint, leaving a grey tide mark. Slow push-in / Macro of thick layered grey buildup on the baseboard edge, chipped to show the layers. Slow slide
+@ 8-9
+8: Night, a worker in a grey t-shirt swings a soaking wet string mop wide, it slaps the baseboard and splashes. Low tracking shot / {andre} watches from the corridor doorway and winces
+9: Low close-up of dark dirt packed into a corridor corner where the floor meets the baseboard. Slow push-in / {cleaner} kneels with a flashlight checking the corner and edge. Slow orbit ## Corners tell you first
+@ 10-11
+10: Gloved hand lays a damp cloth against the grey crust and holds it there. Close-up / A soft white brush scrubs the baseboard in small strokes, grey foam loosening. Close-up ## Soak a minute. Soft brush.
+11: {cleaner} wipes the baseboard from top to bottom, a folded towel on the floor below catching drips. Slow tracking / Close-up of clean white baseboard appearing behind the cloth
+@ 12-13
+12: Macro of fine scratches across white painted trim. Slow slide / Macro of a black vinyl wall base peeling away from the wall at a corner. Slow push-in ## No rough pads. No strong stripper.
+13: {coworker} presses a flat microfiber mop through a wringer. Close-up / He guides the flat mop in a straight line beside the wall, baseboard staying dry. Low tracking shot ## Flat mop, wrung out, straight line
+@ 14-15
+14: {cleaner} runs a long-handled duster along the top of the baseboard while walking. Tracking shot / Close-up of a clean baseboard near the building entry, daylight sliding over it. Slow slide ## Monthly dusting. Weekly look.
+15: {andre} walks a corridor slowly, looking down at the baseboard, flashlight in hand. Camera ahead of him / Low close-up gliding along a perfectly clean white baseboard and wood floor ## Fluff, gray line, or peeling
+@ 16-16 | lobby
+16: In the lobby an older man in a grey suit looks down at the floor, then up toward the elevator doors. Slow orbit / {andre} beside him grins with quiet relief. Push-in
+=== can-you-mix-bleach-and-vinegar | vetrest
+@ 0-1
+0: {kim} stands in the small restroom holding a plain white jug in each hand, both capped, looking from one to the other. Slow push-in / Close-up of the two capped plain jugs standing far apart on the floor beside an empty bucket. Slow slide ## No. Never mix them.
+1: Close-up of clear vinegar being poured alone into a glass on a kitchen counter. Slow push-in / {kim} takes a sharp step back from the restroom doorway, hand over her mouth and nose ## Acid + bleach = chlorine gas
+@ 2-3
+2: {kim} at the front desk of a vet clinic, a small dog on a leash waiting nearby, she arranges her new desk. Slow orbit / She reads something on her phone and raises her eyebrows, interested. Push-in
+3: Close-up of a toilet bowl with a brown mineral ring at the waterline. Slow push-in / {kim} looks at the toilet with hands on hips and sighs
+@ 4-5
+4: Extreme close-up of brown scale crust on white porcelain. Slow slide / {kim} in the supply closet picks up two capped plain jugs, one in each hand, thinking. Slow push-in ## Two problems, two jobs
+5: Clinic corridor, {tech} walks past, stops and raises a hand to stop {kim}, serious face. Handheld / {tech} gently takes one capped jug away from {kim}
+@ 6-7
+6: {kim} puts one capped jug on the counter and steps back from it. Slow orbit / Close-up of a single plain white jug alone on a clean counter, light moving across it. Slow push-in ## CDC: bleach goes with nothing else
+7: {kim} in the closet reads the back of a small bottle with an angled neck, eyes widening. Push-in / Close-up along a shelf of plain unlabelled-looking cleaning bottles, her hand moving past them. Slow slide ## Some bowl cleaners are acids too
+@ 8-9
+8: Close-up of a mop bucket with grey leftover water in it, standing in the closet. Slow push-in / A spray bottle with no label at all stands on a shelf, clear liquid inside. Slow orbit ## Rinse buckets. Label bottles.
+9: {cleaner} scrubs inside the toilet bowl with a white brush. Close-up / The toilet flushes, clean water swirling around spotless white porcelain. Close-up from above ## First: the ring. Then rinse.
+@ 10-11
+10: Bright daylight, gloved hands measure one level tablespoon of clear liquid over a clear gallon container of water. Close-up / Wet restroom counter glistening, left alone, {cleaner} out of focus behind it with an open window. Slow slide ## CDC: 5 tbsp bleach per gallon of water
+11: {cleaner} picks one single spray bottle from the shelf and reads its label. Slow push-in / She sprays the restroom door handle and leaves it wet. Close-up ## One product. Follow its label.
+@ 12-13
+12: {kim} walks quickly out of the restroom hallway, waving two coworkers in scrubs ahead of her toward the exit. Handheld follow / The clinic's glass front door swings open and they step out into sunlight ## Sharp smell? Get out.
+13: Outside the clinic in the sun, {kim} speaks on her phone while coworkers stand near her. Slow orbit / Close-up of her concerned face with the phone at her ear. Push-in ## Poison Control: 1-800-222-1222
+@ 14-15
+14: {kim} tapes a plain sheet of paper to the inside of a closet door and smooths it flat. Close-up / Gloved hands stick a blank white label onto a spray bottle. Close-up ## One product at a time
+15: {kim} moves one jug from a crowded shelf to a different shelf across the closet. Tracking shot / She steps back, looks at the two separate shelves and nods. Slow push-in ## Separate shelves
+=== is-it-good-to-wax-your-floors | culobby
+@ 0-1
+0: {renee} walks across a credit union lobby with a wood-look vinyl floor, looking down at it. Low tracking shot / Close-up of a floor finish mop laying a thin glossy wet coat on speckled tile. Slow glide
+1: Low close-up of speckled square VCT tiles in a back hallway, light sliding over them. Slow glide / {renee} crouches and touches the speckled tile with her fingertips. Slow orbit ## VCT: the speckled square tile
+@ 2-3
+2: {renee} sits at a new desk with a moving box beside her and reads a one-page memo. Slow push-in / She lowers the page and looks at the floor, one eyebrow raised
+3: {renee} walks a hallway with a clipboard, looking down. Camera moves backward ahead of her / Close-up of her brown shoes stepping from speckled tile onto wood-look planks. Low tracking
+@ 4-5 | vcthall
+4: Low shot: speckled square tile hallway meeting a doorway with grey carpet beyond. Slow glide / Close-up of glossy white porcelain tile in a restroom, then her clipboard with a hand making a tick ## Four different floors
+5: {coworker} guides a floor buffer over the speckled tile hallway, the floor gleaming behind it. Low tracking shot / He lays a thin wet coat of finish with a flat mop. Close-up ## VCT: yes
+@ 6-7 | vcthall
+6: Macro of a clear glossy coating over speckled tile, fine scratches only in the clear layer. Slow slide / Sneakers and a cart wheel roll over the shining speckled hallway floor. Low close-up ## A layer you're allowed to ruin
+7: Low glide over wood-look vinyl planks in the lobby, daylight on the grain. Slow glide / {renee} shakes her head at a bottle of floor polish and sets it back down. Slow push-in ## LVT: check first, usually no polish
+@ 8-9
+8: Restroom with glossy porcelain tile, water beads rolling on the hard surface. Extreme close-up / {renee} slides the toe of her shoe on a slick patch of greyish film on tile, careful. Low close-up ## Glazed tile: no
+9: {renee} at a table lays four small floor samples in a row and pushes one apart from the other three. Overhead close-up, slow push-in / {cleaner} damp mops the wood-look lobby floor with a flat mop. Tracking shot ## One to coat. Three to clean.
+@ 10-11 | vcthall
+10: {coworker} buffs the speckled hallway at night, machine humming in slow arcs. Wide slow push-in / Close-up of the spinning white pad edge and the shine it leaves
+11: Low close-up of a dull yellowed worn film on speckled tile, scuffs in the walking path. Slow glide / {renee} looks down the dull yellow hallway, unimpressed. Slow orbit ## No upkeep? No wax.
+@ 12-13 | vcthall
+12: Macro of dirt specks and a hair trapped beneath a clear shiny coating on tile. Slow push-in / {renee} kneels and scratches at the trapped dirt with a fingernail, frowning. Close-up ## Never wax over dirt
+13: Low gleaming hallway floor full of reflections. Slow glide / The camera slides into a corner where dark dirt sits beside the shine. Extreme close-up ## Shiny isn't the same as clean
+@ 14-15
+14: {renee} walks her building with the clipboard, crouches and compares a sample to the floor. Tracking shot / Close-up of her pen ticking a list, writing blurred. Slow push-in ## Name it. Find the care sheet.
+15: {renee} types at her desk, smiles to herself and leans back. Slow push-in / Close-up of a single printed page sliding out of an office printer
+@ 16-16 | vcthall
+16: {renee} at her desk reads her screen and laughs quietly. Push-in / The empty back hallway with perfectly shining speckled tile, nobody there. Slow glide forward
+=== what-information-should-a-master-cleaning-schedule-contain | bakery
+@ 0-1
+0: {bea} in her bakery squints at a clipboard hanging on the wall. Slow push-in / Close-up of a paper chart on a clipboard with short lines, writing blurred. Slow slide
+1: {bea} runs a pencil down six columns of the chart. Close over-the-shoulder / Wide of the bakery kitchen with steel tables, mixer and ovens in early light. Slow dolly ## What, how often, who, how, product, check
+@ 2-3
+2: {bea} dusts a steel table with flour and shapes dough, sure hands. Close tracking / She shows a young worker how to hold a scraper, both smiling. Slow orbit
+3: {hire} polishes the shiny outside of a big steel floor mixer until it gleams. Tracking shot / He signs a clipboard, pleased with himself. Push-in
+@ 4-5
+4: {bea} bends and looks up beneath the mixer head, her face drops. Low angle, slow push-in / Extreme close-up of crusty dried dough stuck under a steel mixer head. Slow slide
+5: Hands lift the wire guard off the big mixer. Close-up / Gloved hands wash the wire guard in a sink of suds, then a cloth wipes beneath the mixer head. Close-up ## Not "clean mixer." An instruction.
+@ 6-7
+6: {bea} at a small desk writes a new chart with a pencil, glasses on. Slow push-in / Close-up of a round floor drain near a steel sink, clean and wet. Slow glide
+7: Gloved hand wipes a steel prep table in long strokes. Close tracking / {coworker} washes a white tiled bakery wall with a flat mop, top to bottom. Slow tilt ## Daily. Weekly. Monthly.
+@ 8-9
+8: {bea} hands the clipboard to {hire}, who points to himself and nods. Slow orbit / A sink piled with bowls that everybody walks past, people out of focus. Slow push-in ## Put a name on it
+9: Close-up of a gloved hand pouring a measured amount into a clear measuring cup at eye level. Slow push-in / The cup is emptied into a clean bucket of clear water. Close-up ## Name and mix, measured
+@ 10-11
+10: Steel table wet with sanitizer, left alone, a kitchen timer standing beside it. Slow slide / {hire} waits by the wet table, cloth folded in his hand, glances at the timer ## How long it stays wet
+11: {bea} hangs a red binder on a hook beside the clipboard on the wall. Medium close-up / Close-up of her hand flipping pages in the binder, print unreadable. Slow push-in ## OSHA: keep safety sheets close
+@ 12-13
+12: {bea} checks beneath the mixer head with a small flashlight while {hire} stands by. Slow orbit / Close-up of her pencil making initials in the last column. Push-in ## A second person checks
+13: Night, {hire} takes the guard off the mixer and carries it to the sink. Tracking shot / Morning, {bea} wipes a white cloth beneath the clean mixer head and it stays white. Close-up ## One finished line
+@ 14-15
+14: {bea} hands a page to a young woman in a denim apron and steps back, arms folded. Slow push-in / The young woman removes the mixer guard confidently. Close tracking
+15: {hire} stops mid-task, looks at the page and scratches his head. Push-in / {bea} leans in and writes one more line on the page, both smiling. Slow orbit
+=== what-is-lvt-flooring | shop
+@ 0-1
+0: Low glide over warm wood-look plank flooring in a bright empty shop. Slow push forward / {sofia} stands in the empty shop beside a big rental floor sander, pleased. Slow orbit
+1: Macro of printed wood grain with a clear glossy surface, light sliding across. Slow slide / Hands bend a thin flexible wood-look vinyl plank into a gentle curve. Close-up ## Luxury vinyl tile: layers of vinyl
+@ 2-3
+2: {sofia} unlocks the glass door of the empty shop and walks in, looking down at the floor happily. Follow shot / She holds a dark wood stain swatch against the floor. Close-up
+3: {floorguy} kneels, looks at two planks and bursts into a laugh. Slow push-in / Overhead close-up of two wood-look planks side by side with an identical knot in the same spot, his finger tapping one then the other ## Same knot, twice
+@ 4-5
+4: {floorguy} holds a loose plank edge-on toward the camera. Close-up / Extreme macro of the plank's cut edge showing thin layers: grey core, thin printed wood layer, clear top. Slow slide ## Core. Picture. Clear wear layer.
+5: Heels, sneakers and a cart wheel cross the wood-look floor. Low close-up tracking / Macro of light gliding over the clear top surface, fine scuffs only on top. Slow slide ## The wear layer takes the abuse
+@ 6-7
+6: The rental drum sander stands switched off on the wood-look floor. Low slow push-in / Macro of a small sanded patch on a loose sample: the printed wood picture scraped away to grey plastic beneath. Slow slide ## Never sand it
+7: {sofia} pushes the sander aside and rubs her chin, thinking. Slow orbit / She asks {floorguy} something, hand open toward the floor, and he smiles
+@ 8-9
+8: Busy little boutique with wood-look floor, shoppers strolling. Low tracking shot / {floorguy} lifts one damaged plank out of the floor and sets a new one in its place. Close-up ## Handles traffic. Swap one piece.
+9: A square stone-look vinyl tile and a long wood-look vinyl plank lie side by side on a table. Slow push-in / {sofia} runs her hand over the plank, then the tile. Close-up ## LVT = tiles. LVP = planks.
+@ 10-11
+10: {sofia} holds a bottle of floor polish, then sets it back on the counter unopened. Slow push-in / Low matte glow of the wood-look floor, no polish needed. Slow glide ## RFCI: polish not required
+11: {cleaner} pushes a wide dry dust mop over the wood-look floor. Low tracking shot / She follows with a well-wrung flat damp mop. Close tracking ## Dust mop first. Then damp mop.
+@ 12-13
+12: Extreme macro of sand grains under a shoe sole pressing on a vinyl floor. Slow slide / Shoes wipe on a thick dark entry mat at the shop door, sand falling into the fibres. Low close-up ## A good mat stops grit
+13: {sofia} kneels and compares two planks, then knocks on the floor with her knuckles. Slow push-in / She finds a loose plank leaning in a closet and picks it up. Tracking shot ## Repeat? Dull tap? Warm?
+@ 14-15
+14: Close-up of {sofia} turning pages of a stapled care sheet at the counter, print unreadable. Slow push-in / She files the sheet in a folder ## Maker, product line, care sheet
+15: {sofia} rolls out a dark rug beneath a glass display case of eyeglasses. Medium tracking / Finished eyeglass store, a customer admires the floor and {sofia} smiles. Slow orbit
+=== how-to-clean-grout-on-tile-floor | restrest
+@ 0-1
+0: Low close-up of small tan floor tiles with dark dirty grout lines. Slow glide forward / {sal} stands in his restaurant restroom looking down at the floor, unhappy. Slow push-in
+1: Warm Italian restaurant dining room, {sal} greets guests with open arms. Slow orbit / He crouches in the restroom and rubs a black grout line with his thumb. Close-up
+@ 2-3
+2: Extreme macro of a grout line, a low rough channel between smooth tiles, dirty water flowing into it. Slow slide / The same line drying dark, dirt left behind. Extreme macro, slow push-in ## Grout is a low, rough valley
+3: A grey string mop drops into a bucket of dark dirty water. Close-up / A worker in a grey t-shirt drags the dirty mop over the tile floor, dark water spreading along the lines. Low tracking
+@ 4-5
+4: A quick mop pass sweeps over the tile and is gone, grout lines still dark. Low close-up / {sal} looks at the still-dark lines, hands on hips ## Time. Action. Chemical. Temperature.
+5: {cleaner} kneels in a corner and applies a little cleaner to a few grout lines with a small brush. Close-up / She reads the back of a plain bottle, checking it. Slow push-in ## Test one corner first
+@ 6-7
+6: {cleaner} pours a thin stream of clear cleaner along grout lines, leaving them wet. Close tracking / A stiff white nylon brush scrubs along one grout line, grey foam rising. Extreme close-up ## Sweep. Soak. Scrub.
+7: A wire brush lies on the tile and a gloved hand slides it out of frame. Close-up / Macro of a scratched tile and crumbling rough grout. Slow slide ## No wire brush
+@ 8-9
+8: A wet vacuum floor tool glides over foamy tiles, pulling up dark water and leaving clean tan lines. Low close-up tracking / Extreme macro of murky water being sucked out of a grout line ## Get the dirty water out
+9: Clean water spreads over the tiles, then the vacuum tool pulls it up. Low close-up / Dark brown water swirls inside the clear tank of the wet vacuum, {sal} leaning in to look
+@ 10-11
+10: {cleaner} holds up a flat palm to stop {sal}, who is reaching for a second capped jug on the shelf. Medium shot / A single plain bottle stands alone on the tile floor. Slow push-in ## Never mix products
+11: Macro of a dull etched ring on polished marble. Slow slide / Macro of white hard water spots on dark tile, light raking across. Slow slide ## Acids can eat grout and marble
+@ 12-13
+12: Gloved hand runs a small foam applicator of clear sealer along clean dry tan grout. Close tracking / Extreme macro of a water drop sitting as a round bead on sealed grout ## Sealer buys you time
+13: {sal} looks down at bright tan grout lines and breaks into a big smile. Slow orbit / Low glide over the clean tile floor, a few lines slightly greyer than the rest
+@ 14-15
+14: Grey water is poured from a mop bucket into a floor-level utility sink, then fresh clear water runs in. Close-up / {cleaner} brushes a grout line lightly with a long-handled brush. Tracking shot ## Own mop. Fresh water. Quick brush.
+15: {sal} swings the restroom door aside and looks at the floor behind it. Slow push-in / Low close-up of the hidden corner, light tan grout next to darker grout. Slow slide ## Behind the door: your real color
+=== how-to-remove-oil-stain-from-concrete | garage
+@ 0-1
+0: Close-up of black motor oil dripping onto pale concrete, a glossy puddle growing. Slow push-in / {ray} jogs out of his repair shop toward it carrying a bag. Handheld
+1: Dry clay granules pour onto the wet oil and darken. Close-up / A stiff push broom scrubs brown foam on concrete. Low close-up tracking ## Soak up. Degrease. Scrub. Pick up.
+@ 2-3
+2: {ray} stands in front of his two-bay repair shop in morning light, a pickup truck pulling away. Slow orbit / Close-up of the big black oil puddle left on the concrete. Slow push-in
+3: {ray} sprays the puddle with a garden hose. Medium tracking / A rainbow oil sheen spreads wide over wet concrete. Close-up, slow glide
+@ 4-5
+4: Extreme macro of the rough pores of concrete, dark oil sinking into the tiny holes. Slow push-in / Extreme macro of a water drop sliding over an oily patch without mixing. Slow slide ## Full of tiny holes
+5: {ray} pours clay kitty litter from a plain bag onto the black stain. Medium close-up / His work boot grinds the granules into the stain in small circles. Low close-up ## Plain clay litter
+@ 6-7
+6: Close-up of a rag being pressed straight down on an oil spot and lifted, spot staying small. Slow push-in / Close-up of granules being pushed with a small brush from the outside edge toward the middle ## Outside edge toward the middle
+7: {ray} sweeps up the dark granules into a dustpan. Tracking shot / Gloved hands pour clear degreaser evenly over the stained concrete, and it sits there wet. Close-up
+@ 8-9
+8: Low close-up of the wet degreaser sitting on the stain, sunlight on it, {ray} waiting out of focus. Slow slide / {ray} with a stiff push broom starts to scrub. Medium orbit ## Time. Action. Chemical. Temperature.
+9: Steaming hot water pours from a metal bucket onto the concrete. Close-up / Stiff bristles work brown foam on the concrete. Extreme close-up tracking
+@ 10-11
+10: {ray} scrubs in circles, foam turning brown, he nods. Slow orbit / Extreme close-up of thick brown foam in the bristles
+11: {ray} stops scrubbing and looks to the side, worried. Push-in / Low shot of brown water creeping over concrete toward a steel storm drain grate. Slow glide ## Not down the storm drain
+@ 12-13
+12: A wet vacuum floor tool pulls the brown water off the concrete just short of the storm drain grate. Low tracking / Close-up of the dry clean storm drain grate. Slow push-in ## Clark County: vacuum it up
+13: {ray} rolls a wet vacuum over the spot. Medium tracking / Close-up of pale concrete with only a faint shadow where the stain was. Slow push-in
+@ 14-15
+14: Close-up of an old dull grey oil stain in weathered concrete. Slow slide / {ray} looks at an older stain and gives an honest shrug. Slow push-in ## Old stains may only get lighter
+15: {ray} sets a bag of litter and a stiff brush beside the shop door. Medium tracking / He looks at the clean concrete in front of the shop, wipes his hands on a rag and smiles. Slow orbit
+=== how-to-clean-windows-without-streaks | barber
+@ 0-1
+0: Close-up of cloudy streaks on a shop window with low sun shining through. Slow slide / {owen} inside the barbershop squints at the streaky window. Slow push-in
+1: A window washer sleeve scrubs soapy water across glass. Close tracking / A squeegee pulls the water off in one smooth stroke, glass perfectly clear behind it. Close tracking ## Scrub. Squeegee. Dry the edges.
+@ 2-3
+2: Barbershop exterior with one huge front window in afternoon sun, {owen} standing before it. Slow push-in / From inside, low sun lights up every smear on the glass. Slow slide
+3: {owen} outside in harsh sun rubs the window hard with a wad of paper towels, sweating. Handheld close / The glass looks cloudier behind the paper wad. Close-up
+@ 4-5
+4: {owen} holds the spray bottle at arm's length and glares at it. Push-in / Close-up of his hand on sun-hot glass, pulling away fast ## Hot glass + dirty towel
+5: Extreme macro of spray drops drying on hot glass within moments, leaving grey rings. Slow push-in / Extreme macro of dust specks stuck in a dried film on glass, backlit. Slow slide
+@ 6-7
+6: {winpro}, squeegee in hand, talks with {owen} on the shaded sidewalk in the early morning. Slow orbit / {winpro} squeezes just a few drops of soap into a bucket of clear water. Close-up ## Early. Shady. Less soap.
+7: A bucket overflowing with thick suds. Close-up, slow push-in / Extreme close-up of a soapy film drying hazy on glass ## Too much soap leaves residue
+@ 8-9
+8: Gloved hand measures a small capful of soap at eye level over a bucket. Close-up / The clear water with only a few bubbles. Overhead slow push-in ## Measure it
+9: {winpro} scrubs the big window edge to edge with a wet washer sleeve. Wide tracking / Her squeegee follows from top to bottom, clear glass behind the blade. Close tracking
+@ 10-11
+10: Close-up of a squeegee's rubber blade being wiped dry with a cloth. Slow push-in / The blade pulls a second stroke, slightly overlapping the first. Close tracking ## Wipe the blade. Overlap.
+11: Extreme close-up of water beads sitting along the window frame. Slow slide / A folded dry microfiber cloth runs along the edge of the glass only. Close tracking ## Edges only
+@ 12-13
+12: Extreme macro of white chalky mineral spots on glass, bright desert light behind. Slow slide / {owen} leans close to the window, inspecting a spot. Slow push-in ## Hard water spots
+13: A damp cloth rubs a streak on glass and the streak vanishes. Close-up / The damp cloth rubs a white mineral spot and it stays exactly the same. Extreme close-up ## Moves = streak. Stays = mineral.
+@ 14-15
+14: Cool early morning, {owen} squeegees his big window with a small bucket at his feet. Wide slow push-in / Afternoon sun pours through the spotless window as he cuts a customer's hair. Slow orbit
+15: {owen} works on one single pane, wiping the squeegee blade. Medium close-up / He checks the glass from the inside, then smiles through the perfectly clear window. Slow push-in ## Cool. Measured. Clean blade. Dry edges.
