@@ -1,5 +1,11 @@
 # Busy B: what they approved, rejected and asked for (newest first)
 
+## 2026-12-27: January look rejected by Brandon (Bowtie Effect)
+
+- "okay these look horrible ... use blender and improve these please". The C++ look is out. Don't render or send more of it.
+- Then: test the first video ("What is dwell time?") in Higgsfield's Muse Video 2.0, split into sections, "make sure it looks realistic too". This allows generated footage, which replaces the earlier "everything is drawn in C++" rule for this test. Label it "Dramatization".
+- Rule: show a short sample and get a yes before rendering a month. Realistic people matter most.
+
 ## 2026-12-26 (Brandon at Bowtie Effect, after the pilot)
 
 - "Render January." Approved the look, the voice and the pace of the pilot for the month. Rule: keep all three the same.
