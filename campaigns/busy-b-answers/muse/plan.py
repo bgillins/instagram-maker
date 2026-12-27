@@ -32,9 +32,9 @@ SETS=dict(
  vetrest='a small veterinary clinic with pale green walls: a staff restroom with a white toilet, and a supply closet with metal shelves of plain bottles',
  culobby='a small credit union lobby: warm wood-look vinyl plank floor, a service counter, white walls, large front windows',
  vcthall='a back office hallway: speckled beige square VCT floor tiles, off-white walls, ceiling light panels, plain doors',
- bakery='a small artisan bakery kitchen: steel prep tables, a large steel floor mixer with wire guard, white tiled walls, deck oven, sacks of flour',
+ bakery='a small artisan bakery kitchen: steel prep tables, a big steel mixer with a wire guard, white tiled walls, deck oven, sacks of flour',
  shop='a small street-front retail shop: warm wood-look vinyl plank floor, white walls, big shop window, simple wood shelves',
- restrest='the restroom of a cosy Italian restaurant: small square tan floor tiles with wide grout lines, cream wall tiles, a dark wood door, a wall sconce',
+ restrest='the restroom of a cosy Italian restaurant: small square tan floor tiles with wide recessed grout lines, cream wall tiles, a dark wood door, a wall sconce',
  garage='the front of a two-bay auto repair shop with roll-up doors, a pale concrete apron and a steel storm drain grate near the curb, bright desert daylight',
  barber='a classic barbershop on a quiet shopping street with one huge front window, two leather barber chairs inside, wood and brass details',
  bench='a clean plumber\'s workbench with a pegboard of tools softly out of focus behind it')
@@ -88,7 +88,7 @@ if __name__=='__main__':
         for n in range(0,len(o),12): json.dump(dict(requests=o[n:n+12]),open(P(f'img{n//12}.json'),'w'))
         print(len(o),[k for k,_ in q])
     if m=='clips':
-        ids=json.load(open(P('ids.json')));o=[];tot=0;need=set(CAST)|set(SETS);assert need<=set(ids),need-set(ids)
+        ids=json.load(open(P('ids.json')));o=[];tot=0;need=set(CAST)|set(SETS);assert need-set(ids)=={'bench'},need-set(ids)
         for a,v in enumerate(plan()):
             for c in v['clips']: p,md=prompt(v,c,ids);tot+=c['dur'];o.append(dict(index=(a+1)*100+c['n'],params=dict(model='muse_video_2_0',mode='generate',duration=c['dur'],aspect_ratio='9:16',medias=md,prompt=p)))
         for n in range(0,len(o),12): json.dump(dict(requests=o[n:n+12]),open(P(f'clips{n//12}.json'),'w'))
