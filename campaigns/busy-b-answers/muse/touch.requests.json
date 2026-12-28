@@ -1,0 +1,224 @@
+{
+ "requests": [
+  {
+   "index": 101,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 15,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "2ba25e99-6a44-4874-858b-378a45765dd5"
+     },
+     {
+      "role": "image_references",
+      "value": "7651ac41-9758-4763-86ed-0aac57611565"
+     },
+     {
+      "role": "image_references",
+      "value": "5dc98cec-2964-4448-86cc-2ee3d45a7390"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: the cleaner is the person in reference image 1: same face, a woman in her thirties, dark hair tied back in a low bun, black polo with thin yellow trim, navy work trousers, blue nitrile gloves; Dana is the person in reference image 2: same face, a South Asian woman in her forties, long dark hair in a low ponytail, navy blouse, tailored grey trousers, flat black shoes.\nSetting (reference image 3): a small modest nonprofit office suite: white walls, grey carpet tiles, wood desks, a glass front door, a small break room with a steel sink.\nShot 1 (0.0-3.8s): The cleaner pushes a cart of plain cloths and bottles through the office in early morning light. Tracking shot.\nShot 2 (3.8-7.6s): Extreme close-up of a hand in a blue nitrile glove wiping a steel door handle with a folded cloth, slow and thorough. Slow push-in.\nShot 3 (7.6-11.1s): Dana walks through her tidy office, clean floor, empty bins, looking satisfied. Camera moves backward ahead of her.\nShot 4 (11.1-15.0s): She lets go of a door handle, looks at her fingertips and rubs them together, puzzled. Close-up, slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 102,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 17,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "7651ac41-9758-4763-86ed-0aac57611565"
+     },
+     {
+      "role": "image_references",
+      "value": "9baa8174-5cec-4818-b1b1-84ac5410a21e"
+     },
+     {
+      "role": "image_references",
+      "value": "41a6bf79-69e2-48a0-8ab3-f9cddaa7217f"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Dana is the person in reference image 1: same face, a South Asian woman in her forties, long dark hair in a low ponytail, navy blouse, tailored grey trousers, flat black shoes; Theo is the person in reference image 2: same face, a white man in his late twenties, short brown hair, clean shaven, light blue shirt, dark chinos, black backpack.\nSetting (reference image 3): the front lobby of a small modern office: glass front door with a long steel handle, pale stone floor, a wooden reception counter, one elevator with a round button, a short stair with a steel rail, white walls with a light switch.\nShot 1 (0.0-3.8s): Dana stands in the lobby with a small notepad, watching the entrance. Slow push-in.\nShot 2 (3.8-7.6s): Theo walks in through the glass front door with a backpack on one shoulder, Dana follows a few steps behind. Tracking shot.\nShot 3 (7.6-10.7s): Close-up of Theo's hand pulling the steel handle of a glass door. Slow slide.\nShot 4 (10.7-13.8s): Close-up of his finger pressing a round unmarked elevator button that lights up. Slow push-in.\nShot 5 (13.8-17.0s): Close-up of his hand flicking a plain white wall light switch. Slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 103,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 17,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "9baa8174-5cec-4818-b1b1-84ac5410a21e"
+     },
+     {
+      "role": "image_references",
+      "value": "5dc98cec-2964-4448-86cc-2ee3d45a7390"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Theo is the person in reference image 1: same face, a white man in his late twenties, short brown hair, clean shaven, light blue shirt, dark chinos, black backpack.\nSetting (reference image 2): a small modest nonprofit office suite: white walls, grey carpet tiles, wood desks, a glass front door, a small break room with a steel sink.\nShot 1 (0.0-3.0s): Close-up of Theo's hand opening a break room fridge by its handle. Slow slide.\nShot 2 (3.0-6.0s): Close-up of his finger pressing a plain button on an unmarked microwave. Slow push-in.\nShot 3 (6.0-8.9s): Close-up of his hand on a chrome sink faucet lever, water running into a mug. Slow slide.\nShot 4 (8.9-12.7s): Low close-up of a steel door handle in a busy office doorway, one person's hand pushes it and leaves, then a different person's hand pushes it. Slow orbit.\nShot 5 (12.7-17.0s): Macro of the same steel handle in low side light, faint fingerprints on the metal. Slow slide.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 104,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 19,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "7651ac41-9758-4763-86ed-0aac57611565"
+     },
+     {
+      "role": "image_references",
+      "value": "3a78b0eb-e84d-4066-8dd2-bc66034f1c4d"
+     },
+     {
+      "role": "image_references",
+      "value": "41a6bf79-69e2-48a0-8ab3-f9cddaa7217f"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Dana is the person in reference image 1: same face, a South Asian woman in her forties, long dark hair in a low ponytail, navy blouse, tailored grey trousers, flat black shoes; the second cleaner is the person in reference image 2: same face, a Black man in his thirties, short hair, black polo with thin yellow trim, navy work trousers, blue nitrile gloves.\nSetting (reference image 3): the front lobby of a small modern office: glass front door with a long steel handle, pale stone floor, a wooden reception counter, one elevator with a round button, a short stair with a steel rail, white walls with a light switch.\nShot 1 (0.0-4.4s): Dana looks at an overflowing lobby trash can and points at it, the second cleaner lifts the full liner out. Medium shot, slow push-in.\nShot 2 (4.4-8.8s): Close-up of a plain white wall light switch, clean-looking, people walking past softly out of focus. Slow push-in.\nShot 3 (8.8-13.6s): Gloved hand wipes a stair rail in one long stroke, the camera travelling along with the cloth. Close tracking shot.\nShot 4 (13.6-19.0s): Close-up of a hand in a blue nitrile glove wiping round unmarked elevator buttons with a cloth. Slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 105,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 19,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "2ba25e99-6a44-4874-858b-378a45765dd5"
+     },
+     {
+      "role": "image_references",
+      "value": "3a78b0eb-e84d-4066-8dd2-bc66034f1c4d"
+     },
+     {
+      "role": "image_references",
+      "value": "5dc98cec-2964-4448-86cc-2ee3d45a7390"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: the cleaner is the person in reference image 1: same face, a woman in her thirties, dark hair tied back in a low bun, black polo with thin yellow trim, navy work trousers, blue nitrile gloves; the second cleaner is the person in reference image 2: same face, a Black man in his thirties, short hair, black polo with thin yellow trim, navy work trousers, blue nitrile gloves.\nSetting (reference image 3): a small modest nonprofit office suite: white walls, grey carpet tiles, wood desks, a glass front door, a small break room with a steel sink.\nShot 1 (0.0-3.5s): The cleaner lifts a full liner out of an office bin and ties it. Medium tracking shot.\nShot 2 (3.5-6.9s): The second cleaner mops the hard floor of the hallway in smooth overlapping strokes. Camera glides backward.\nShot 3 (6.9-10.4s): The cleaner wipes down a break room table with a cloth. Slow slide.\nShot 4 (10.4-13.3s): The second cleaner wipes the top of a reception counter in long strokes. Slow slide.\nShot 5 (13.3-16.1s): Close-up of a hand in a blue nitrile glove wiping the wooden arm of a waiting room chair. Slow slide.\nShot 6 (16.1-19.0s): Close-up of a hand in a blue nitrile glove wiping a plain pen and setting it in a cup on the counter. Slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 106,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 7,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "6db6abaf-a345-49ea-b169-527346e18269"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nSetting (reference image 1): a clean commercial office restroom: large pale grey floor tiles with a round chrome floor drain in the middle, white wall tiles, a row of three sinks, grey stall doors.\nShot 1 (0.0-2.3s): Close-up of a hand in a blue nitrile glove wiping a chrome toilet flush lever with a cloth. Slow push-in.\nShot 2 (2.3-4.6s): Close-up of a hand in a blue nitrile glove wiping a chrome sink faucet. Slow slide.\nShot 3 (4.6-7.0s): Close-up of a hand in a blue nitrile glove wiping the metal slide lock on a grey stall door. Slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 107,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 14,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "2ba25e99-6a44-4874-858b-378a45765dd5"
+     },
+     {
+      "role": "image_references",
+      "value": "5dc98cec-2964-4448-86cc-2ee3d45a7390"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: the cleaner is the person in reference image 1: same face, a woman in her thirties, dark hair tied back in a low bun, black polo with thin yellow trim, navy work trousers, blue nitrile gloves.\nSetting (reference image 2): a small modest nonprofit office suite: white walls, grey carpet tiles, wood desks, a glass front door, a small break room with a steel sink.\nShot 1 (0.0-2.8s): Close-up of a hand in a blue nitrile glove wiping an office keyboard with a damp cloth. Slow slide.\nShot 2 (2.8-5.6s): Close-up of a hand in a blue nitrile glove wiping a plain office desk phone handset. Slow push-in.\nShot 3 (5.6-9.5s): The cleaner wipes a white counter with a damp cloth, then sprays an even mist on the clean counter from a plain white bottle. Medium close-up, slow slide.\nShot 4 (9.5-14.0s): Low macro of the counter glistening evenly wet, untouched. Slow glide.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 108,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 15,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "7651ac41-9758-4763-86ed-0aac57611565"
+     },
+     {
+      "role": "image_references",
+      "value": "2ba25e99-6a44-4874-858b-378a45765dd5"
+     },
+     {
+      "role": "image_references",
+      "value": "5dc98cec-2964-4448-86cc-2ee3d45a7390"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Dana is the person in reference image 1: same face, a South Asian woman in her forties, long dark hair in a low ponytail, navy blouse, tailored grey trousers, flat black shoes; the cleaner is the person in reference image 2: same face, a woman in her thirties, dark hair tied back in a low bun, black polo with thin yellow trim, navy work trousers, blue nitrile gloves.\nSetting (reference image 3): a small modest nonprofit office suite: white walls, grey carpet tiles, wood desks, a glass front door, a small break room with a steel sink.\nShot 1 (-0.0-4.0s): Dana at her desk turns the pages of a stapled contract, stops and leans in, frowning. Slow push-in.\nShot 2 (4.0-8.1s): She lifts her head from the paper and looks across at the office door handle. Slow orbit.\nShot 3 (8.1-11.3s): Dana and the cleaner walk through the office together, Dana points at a light switch and writes on a clipboard. Camera moves backward ahead of them.\nShot 4 (11.3-15.0s): Close-up of a pen ticking boxes one after another on a clipboard list, writing blurred.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 109,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 16,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "9baa8174-5cec-4818-b1b1-84ac5410a21e"
+     },
+     {
+      "role": "image_references",
+      "value": "7651ac41-9758-4763-86ed-0aac57611565"
+     },
+     {
+      "role": "image_references",
+      "value": "41a6bf79-69e2-48a0-8ab3-f9cddaa7217f"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Theo is the person in reference image 1: same face, a white man in his late twenties, short brown hair, clean shaven, light blue shirt, dark chinos, black backpack; Dana is the person in reference image 2: same face, a South Asian woman in her forties, long dark hair in a low ponytail, navy blouse, tailored grey trousers, flat black shoes.\nSetting (reference image 3): the front lobby of a small modern office: glass front door with a long steel handle, pale stone floor, a wooden reception counter, one elevator with a round button, a short stair with a steel rail, white walls with a light switch.\nShot 1 (-0.0-4.2s): Theo walks in through the glass front door and pulls the steel handle, Dana follows him with her notepad. Tracking shot.\nShot 2 (4.2-8.3s): Dana touches the steel door handle, looks at her clean fingertips and smiles. Close-up, slow push-in.\nShot 3 (8.3-11.7s): Dana walks from the front door toward the office, glancing at the handle, the switch and the counter as she passes. Camera moves backward ahead of her.\nShot 4 (11.7-16.0s): Close-up of her hand trailing along a reception counter as she walks. Close tracking shot.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 110,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 12,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "9baa8174-5cec-4818-b1b1-84ac5410a21e"
+     },
+     {
+      "role": "image_references",
+      "value": "5dc98cec-2964-4448-86cc-2ee3d45a7390"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Theo is the person in reference image 1: same face, a white man in his late twenties, short brown hair, clean shaven, light blue shirt, dark chinos, black backpack.\nSetting (reference image 2): a small modest nonprofit office suite: white walls, grey carpet tiles, wood desks, a glass front door, a small break room with a steel sink.\nShot 1 (0.0-4.0s): Close-up of a hand in a blue nitrile glove wiping the small chrome flush handle on the front of a white toilet tank with a cloth, the closed toilet lid visible below. Slow push-in.\nShot 2 (4.0-8.0s): Close-up of Theo's finger pressing the single round button on a plain black unmarked drip coffee maker, coffee starting to pour into the glass pot, break room counter. Slow push-in.\nShot 3 (8.0-12.0s): Close-up of a hand in a blue nitrile glove wiping the buttons of a plain grey unmarked office printer with a cloth. Slow slide.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  }
+ ]
+}

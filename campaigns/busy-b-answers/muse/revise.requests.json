@@ -1,0 +1,108 @@
+{
+ "requests": [
+  {
+   "index": 209,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 20,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "0976252e-797f-4eb8-bcb2-c7462de1cabb"
+     },
+     {
+      "role": "image_references",
+      "value": "e9fff32e-8980-4ca3-9bce-6fdee2158dcb"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Greg is the person in reference image 1: same face, a white man in his fifties, short grey hair, clean shaven, light grey button-up shirt, black trousers, black shoes.\nSetting (reference image 2): a commercial men's restroom: a row of three white urinals on a white tiled wall, small square pale grey floor tiles with recessed grout lines, a round chrome floor drain.\nShot 1 (0.0-4.5s): Greg stands in a men's restroom beside a row of white urinals, sniffs and frowns, looking down at the floor. Slow push-in.\nShot 2 (4.5-9.1s): Close-up from floor height: clean water sits visible inside a round chrome floor drain, then focus moves to the tile grout lines beside it. Slow slide.\nShot 3 (9.1-14.2s): Macro along square floor tiles with recessed darkened grout lines under a urinal, small clear drops landing on the tile. Slow glide.\nShot 4 (14.2-20.0s): Extreme macro of a yellowish liquid drop sinking into a porous sandy grout line between two glazed tiles. Slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 210,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 21,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "0976252e-797f-4eb8-bcb2-c7462de1cabb"
+     },
+     {
+      "role": "image_references",
+      "value": "3a78b0eb-e84d-4066-8dd2-bc66034f1c4d"
+     },
+     {
+      "role": "image_references",
+      "value": "e9fff32e-8980-4ca3-9bce-6fdee2158dcb"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Greg is the person in reference image 1: same face, a white man in his fifties, short grey hair, clean shaven, light grey button-up shirt, black trousers, black shoes; the second cleaner is the person in reference image 2: same face, a Black man in his thirties, short hair, black polo with thin yellow trim, navy work trousers, blue nitrile gloves.\nSetting (reference image 3): a commercial men's restroom: a row of three white urinals on a white tiled wall, small square pale grey floor tiles with recessed grout lines, a round chrome floor drain.\nShot 1 (0.0-5.5s): Greg kneels beside the round floor drain and leans in to sniff, considering. Slow push-in.\nShot 2 (5.5-11.0s): Greg crouches by the base of a urinal, sniffs and pulls his head back sharply, nose wrinkled. Slow orbit.\nShot 3 (11.0-15.5s): The second cleaner kneels and scrubs dark grout lines with a stiff long-bristled hand brush, clear foam along the lines. Close tracking shot.\nShot 4 (15.5-21.0s): The second cleaner guides a wet vacuum floor tool over the wet tile, lifting the dirty water and leaving clean grout lines. Low close-up, tracking.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 211,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 10,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "0976252e-797f-4eb8-bcb2-c7462de1cabb"
+     },
+     {
+      "role": "image_references",
+      "value": "e9fff32e-8980-4ca3-9bce-6fdee2158dcb"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: Greg is the person in reference image 1: same face, a white man in his fifties, short grey hair, clean shaven, light grey button-up shirt, black trousers, black shoes.\nSetting (reference image 2): a commercial men's restroom: a row of three white urinals on a white tiled wall, small square pale grey floor tiles with recessed grout lines, a round chrome floor drain.\nShot 1 (0.0-4.5s): Low macro glide along stained, darkened grout lines between small square floor tiles under a white urinal.\nShot 2 (4.5-10.0s): Greg crouches with a small flashlight and looks closely at the grout lines on a restroom floor, nodding. Slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 309,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 13,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "b34d0c94-115a-493e-b66d-28cb4632fce0"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nSetting (reference image 1): an independent neighbourhood gym: black rubber floor, black vinyl benches, a rack of dumbbells, treadmills by a brick wall, big windows.\nShot 1 (0.0-4.4s): Close-up of two fingers pressing into a smooth new black vinyl bench pad, the supple vinyl dents softly and springs back. Slow push-in.\nShot 2 (4.4-8.5s): Close-up of clear liquid cleaner sprayed onto black bench vinyl, drying into dull pale patches. Slow slide.\nShot 3 (8.5-13.0s): Extreme macro of dried-out dull black vinyl, a hairline crack slowly opening along a seam as the pad flexes. Slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  },
+  {
+   "index": 310,
+   "params": {
+    "model": "muse_video_2_0",
+    "mode": "generate",
+    "duration": 9,
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "2ba25e99-6a44-4874-858b-378a45765dd5"
+     },
+     {
+      "role": "image_references",
+      "value": "96785980-b95e-4181-9837-f36f1cb7d626"
+     },
+     {
+      "role": "image_references",
+      "value": "b34d0c94-115a-493e-b66d-28cb4632fce0"
+     }
+    ],
+    "prompt": "Live-action documentary footage on a full-frame cinema camera, natural skin with pores and small imperfections, real fabric creases, true-to-life colour, soft practical light, shallow depth of field, slight handheld breathing, the camera always moving slowly. Real-world physics; hands grip things firmly with five fingers and do one simple action at a time. Unposed behaviour; nobody looks into the lens.\nCast, matched exactly to the references in every shot: the cleaner is the person in reference image 1: same face, a woman in her thirties, dark hair tied back in a low bun, black polo with thin yellow trim, navy work trousers, blue nitrile gloves; Malik is the person in reference image 2: same face, a tall athletic Black man in his late thirties, shaved head, short beard, plain charcoal t-shirt, black track pants, white trainers.\nSetting (reference image 3): an independent neighbourhood gym: black rubber floor, black vinyl benches, a rack of dumbbells, treadmills by a brick wall, big windows.\nShot 1 (0.0-4.1s): The cleaner and Malik at the gym front desk turn a plain white spray bottle around and read the back label together. Slow orbit.\nShot 2 (4.1-9.0s): Close-up of a finger in a blue nitrile glove moving slowly down the blurred small print on the back of a plain white bottle. Slow push-in.\nSound: room tone and the real sounds of the action only. No talking to camera, no music. No on-screen text, captions, logos or brand names; paper, screens and labels are blurred and unreadable; all packaging is plain, unbranded and unprinted. No ghost or duplicate objects, no extra or fused fingers, no CGI look, no morphing between shots."
+   }
+  }
+ ]
+}

@@ -26,8 +26,8 @@ def check(i):
     for s in d.get('sources',[]):
         if s['url'] not in URLS:e.append('source url not in FACTS: '+s['url'])
     sc=d['scenes'];tot=sum(len(s.get('say','')) for s in sc)
-    if not 1750<=tot<=2200:e.append(f'say total {tot} (want 1750-2150)')
-    if not 14<=len(sc)<=19:e.append(f'{len(sc)} scenes')
+    if not 1750<=tot<=2750:e.append(f'say total {tot} (want 1750-2150, up to 2750 when the answer needs it)')
+    if not 14<=len(sc)<=21:e.append(f'{len(sc)} scenes')
     a,b=nw(q['q']),nw(sc[0]['say'])
     if b[:len(a)]!=a:e.append('scene 1 must start with the exact question')
     if sc[-1]['kind']!='end' or 'busybnv dot com' not in sc[-1]['say'].lower():e.append('end scene')

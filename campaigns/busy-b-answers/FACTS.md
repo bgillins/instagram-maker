@@ -57,3 +57,11 @@ No chip. Fire code sets how often hoods are inspected and cleaned, based on how 
 - "Trash and dash" = a crew that empties bins and skips the rest. Most problems start with an unclear scope.
 - Las Vegas: desert dust, asphalt tracked in from hot parking lots, hard water that leaves mineral spots.
 - Never state employee counts, ratings, insurance, licences, guarantees or prices.
+
+## Added from Brandon's January review (2026-12-28)
+- CDC, https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-a-facility.html : "Clean high-touch surfaces regularly (for example, pens, counters, shopping carts, door handles, stair rails, elevator buttons, touchpads, restroom fixtures, and desks)." Clean before disinfecting. Page read in full.
+- Busy B touchpoint checklist, https://www.busybnv.com/services/janitorial/high-touch-surface-disinfection/ : area-by-area list (reception, restrooms, break room, admin areas, hallways). Written for healthcare buildings.
+- Busy B restroom checklist, https://www.busybnv.com/blog/commercial-restroom-cleaning-checklist/ : lasting odor usually comes from dry P-traps, urine buildup in grout and floor edges, dirty mop water, fixture bases, or old trash.
+- Busy B tile and grout post, https://www.busybnv.com/blog/tile-and-grout-cleaning-commercial-restrooms-medical-facilities/ : grout is porous, collects urine salts, and dirty mop water settles into it.
+- Urine in grout gives an ammonia-like smell and needs an enzyme cleaner: Cleaning & Maintenance Management, https://cmmonline.com/articles/clearing-the-air-on-urine-odors , and CleanLink. Seen in search results only; the pages could not be opened.
+- Alcohol dries and cracks vinyl pads: Brandon's own explanation. Centr says strong alcohol dries and cracks vinyl, and Legend Fitness says no bleach or alcohol-based cleaners. Seen in search results only. Say "most likely" and never name the brands in a video.

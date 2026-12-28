@@ -1,5 +1,13 @@
 # Busy B: what they approved, rejected and asked for (newest first)
 
+## 2026-12-28: January review, first pass (Brandon at Bowtie Effect, on the review page)
+
+- **Approved:** "What is dwell time?", baseboards, bleach and vinegar, waxing floors.
+- **Changes, janitorial services:** "i dont like the story for this its horrible honestly. look atour site and talk about our touchpoints would be better". Remade as a new story: an office manager counts everything one person touches. Rule: check busybnv.com for what Busy B already says on the subject before writing, and build the story on it. Dry lease and contract stories don't work.
+- **Changes, bathroom smells like sewage:** "while drain fill is one another is urine trapped in the grout lines". Added as the second cause, with how to tell the two apart. Rule: when a problem has more than one common cause, name them all up front.
+- **Note, gym equipment:** "its okay but i feel like we skipped the question why it was cracking which is most likly the alocholo in the cleaner". Added why alcohol cracks vinyl. Rule: if the story shows a problem, say why it happens in plain words before the fix.
+- Not reviewed yet: cleaning schedule, LVT, grout, oil stains, windows.
+
 ## 2026-12-27: Muse look approved by Brandon (Bowtie Effect)
 
 - After the two-minute test of "What is dwell time?" in Muse Video 2.0: "Make the other 11". Realistic AI footage is now the look for Busy B Answers. Rule: Muse footage, drawn end card, "Dramatization" label, the same crew faces every time.

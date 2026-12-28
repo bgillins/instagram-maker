@@ -1,27 +1,30 @@
 === what-is-meant-by-janitorial-services | office
 @ 0-1
-0: {marcus} stands in the suite doorway holding a stapled lease, reading it with a frown. Slow push-in / Close-up of his hand turning a page of the lease, thumb running down a paragraph
-1: {cleaner} lifts a full liner out of an office bin and ties it. Tracking shot / {coworker} mops the hallway floor in smooth overlapping strokes. Camera glides backward ## Routine cleaning, on repeat
-@ 2-3
-2: {marcus} at a desk turns and shrugs at a colleague, who shrugs back, both unsure. Slow orbit / Through a glass wall, the busy little office at work, coats on chairs. Slow slide
-3: Low close-up of an overflowing office bin, coffee cups sliding off the top. Slow push-in / {marcus} leans over the break room sink full of dirty dishes and pulls back, nose wrinkled
+0: {cleaner} pushes a cart of plain cloths and bottles through the office in early morning light. Tracking shot / Extreme close-up of a hand in a blue nitrile glove wiping a steel door handle with a folded cloth, slow and thorough. Slow push-in ## The part you touch
+1: {dana} walks through her tidy office, clean floor, empty bins, looking satisfied. Camera moves backward ahead of her / She lets go of a door handle, looks at her fingertips and rubs them together, puzzled. Close-up, slow push-in
+@ 2-3 | officefront
+2: {dana} stands in the lobby with a small notepad, watching the entrance. Slow push-in / {theo} walks in through the glass front door with a backpack on one shoulder, {dana} follows a few steps behind. Tracking shot
+3: Close-up of {theo}'s hand pulling the steel handle of a glass door. Slow slide / Close-up of his finger pressing a round unmarked elevator button that lights up. Slow push-in / Close-up of his hand flicking a plain white wall light switch. Slow push-in ## Door, button, switch
 @ 4-5
-4: {marcus} sits at his desk at night under a lamp, lease spread out, and puts his finger on one line. Push-in / Looking out from inside the suite's glass front door to a shared hallway. Slow dolly toward the door ## Inside the door: yours
-5: {coworker} squeegees an interior glass partition in one clean pull. Close tracking shot / {cleaner} crouches at a dripping tap under a sink, looks closely and writes on a small notepad ## Bureau of Labor Statistics
-@ 6-7
-6: Tidy office restroom, {cleaner} wipes the vanity in calm even strokes. Slow slide sideways / Close-up of a fresh roll of paper being slid onto a holder by gloved hands
-7: {coworker} guides a carpet extraction machine over an office carpet, leaving a clean damp stripe. Low tracking shot / A floor buffer glides across a corridor floor in slow arcs, seen at floor height ## Project work: priced on its own
+4: Close-up of {theo}'s hand opening a break room fridge by its handle. Slow slide / Close-up of his finger pressing a plain button on an unmarked microwave. Slow push-in / Close-up of his hand on a chrome sink faucet lever, water running into a mug. Slow slide ## Fridge, microwave, coffee, faucet
+5: Low close-up of a steel door handle in a busy office doorway, one person's hand pushes it and leaves, then a different person's hand pushes it. Slow orbit / Macro of the same steel handle in low side light, faint fingerprints on the metal. Slow slide ## Touchpoints
+@ 6-7 | officefront
+6: {dana} looks at an overflowing lobby trash can and points at it, {coworker} lifts the full liner out. Medium shot, slow push-in / Close-up of a plain white wall light switch, clean-looking, people walking past softly out of focus. Slow push-in ## Looks fine, so it gets skipped
+7: Gloved hand wipes a stair rail in one long stroke, the camera travelling along with the cloth. Close tracking shot / Close-up of a hand in a blue nitrile glove wiping round unmarked elevator buttons with a cloth. Slow push-in ## CDC: clean high-touch surfaces regularly
 @ 8-9
-8: {marcus} at his desk looks from one printed quote to another, puzzled. Slow push-in / Low shot down a long dull corridor floor with scuffs. Slow glide forward
-9: {marcus} walks through the suite with {cleaner} and points at the break room sink. Handheld follow / Close-up of a smudged glass office door, his finger pointing at handprints, focus shifting to the smudges
-@ 10-11
-10: {marcus} and {cleaner} walk past the restroom door and into a break room, she takes notes on a clipboard. Camera moves backward ahead of them / A quiet row of tidy desks in evening light. Slow slide ## Room by room
-11: Close-up of a desk with neat stacks of paper, gloved hands dust around the stack without moving it. Slow push-in / A used coffee mug sits alone on a desk, light moving over it. Slow orbit
-@ 12-13
-12: {marcus} at a table ticks four boxes on a clipboard list, one after another. Close over-the-shoulder / Shelf stocked with paper towels and soap refills, his hand sets one more pack on it. Slow slide ## Rooms, tasks, how often, supplies
-13: Night, {cleaner} scrubs the break room sink, water running, suds draining away. Close tracking shot / Morning sun on the same sink, now empty and shining. Slow push-in
-@ 14-14
-14: {marcus} opens a laptop at his desk, scrolls and leans in. Slow push-in / He stands at the suite's front door in the hallway, looks at both sides of it and nods. Slow orbit
+8: {cleaner} lifts a full liner out of an office bin and ties it. Medium tracking shot / {coworker} mops the hard floor of the hallway in smooth overlapping strokes. Camera glides backward / {cleaner} wipes down a break room table with a cloth. Slow slide ## The basics, every visit
+9: {coworker} wipes the top of a reception counter in long strokes. Slow slide / Close-up of a hand in a blue nitrile glove wiping the wooden arm of a waiting room chair. Slow slide / Close-up of a hand in a blue nitrile glove wiping a plain pen and setting it in a cup on the counter. Slow push-in ## Handles, counter, chair arms, pen
+@ 10-10 | restroom2
+10: Close-up of a hand in a blue nitrile glove wiping a chrome toilet flush lever with a cloth. Slow push-in / Close-up of a hand in a blue nitrile glove wiping a chrome sink faucet. Slow slide / Close-up of a hand in a blue nitrile glove wiping the metal slide lock on a grey stall door. Slow push-in ## Flush handle, faucet, dispensers, lock
+@ 11-12
+11: Close-up of a hand in a blue nitrile glove wiping an office keyboard with a damp cloth. Slow slide / Close-up of a hand in a blue nitrile glove wiping a plain office desk phone handset. Slow push-in ## Switches, keyboards, phones, printer
+12: {cleaner} wipes a white counter with a damp cloth, then sprays an even mist on the clean counter from a plain white bottle. Medium close-up, slow slide / Low macro of the counter glistening evenly wet, untouched. Slow glide ## Clean first, then disinfect
+@ 13-14
+13: {dana} at her desk turns the pages of a stapled contract, stops and leans in, frowning. Slow push-in / She lifts her head from the paper and looks across at the office door handle. Slow orbit ## "Wipe surfaces." Which ones?
+14: {dana} and {cleaner} walk through the office together, {dana} points at a light switch and writes on a clipboard. Camera moves backward ahead of them / Close-up of a pen ticking boxes one after another on a clipboard list, writing blurred ## Which spots, and how often
+@ 15-16 | officefront
+15: {theo} walks in through the glass front door and pulls the steel handle, {dana} follows him with her notepad. Tracking shot / {dana} touches the steel door handle, looks at her clean fingertips and smiles. Close-up, slow push-in
+16: {dana} walks from the front door toward the office, glancing at the handle, the switch and the counter as she passes. Camera moves backward ahead of her / Close-up of her hand trailing along a reception counter as she walks. Close tracking shot ## Count what your hand lands on
 === why-does-my-bathroom-smell-like-sewage | restroom2
 @ 0-1
 0: {greg} pushes open a restroom door, stops and covers his nose with the back of his hand. Push-in / Low shot across the tile to a round chrome floor drain in the middle of the floor. Slow glide forward

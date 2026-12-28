@@ -1,275 +1,367 @@
 1
-00:00:00,250 --> 00:00:02,497
+00:00:00,250 --> 00:00:02,474
 Why does my bathroom smell like sewage?
 
 2
-00:00:02,885 --> 00:00:05,115
-Often it's a dry drain, and the fix can
+00:00:02,862 --> 00:00:04,378
+Check two things first.
 
 3
-00:00:05,115 --> 00:00:07,071
-be as cheap as a jug of water.
+00:00:04,476 --> 00:00:06,287
+A dry floor drain, and urine trapped in
 
 4
-00:00:07,481 --> 00:00:09,454
-Greg manages an office building with a
+00:00:06,287 --> 00:00:07,118
+the grout.
 
 5
-00:00:09,454 --> 00:00:10,964
-floor that's been half empty since
+00:00:07,528 --> 00:00:09,107
+Greg manages an office building with a
 
 6
-00:00:10,964 --> 00:00:11,690
-spring.
+00:00:09,107 --> 00:00:10,628
+floor that's been half empty since
 
 7
-00:00:12,299 --> 00:00:14,040
-A new tenant toured it and walked right
+00:00:10,628 --> 00:00:11,412
+spring.
 
 8
-00:00:14,040 --> 00:00:14,917
-back out.
+00:00:12,172 --> 00:00:14,006
+A new tenant toured it and walked right
 
 9
-00:00:15,327 --> 00:00:17,597
-The restroom up there was spotless.
+00:00:14,006 --> 00:00:14,907
+back out.
 
 10
-00:00:17,753 --> 00:00:20,256
-Shiny sinks, empty trash cans.
+00:00:15,317 --> 00:00:17,691
+The restroom up there was spotless.
 
 11
-00:00:20,551 --> 00:00:22,670
-And it smelled like a manhole.
+00:00:17,848 --> 00:00:20,721
+Shiny sinks, empty trash cans.
 
 12
-00:00:23,080 --> 00:00:24,944
-His first move was the common one.
+00:00:21,110 --> 00:00:23,171
+And it smelled like a manhole.
 
 13
-00:00:25,158 --> 00:00:27,405
-Mop it again, add an air freshener.
+00:00:23,581 --> 00:00:25,631
+His first move was the common one.
 
 14
-00:00:27,561 --> 00:00:29,187
-By the next morning the smell was back
+00:00:26,124 --> 00:00:28,202
+Mop it again, add an air freshener.
 
 15
-00:00:29,187 --> 00:00:30,064
-on top.
+00:00:28,202 --> 00:00:29,827
+By the next morning the smell was back
 
 16
-00:00:30,474 --> 00:00:31,786
-Mopping couldn't help, because the
+00:00:29,827 --> 00:00:30,704
+on top.
 
 17
-00:00:31,786 --> 00:00:33,191
-smell was coming up from under the
+00:00:31,114 --> 00:00:32,600
+Mopping couldn't help, because the
 
 18
-00:00:33,191 --> 00:00:35,246
-floor, through the little round drain
+00:00:32,600 --> 00:00:34,446
+smell was coming up from under the
 
 19
-00:00:35,246 --> 00:00:36,088
-in the middle.
+00:00:34,446 --> 00:00:36,280
+floor, through the little round drain
 
 20
-00:00:36,498 --> 00:00:38,112
-Under every drain is a bend in the
+00:00:36,280 --> 00:00:37,192
+in the middle.
 
 21
-00:00:38,112 --> 00:00:38,872
-pipe.
+00:00:37,602 --> 00:00:39,448
+Under every drain is a bend in the
 
 22
-00:00:38,971 --> 00:00:40,660
-That bend holds water.
+00:00:39,448 --> 00:00:40,243
+pipe.
 
 23
-00:00:40,875 --> 00:00:42,384
-And the water is a plug that keeps
+00:00:40,458 --> 00:00:41,393
+That bend
 
 24
-00:00:42,384 --> 00:00:44,004
-sewer gas down below.
+00:00:41,688 --> 00:00:42,925
+holds water.
 
 25
-00:00:44,414 --> 00:00:47,114
-Use the drain and the plug stays full.
+00:00:43,140 --> 00:00:44,904
+And the water is a plug that keeps
 
 26
-00:00:47,409 --> 00:00:48,890
-Leave it alone long enough
+00:00:44,904 --> 00:00:46,768
+sewer gas down below.
 
 27
-00:00:49,104 --> 00:00:50,690
-and the water dries up.
+00:00:47,178 --> 00:00:50,180
+Use the drain and the plug stays full.
 
 28
-00:00:51,183 --> 00:00:51,746
-Then
+00:00:50,673 --> 00:00:52,154
+Leave it alone long enough
 
 29
-00:00:51,961 --> 00:00:54,161
-the pipe is wide open to the room.
+00:00:52,647 --> 00:00:54,232
+and the water dries up.
 
 30
-00:00:54,571 --> 00:00:56,615
-Nobody had washed a hand up there in
+00:00:54,725 --> 00:00:57,204
+Then the pipe is wide open to the room.
 
 31
-00:00:56,615 --> 00:00:57,410
-months.
+00:00:57,614 --> 00:00:59,611
+Nobody had washed a hand up there in
 
 32
-00:00:57,903 --> 00:00:59,854
-And floor drains are worse, because
+00:00:59,611 --> 00:01:00,535
+months.
 
 33
-00:00:59,854 --> 00:01:01,317
-they may only see water when someone
+00:01:01,028 --> 00:01:03,118
+And floor drains are worse, because
 
 34
-00:01:01,317 --> 00:01:02,135
-mops.
+00:01:03,118 --> 00:01:04,766
+they may only see water when someone
 
 35
-00:01:02,545 --> 00:01:04,287
-So the porter poured a jug of water
+00:01:04,766 --> 00:01:05,678
+mops.
 
 36
-00:01:04,287 --> 00:01:05,634
-slowly down the floor drain.
+00:01:06,088 --> 00:01:07,464
+So the porter poured
 
 37
-00:01:05,634 --> 00:01:07,387
-Then they ran every sink and flushed
+00:01:07,620 --> 00:01:09,861
+a jug of water slowly down the floor
 
 38
-00:01:07,387 --> 00:01:09,146
-every toilet and urinal.
+00:01:09,861 --> 00:01:10,529
+drain.
 
 39
-00:01:09,556 --> 00:01:10,863
-Do all of them.
+00:01:11,138 --> 00:01:13,065
+Then they ran every sink and flushed
 
 40
-00:01:11,019 --> 00:01:14,044
-Floor drain, sinks, toilets, urinals,
+00:01:13,065 --> 00:01:14,778
+every toilet and urinal.
 
 41
-00:01:14,259 --> 00:01:16,372
-and that forgotten mop sink in the
+00:01:15,188 --> 00:01:16,564
+Do all of them.
 
 42
-00:01:16,372 --> 00:01:17,736
-janitor's closet.
+00:01:16,952 --> 00:01:17,934
+Floor drain,
 
 43
-00:01:18,146 --> 00:01:20,114
-Then they let the fan clear the air
+00:01:18,090 --> 00:01:20,551
+sinks, toilets, urinals, and that
 
 44
-00:01:20,329 --> 00:01:21,873
-and came back later that day.
+00:01:20,551 --> 00:01:22,223
+forgotten mop sink in the janitor's
 
 45
-00:01:21,873 --> 00:01:24,154
-The smell was gone, and it stayed gone.
+00:01:22,223 --> 00:01:22,972
+closet.
 
 46
-00:01:24,564 --> 00:01:25,813
-Now it's on the schedule.
+00:01:23,382 --> 00:01:23,980
+Then
 
 47
-00:01:25,865 --> 00:01:27,502
-Once a week, somebody runs water in
+00:01:24,276 --> 00:01:26,035
+they let the fan clear the air
 
 48
-00:01:27,502 --> 00:01:29,215
-every restroom nobody's using.
+00:01:26,528 --> 00:01:28,404
+and came back later that day.
 
 49
-00:01:29,603 --> 00:01:31,780
-Dry air in Las Vegas doesn't help.
+00:01:28,897 --> 00:01:31,585
+The smell was gone, and it stayed gone.
 
 50
-00:01:31,985 --> 00:01:33,715
-Now, if you fill the drain and the
+00:01:31,995 --> 00:01:33,418
+Now it's on the schedule.
 
 51
-00:01:33,715 --> 00:01:35,678
-smell comes back in a day or two, stop
+00:01:33,806 --> 00:01:35,583
+Once a week, somebody runs water in
 
 52
-00:01:35,678 --> 00:01:36,485
-cleaning.
+00:01:35,583 --> 00:01:37,516
+every restroom nobody's using.
 
 53
-00:01:36,781 --> 00:01:38,273
-That's a job for a plumber.
+00:01:38,009 --> 00:01:40,140
+Dry air in Las Vegas doesn't help.
 
 54
-00:01:38,683 --> 00:01:40,866
-They'll look for a trap that leaks, a
+00:01:40,550 --> 00:01:42,315
+Two floors down, though, the men's room
 
 55
-00:01:40,866 --> 00:01:43,327
-loose toilet with a worn seal, or a
+00:01:42,315 --> 00:01:43,401
+still smelled.
 
 56
-00:01:43,327 --> 00:01:45,295
-blocked vent pipe on the roof.
+00:01:43,789 --> 00:01:45,746
+And that drain was full.
 
 57
-00:01:45,705 --> 00:01:47,848
-Your cleaner can be the early warning.
+00:01:45,960 --> 00:01:47,627
+This time it was the other one.
 
 58
-00:01:48,341 --> 00:01:50,314
-The Bureau of Labor Statistics lists
+00:01:48,120 --> 00:01:49,217
+The grout.
 
 59
-00:01:50,314 --> 00:01:52,288
-reporting repairs as a normal part of a
+00:01:49,627 --> 00:01:51,316
+Tile sheds water.
 
 60
-00:01:52,288 --> 00:01:53,385
-janitor's job.
+00:01:51,473 --> 00:01:52,849
+Grout soaks it up.
 
 61
-00:01:53,795 --> 00:01:55,253
-Don't live with that smell, though.
+00:01:53,342 --> 00:01:55,873
+Every splash by a urinal can sink into
 
 62
-00:01:55,467 --> 00:01:57,104
-Sewer gas isn't something to cover with
+00:01:55,873 --> 00:01:58,067
+those lines, and dirty mop water
 
 63
-00:01:57,104 --> 00:01:57,981
-a spray.
+00:01:58,067 --> 00:01:59,478
+settles in on top.
 
 64
-00:01:58,474 --> 00:01:59,855
-Go find your floor drain and give it a
+00:01:59,888 --> 00:02:01,635
+Here's how to tell them apart.
 
 65
-00:01:59,855 --> 00:02:00,570
-drink.
+00:02:02,024 --> 00:02:03,574
+Get down close.
 
 66
-00:02:00,786 --> 00:02:02,911
-That's one from Busy B, commercial
+00:02:04,067 --> 00:02:06,558
+A sewer smell points to the drain.
 
 67
-00:02:02,911 --> 00:02:04,426
-cleaning in Las Vegas.
+00:02:07,167 --> 00:02:08,868
+A sharp, ammonia smell
 
 68
-00:02:05,036 --> 00:02:06,551
-Got another mystery smell?
+00:02:09,024 --> 00:02:10,517
+points to the grout.
 
 69
-00:02:06,940 --> 00:02:09,465
+00:02:10,927 --> 00:02:12,866
+So the porter scrubbed those lines with
+
+70
+00:02:12,866 --> 00:02:15,025
+an enzyme cleaner made for urine, let
+
+71
+00:02:15,025 --> 00:02:16,982
+it sit as long as the label said,
+
+72
+00:02:17,370 --> 00:02:19,350
+then rinsed it and picked the water up.
+
+73
+00:02:19,760 --> 00:02:21,954
+Now, if you've done both and the sewer
+
+74
+00:02:21,954 --> 00:02:23,696
+smell comes back in a day or two, stop
+
+75
+00:02:23,696 --> 00:02:24,445
+cleaning.
+
+76
+00:02:24,741 --> 00:02:26,268
+That's a job for a plumber.
+
+77
+00:02:26,678 --> 00:02:28,919
+They'll look for a trap that leaks, a
+
+78
+00:02:28,919 --> 00:02:31,369
+loose toilet with a worn seal, or a
+
+79
+00:02:31,369 --> 00:02:33,581
+blocked vent pipe on the roof.
+
+80
+00:02:33,991 --> 00:02:35,913
+Your cleaner can be the early warning.
+
+81
+00:02:36,406 --> 00:02:38,322
+The Bureau of Labor Statistics lists
+
+82
+00:02:38,322 --> 00:02:40,633
+reporting repairs as a normal part of a
+
+83
+00:02:40,633 --> 00:02:41,777
+janitor's job.
+
+84
+00:02:42,187 --> 00:02:43,499
+Don't just cover that smell with a
+
+85
+00:02:43,499 --> 00:02:44,515
+spray, though.
+
+86
+00:02:44,730 --> 00:02:46,425
+Go find your floor drain and give it a
+
+87
+00:02:46,425 --> 00:02:47,116
+drink.
+
+88
+00:02:47,330 --> 00:02:49,113
+Then get down and check your grout.
+
+89
+00:02:49,523 --> 00:02:52,031
+That's one from Busy B, commercial
+
+90
+00:02:52,031 --> 00:02:53,448
+cleaning in Las Vegas.
+
+91
+00:02:53,448 --> 00:02:54,963
+Got another mystery smell?
+
+92
+00:02:54,968 --> 00:02:57,424
 Start at busybnv.com.

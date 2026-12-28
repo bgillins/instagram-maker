@@ -1,25 +1,218 @@
-{"id":"what-is-meant-by-janitorial-services",
-"q":"what is meant by janitorial services",
-"title":"What janitorial services means, and what it leaves out",
-"caption":"Janitorial means routine upkeep on a schedule. Here's what the word covers, what it usually leaves out, and what to put in writing. More at busybnv.com",
-"tags":["#janitorialservices", "#commercialcleaning", "#officemanager", "#facilitymanagement", "#lasvegasbusiness"],
-"also":["janitorial services definition", "janitorial vs commercial cleaning", "are janitorial services included in a lease"],
-"sources":[{"name": "Bureau of Labor Statistics, Janitors and Building Cleaners", "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/janitors-and-building-cleaners.htm"}],
-"scenes":[
-{"kind": "room", "set": "office", "act": "think", "who": "folk0", "say": "What is meant by janitorial services? Marcus had to figure that out fast, because his new lease said he was responsible for them."},
-{"kind": "cycle", "say": "The short answer is routine cleaning, on repeat. Empty the trash, clean the restrooms, do the floors, then come back and do it again.", "items": [{"text": "Trash", "icon": "trash", "cue": "Empty the trash"}, {"text": "Restrooms", "icon": "toilet", "cue": "clean the restrooms"}, {"text": "Floors", "icon": "mop", "cue": "do the floors"}]},
-{"kind": "room", "set": "office", "act": "tour", "who": "folk0", "chapter": "story", "say": "He runs a small nonprofit in a rented suite. His staff figured the landlord cleaned it. The landlord figured they did."},
-{"kind": "room", "set": "breakroom", "act": "worry", "who": "folk0", "dirt": [0.6, 0.7], "say": "For two weeks, nobody cleaned anything. The bins were full by Wednesday, and the break room sink had its own smell.", "items": [{"text": "Two weeks, no cleaning", "cue": "two weeks"}]},
-{"kind": "doc", "title": "Lease", "say": "So Marcus read the lease again. The landlord had the shared halls and the parking lot. Everything inside his door was on him.", "items": [{"text": "Shared halls: landlord", "cue": "shared halls"}, {"text": "Parking lot: landlord", "cue": "parking lot"}, {"text": "Inside suite: tenant", "cue": "inside his door"}]},
-{"kind": "source", "title": "Bureau of Labor Statistics", "src": "Bureau of Labor Statistics", "say": "The Bureau of Labor Statistics describes the work. Janitors typically empty trash, clean floors, restrooms, and windows, and report repairs.", "items": [{"text": "What janitors do", "sub": "Trash, floors, restrooms, windows"}]},
-{"kind": "room", "set": "restroom", "act": "scrub", "who": "crew0", "dirt": [0.4, 0.1], "say": "Look at that list and it's all upkeep. A janitorial crew comes back often enough that the mess never gets a head start."},
-{"kind": "compare", "say": "Project work is a separate thing. Deep cleaning carpet or refinishing a floor happens now and then, and it's often priced on its own.", "items": [{"text": "Upkeep: every visit", "icon": "mop", "cue": "separate thing"}, {"text": "Projects: now and then", "icon": "scrubber", "cue": "now and then"}]},
-{"kind": "room", "set": "corridor", "act": "buff", "who": "crew2", "floor": "vct", "say": "So if a quote only says janitorial, don't assume the big floor jobs are in there. A lot of arguments start with that one word."},
-{"kind": "room", "set": "office", "act": "point", "who": "folk0", "chapter": "scope", "say": "Marcus walked a cleaning company through the suite and pointed at real things. This sink. These bins. That smudged glass door."},
-{"kind": "plan", "title": "Marcus's suite", "say": "They went room by room. Restrooms and the break room get cleaned every visit. The desk area and meeting room get a lighter touch.", "items": [{"text": "Restrooms", "icon": "toilet", "cue": "Restrooms and"}, {"text": "Break room", "icon": "sink", "cue": "break room"}, {"text": "Desk area", "icon": "desk", "cue": "desk area"}, {"text": "Meeting room", "icon": "chair", "cue": "meeting room"}]},
-{"kind": "room", "set": "conference", "act": "talk", "who": "folk0", "say": "He also asked what they wouldn't touch. Papers on desks stay put, and nobody washes coffee mugs unless it's written down.", "items": [{"text": "Not touched: papers", "cue": "Papers on desks"}]},
-{"kind": "checklist", "title": "Put it in writing", "say": "Four things turned a vague word into a real service. Which rooms, which tasks, how often, and who buys the paper and soap.", "items": [{"text": "Which rooms", "cue": "Which rooms"}, {"text": "Which tasks", "cue": "which tasks"}, {"text": "How often", "cue": "how often"}, {"text": "Who buys supplies", "cue": "who buys"}]},
-{"kind": "room", "set": "breakroom", "act": "wipe", "who": "crew0", "dirt": [0.6, 0.05], "night": true, "say": "The first visit was a Monday night. By Tuesday morning the sink smelled like nothing, which is exactly how a sink should smell."},
-{"kind": "room", "set": "office", "act": "inspect", "who": "folk0", "say": "If you rent, open your lease today and search for the word janitorial. Find out whose job it is on both sides of your door.", "items": [{"text": "Whose job is it?", "cue": "whose job"}]},
-{"kind": "end", "say": "Busy B made this one for anybody staring at a new lease. We clean workplaces around Las Vegas, at busybnv dot com."}
-]}
+{
+ "id": "what-is-meant-by-janitorial-services",
+ "q": "what is meant by janitorial services",
+ "title": "What janitorial services means: start with what people touch",
+ "caption": "Trash, restrooms and floors are the part you can see. The touchpoints are the part people miss. Here's what janitorial service should cover, room by room. Full checklist at busybnv.com",
+ "tags": [
+  "#janitorialservices",
+  "#touchpoints",
+  "#commercialcleaning",
+  "#officemanager",
+  "#lasvegasbusiness"
+ ],
+ "also": [
+  "janitorial services definition",
+  "what are touchpoints in cleaning",
+  "high touch surfaces in an office"
+ ],
+ "sources": [
+  {
+   "name": "CDC, When and How to Clean and Disinfect a Facility",
+   "url": "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-a-facility.html"
+  },
+  {
+   "name": "Busy B, High-Touch Surface Disinfection Checklist",
+   "url": "https://www.busybnv.com/services/janitorial/high-touch-surface-disinfection/"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "room",
+   "set": "office",
+   "act": "wipe",
+   "who": "crew1",
+   "say": "What is meant by janitorial services? It's routine cleaning on a schedule. And the part most people miss is the part you touch."
+  },
+  {
+   "kind": "room",
+   "set": "office",
+   "act": "think",
+   "who": "folk1",
+   "say": "Dana runs a busy office. The floors shined and the bins were empty. But every morning, something still felt sticky."
+  },
+  {
+   "kind": "room",
+   "set": "lobby",
+   "act": "walk",
+   "who": "folk1",
+   "say": "So on Monday she tried something. She followed the first person in, and counted everything he put a hand on."
+  },
+  {
+   "kind": "checklist",
+   "title": "By the front door",
+   "say": "Front door handle. Elevator button. Light switch. He hadn't even put his bag down, and he was already at three.",
+   "items": [
+    {
+     "text": "Door handle",
+     "cue": "door handle"
+    },
+    {
+     "text": "Elevator button",
+     "cue": "elevator button"
+    },
+    {
+     "text": "Light switch",
+     "cue": "light switch"
+    }
+   ]
+  },
+  {
+   "kind": "room",
+   "set": "breakroom",
+   "act": "stock",
+   "who": "folk0",
+   "say": "Then the break room. Fridge handle, microwave buttons, coffee maker, faucet. That's seven, and it wasn't even nine o'clock."
+  },
+  {
+   "kind": "checklist",
+   "title": "Touchpoints",
+   "say": "Cleaners call those touchpoints. They're the spots where hand after hand lands all day, and most of them never look dirty.",
+   "items": [
+    {
+     "text": "Touchpoints",
+     "cue": "call those touchpoints"
+    },
+    {
+     "text": "Hand after hand",
+     "cue": "hand after hand"
+    },
+    {
+     "text": "Never look dirty",
+     "cue": "never look dirty"
+    }
+   ]
+  },
+  {
+   "kind": "room",
+   "set": "office",
+   "act": "inspect",
+   "who": "folk1",
+   "say": "That's why they get skipped. A full trash can gets noticed. A light switch the whole office has used looks just fine."
+  },
+  {
+   "kind": "source",
+   "title": "CDC",
+   "src": "CDC",
+   "say": "The CDC says to clean high-touch surfaces regularly. Door handles, stair rails, elevator buttons, restroom fixtures and desks are on its list.",
+   "items": [
+    {
+     "text": "Clean high-touch surfaces",
+     "sub": "Handles, rails, buttons, fixtures"
+    }
+   ]
+  },
+  {
+   "kind": "room",
+   "set": "office",
+   "act": "trash",
+   "who": "crew1",
+   "say": "So what should the service cover? The basics, every visit. Trash out, restrooms cleaned, floors done, break room wiped down."
+  },
+  {
+   "kind": "checklist",
+   "title": "Front desk",
+   "say": "And then the touchpoints, room by room. Up front, that's door handles, the counter, chair arms, and the pen everybody borrows.",
+   "items": [
+    {
+     "text": "Door handles",
+     "cue": "door handles"
+    },
+    {
+     "text": "Counter and chair arms",
+     "cue": "the counter"
+    },
+    {
+     "text": "The shared pen",
+     "cue": "the pen"
+    }
+   ]
+  },
+  {
+   "kind": "room",
+   "set": "restroom",
+   "act": "wipe",
+   "who": "crew2",
+   "say": "In the restroom, it's the flush handle, the faucet, the soap and towel dispensers, and the lock on the stall door."
+  },
+  {
+   "kind": "checklist",
+   "title": "Work area",
+   "say": "Out in the work area, it's light switches, shared keyboards, phones, and the buttons on the printer.",
+   "items": [
+    {
+     "text": "Light switches",
+     "cue": "light switches"
+    },
+    {
+     "text": "Keyboards and phones",
+     "cue": "shared keyboards"
+    },
+    {
+     "text": "Printer buttons",
+     "cue": "the printer"
+    }
+   ]
+  },
+  {
+   "kind": "room",
+   "set": "office",
+   "act": "spray",
+   "who": "crew1",
+   "say": "The order matters too. Clean first. Then, where it needs disinfecting, leave it wet for as long as the label says."
+  },
+  {
+   "kind": "room",
+   "set": "office",
+   "act": "think",
+   "who": "folk1",
+   "say": "Dana pulled out her contract. For all of that, it had two words. Wipe surfaces. Nobody had ever said which ones."
+  },
+  {
+   "kind": "checklist",
+   "title": "Room by room",
+   "say": "So she walked it with her cleaner and wrote them down, one room at a time. The busiest spots got done the most often.",
+   "items": [
+    {
+     "text": "Walk it together",
+     "cue": "walked it"
+    },
+    {
+     "text": "Write it down",
+     "cue": "wrote them down"
+    },
+    {
+     "text": "Busiest most often",
+     "cue": "the busiest spots"
+    }
+   ]
+  },
+  {
+   "kind": "room",
+   "set": "lobby",
+   "act": "walk",
+   "who": "folk1",
+   "say": "The next Monday, she followed him in again. Same door, same button, same coffee maker. And this time, nothing was sticky."
+  },
+  {
+   "kind": "room",
+   "set": "office",
+   "act": "talk",
+   "who": "folk1",
+   "say": "Try it tomorrow. Walk from your front door to your desk and count what your hand lands on. Then ask who cleans it."
+  },
+  {
+   "kind": "end",
+   "say": "Busy B has a full touchpoint checklist, area by area, on our website. That's busybnv dot com."
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "at": 0.0,
+   "clip": "1",
+   "speed": 0.979,
+   "from": 0.09
+  },
+  {
+   "at": 3.83,
+   "clip": "1",
+   "speed": 0.987,
+   "from": 4.05
+  },
+  {
+   "at": 7.67,
+   "clip": "1",
+   "speed": 0.747,
+   "from": 8.05
+  },
+  {
+   "at": 11.62,
+   "clip": "1",
+   "speed": 1,
+   "from": 11.21
+  },
+  {
+   "at": 15.56,
+   "clip": "2",
+   "speed": 0.973,
+   "from": 0.09
+  },
+  {
+   "at": 19.97,
+   "clip": "2",
+   "speed": 1,
+   "from": 4.59
+  },
+  {
+   "at": 24.38,
+   "clip": "2",
+   "speed": 0.827,
+   "from": 9.38
+  },
+  {
+   "at": 28.71,
+   "clip": "2",
+   "speed": 1,
+   "from": 13.17
+  },
+  {
+   "at": 33.03,
+   "clip": "3",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 38.24,
+   "clip": "3",
+   "speed": 0.862,
+   "from": 5.88
+  },
+  {
+   "at": 43.46,
+   "clip": "3",
+   "speed": 1,
+   "from": 10.59
+  },
+  {
+   "at": 48.83,
+   "clip": "3",
+   "speed": 0.9,
+   "from": 17.05
+  },
+  {
+   "at": 54.19,
+   "clip": "4",
+   "speed": 0.973,
+   "from": 0.09
+  },
+  {
+   "at": 57.57,
+   "clip": "4",
+   "speed": 1,
+   "from": 3.59
+  },
+  {
+   "at": 60.95,
+   "clip": "4",
+   "speed": 0.806,
+   "from": 7.38
+  },
+  {
+   "at": 66.22,
+   "clip": "4",
+   "speed": 1,
+   "from": 11.84
+  },
+  {
+   "at": 71.5,
+   "clip": "5",
+   "speed": 0.959,
+   "from": 0.09
+  },
+  {
+   "at": 75.41,
+   "clip": "5",
+   "speed": 0.992,
+   "from": 4.05
+  },
+  {
+   "at": 79.31,
+   "clip": "5",
+   "speed": 0.872,
+   "from": 8.13
+  },
+  {
+   "at": 83.85,
+   "clip": "5",
+   "speed": 1,
+   "from": 12.3
+  },
+  {
+   "at": 88.38,
+   "clip": "6",
+   "speed": 0.992,
+   "from": 0.09
+  },
+  {
+   "at": 92.24,
+   "clip": "6",
+   "speed": 1,
+   "from": 4.13
+  },
+  {
+   "at": 96.11,
+   "clip": "6",
+   "speed": 0.881,
+   "from": 8.42
+  },
+  {
+   "at": 99.99,
+   "clip": "6b",
+   "speed": 1,
+   "from": 0.2
+  },
+  {
+   "at": 103.86,
+   "clip": "7",
+   "speed": 1,
+   "from": 0.09
+  },
+  {
+   "at": 107.92,
+   "clip": "7",
+   "speed": 0.956,
+   "from": 4.38
+  },
+  {
+   "at": 111.98,
+   "clip": "7",
+   "speed": 0.875,
+   "from": 8.47
+  },
+  {
+   "at": 116.07,
+   "clip": "7",
+   "speed": 1,
+   "from": 12.26
+  },
+  {
+   "at": 120.16,
+   "clip": "8",
+   "speed": 0.959,
+   "from": 0.09
+  },
+  {
+   "at": 123.85,
+   "clip": "8",
+   "speed": 0.835,
+   "from": 3.84
+  },
+  {
+   "at": 127.54,
+   "clip": "8",
+   "speed": 0.926,
+   "from": 7.13
+  },
+  {
+   "at": 131.18,
+   "clip": "8",
+   "speed": 1,
+   "from": 10.71
+  },
+  {
+   "at": 134.82,
+   "clip": "8",
+   "speed": 0.5,
+   "blur": 1,
+   "zoom": 1.2,
+   "from": 10.71
+  }
+ ],
+ "terms": [
+  {
+   "a": 33.53,
+   "b": 43.21,
+   "text": "1/2 ounce per gallon",
+   "y": 300
+  },
+  {
+   "a": 43.96,
+   "b": 53.94,
+   "text": "Wood, foam, thin vinyl skin",
+   "y": 300
+  },
+  {
+   "a": 61.45,
+   "b": 71.25,
+   "text": "Clean. Disinfect. Then wipe.",
+   "y": 300
+  },
+  {
+   "a": 72.0,
+   "b": 79.06,
+   "text": "Stay wet as long as the label says",
+   "y": 300
+  },
+  {
+   "a": 88.88,
+   "b": 95.86,
+   "text": "The parts people grip",
+   "y": 300
+  },
+  {
+   "a": 96.61,
+   "b": 103.61,
+   "text": "Spray the cloth, not the screen",
+   "y": 1190
+  },
+  {
+   "a": 112.48,
+   "b": 119.91,
+   "text": "Grips daily. Frames weekly.",
+   "y": 1190
+  }
+ ]
+}
