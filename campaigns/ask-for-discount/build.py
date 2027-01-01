@@ -31,7 +31,7 @@ for s in S['scenes']:
         st = s['start']
         v.append(f"[{n}:v]trim=start_frame={st}:end_frame={st+s['frames']},setpts=PTS-STARTPTS,scale={W}:{HT}:flags=lanczos,unsharp=5:5:0.5,setsar=1,format=yuv420p[v{n}]")
         t0 = st / FPS
-        a.append(f"[{n}:a]atrim={t0}:{t0+d},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={d-0.04}:d=0.04,adelay={round(at*1000)}:all=1[a{n}]")
+        a.append(f"[{n}:a]atrim={t0}:{t0+d},asetpts=PTS-STARTPTS,volume={s.get('gain_db',0)}dB,afade=t=in:d=0.02,afade=t=out:st={d-0.04}:d=0.04,adelay={round(at*1000)}:all=1[a{n}]")
     elif s['type'] == 'pan':
         inputs += ['-i', H / s['src']]
         # source is 30 fps; played frame for frame at 24 so the pan stays smooth
@@ -41,12 +41,17 @@ for s in S['scenes']:
         v.append(f"[{n}:v]setsar=1,format=yuv420p,fade=t=in:d=0.25[v{n}]")
         end_at = at
     n += 1; at += d
-inputs += ['-i', T / 'o.png', '-i', clip]
+inputs += ['-i', T / 'o.png', '-i', H / S['music']['src'], '-i', H / S['music']['src']]
 fc = v + a
 fc.append(''.join(f'[v{i}]' for i in range(n)) + f'concat=n={n}:v=1[vc]')
 fc.append(f"[vc][{n}:v]overlay=enable='lt(t,{end_at-0.01})',fps={FPS}[vo]")
-# quiet cab tone under the whole cut, so the house shots are not dead silent
-fc.append(f"[{n+1}:a]atrim=4.45:5.1,asetpts=PTS-STARTPTS,asplit[q1][q2];[q2]areverse[q3];[q1][q3]concat=n=2:v=0:a=1,aloop=-1:size=2e6,atrim=0:{at},afade=t=in:d=0.2,afade=t=out:st={end_at}:d=1[bed]")
+# original reel's track; its end is joined to an earlier matching part so it lasts under the end card
+m = S['music']; J, F = m['join_at'], m['join_fade']
+d0, d1 = m['duck']
+fc.append(f"[{n+1}:a]atrim=0:{J+F},asetpts=PTS-STARTPTS,afade=t=out:st={J}:d={F}:curve=qsin[m3]")
+fc.append(f"[{n+2}:a]atrim={m['join_from']}:{m['join_from']+at-J},asetpts=PTS-STARTPTS,afade=t=in:d={F}:curve=qsin,adelay={round(J*1000)}:all=1[m4]")
+fc.append(f"[m3][m4]amix=inputs=2:normalize=0:duration=longest,afade=t=out:st={m['fade_out_at']}:d={at-m['fade_out_at']},"
+          f"volume='pow(10,({m['gain_db']}+{m['duck_db']}*min(1,max(0,min((t-{d0})/0.08,({d1}-t)/0.25))))/20)':eval=frame[bed]")
 fc.append(''.join(f'[a{i}]' for i, s in enumerate(S['scenes']) if s['type'] == 'clip') + f"[bed]amix=inputs={len(a)+1}:normalize=0:duration=longest,volume={S['gain_db']}dB,alimiter=limit=0.84:level=0,aresample=48000[ao]")
 out = H / 'out' / (S['id'] + '.mp4')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *map(str, inputs), '-filter_complex', ';'.join(fc), '-map', '[vo]', '-map', '[ao]', '-t', f'{at:.4f}',

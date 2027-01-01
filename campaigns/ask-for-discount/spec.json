@@ -2,7 +2,7 @@
   "id": "robert-discount",
   "clip": "assets/clips/robert-truck.mp4",
   "overlay": "POV: You visit a client’s house\nwho asked for a discount",
-  "gain_db": 6,
+  "gain_db": 0,
   "brand": {
     "logo": "assets/brand/expert-stone-logo.png",
     "accent": "#c5a059",
@@ -13,7 +13,8 @@
     {
       "type": "clip",
       "start": 0,
-      "frames": 66
+      "frames": 66,
+      "gain_db": 0
     },
     {
       "type": "pan",
@@ -25,7 +26,8 @@
     {
       "type": "clip",
       "start": 66,
-      "frames": 20
+      "frames": 20,
+      "gain_db": 0
     },
     {
       "type": "pan",
@@ -37,7 +39,8 @@
     {
       "type": "clip",
       "start": 86,
-      "frames": 41
+      "frames": 41,
+      "gain_db": 10
     },
     {
       "type": "pan",
@@ -54,5 +57,18 @@
   "end": {
     "headline": "Natural stone repair<br>& restoration",
     "area": "Las Vegas, NV"
+  },
+  "music": {
+    "src": "assets/clips/original-track.m4a",
+    "gain_db": -1,
+    "join_at": 8.7,
+    "join_from": 1.7,
+    "join_fade": 0.3,
+    "fade_out_at": 9.5,
+    "duck": [
+      6.1,
+      6.75
+    ],
+    "duck_db": -8
   }
 }
