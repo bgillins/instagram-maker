@@ -1,0 +1,18 @@
+{
+  "id": "not-the-right-time",
+  "overlay": "Normal people:\n“It’s not the right time yet,\nit’s a big commitment,\nmaybe next year”",
+  "brand": {
+    "logo": "assets/brand/expert-stone-logo.png",
+    "accent": "#c5a059",
+    "phone": "(702) 605-6528",
+    "license": "License NV-0088050"
+  },
+  "scenes": [
+    {"type": "clip", "src": "assets/clips/robert-jobsite-1.mp4", "start": 1.32, "frames": 55, "x": "min(1,0.8+t*0.3)"},
+    {"type": "clip", "src": "assets/clips/robert-jobsite-2.mp4", "start": 2.18, "frames": 28, "x": 1},
+    {"type": "original", "src": "assets/clips/original-reel.mp4", "start": 2.9, "frames": 103},
+    {"type": "end", "frames": 72}
+  ],
+  "end": {"headline": "Natural stone repair<br>& restoration", "area": "Las Vegas, NV"},
+  "music": {"src": "assets/clips/original-reel.mp4", "join_at": 7.33, "join_from": 4.66, "fade": 0.5}
+}
