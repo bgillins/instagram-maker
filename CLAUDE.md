@@ -60,7 +60,8 @@ A comment sent to Claude on the artifact wakes the session that published it.
 ## Compliance (every client, every video)
 
 - No competitor names. Compare product *types*, and say "can", not "will". Don't make claims we can't back up.
-- Label AI footage "Dramatization" and animations "Illustration". Label before/after shots for what they really show.
+- Do not put a "Dramatization" label on any video, end card, caption or review page. Older campaigns (such as `rexpro-etch-guard`) still have it, so remove it when you copy their `spec.json`, `review.json` or `render.js`.
+- Label animations "Illustration". Label before/after shots for what they really show.
 - Put the contractor license on every end card where the state requires it (Nevada: NV license number).
 - No warranty, lifespan or price claims unless the client has written terms.
 - Turn on the platform's AI-content label for any video with AI footage.
