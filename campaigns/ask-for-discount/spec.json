@@ -1,0 +1,58 @@
+{
+  "id": "robert-discount",
+  "clip": "assets/clips/robert-truck.mp4",
+  "overlay": "POV: You visit a client’s house\nwho asked for a discount",
+  "gain_db": 6,
+  "brand": {
+    "logo": "assets/brand/expert-stone-logo.png",
+    "accent": "#c5a059",
+    "phone": "(702) 605-6528",
+    "license": "License NV-0088050"
+  },
+  "scenes": [
+    {
+      "type": "clip",
+      "start": 0,
+      "frames": 66
+    },
+    {
+      "type": "pan",
+      "src": "assets/clips/house-pans.mp4",
+      "start": 2,
+      "frames": 30,
+      "x": 0.5
+    },
+    {
+      "type": "clip",
+      "start": 66,
+      "frames": 20
+    },
+    {
+      "type": "pan",
+      "src": "assets/clips/house-pans.mp4",
+      "start": 37,
+      "frames": 30,
+      "x": 0.75
+    },
+    {
+      "type": "clip",
+      "start": 86,
+      "frames": 41
+    },
+    {
+      "type": "pan",
+      "src": "assets/clips/house-pans.mp4",
+      "start": 73,
+      "frames": 30,
+      "x": 0.45
+    },
+    {
+      "type": "end",
+      "frames": 60
+    }
+  ],
+  "end": {
+    "headline": "Natural stone repair<br>& restoration",
+    "area": "Las Vegas, NV"
+  }
+}
