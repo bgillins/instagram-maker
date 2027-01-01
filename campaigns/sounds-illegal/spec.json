@@ -1,0 +1,8 @@
+{
+  "id": "sounds-illegal",
+  "clip": {"src": "assets/clips/polishing-plastic.mp4", "start": 0, "frames": 284},
+  "overlay": "Describe your job,\nbut make it sound illegal.\n\nMeet strangers online.\nCover their kitchen in plastic.\nRemove the biomatter.\nPolish until there’s no evidence.\nCollect payment.",
+  "brand": {"logo": "assets/brand/expert-stone-logo.png", "accent": "#c5a059", "phone": "(702) 605-6528", "license": "License NV-0088050"},
+  "end": {"frames": 82, "headline": "Natural stone repair<br>& restoration", "area": "Las Vegas, NV"},
+  "music": {"src": "assets/clips/original-track.m4a", "join_at": 10.1, "join_from": 4.739, "join_fade": 0.07, "fade_out": 0.8}
+}
