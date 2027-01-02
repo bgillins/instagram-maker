@@ -1,0 +1,293 @@
+{
+ "brand": {
+  "logo": "assets/brand/logo.png",
+  "paper": "#ffffff",
+  "ink": "#0d0d0d",
+  "accent": "#c23d00",
+  "phone": "(435) 417-3995",
+  "area": "St. George & Southern Utah",
+  "license": "Utah License #14289522-5501"
+ },
+ "videos": [
+  {
+   "id": "ask-for-discount",
+   "fps": 24,
+   "style": "pov",
+   "texts": {
+    "t": "POV: You visit a client’s house\nwho asked for a discount"
+   },
+   "scenes": [
+    {
+     "src": "plumber-truck.mp4",
+     "start": 0,
+     "frames": 66,
+     "gain_db": 0,
+     "text": "t",
+     "grade": "curves=all='0/0 0.1/0.16 0.3/0.46 0.6/0.77 1/1',eq=saturation=0.95"
+    },
+    {
+     "src": "estate-pans.mp4",
+     "start": 0.25,
+     "frames": 30,
+     "text": "t"
+    },
+    {
+     "src": "plumber-truck.mp4",
+     "start": 3.0833,
+     "frames": 20,
+     "gain_db": 0,
+     "text": "t",
+     "grade": "curves=all='0/0 0.1/0.16 0.3/0.46 0.6/0.77 1/1',eq=saturation=0.95"
+    },
+    {
+     "src": "estate-pans.mp4",
+     "start": 2.25,
+     "frames": 30,
+     "text": "t"
+    },
+    {
+     "src": "plumber-truck.mp4",
+     "start": 3.9167,
+     "frames": 41,
+     "gain_db": 10,
+     "text": "t",
+     "grade": "curves=all='0/0 0.1/0.16 0.3/0.46 0.6/0.77 1/1',eq=saturation=0.95"
+    },
+    {
+     "src": "estate-pans.mp4",
+     "start": 4.25,
+     "frames": 30,
+     "text": "t"
+    },
+    {
+     "src": "end",
+     "frames": 60
+    }
+   ],
+   "music": {
+    "src": "track-discount.mp3",
+    "join_at": 8.7,
+    "join_from": 1.7,
+    "join_fade": 0.3,
+    "fade_out": 1.5,
+    "gain_db": -1,
+    "duck": {
+     "from": 6.1,
+     "to": 6.9,
+     "db": -8
+    }
+   }
+  },
+  {
+   "id": "rough-day-goat",
+   "fps": 24,
+   "style": "goat",
+   "texts": {
+    "t": "If you’re having a rough day just\nremember what the GOAT said:"
+   },
+   "scenes": [
+    {
+     "src": "plumber-point-up.mp4",
+     "start": 0,
+     "frames": 88,
+     "text": "t",
+     "sound": {
+      "src": "reference-goat.mp4",
+      "start": 0,
+      "seconds": 8.3333,
+      "gain_db": 0.7,
+      "fade_in": 0.01,
+      "fade_out": 0.04
+     }
+    },
+    {
+     "src": "reference-goat.mp4",
+     "start": 3.66667,
+     "frames": 112
+    },
+    {
+     "src": "end",
+     "frames": 60,
+     "sound": {
+      "src": "reference-goat.mp4",
+      "start": 0.95,
+      "gain_db": 3.7,
+      "fade_in": 0.12,
+      "fade_out": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "id": "caught-filming",
+   "fps": 24,
+   "style": "caught",
+   "texts": {
+    "t": "When the customer walks\nin on you shooting\ncontent"
+   },
+   "scenes": [
+    {
+     "src": "caught-filming.mp4",
+     "start": 0,
+     "frames": 271,
+     "gain_db": 3,
+     "ring": 0.7,
+     "text": "t",
+     "text_until": 156
+    },
+    {
+     "src": "end",
+     "frames": 60
+    }
+   ]
+  },
+  {
+   "id": "not-the-right-time",
+   "fps": 24,
+   "style": "red",
+   "texts": {
+    "t": "Normal people:\n“It’s not the right time yet,\nit’s a big commitment,\nmaybe next year”"
+   },
+   "scenes": [
+    {
+     "src": "water-heater-work.mp4",
+     "start": 0.5,
+     "text": "t",
+     "frames": 44
+    },
+    {
+     "src": "water-heater-work.mp4",
+     "start": 3.6,
+     "text": "t",
+     "frames": 22
+    },
+    {
+     "src": "ref-skydiver.mp4",
+     "start": 2.9,
+     "frames": 83
+    },
+    {
+     "src": "end",
+     "frames": 57
+    }
+   ],
+   "music": {
+    "src": "ref-skydiver.mp4",
+    "join_at": 7.33,
+    "join_from": 4.66,
+    "join_fade": 0.03,
+    "fade_out": 0.5
+   }
+  },
+  {
+   "id": "sounds-illegal",
+   "fps": 24,
+   "style": "illegal",
+   "texts": {
+    "t": "Describe your job,\nbut make it sound illegal.\n\nMeet strangers online.\nGo through their cabinets.\nCut the pipes.\nFlush the evidence.\nCollect payment."
+   },
+   "scenes": [
+    {
+     "src": "under-sink.mp4",
+     "start": 0,
+     "text": "t",
+     "frames": 227
+    },
+    {
+     "src": "end",
+     "frames": 66
+    }
+   ],
+   "music": {
+    "src": "track-illegal.mp3",
+    "join_at": 10.1,
+    "join_from": 4.739,
+    "join_fade": 0.07,
+    "fade_out": 0.8
+   }
+  },
+  {
+   "id": "stress-list",
+   "fps": 24,
+   "style": "stress",
+   "texts": {
+    "1": "Things that will stress you out\nas a small business owner",
+    "2": "Not enough work",
+    "3": "Too much work",
+    "4": "Too many small jobs",
+    "5": "Too many big jobs",
+    "6": "Under quoting a job",
+    "7": "Over quoting a job",
+    "8": "Not having a day off",
+    "9": "Having a day off"
+   },
+   "scenes": [
+    {
+     "src": "stress-open.mp4",
+     "start": 0,
+     "text": "1",
+     "frames": 139
+    },
+    {
+     "src": "stress-a-clean.mp4",
+     "start": 0.1,
+     "text": "2",
+     "frames": 32
+    },
+    {
+     "src": "stress-a-clean.mp4",
+     "start": 3.6,
+     "text": "3",
+     "frames": 29
+    },
+    {
+     "src": "stress-a-clean.mp4",
+     "start": 6.95,
+     "text": "4",
+     "frames": 30
+    },
+    {
+     "src": "stress-a-clean.mp4",
+     "start": 10.5,
+     "text": "5",
+     "frames": 29
+    },
+    {
+     "src": "stress-b.mp4",
+     "start": 0.5,
+     "text": "6",
+     "frames": 30
+    },
+    {
+     "src": "stress-b.mp4",
+     "start": 3.6,
+     "text": "7",
+     "frames": 29
+    },
+    {
+     "src": "stress-b.mp4",
+     "start": 6.8,
+     "text": "8",
+     "frames": 31
+    },
+    {
+     "src": "stress-b.mp4",
+     "start": 10.2,
+     "text": "9",
+     "frames": 33
+    },
+    {
+     "src": "end",
+     "frames": 60
+    }
+   ],
+   "music": {
+    "src": "track-stress.m4a",
+    "join_at": 15.72,
+    "join_from": 9.953,
+    "join_fade": 0.02,
+    "fade_out": 0.8
+   }
+  }
+ ]
+}

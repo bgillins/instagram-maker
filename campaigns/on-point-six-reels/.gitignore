@@ -1,0 +1,5 @@
+assets/clips/
+assets/stills/
+out/*.mp4
+__pycache__/
+prompts/requests.json
