@@ -1,0 +1,11 @@
+{
+  "id": "rough-day-goat",
+  "fps": "24000/1001",
+  "clip": {"src": "assets/clips/robert-point-up.mp4", "start_frame": 0, "frames": 88},
+  "overlay": "If you’re having a rough day just\nremember what the GOAT said:",
+  "goats": {"src": "assets/clips/reference-goat.mp4", "start_frame": 88, "end_frame": 200},
+  "brand": {"logo": "assets/brand/expert-stone-logo.png", "accent": "#c5a059", "phone": "(702) 605-6528", "license": "License NV-0088050"},
+  "end": {"frames": 60, "headline": "Natural stone repair<br>& restoration", "area": "Las Vegas, NV"},
+  "gain_db": 0.7,
+  "tail": {"from": 0.95, "gain_db": 3, "fade_in": 0.12, "fade_out": 1.1}
+}
