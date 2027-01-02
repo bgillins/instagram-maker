@@ -1,0 +1,17 @@
+{
+  "id": "stress-list",
+  "scenes": [
+    {"src": "assets/clips/dark-countertop-polishing-detail.mp4", "start": 0.3, "frames": 174, "text": "Things that will stress you out\nas a small business owner"},
+    {"src": "assets/clips/southwest-pool-view-marble-floor-finish.mp4", "start": 1.5, "frames": 40, "text": "Not enough work"},
+    {"src": "assets/clips/marble-restoration-showpiece-2.mp4", "start": 2.0, "frames": 36, "text": "Too much work"},
+    {"src": "assets/clips/WA_2026-09-14_13.13.49.mp4", "start": 5.0, "zoom": 1.1, "y": 1, "frames": 38, "text": "Too many small jobs"},
+    {"src": "assets/clips/lippage-floor-polishing-explained.mp4", "start": 6.0, "frames": 36, "text": "Too many big jobs"},
+    {"src": "assets/clips/granite-countertop-steam-deep-clean.mp4", "start": 2.0, "frames": 37, "text": "Under quoting a job"},
+    {"src": "assets/clips/marble-restoration-showpiece.mp4", "start": 2.3, "frames": 37, "text": "Over quoting a job"},
+    {"src": "assets/clips/WA_2026-09-22_15.13.18.mp4", "start": 0.0, "frames": 38, "text": "Not having a day off"},
+    {"src": "assets/clips/travertine-pool-deck-polishing-live.mp4", "start": 1.0, "frames": 41, "text": "Having a day off"}
+  ],
+  "brand": {"logo": "assets/brand/expert-stone-logo.png", "accent": "#c5a059", "phone": "(702) 605-6528", "license": "License NV-0088050"},
+  "end": {"frames": 75, "headline": "Natural stone repair<br>& restoration", "area": "Las Vegas, NV"},
+  "music": {"src": "assets/clips/original-track.m4a", "join_at": 15.72, "join_back": 5.767, "join_fade": 0.02, "fade_out": 0.8, "gain_db": 0.3, "peak": 0.8}
+}
