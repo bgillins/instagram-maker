@@ -67,10 +67,10 @@ def build(v):
                 fc.append(f"[{k}:a]{soft(s)}atrim=start={s['start']}:end={s['start']+d+hold},asetpts=PTS-STARTPTS,aresample=48000,volume={s['gain_db']}dB,"
                           f"afade=t=in:d=0.02,afade=t=out:st={d+hold-max(f, hold)}:d={max(f, hold)},adelay={round(at*1000)}:all=1[s{i}]")
                 sounds.append(f'[s{i}]')
-        if 'sound' in s:   # a clip's sound alone, e.g. room tone under the end card
-            q = s['sound']; j = add('-i', H / 'assets/clips' / q['src'])
-            fc.append(f"[{j}:a]atrim=start={q['start']}:end={q['start']+d},asetpts=PTS-STARTPTS,aresample=48000,volume={q['gain_db']}dB,"
-                      f"afade=t=in:d=0.2,afade=t=out:st={d-1}:d=1,adelay={round(at*1000)}:all=1[q{i}]")
+        if 'sound' in s:   # a clip's sound alone, e.g. room tone under the end card; `seconds` lets it run on past the scene
+            q = s['sound']; L, fo = q.get('seconds', d), q.get('fade_out', 1); j = add('-i', H / 'assets/clips' / q['src'])
+            fc.append(f"[{j}:a]atrim=start={q['start']}:end={q['start']+L},asetpts=PTS-STARTPTS,aresample=48000,volume={q['gain_db']}dB,"
+                      f"afade=t=in:d={q.get('fade_in', .2)},afade=t=out:st={L-fo}:d={fo},adelay={round(at*1000)}:all=1[q{i}]")
             sounds.append(f'[q{i}]')
         at += d
     fc.append(''.join(f'[v{i}]' for i in range(len(v['scenes']))) + f"concat=n={len(v['scenes'])}:v=1[vo]")

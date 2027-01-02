@@ -5,7 +5,7 @@
 | Reel | Length | Picture | Sound |
 |---|---|---|---|
 | `ask-for-discount` | 11.5 s | AI Andrew in his truck, AI Virginia estate | Trend song, his "What?" |
-| `rough-day-goat` | 9.9 s | AI Andrew, AI goat | The clips' own sound, no music |
+| `rough-day-goat` | 10.8 s | AI Andrew, then the trend's original goat clips | The trend's own sound, in sync |
 | `caught-filming` | 13.8 s | AI Andrew in an AI kitchen | The take's own sound, AI voices |
 | `not-the-right-time` | 8.6 s | Real job clips, then the trend's skydiver | The trend's track |
 | `sounds-illegal` | 12.2 s | Real marble island polish | Trend song |
@@ -27,7 +27,8 @@ This repo is public, so `assets/clips/` and the MP4s are gitignored: they hold A
 | `andrew-truck.mp4` | Higgsfield job `e3565695-45ac-40d4-b6fb-fe652127c55b` (6 s) |
 | `andrew-truck-clean.mp4` | The same take with a white glint painted off his nose, frame by frame (OpenCV inpaint) |
 | `andrew-point-up.mp4` | `fd5782e1-82b1-4895-b315-3c32444951af` (5 s) |
-| `goat.mp4` | `5cf79c16-d3fd-4b7d-82d8-e8f176596cf9` (5 s) |
+| `reference-goat.mp4` | Inspiration Board `ref004.mp4`, video stream 3 + audio stream 43 (`ref005.mp4` is audio only) |
+| `goat.mp4` | AI goat, no longer used: `5cf79c16-d3fd-4b7d-82d8-e8f176596cf9` (5 s) |
 | `caught-2.mp4` | `ef94fd60-9144-40bc-b215-b12f5711b2ac` (12 s). Spare: `0d4c42cd-e146-468f-83b9-1b55fcd63a39`, where he keeps smiling when caught |
 | `estate-pans.mp4` | `1613c4b0-a751-4389-a965-1d8490ee0c99` (6 s) |
 | `ai-island-work.mp4` | `66c048ea-c4c2-43a6-9f6a-f868f98fa29c` (6 s) |
@@ -46,7 +47,7 @@ All AI shots: Muse Video 2, 9:16, 720p, scaled up in the build.
 ## Before posting
 
 - [ ] Andrew's OK on his AI likeness in video, the jokes and the AI voice (`ask-for-discount`, `rough-day-goat`, `caught-filming` and the three `-ai` reels).
-- [ ] Rights to the trend songs and the skydiver clip, or add the same song inside Instagram when posting.
+- [ ] Rights to the trend songs, the goat clips and the skydiver clip, or add the same song inside Instagram when posting.
 - [ ] A second worker is visible at the left edge of the marble clip in `stress-list`: get their OK or crop.
 - [ ] License number for the end card, if Virginia requires it in ads.
 - [ ] Turn on the platform's AI-content label for all six AI reels.

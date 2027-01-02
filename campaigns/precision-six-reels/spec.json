@@ -86,22 +86,30 @@
      "src": "andrew-point-up.mp4",
      "start": 0,
      "frames": 88,
-     "gain_db": 9,
-     "text": "t"
+     "text": "t",
+     "sound": {
+      "src": "reference-goat.mp4",
+      "start": 0,
+      "seconds": 8.3333,
+      "gain_db": 0.7,
+      "fade_in": 0.01,
+      "fade_out": 0.04
+     }
     },
     {
-     "src": "goat.mp4",
-     "start": 1.0,
-     "frames": 90,
-     "gain_db": 0
+     "src": "reference-goat.mp4",
+     "start": 3.66667,
+     "frames": 112
     },
     {
      "src": "end",
      "frames": 60,
      "sound": {
-      "src": "goat.mp4",
-      "start": 0,
-      "gain_db": 4
+      "src": "reference-goat.mp4",
+      "start": 0.95,
+      "gain_db": 3.7,
+      "fade_in": 0.12,
+      "fade_out": 1.1
      }
     }
    ]
