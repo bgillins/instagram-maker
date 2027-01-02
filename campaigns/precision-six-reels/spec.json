@@ -1,0 +1,295 @@
+{
+ "brand": {
+  "logo": "assets/brand/precision-full.png",
+  "paper": "#faf8f3",
+  "ink": "#171814",
+  "accent": "#a8631a",
+  "phone": "(804) 532-4703",
+  "area": "Chesterfield & Greater Richmond, VA"
+ },
+ "videos": [
+  {
+   "id": "ask-for-discount",
+   "fps": 24,
+   "style": "pov",
+   "texts": {
+    "t": "POV: You visit a client’s house\nwho asked for a discount"
+   },
+   "scenes": [
+    {
+     "src": "andrew-truck-clean.mp4",
+     "start": 0,
+     "frames": 66,
+     "gain_db": 0,
+     "text": "t"
+    },
+    {
+     "src": "estate-pans.mp4",
+     "start": 0.25,
+     "frames": 30,
+     "text": "t"
+    },
+    {
+     "src": "andrew-truck-clean.mp4",
+     "start": 3.0833,
+     "frames": 20,
+     "gain_db": 0,
+     "text": "t"
+    },
+    {
+     "src": "estate-pans.mp4",
+     "start": 2.25,
+     "frames": 30,
+     "text": "t"
+    },
+    {
+     "src": "andrew-truck-clean.mp4",
+     "start": 3.9167,
+     "frames": 41,
+     "gain_db": 10,
+     "text": "t"
+    },
+    {
+     "src": "estate-pans.mp4",
+     "start": 4.25,
+     "frames": 30,
+     "text": "t"
+    },
+    {
+     "src": "end",
+     "frames": 60
+    }
+   ],
+   "music": {
+    "src": "track-discount.mp3",
+    "join_at": 8.7,
+    "join_from": 1.7,
+    "join_fade": 0.3,
+    "fade_out": 1.5,
+    "gain_db": -1,
+    "duck": {
+     "from": 6.1,
+     "to": 6.9,
+     "db": -8
+    }
+   }
+  },
+  {
+   "id": "rough-day-goat",
+   "fps": 24,
+   "style": "goat",
+   "texts": {
+    "t": "If you’re having a rough day just\nremember what the GOAT said:"
+   },
+   "scenes": [
+    {
+     "src": "andrew-point-up.mp4",
+     "start": 0,
+     "frames": 88,
+     "gain_db": 9,
+     "text": "t"
+    },
+    {
+     "src": "goat.mp4",
+     "start": 1.0,
+     "frames": 90,
+     "gain_db": 0
+    },
+    {
+     "src": "end",
+     "frames": 60,
+     "sound": {
+      "src": "goat.mp4",
+      "start": 0,
+      "gain_db": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "caught-filming",
+   "fps": 24,
+   "style": "caught",
+   "texts": {
+    "t": "When the customer walks\nin on you shooting\ncontent"
+   },
+   "scenes": [
+    {
+     "src": "caught-2.mp4",
+     "start": 0,
+     "frames": 271,
+     "gain_db": 10,
+     "ring": 0.7,
+     "soften": {
+      "from": 6.9,
+      "to": 7.3,
+      "db": -9
+     },
+     "text": "t",
+     "text_until": 156
+    },
+    {
+     "src": "end",
+     "frames": 60
+    }
+   ]
+  },
+  {
+   "id": "not-the-right-time",
+   "fps": 30,
+   "style": "red",
+   "texts": {
+    "t": "Normal people:\n“It’s not the right time yet,\nit’s a big commitment,\nmaybe next year”"
+   },
+   "scenes": [
+    {
+     "src": "floor-machine-work.mp4",
+     "start": 3.5,
+     "frames": 55,
+     "text": "t"
+    },
+    {
+     "src": "edge-preparation.mp4",
+     "start": 9,
+     "frames": 28,
+     "text": "t"
+    },
+    {
+     "src": "ref-skydiver.mp4",
+     "start": 2.9,
+     "frames": 103
+    },
+    {
+     "src": "end",
+     "frames": 72
+    }
+   ],
+   "music": {
+    "src": "ref-skydiver.mp4",
+    "join_at": 7.33,
+    "join_from": 4.66,
+    "join_fade": 0.03,
+    "fade_out": 0.5
+   }
+  },
+  {
+   "id": "sounds-illegal",
+   "fps": 30,
+   "style": "illegal",
+   "texts": {
+    "t": "Describe your job,\nbut make it sound illegal.\n\nMeet strangers online.\nCover their kitchen in plastic.\nRemove the biomatter.\nPolish until there’s no evidence.\nCollect payment."
+   },
+   "scenes": [
+    {
+     "src": "polishing-island.mp4",
+     "start": 0,
+     "frames": 284,
+     "zoom": 1.2,
+     "x": 1,
+     "y": 1,
+     "text": "t"
+    },
+    {
+     "src": "end",
+     "frames": 82
+    }
+   ],
+   "music": {
+    "src": "track-illegal.mp3",
+    "join_at": 10.1,
+    "join_from": 4.739,
+    "join_fade": 0.07,
+    "fade_out": 0.8
+   }
+  },
+  {
+   "id": "stress-list",
+   "fps": 30,
+   "style": "stress",
+   "texts": {
+    "1": "Things that will stress you out\nas a small business owner",
+    "2": "Not enough work",
+    "3": "Too much work",
+    "4": "Too many small jobs",
+    "5": "Too many big jobs",
+    "6": "Under quoting a job",
+    "7": "Over quoting a job",
+    "8": "Not having a day off",
+    "9": "Having a day off"
+   },
+   "scenes": [
+    {
+     "src": "polishing-island.mp4",
+     "start": 2,
+     "frames": 174,
+     "text": "1"
+    },
+    {
+     "src": "light-tile-floor-condition-walkthrough.mp4",
+     "start": 1,
+     "frames": 40,
+     "text": "2"
+    },
+    {
+     "src": "floor-machine-work.mp4",
+     "start": 9,
+     "frames": 36,
+     "text": "3"
+    },
+    {
+     "src": "edge-preparation.mp4",
+     "start": 12,
+     "frames": 38,
+     "text": "4"
+    },
+    {
+     "src": "hardwood-floor-buffing-in-progress.mp4",
+     "start": 9.5,
+     "frames": 36,
+     "zoom": 1.26,
+     "y": 0,
+     "x": 0.5,
+     "text": "5"
+    },
+    {
+     "src": "finish-application.mp4",
+     "start": 11,
+     "frames": 37,
+     "text": "6"
+    },
+    {
+     "src": "residential-hardwood-finished-walkthrough.mp4",
+     "start": 1,
+     "frames": 37,
+     "text": "7"
+    },
+    {
+     "src": "hardwood-floor-buffing-in-progress.mp4",
+     "start": 28.5,
+     "frames": 38,
+     "zoom": 1.26,
+     "y": 0,
+     "x": 0.2,
+     "text": "8"
+    },
+    {
+     "src": "light-tile-floor-finished-walkthrough.mp4",
+     "start": 11,
+     "frames": 41,
+     "text": "9"
+    },
+    {
+     "src": "end",
+     "frames": 75
+    }
+   ],
+   "music": {
+    "src": "track-stress.m4a",
+    "join_at": 15.72,
+    "join_from": 9.953,
+    "join_fade": 0.02,
+    "fade_out": 0.8
+   }
+  }
+ ]
+}
