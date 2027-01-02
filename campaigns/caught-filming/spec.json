@@ -1,10 +1,10 @@
 {
   "id": "caught-filming",
   "fps": 24,
-  "clip": {"src": "assets/clips/take-2.mp4", "start_frame": 3, "end_frame": 258},
+  "clip": {"src": "assets/clips/take-4.mp4", "start_frame": 3, "end_frame": 272},
   "overlay": "When the customer walks\nin on you shooting\ncontent",
-  "overlay_end_frame": 157,
+  "overlay_end_frame": 156,
   "brand": {"logo": "assets/brand/expert-stone-logo.png", "accent": "#c5a059", "phone": "(702) 605-6528", "license": "License NV-0088050"},
   "end": {"frames": 60, "headline": "Natural stone repair<br>& restoration", "area": "Las Vegas, NV"},
-  "sound": {"gain_db": 9.6, "ceiling_db": -1.6, "landing": {"from": 6.6, "to": 7.15, "gain_db": -9}, "fade_out": 0.9}
+  "sound": {"gain_db": 11.2, "ceiling_db": -2.8, "landing": {"from": 6.8, "to": 7.35, "gain_db": -9}, "fade_out": 0.9}
 }

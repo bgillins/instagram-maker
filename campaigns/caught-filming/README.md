@@ -1,20 +1,20 @@
 # Caught Filming (Expert Stone Repair)
 
-13.1 s reel, 9:16. Format copied from Inspiration Board #006. The homeowner comes round the wall corner and catches Robert filming himself.
+13.7 s reel, 9:16. Format copied from Inspiration Board #006. The homeowner comes round the wall corner and catches Robert filming himself.
 
-**Status: finished render, ready for review.** Kitchen A (black granite) was approved.
+**Status: face fixed with take 4. The voice is still the AI-invented one; Robert's own voice is next.** Kitchen A (black granite) was approved.
 
-- 0-10.6 s: one unbroken take with its own sound. "Hey, this is Expert Stone Repair." / "Hey." / "I'm not doing anything here."
-- Caption on the ceiling area until 6.4 s, just after the phone leaves his hand: When the customer walks / in on you shooting / content
-- 10.6-13.1 s: end card. The room sound fades out under it.
+- 0-11.2 s: one unbroken take with its own sound. "Hey, this is Expert Stone Repair." / "Hey." / "I'm not doing anything here."
+- Caption at chest height until 6.4 s, as he starts to lower the phone: When the customer walks / in on you shooting / content
+- 11.2-13.7 s: end card. The room sound fades out under it.
 - No music. The reference has none, only live sound.
 - Build: `python3 campaigns/caught-filming/build.py`
 
-`assets/clips/` and `assets/stills/` stay out of this public repo. The build needs `assets/clips/take-2.mp4`:
+`assets/clips/` and `assets/stills/` stay out of this public repo. The build needs `assets/clips/take-4.mp4`:
 
 | File | Source |
 |---|---|
-| `clips/take-2.mp4` | Higgsfield job `e92644dc-419b-436b-a6c4-b3d9bb3af32e` |
+| `clips/take-4.mp4` | Higgsfield job `bfc43983-8abc-4c4b-b2bb-3cfe72b4ce8e` |
 | `stills/kitchen-a-dark-granite.png` | Higgsfield job `100d4226-5e4b-4894-a12b-a301921df6da` |
 | `stills/kitchen-b-white-marble.png` (not chosen) | Higgsfield job `c56368af-1d00-4217-bf9d-5a265080c12f` |
 
@@ -25,7 +25,11 @@ Muse Video 2 (`muse_video_2_0`), 9:16, 12 s, 720p, 12 credits each. Still A is t
 | Take | Job | Used |
 |---|---|---|
 | 1 | `a9f363e0-3610-477c-b823-19718eadd03f` | No: he lets go at chest height, so the phone tumbles through the air before it slides |
-| 2 | `e92644dc-419b-436b-a6c4-b3d9bb3af32e` | Yes, frames 3-257: low sweep, released below the knee, slides along the cloth |
+| 2 | `e92644dc-419b-436b-a6c4-b3d9bb3af32e` | No (first version): low sweep is good, but his face warps and smears near the lens |
+| 3 | `2d4220d6-9cad-4883-a742-3ec609fa44bb` | No: his head is out of frame too long and the phone is hidden behind him |
+| 4 | `bfc43983-8abc-4c4b-b2bb-3cfe72b4ce8e` | Yes, frames 3-271: closer, steady face, deadpan look, low slide |
+
+Takes 3 and 4 also use the `robert-cap` sheet (`596eced0-0268-47f9-86e2-8c956321f3e4`) as a second image, and change the prompt below: a "his face is the most important thing" block right after the no-text line, a normal lens instead of the wide one, framed cap to thighs from two metres, steady hands, small reaction (no wide eyes), and his head never comes toward the lens.
 
 Edit notes: scaled to 1080x1920 with lanczos, ends on his look back at us, and the phone's landing is turned down 9 dB so it sounds soft.
 
@@ -33,14 +37,14 @@ Edit notes: scaled to 1080x1920 with lanczos, ends on his look back at us, and t
 
 Reveal 1.5-2.2 s, he notices at about 3 s, phone goes at 3.5 s, caption off at 4.2 s. His selfie line starts at 1.0 s, while the door is still opening.
 
-Caption: white bold geometric sans (looks like Nexa Bold), three centred lines at y = 1038, 1149 and 1260. Ours uses Figtree ExtraBold with a soft shadow, moved up so it stays off his face and the phone.
+Caption: white bold geometric sans (looks like Nexa Bold), three centred lines at y = 1038, 1149 and 1260. Ours uses Figtree ExtraBold with a soft shadow, at the same height as the reference.
 
 ## Before posting
 
 - [ ] Robert's OK on his AI likeness and the invented voice.
 - [ ] The homeowner's OK to show their kitchen.
 
-## Muse prompt
+## Muse prompt (takes 1 and 2)
 
 ```
 A single continuous shot of 12 seconds with no cuts, one unbroken take, a real phone video filmed by a homeowner from her own eyes: she steps round a wall corner into her kitchen and catches the stone repair man filming himself, and he slides his phone away across the floor and pretends he was working all along.

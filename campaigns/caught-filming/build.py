@@ -13,7 +13,7 @@ ft = b64(H / 'assets/fonts/figtree-latin-800-normal.woff2')
 b, e, c, s = S['brand'], S['end'], S['clip'], S['sound']
 css = "*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;font-family:Inter;text-align:center}"
 overlay = f"""<style>@font-face{{font-family:FT;src:url(data:font/woff2;base64,{ft})}}{css}
-p{{position:absolute;top:180px;left:0;right:0;font:800 73px/108px FT;letter-spacing:2px;color:#fff;white-space:pre-line;text-shadow:0 2px 6px rgba(0,0,0,.6),0 0 26px rgba(0,0,0,.5)}}</style><p>{S['overlay']}</p>"""
+p{{position:absolute;top:984px;left:0;right:0;font:800 73px/108px FT;letter-spacing:2px;color:#fff;white-space:pre-line;text-shadow:0 2px 6px rgba(0,0,0,.6),0 0 26px rgba(0,0,0,.5)}}</style><p>{S['overlay']}</p>"""
 end = f"""<style>@font-face{{font-family:PF;src:url(data:font/woff2;base64,{pf});font-weight:400 900}}{css}
 body{{background:#14120f;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}}
 img{{width:620px;margin-bottom:70px}}h1{{font:600 76px/1.15 PF;margin:0 70px}}i{{width:130px;height:4px;background:{b['accent']};margin:54px}}
