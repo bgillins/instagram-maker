@@ -1,29 +1,19 @@
-A single continuous shot of 6 seconds with no cuts, one unbroken take, from a dry comedy about small business owners: a plumber finishes a pipe joint, wipes it dry, leans back satisfied, and one single drop of water forms and falls.
+A single continuous shot of 6 seconds with no cuts, one unbroken take, from a dry comedy about small business owners: a plumber has just finished a perfect copper repair, and then his phone starts to buzz.
 
-Every attached image is a reference only. None is a first frame or a last frame.
+Every attached image is a reference only. @Image1 is the man. @Image2 is the real place: copy its room, its plumbing, its objects, their sizes, his position and the framing exactly as they are there. Do not copy its clean, over-polished finish.
 
 NO ON-SCREEN TEXT: no captions, no subtitles, no titles, no watermarks, no logos, no phone interface, no timecode, from first frame to last.
 
-The whole look is an honest, present-day video that a co-worker shot on a good modern phone: true household colours, clear exposure, everything readable, nothing staged, never glossy, never like an advertisement. Skin keeps its pores, its fine lines, a little redness and a faint working shine. Slight natural noise in the shadows. The comedy is played completely straight, like something that really happened.
+The whole look is an honest, present-day video that a co-worker shot on a good modern phone: true household colours, clear exposure, everything readable, nothing staged, never glossy, never like an advertisement. Skin keeps its pores, its fine lines, a little redness and a faint working shine. Slight natural noise in the shadows. The comedy is played completely straight, like something that really happened. It must pass for a clip off a real plumber's phone: slightly imperfect exposure, a bright window or doorway that burns out a little, mild noise in the dark corners. Surfaces are used: scuffs, dust on the concrete, fingerprints on metal, pencil marks on the wall. His polo is creased, with a little drywall dust, his forearms have a few smudges, his forehead shines. Movement has real weight and small hesitations.
 
-Light: only what is really there. A small window high on the right gives cool daylight. One bare warm bulb hangs at the left. He is filmed from the darker side: the light comes across from beyond him, so the cheek nearest us stays in gentle, fully readable shade while the far cheek, the bridge of his nose, his brow and the curve of his bare head catch it. His eyes can always be read.
+Light: only what is really there, as in @Image2, a little uneven. Daylight from the window at the left.
 
-Colour: bright copper, pale plaster, black shirt, warm skin.
+Lens and camera: a normal phone lens held by a co-worker. At his eye level, one and a half metres away, breathing, drifting slowly closer. His face stays in the upper half of the picture.
 
-Lens and camera: a normal lens at his eye level, one and a half metres away, handheld and breathing. The camera starts a little to the left of him and drifts slowly to the right and closer. His face stays in the upper half of the picture, above the middle. Blurred copper pipes cross the near corner of the frame.
-
-Eyes: on the joint in front of him, then slowly up to the ceiling. Never on us.
-
-Acting: what causes it: he has fixed this joint three times today. How he hides it: he stays very calm. The moment control slips: the breath leaves him, his lids close, his shoulders drop. No shouting, no mugging.
+Acting: small, real, deadpan. What causes it: the work is perfect, and the phone never stops. How he hides it: he stays very calm. The moment control slips: lids close, cheeks fill, the breath leaves him slowly.
 
 The man is <<<951f2b78-8e88-4287-badb-61abe0f7da1d>>>, the man in @Image1. His face is the most important thing in the picture and it stays exactly the same from first frame to last: take his face, his completely shaved head, his ears, his short trimmed brown beard, his dark brown eyes, his broad build and his clothes. Leave behind the gray studio, the studio light, the poses and the three-panel layout. He wears a plain black short-sleeve polo with a soft collar, untucked, dark brown canvas work trousers and black leather work boots. The polo is plain, with no logo and no lettering. Bare head, bare wrists, no glasses, no gloves, no tool belt.
 
-The place: a narrow utility room with an opened plaster wall, two vertical copper pipes with a brass valve at the height of his chest, a white washing machine behind him.
+The take: 0-2 s: he looks at the two finished copper pipes in the wall opening beside him, holding a folded gray rag, and gives one small proud nod. 2-3 s: a phone buzzes in his trouser pocket. He freezes. He does not take it out. 3-6 s: it buzzes again and again. His lips press together, his cheeks puff, he breathes out very slowly and his eyes go up to the ceiling and stay there. The pipes stay perfectly dry and still the whole time.
 
-The take, in one piece:
-0-2 s. He stands at the open wall and tightens the brass nut with a wrench, one last firm pull, then wipes the joint dry with a small blue cloth.
-2-3 s. He lowers his hands, looks at it and gives one small proud nod.
-3-4 s. One clear drop swells under the brass nut and falls.
-4-6 s. He does not move. His eyes follow the drop down. Then his lips press together, his cheeks puff, he breathes out very slowly and his eyes go up to the ceiling and stay there.
-
-Rules. Only live sound, without music: the click of the wrench, the cloth, one clear drip, one long breath. Nobody speaks. He is alone. Exactly one small drop, no spray, no flood. He has two hands with five normal fingers each. Tools, pipes and water are solid and have real weight. Nothing anywhere carries readable words, numbers or logos. It is the present day.
+Rules. Only live sound, as the phone records it, without music: a phone buzzing in a pocket, one long breath, quiet room tone. No dripping sound. Nobody speaks and his lips do not form words. He is the only person. Everything about the plumbing is correct and physically possible, as a licensed plumber would do it. Pipes, tanks and fittings are rigid: they never bend, move, merge, appear or vanish. Hands, arms and tools never pass through a cabinet, a door, a wall, a pipe or a tank. Every joint is dry: no drip, no leak, no spray, no puddle. He has two hands with five normal fingers each. Tools, pipes and water are solid and have real weight. Nothing anywhere carries readable words, numbers or logos. It is the present day.
