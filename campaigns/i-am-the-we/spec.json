@@ -1,0 +1,58 @@
+{
+ "id": "i-am-the-we",
+ "fps": 24,
+ "main": [
+  {
+   "src": "assets/clips/muse-r1-take-2.mp4",
+   "in": 0,
+   "out": 9.4,
+   "sound": false,
+   "grade": "curves=master='0/0 0.25/0.22 0.5/0.51 0.75/0.79 1/1',eq=saturation=1.10"
+  }
+ ],
+ "texts": [
+  {
+   "html": "<svg width=\"784\" height=\"269\" style=\"display:block;margin:0 auto\"><path d=\"M764.2 0Q783.2 0 783.2 19L783.2 250Q783.2 269 764.2 269L19.8 269Q0.8 269 0.8 250L0.8 19Q0.8 0 19.8 0Z\" fill=\"#000\"/><text x=\"392\" y=\"87\" text-anchor=\"middle\" fill=\"#fff\" style=\"font:800 59px 'tiktok-sans'\">My boss telling the client</text><text x=\"392\" y=\"157\" text-anchor=\"middle\" fill=\"#fff\" style=\"font:800 59px 'tiktok-sans'\">not to worry, we’ll polish</text><text x=\"392\" y=\"227\" text-anchor=\"middle\" fill=\"#fff\" style=\"font:800 59px 'tiktok-sans'\">the whole floor by hand</text></svg>",
+   "at": 0,
+   "to": 4.867,
+   "style": "plain",
+   "font": "tiktok-sans",
+   "weight": 800,
+   "size": 59,
+   "top": 200,
+   "anim": "none",
+   "note": "My boss telling the client / not to worry, we’ll polish / the whole floor by hand"
+  },
+  {
+   "html": "<svg width=\"782\" height=\"199\" style=\"display:block;margin:0 auto\"><path d=\"M763 0Q782 0 782 19L782 110Q782 129 763 129L565.5 129Q546.5 129 546.5 148L546.5 180Q546.5 199 527.5 199L254.5 199Q235.5 199 235.5 180L235.5 148Q235.5 129 216.5 129L19 129Q0 129 0 110L0 19Q0 0 19 0Z\" fill=\"#000\"/><text x=\"391\" y=\"87\" text-anchor=\"middle\" fill=\"#fff\" style=\"font:800 59px 'tiktok-sans'\">Me worrying because I’m</text><text x=\"391\" y=\"157\" text-anchor=\"middle\" fill=\"#fff\" style=\"font:800 59px 'tiktok-sans'\">the “we”</text></svg>",
+   "at": 5.4,
+   "to": 9.42,
+   "style": "plain",
+   "font": "tiktok-sans",
+   "weight": 800,
+   "size": 59,
+   "top": 200,
+   "anim": "none",
+   "note": "Me worrying because I’m / the “we”"
+  }
+ ],
+ "sound": [
+  {
+   "src": "assets/audio/ref.wav",
+   "in": 0,
+   "out": 9.4,
+   "at": 0,
+   "fade_out": 0.06
+  },
+  {
+   "src": "assets/audio/ref.wav",
+   "in": 0,
+   "out": 2.35,
+   "at": 9.38,
+   "fade_in": 0.05
+  }
+ ],
+ "end": {
+  "dur": 2.3
+ }
+}

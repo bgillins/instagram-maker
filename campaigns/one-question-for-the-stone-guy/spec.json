@@ -1,0 +1,55 @@
+{
+  "id": "one-question-for-the-stone-guy",
+  "fps": 30,
+  "main": [
+    {
+      "src": "assets/clips/take1-wall-glasses.mp4",
+      "in": 0,
+      "out": 12.0,
+      "speed": 1.13565,
+      "zoom": 1,
+      "zoom_to": 1.6,
+      "x": 0.6,
+      "y": 0.34,
+      "grade": "selectivecolor=reds='0.14 -0.06 -0.04 0'"
+    }
+  ],
+  "texts": [
+    {
+      "text": "When you ask the stone guy\none quick question…\n\nand he’s still explaining\nmarble an hour later.",
+      "at": 0,
+      "style": "outline",
+      "font": "tiktok-sans",
+      "weight": 700,
+      "size": 55,
+      "stroke": 11,
+      "lh": 1.24,
+      "top": 270,
+      "keep_lines": false
+    }
+  ],
+  "clip_sound": false,
+  "sound": [
+    {
+      "src": "assets/audio/original-reel-sound-035.wav",
+      "in": 0,
+      "out": 10.5665,
+      "at": 0,
+      "fade_out": 0.01
+    },
+    {
+      "src": "assets/audio/original-reel-sound-035.wav",
+      "in": 3.989,
+      "out": 6.289,
+      "at": 10.5665,
+      "gain_db": -5,
+      "fade_in": 0.01,
+      "fade_out": 0.9
+    }
+  ],
+  "end": {
+    "dur": 2.3,
+    "headline": "Ask us anything.",
+    "sound_fade": 0.9
+  }
+}

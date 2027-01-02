@@ -1,0 +1,19 @@
+{
+  "id": "quote-seems-fair",
+  "fps": 24,
+  "main": [
+    {"src": "assets/clips/quote-r1-take1.mp4", "in": 0, "out": 8.20833, "sound": false,
+     "grade": "scale=in_color_matrix=bt601:out_color_matrix=bt709:flags=accurate_rnd+full_chroma_int"}
+  ],
+  "texts": [
+    {"text": "And suddenly that\nquote from the stone guy\ndoesn’t seem so unreasonable",
+     "at": 0, "to": 8.20833, "style": "plain", "font": "tiktok-sans", "weight": 500, "size": 51, "spacing": -0.6, "lh": 1.22, "width": 900, "mid": 1186,
+     "css": "-webkit-text-stroke:1.2px #fff;text-shadow:0 1px 3px rgba(0,0,0,.40),0 0 16px rgba(0,0,0,.34);"}
+  ],
+  "sound": [
+    {"src": "assets/audio/ref.wav", "in": 0, "out": 8.20833, "at": 0, "fade_out": 0.012},
+    {"src": "assets/audio/tail.wav", "in": 0, "out": 2.3, "at": 8.196, "fade_in": 0.012, "fade_out": 0.3}
+  ],
+  "clip_sound": false,
+  "end": {"dur": 2.3, "sound_fade": 0.4}
+}

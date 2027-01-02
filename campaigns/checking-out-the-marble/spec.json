@@ -1,0 +1,18 @@
+{
+  "id": "checking-out-the-marble",
+  "fps": 24,
+  "main": [
+    {"src": "assets/clips/robert-cafe-take-1.mp4", "in": 0.5, "out": 6.45833},
+    {"src": "assets/clips/marble-table-C.mp4", "in": 0, "out": 4.29167, "grade": "unsharp=13:13:0.45:5:5:0"}
+  ],
+  "texts": [
+    {"text": "Stone guy’s wife:\n“I bet he’s checking out\nother women”...", "at": 0, "to": 5.95833, "style": "shadow", "font": "montserrat", "weight": 800, "size": 60, "lh": 1.292, "mid": 990,
+     "shadow": "0 0 6px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.95),0 0 24px rgba(0,0,0,.9),0 0 38px rgba(0,0,0,.75)"}
+  ],
+  "clip_sound": false,
+  "sound": [
+    {"src": "assets/audio/original-reel-sound.wav", "in": 0, "out": 10.25, "at": 0, "fade_out": 0.06},
+    {"src": "assets/audio/original-reel-sound.wav", "in": 7.8358, "out": 10.28, "at": 10.19, "fade_in": 0.06, "fade_out": 0.05}
+  ],
+  "end": {"dur": 2.3}
+}

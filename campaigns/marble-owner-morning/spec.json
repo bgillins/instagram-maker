@@ -1,0 +1,26 @@
+{
+  "id": "marble-owner-morning",
+  "fps": 30,
+  "clip_sound": false,
+  "main": [
+    {"src": "assets/clips/r1-take2.mp4", "in": 0, "out": 5.5, "speed": 1.025},
+    {"src": "assets/clips/r1-take2.mp4", "in": 5.5, "out": 6.708, "speed": 1.1},
+    {"src": "assets/clips/r1-take2.mp4", "in": 6.708, "out": 7.25, "speed": 1.625},
+    {"src": "assets/clips/r1-take2.mp4", "in": 7.25, "out": 7.875, "speed": 1.1},
+    {"src": "assets/clips/r1-take2.mp4", "in": 7.875, "out": 10.04, "speed": 1.065},
+    {"src": "assets/clips/r1-take2.mp4", "in": 10.04, "out": 10.375, "speed": 2},
+    {"src": "assets/clips/r1-take2.mp4", "in": 10.375, "out": 11.785, "speed": 0.9, "freeze": 0.4}
+  ],
+  "texts": [
+    {"text": "How every marble owner\nstarts their day",
+     "html": "<link rel='stylesheet' href='file:///home/user/instagram-maker/campaigns/marble-owner-morning/assets/fonts/fraunces.css'>How every marble owner<br>starts their day",
+     "css": "font-family:'Fraunces Caption','playfair-display',serif;font-weight:400;",
+     "at": 0, "to": 11.5333, "style": "outline", "font": "playfair-display", "weight": 600, "size": 61, "lh": 1.1, "spacing": 0.4,
+     "stroke": 5, "shadow": "0 2px 5px rgba(0,0,0,.55)", "top": 917, "left": 60, "width": 960}
+  ],
+  "sound": [
+    {"src": "assets/audio/ref.wav", "in": 0, "out": 11.353, "at": 0, "fade_out": 0.012},
+    {"src": "assets/audio/ref.wav", "in": 6.723, "out": 9.25, "at": 11.341, "fade_in": 0.012}
+  ],
+  "end": {"dur": 2.3, "sound_fade": 0.6}
+}

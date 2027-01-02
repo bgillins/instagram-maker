@@ -1,0 +1,81 @@
+{
+  "id": "scrubbing-hard-water",
+  "fps": 30,
+  "main": [
+    {
+      "src": "assets/clips/take-no-drop.mp4",
+      "in": 0,
+      "out": 5.9667,
+      "grade": "eq=gamma=1.10:contrast=1.02:saturation=0.96"
+    },
+    {
+      "color": "#000000",
+      "dur": 4.1
+    }
+  ],
+  "layers": [
+    {
+      "src": "assets/clips/film-clip-from-reel-033.mp4",
+      "in": 0,
+      "out": 4.1,
+      "at": 5.9667,
+      "left": 0,
+      "top": 575,
+      "w": 1080,
+      "h": 770
+    }
+  ],
+  "texts": [
+    {
+      "text": "How I imagine myself\nscrubbing the hard water off",
+      "at": 0,
+      "to": 5.9667,
+      "style": "plain",
+      "font": "tiktok-sans",
+      "weight": 800,
+      "size": 46,
+      "lh": 1.15,
+      "spacing": -0.35,
+      "color": "#000000",
+      "stroke": 5,
+      "stroke_color": "#ffffff",
+      "top": 262
+    },
+    {
+      "html": "<span style=\"display:inline-block;transform:scaleX(.87);white-space:nowrap\">How it actually goes</span>",
+      "at": 5.9667,
+      "to": 10.0667,
+      "style": "plain",
+      "font": "playfair-display",
+      "weight": 600,
+      "size": 84,
+      "spacing": -0.8,
+      "lh": 1.2,
+      "top": 436
+    }
+  ],
+  "clip_sound": false,
+  "sound": [
+    {
+      "src": "assets/audio/original-reel-sound-033.wav",
+      "in": 0,
+      "out": 10.0667,
+      "at": 0,
+      "fade_out": 0.01
+    },
+    {
+      "src": "assets/audio/original-reel-sound-033.wav",
+      "in": 7.6842,
+      "out": 9.9842,
+      "at": 10.0667,
+      "gain_db": -4,
+      "fade_in": 0.01,
+      "fade_out": 0.9
+    }
+  ],
+  "end": {
+    "dur": 2.3,
+    "headline": "Put the sponge down.<br>We can help.",
+    "sound_fade": 0.9
+  }
+}

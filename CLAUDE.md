@@ -16,8 +16,23 @@ campaigns/<campaign>/
   review-dist/        built review page (gitignored, publish this)
   README.md           brief: scripts, ad copy, compliance review, sign-off list
 tools/                voiceover.py, template.html (compositor), render.js
+                      reel.py: cuts a reel remake from clips, text, layers and sound (docs at the top of the file)
+                      fonts/ (open licences), brand/ (client logos)
 review-kit/           template.html + build.py: the reusable client review page
+                      board.html: the private review board for reel remakes (see below)
 ```
+
+## Reel remakes (inspiration board)
+
+Reels from the board are remade for a client, one campaign folder per reel.
+
+- `campaigns/<slug>/spec.json` is built by `python3 tools/reel.py campaigns/<slug>`, which writes `out/<id>.mp4` (1080x1920, 30 fps, -14 LUFS, ESR end card).
+- `campaigns/<slug>/README.md` holds the timeline, every prompt in full with job ids and credits, what is generated, real or lifted, and the sound rights to clear.
+- `campaigns/<slug>/card.json` is the entry for the review board.
+- This repo is public. Footage and music from the original reels, customers' homes, recordings of real people and the renders that contain them stay out of git (each folder has its own `.gitignore`).
+- Keep the original's format, cut, text style and sound. Use real job footage where it is better, and the original's own raw or meme clip when that clip is the joke. Generate the rest with Muse Video 2, prompts written with the Musecut skill.
+- Robert is the Higgsfield element `robert-cap`. His face must not stretch or change: see the recipe in `campaigns/caught-filming/README.md`.
+- Finished reels go on the private review board. Read its notes before making the next batch.
 
 ## Monthly cycle (do these in order)
 

@@ -1,0 +1,19 @@
+{
+  "id": "love-the-ones-we-have",
+  "fps": 30,
+  "clip_sound": false,
+  "main": [
+    {"src": "assets/clips/r1-take1.mp4", "in": 1.0, "out": 4.1667},
+    {"src": "assets/clips/r1-take1.mp4", "in": 4.47, "out": 7.3367, "zoom": 1.08, "x": 0.5, "y": 1},
+    {"src": "assets/clips/r1-take1.mp4", "in": 8.63, "out": 12.33, "zoom": 1.12, "x": 0.55, "y": 1}
+  ],
+  "texts": [
+    {"text": "When the\nquote for new\ncountertops is\nstarting to\nlook like we\nlove the ones\nwe have", "at": 0, "to": 9.7333,
+     "style": "shadow", "font": "tiktok-sans", "weight": 800, "size": 88, "spacing": -2.6, "lh": 1.18, "top": 752,
+     "shadow": "0 2px 5px rgba(0,0,0,.45),0 0 22px rgba(0,0,0,.45)"}
+  ],
+  "sound": [
+    {"src": "assets/audio/ref.wav", "in": 0, "out": 9.45, "at": 0, "fade_out": 0.12}
+  ],
+  "end": {"dur": 2.3, "headline": "Good news.<br>The ones you have<br>can be restored.", "license": "Natural stone repair &amp; restoration<br>License NV-0088050"}
+}

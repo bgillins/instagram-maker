@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expert Stone reels</title>
+<meta name="claude:search" content="A private page for reviewing short vertical videos as they are finished. Each reel plays in a phone-shaped frame; the reviewer approves it, asks for a change or skips it, taps what the note is about and writes a line. Filters show what is to review, approved, to change or skipped, and a panel lists what was learned from earlier notes. Ink and gold look with serif titles. Also known as a video approval page, reel review board or feedback board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* The running review board. Same look as template.html (the monthly client page): bone or ink ground,
+   gold accent, Playfair titles, Inter body, videos in phone frames.
+
+   Everything on the page comes from the artifact's database, live. Nothing is republished to add a video.
+   videos/<id>    {slug, n, title, ref, line, made, sound, secs, credits, v, change, at, url, poster}
+   feedback/<id>  {video: slug or "general", v, kind: approved | changes | skip | note, tags: [], text, at}
+   taste/main     {rules: [{text, why}], at}
+   A video's status is its newest approved, changes or skip for the version it is on now. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4efe6,#14110e);--panel:light-dark(#fffdf9,#1d1915);--ink:light-dark(#1d1915,#f2ede4);--soft:light-dark(#5d544a,#b9b0a3);
+  --line:light-dark(#e3dbcd,#332c25);--edge:light-dark(#cdc2af,#4b4238);--gold:#c5a059;--gold2:light-dark(#7a5a1e,#d6b77a);
+  --ok:light-dark(#35704a,#8cc49a);--warn:light-dark(#9a3f34,#e08a7e);--mute:light-dark(#75695b,#a0968a);--on:light-dark(#fff,#14110e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding:96px 0 24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.12;margin:0;overflow-wrap:break-word}
+h1{font-size:clamp(32px,3.6vw,44px)}
+p,ul{margin:0}ul{list-style:none;padding:0}
+.band{padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin-inline:auto}
+
+/* controls */
+button{font:600 14px/1.25 Inter,system-ui,sans-serif;color:var(--ink);cursor:pointer;min-height:44px;border:1px solid var(--edge);border-radius:10px;background:var(--panel);padding:0 14px}
+textarea{display:block;width:100%;min-height:72px;padding:10px 12px;border-radius:10px;border:1px solid var(--edge);background:var(--panel);color:var(--ink);font:16px/1.45 Inter,system-ui,sans-serif;resize:vertical}
+textarea{scroll-margin-block:130px 64px}
+a{color:var(--gold2);text-underline-offset:3px}
+textarea:disabled,button:disabled{opacity:.55;cursor:default}
+button:focus-visible,textarea:focus-visible,a:focus-visible,summary:focus-visible,video:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.send{width:100%;margin-top:8px;background:none;color:var(--soft)}
+.draft .send{background:var(--gold);color:#1d1915;border-color:transparent}
+[aria-busy=true] button{opacity:.55;cursor:default}
+
+/* top */
+.head{display:grid;gap:22px 56px;padding-block:clamp(24px,3.4vw,44px) 18px}
+.lede{color:var(--soft);max-width:56ch;margin-top:10px;font-size:17px}
+.prog{margin-top:20px}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;display:flex}
+.bar i{width:0;transition:width .3s}.bar .approved{background:var(--ok)}.bar .changes{background:var(--warn)}.bar .skip{background:var(--mute)}
+.prog p{margin-top:8px;font-size:14px;color:var(--soft)}
+.alert{margin-top:16px;padding:10px 14px;border:1px solid var(--warn);border-radius:10px;background:var(--panel);font-size:14.5px;max-width:640px}
+.taste{align-self:start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 20px}
+.taste summary{position:relative;list-style:none;cursor:pointer;padding:15px 30px 14px 0}
+.taste summary::-webkit-details-marker{display:none}
+.taste summary::after{content:'';position:absolute;right:4px;top:22px;width:9px;height:9px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.taste[open] summary::after{transform:translateY(5px) rotate(225deg)}.taste:has(#rules[hidden]) summary::after{display:none}
+.taste h2{font-size:18px}
+.taste summary span{display:block;font-size:13px;color:var(--soft);margin-top:3px}
+.taste>p{padding-bottom:18px;color:var(--soft);font-size:15px}
+.taste ul{display:grid;gap:11px;padding-bottom:18px}
+.taste li{font-size:15px;line-height:1.45;overflow-wrap:break-word}.taste b{font-weight:600}.taste li span{color:var(--soft)}
+.taste button{display:none;margin:-14px 0 6px;padding:0;border:0;background:none;color:var(--gold2);text-decoration:underline;text-underline-offset:3px}
+
+/* filters stay in reach while the list scrolls */
+.filters{position:sticky;top:0;z-index:5;padding-block:10px 16px;background:linear-gradient(var(--bg) calc(100% - 14px),transparent)}
+.filters .wrap{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:stretch}
+.seg{flex:1 1 320px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--edge);border-radius:13px;background:var(--panel);overflow:hidden}
+.seg button{border:0;border-radius:0;background:none;min-height:54px;padding:7px 1px;font-size:13px;letter-spacing:-.01em;color:var(--soft);white-space:nowrap}
+.seg button+button{border-left:1px solid var(--line)}
+.seg b{display:block;font-size:18px;line-height:1.15;color:var(--ink);font-variant-numeric:tabular-nums}
+.seg button[aria-pressed=true]{background:var(--gold);color:#1d1915}.seg button[aria-pressed=true] b{color:inherit}
+.seg button:focus-visible{outline-offset:-3px;border-radius:12px}
+#new{flex:0 1 auto;background:var(--ink);color:var(--bg);border-color:transparent;padding-inline:20px}
+
+/* the videos: each card shares its rows with its neighbours, so the buttons line up */
+#list{padding-block:8px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,264px),1fr));column-gap:24px}
+.v{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;width:100%;max-width:420px;justify-self:center;align-content:start;padding-bottom:48px}
+@supports not (grid-template-rows:subgrid){.v{grid-row:auto;grid-template-rows:auto}}
+.phone{position:relative;align-self:start;border:6px solid #0b0a08;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 22px 46px -20px rgba(0,0,0,.55),0 0 0 1px var(--edge)}
+.phone video{display:block;width:100%;aspect-ratio:9/16;height:auto;object-fit:contain;background:#000}
+.newer{position:absolute;top:10px;left:10px;right:10px;background:var(--gold);color:#1d1915;border-color:transparent;box-shadow:0 4px 18px rgba(0,0,0,.45)}
+.oops{position:absolute;inset:auto 12px 42%;padding:12px 14px;border-radius:10px;background:#14110ee6;color:#f2ede4;font-size:14.5px;text-align:center}
+.about{padding-top:16px}
+.tagline{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:9px}
+.st,.ver{font-size:13px;line-height:1.3;font-weight:600;padding:3px 10px;border-radius:99px;border:1px solid var(--edge);color:var(--soft)}
+.st.approved,.verdict [data-k=approved][aria-pressed=true]{background:var(--ok);color:var(--on);border-color:transparent}
+.st.changes,.verdict [data-k=changes][aria-pressed=true]{background:var(--warn);color:var(--on);border-color:transparent}
+.st.skip,.verdict [data-k=skip][aria-pressed=true]{background:var(--mute);color:var(--on);border-color:transparent}
+.ver{color:var(--gold2);border-color:currentColor}
+.v h2{font-size:22px}
+.meta{display:flex;flex-wrap:wrap;gap:0 14px;align-items:center;justify-content:space-between;font-size:14px;color:var(--soft);margin-block:-3px -5px}
+.meta a{display:inline-flex;align-items:center;min-height:44px}
+.about p:not(.tagline,.meta){overflow-wrap:break-word}
+.line{font-size:15.5px}
+.change{margin-top:12px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:14.5px}
+.small{margin-top:8px;font-size:13.5px;color:var(--soft)}.small b,.change b{font-weight:600;color:var(--ink)}
+.verdict{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.verdict button{padding:0 4px;min-height:48px;font-size:14.5px}
+.verdict [data-k=approved]{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 55%,var(--edge))}.verdict [data-k=changes]{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 50%,var(--edge))}
+.want .verdict [data-k=changes]{border-color:var(--warn);box-shadow:inset 0 0 0 1px var(--warn)}
+.chips{display:grid;grid-template-columns:repeat(4,auto);gap:0 6px;margin-top:8px}
+.chips button{border:0;background:none;padding:0;border-radius:99px}
+.chips span{display:block;padding:7px 4px;border:1px solid var(--edge);border-radius:99px;font-size:13.5px;font-weight:500;color:var(--soft)}
+.chips button[aria-pressed=true] span{background:var(--ink);color:var(--bg);border-color:transparent;font-weight:600}
+.msg{margin:7px 0 6px;font-size:14px;line-height:1.4;color:var(--soft)}
+.msg[data-tone=ok]{color:var(--ok);font-weight:600}.msg[data-tone=bad]{color:var(--warn);font-weight:600}.msg[data-tone=ask]{color:var(--gold2);font-weight:600}
+.thread{display:grid;gap:8px}.thread:not(:empty){margin-top:14px}
+.thread li{padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:14px;line-height:1.45;overflow-wrap:break-word}
+.thread p{font-size:13px;color:var(--soft)}.thread b{font-weight:600;color:var(--ink)}
+.thread b.approved{color:var(--ok)}.thread b.changes{color:var(--warn)}
+.thread div{white-space:pre-wrap;margin-top:2px}
+
+/* nothing to show yet */
+.empty p{max-width:46ch;padding-block:6px 22px;font-size:18px}
+.ghosts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-bottom:28px}
+.ghosts i{position:relative;aspect-ratio:9/16;border:6px solid var(--line);border-radius:26px;background:var(--panel)}
+.ghosts i::after{content:'';position:absolute;left:50%;top:50%;border:solid transparent;border-width:13px 0 13px 22px;border-left-color:var(--edge);transform:translate(-40%,-50%)}
+.ghosts i:nth-child(2){opacity:.75}.ghosts i:nth-child(3){opacity:.5}.ghosts i:nth-child(4){opacity:.3}
+
+/* notes for every video */
+.gen{border-top:1px solid var(--line);padding-block:clamp(28px,4vw,48px) clamp(40px,6vw,72px)}
+.gen .wrap{display:grid;gap:10px 56px;align-items:start}
+.gen h2{font-size:clamp(24px,2.6vw,30px);text-wrap:balance}
+.gen .msg{margin-top:10px}.gen textarea{min-height:104px}.gen .send{width:auto;min-width:160px}
+
+@media(max-width:619px){.ghosts{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.ghosts i:nth-child(n+3){display:none}#new{position:absolute;left:50%;top:calc(100% - 6px);transform:translateX(-50%);border-radius:99px;box-shadow:0 6px 20px rgba(0,0,0,.4)}}
+/* one or two videos on a wide screen: notes go beside the phone, so the row is not left empty */
+@media(min-width:620px){
+  .grid[data-few="1"]{grid-template-columns:minmax(0,1fr)}
+  .grid[data-few="1"] .v{max-width:800px;justify-self:start;grid-row:auto;grid-template:auto 1fr/minmax(0,300px) minmax(0,1fr);column-gap:32px}
+  .grid[data-few="1"] .phone{grid-row:1/3}.grid[data-few="1"] .about{padding-top:4px}
+}
+@media(min-width:900px){
+  .head{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .head>div{display:flex;flex-direction:column}.prog{margin-top:auto;padding-top:20px}
+  .taste h2{font-size:20px}.seg{flex:0 1 calc(50% - 28px)}
+  .taste ul:not(.all) li:nth-child(n+4){display:none}.taste button:not([hidden]){display:block}
+  .gen .wrap:has(.thread:not(:empty)){grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gen .wrap>div{max-width:760px}.gen .thread{margin-top:0}
+}
+@media(min-width:1080px){
+  .grid[data-few="1"] .v{max-width:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:56px}
+  .grid[data-few="1"] .phone{justify-self:center;width:min(100%,340px)}
+  .grid[data-few="2"]{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+  .grid[data-few="2"] .v{max-width:none;grid-row:auto;grid-template:auto 1fr/minmax(0,256px) minmax(0,1fr);column-gap:24px}
+  .grid[data-few="2"] .phone{grid-row:1/3}.grid[data-few="2"] .about{padding-top:4px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="band"><div class="wrap head">
+  <div>
+    <h1>Expert Stone reels</h1>
+    <p class="lede">Watch, tap a verdict, add a note if you like. Your notes shape the next videos.</p>
+    <div class="prog" id="prog" hidden>
+      <div class="bar" id="bar" role="img"><i class="approved"></i><i class="changes"></i><i class="skip"></i></div>
+      <p id="tally"></p>
+    </div>
+    <p class="alert" id="alert" role="status" hidden></p>
+  </div>
+  <details class="taste" id="taste" open>
+    <summary><h2>What I’ve learned from your notes</h2><span id="tastewhen" hidden></span></summary>
+    <p id="tastenone">Loading…</p>
+    <ul id="rules" hidden></ul>
+    <button type="button" id="more" hidden></button>
+  </details>
+</div></header>
+
+<div class="filters band" id="filters" hidden><div class="wrap">
+  <div class="seg" role="group" aria-label="Show">
+    <button type="button" data-f="review" aria-pressed="true"><b>0</b>To review</button>
+    <button type="button" data-f="approved" aria-pressed="false"><b>0</b>Approved</button>
+    <button type="button" data-f="changes" aria-pressed="false"><b>0</b>Change</button>
+    <button type="button" data-f="skip" aria-pressed="false"><b>0</b>Skipped</button>
+    <button type="button" data-f="all" aria-pressed="false"><b>0</b>All</button>
+  </div>
+  <button type="button" id="new" hidden></button>
+</div></div>
+
+<main class="band" id="list"><div class="wrap">
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty">
+    <p id="emptytext" role="status">Loading the videos…</p>
+    <div class="ghosts" id="ghosts" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</div></main>
+
+<section class="band gen" id="gen"><div class="wrap">
+  <div>
+    <h2>Anything that goes for all videos?</h2>
+    <p class="msg" role="status"></p>
+    <textarea id="note-general" maxlength="4000" aria-label="Note for all videos"></textarea>
+    <button type="button" class="send">Send note</button>
+  </div>
+  <ul class="thread" aria-label="Earlier notes for all videos"></ul>
+</div></section>
+
+<template id="card">
+  <article class="v">
+    <div class="phone">
+      <video controls playsinline preload="none"></video>
+      <p class="oops" hidden>This video didn’t load. Reload the page to try again.</p>
+      <button type="button" class="newer" hidden></button>
+    </div>
+    <div class="about">
+      <p class="tagline"><span class="st"></span><span class="ver" hidden></span></p>
+      <h2></h2>
+      <p class="meta"><span class="based"></span><a class="orig" target="_blank" rel="noopener">See the original</a></p>
+      <p class="line"></p>
+      <p class="change"><b>What changed:</b> <span></span></p>
+      <p class="small"><b>Made:</b> <span class="made"></span></p>
+      <p class="small"><b>Sound:</b> <span class="sound"></span></p>
+    </div>
+    <div class="act">
+      <div class="verdict" role="group">
+        <button type="button" data-k="approved" aria-pressed="false">Approve</button>
+        <button type="button" data-k="changes" aria-pressed="false">Change it</button>
+        <button type="button" data-k="skip" aria-pressed="false">Skip it</button>
+      </div>
+      <div class="chips" role="group" aria-label="What your note is about"></div>
+      <p class="msg" role="status"></p>
+      <textarea maxlength="4000"></textarea>
+      <button type="button" class="send">Send note</button>
+      <ul class="thread" aria-label="Earlier feedback"></ul>
+    </div>
+  </article>
+</template>
+
+<script>
+'use strict';
+{
+const TOPICS = ['Joke', 'Text', 'Pace', 'Footage', 'Face', 'Sound', 'Length', 'End card'];
+const WORD = {review: 'To review', approved: 'Approved', changes: 'Change', skip: 'Skipped', note: 'Note'};
+const DONE = {approved: 'Approval saved.', changes: 'Change request saved.', skip: 'Skip saved.', note: 'Note saved.'};
+const NONE = {review: 'Nothing to review right now. New videos show up here by themselves.', approved: 'Nothing approved yet.',
+  changes: 'Nothing to change right now.', skip: 'Nothing skipped.', all: ''};
+const ASK = 'Tap a topic or write what to change, then send.';
+const QUIET = 20000;  // ms without a tap, a key or a playing video before anything on the page moves by itself
+const KEY = 'expert-stone-reels:note:';  // unsent notes, kept in this browser
+
+const $ = id => document.getElementById(id);
+const grid = $('grid'), filters = $('filters');
+const str = x => x === null || x === undefined ? '' : String(x);
+const num = x => Number.isFinite(Number(x)) ? Number(x) : 0;
+const file = x => /^(\/_blob\/|https:\/\/)/.test(str(x)) ? str(x) : '';
+const put = (el, t) => { if (el.textContent !== t) el.textContent = t; };
+const ago = ms => {
+  const m = Math.floor((Date.now() - ms) / 60000);
+  return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? Math.floor(m / 60) + ' h ago'
+    : new Date(ms).toLocaleDateString(undefined, {month: 'short', day: 'numeric'});
+};
+const stamp = ms => { const t = document.createElement('time'); t.dataset.at = ms; t.textContent = ago(ms); return t; };
+const node = (tag, text, cls) => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+
+let db = null, off = false, lost = false, slow = false;
+let vids = null;               // slug -> newest data of each video, once the database has answered
+let feed = null;               // slug -> its feedback, newest first
+let given = [];                // feedback as the database last gave it
+const sent = new Map();        // feedback this page has saved and the database has not handed back yet
+const sure = {videos: false, feedback: false};  // true once the server itself has answered, not a saved copy
+const cards = new Map();       // slug -> card; a card that the filter leaves out is kept, off the page
+let filter = 'review', waiting = [], settled = false, acted = false, touched = 0, poll = 0, old = {};
+
+/* ---------- reading the database ---------- */
+const readVideo = d => {
+  const x = d.data() || {};
+  return {slug: str(x.slug) || d.id, n: str(x.n), title: str(x.title) || 'Untitled', ref: str(x.ref).startsWith('https://') ? str(x.ref) : '',
+    line: str(x.line), made: str(x.made), sound: str(x.sound), secs: num(x.secs), v: num(x.v) || 1, change: str(x.change), at: num(x.at),
+    url: file(x.url), poster: file(x.poster)};
+};
+const readNote = d => {
+  const x = d.data() || {};
+  return {id: d.id, video: str(x.video), v: num(x.v), kind: WORD[x.kind] ? x.kind : 'note', tags: Array.isArray(x.tags) ? x.tags.map(str) : [],
+    text: str(x.text), at: num(x.at)};
+};
+const cached = s => !!(s.metadata && s.metadata.fromCache);
+
+function gotVideos(s) {
+  const m = new Map();
+  for (const d of s.docs) { const x = readVideo(d), o = m.get(x.slug); if (!o || x.v > o.v || (x.v === o.v && x.at >= o.at)) m.set(x.slug, x); }
+  if (!cached(s)) sure.videos = true;
+  if (m.size || sure.videos) vids = m;  // an empty saved copy does not mean there are no videos
+  refresh();
+}
+function gotFeedback(s) {
+  // a note counts only once it is stored, so skip this page's own writes that are still on their way
+  const kept = s.docs.filter(d => !(d.metadata && d.metadata.hasPendingWrites));
+  given = kept.map(readNote);
+  for (const d of kept) sent.delete(d.id);
+  if (!cached(s)) sure.feedback = true;
+  index();
+  refresh();
+}
+function index() {
+  feed = new Map();
+  for (const f of [...given, ...sent.values()].sort((a, b) => b.at - a.at)) {
+    if (!feed.has(f.video)) feed.set(f.video, []);
+    feed.get(f.video).push(f);
+  }
+}
+const notes = slug => feed && feed.get(slug) || [];
+const status = (slug, v) => { const f = notes(slug).find(f => f.v === v && f.kind !== 'note'); return f ? f.kind : 'review'; };
+const fits = c => filter === 'all' || status(c.slug, c.next.v) === filter;
+
+/* ---------- what is on the page ----------
+   Cards are made once and patched. A card stays where it is until the filter changes or the page loads again.
+   New videos and new versions come in by themselves, but wait behind a button while someone is watching or writing. */
+const typing = () => !!document.activeElement && document.activeElement.tagName === 'TEXTAREA';
+const playing = c => !c.video.paused && !c.video.ended;
+const draft = c => !!(c.box.value.trim() || c.tags.size || c.want);
+const using = c => !!c.job || draft(c) || document.activeElement === c.box || playing(c) || (c.video.currentTime > 0 && !c.video.ended);
+const quiet = () => !typing() && ![...cards.values()].some(playing) && (document.hidden || Date.now() - touched > QUIET);
+
+function refresh() {
+  if (vids && feed) {
+    for (const d of vids.values()) (cards.get(d.slug) || make(d)).next = d;
+    for (const c of cards.values()) if (!vids.has(c.slug) && !using(c)) { c.el.remove(); near.unobserve(c.el); cards.delete(c.slug); }
+    for (const c of cards.values()) settle(c);
+    if (!settled && !acted) choose(); else admit();
+    if (sure.videos && sure.feedback) settled = true;
+  }
+  if (sure.videos && sure.feedback) { clearTimeout(timer); slow = false; }
+  paint();
+}
+function choose() {  // exactly what fits the filter, newest first
+  const list = [...cards.values()].filter(fits).sort((a, b) => b.next.at - a.next.at).map(c => c.el);
+  if (list.length !== grid.children.length || list.some((e, i) => e !== grid.children[i])) grid.replaceChildren(...list);
+  waiting = [];
+}
+function admit() {  // add what now fits; never take away or move what is there
+  waiting = [...cards.values()].filter(c => !c.el.isConnected && fits(c)).sort((a, b) => b.next.at - a.next.at);
+  if (waiting.length && (quiet() || (!grid.children.length && !typing()))) steady(attach);
+}
+function attach() {
+  for (const c of waiting) grid.insertBefore(c.el, [...grid.children].find(e => cards.get(e.dataset.slug).next.at < c.next.at) || null);
+  waiting = [];
+}
+function steady(change) {  // what is being looked at keeps its place when cards come in above it
+  const bar = filters.getBoundingClientRect().bottom, top = e => e.getBoundingClientRect().top;
+  const seen = top(grid) < 0 ? [...grid.children, $('gen')].find(e => e.getBoundingClientRect().bottom > bar) : null, y = seen ? top(seen) : 0;
+  change();
+  if (seen && Math.abs(top(seen) - y) > 1) scrollBy({top: top(seen) - y, behavior: 'instant'});
+}
+function settle(c, now) {  // newest data onto the card, unless that would swap a video someone is busy with
+  const swap = c.now && (c.next.v !== c.now.v || c.next.url !== c.now.url);
+  c.held = !!swap && !now && c.el.isConnected && (using(c) || !quiet());
+  if (!c.held) c.now = c.next;
+  draw(c);
+}
+
+function make(d) {
+  const el = $('card').content.firstElementChild.cloneNode(true), q = s => el.querySelector(s);
+  const c = {slug: d.slug, el, next: d, now: null, held: false, near: false, src: null, job: null, last: null, want: '', tags: new Set(),
+    video: q('video'), box: q('textarea'), msg: q('.msg'), send: q('.send'), thread: q('.thread'), newer: q('.newer'), oops: q('.oops'),
+    title: q('h2'), st: q('.st'), ver: q('.ver'), based: q('.based'), orig: q('.orig'), line: q('.line'), change: q('.change span'),
+    made: q('.made'), sound: q('.sound'), verdict: q('.verdict'), chips: q('.chips')};
+  el.dataset.slug = d.slug;
+  c.title.id = 'title-' + d.slug; el.setAttribute('aria-labelledby', c.title.id);
+  c.box.id = 'note-' + d.slug;
+  c.chips.append(...TOPICS.map((t, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.id = 'topic-' + i + '-' + d.slug; b.dataset.t = t; b.append(node('span', t));
+    return b;
+  }));
+  cards.set(d.slug, c);
+  restore(c);
+  near.observe(el);
+  return c;
+}
+function draw(c) {
+  const d = c.now, s = status(c.slug, d.v);
+  put(c.title, d.title);
+  c.box.setAttribute('aria-label', 'Note on ' + d.title);
+  c.verdict.setAttribute('aria-label', 'Your verdict on ' + d.title);
+  put(c.st, WORD[s]); c.st.className = 'st ' + s;
+  put(c.ver, 'Version ' + d.v); c.ver.hidden = d.v < 2;
+  put(c.based, [d.n && 'Based on #' + d.n, d.secs && Math.round(d.secs) + ' s'].filter(Boolean).join(' · '));
+  c.orig.hidden = !d.ref; if (d.ref) c.orig.href = d.ref;
+  put(c.line, d.line); c.line.hidden = !d.line;
+  put(c.change, d.change); c.change.parentNode.hidden = d.v < 2 || !d.change;
+  put(c.made, d.made); c.made.parentNode.hidden = !d.made;
+  put(c.sound, d.sound); c.sound.parentNode.hidden = !d.sound;
+  for (const b of c.verdict.children) b.setAttribute('aria-pressed', b.dataset.k === s);
+  if (c.src !== d.url) { c.src = d.url; c.oops.hidden = !!d.url; if (d.url) c.video.src = d.url; else c.video.removeAttribute('src'); }
+  poster(c);
+  c.newer.hidden = !c.held;
+  if (c.held) put(c.newer, c.next.v === d.v ? 'A new copy is ready. Show it' : 'Version ' + c.next.v + ' is ready. Show it');
+  list(c.thread, notes(c.slug), d.v);
+}
+function poster(c) { if (c.near && c.now && c.now.poster && c.video.getAttribute('poster') !== c.now.poster) c.video.poster = c.now.poster; }
+function list(ul, all, v) {  // earlier feedback, newest first
+  const some = all.slice(0, 6), key = JSON.stringify([v, some]);
+  if (ul.key === key) return;
+  ul.key = key;
+  ul.replaceChildren(...some.map(f => {
+    const li = document.createElement('li'), p = document.createElement('p');
+    p.append(node('b', WORD[f.kind], f.kind), v && f.v !== v ? ' on version ' + f.v : '', ' · ', stamp(f.at), f.tags.length ? ' · ' + f.tags.join(', ') : '');
+    li.append(p);
+    if (f.text) li.append(node('div', f.text));
+    return li;
+  }));
+}
+
+function paint() {
+  const all = vids ? [...vids.values()] : [], n = {review: 0, approved: 0, changes: 0, skip: 0, all: all.length}, ready = !!(vids && feed);
+  if (ready) for (const d of all) n[status(d.slug, d.v)]++;
+  $('prog').hidden = filters.hidden = !ready || !all.length;
+  put($('tally'), `${n.review} to review · ${n.approved} approved · ${n.changes} to change · ${n.skip} skipped`);
+  $('bar').setAttribute('aria-label', `${all.length - n.review} of ${all.length} reviewed`);
+  for (const i of $('bar').children) i.style.width = (all.length ? n[i.className] / all.length * 100 : 0) + '%';
+  for (const b of filters.querySelectorAll('[data-f]')) { put(b.firstChild, String(n[b.dataset.f])); b.setAttribute('aria-pressed', b.dataset.f === filter); }
+  $('new').hidden = !waiting.length; put($('new'), 'Show ' + waiting.length + ' new');
+  const count = grid.children.length;
+  if (count === 1 || count === 2) grid.dataset.few = count; else delete grid.dataset.few;
+  const words = count ? '' : off ? 'Notes can’t be saved in this view, and the videos can’t load here. Open this page while signed in to Claude.'
+    : !ready ? lost ? 'The videos can’t be loaded right now. Reload the page to try again.'
+      : slow ? 'Still loading. The videos can’t be reached right now. This page keeps trying.' : 'Loading the videos…'
+    : waiting.length ? '' : all.length ? NONE[filter] : 'The first videos will show up here by themselves.';
+  $('empty').hidden = !words; put($('emptytext'), words); $('ghosts').hidden = off || lost || ready && !!all.length;
+  const alert = count && lost ? 'This page lost its connection, so nothing new comes in. Reload it to carry on. What you typed is kept.'
+    : count && slow ? 'This may be out of date. Still trying to reach the newest videos and notes.' : '';
+  $('alert').hidden = !alert; put($('alert'), alert);
+  list(general.thread, notes('general'), 0);
+  clearTimeout(poll);
+  if (waiting.length || [...cards.values()].some(c => c.held)) poll = setTimeout(refresh, 4000);
+}
+
+function learned(s) {
+  if (!s.exists && cached(s)) return;
+  const x = s.exists && s.data() || {}, rules = (Array.isArray(x.rules) ? x.rules : []).map(r => r && typeof r === 'object' ? [str(r.text), str(r.why)] : [str(r), '']).filter(r => r[0]);
+  const first = $('tastenone').textContent === 'Loading…';
+  put($('tastenone'), 'Nothing yet. Your first approvals and notes will fill this in.');
+  $('tastenone').hidden = !!rules.length; $('rules').hidden = !rules.length;
+  $('rules').replaceChildren(...rules.map(r => { const li = document.createElement('li'); li.append(node('b', r[0])); if (r[1]) li.append(' ', node('span', r[1])); return li; }));
+  const when = $('tastewhen'); when.hidden = !rules.length;
+  when.replaceChildren(rules.length + ' so far'); if (num(x.at)) when.append(', updated ', stamp(num(x.at)));
+  $('more').hidden = rules.length < 4; more(false);
+  if (first) $('taste').open = wide.matches || !rules.length;
+}
+function more(all) { $('rules').classList.toggle('all', all); put($('more'), all ? 'Show fewer' : 'Show all ' + $('rules').children.length); }
+
+/* ---------- notes and verdicts ---------- */
+function say(c, text, tone) { put(c.msg, text || (c.want ? ASK : c.hint || 'Add a note if you like')); c.msg.dataset.tone = tone || (!text && c.want ? 'ask' : ''); }
+const saved = c => ({t: c.box.value, g: TOPICS.filter(t => c.tags.has(t)), w: c.want});
+function keep(c) {  // after every change: remember the unsent note, light the button up
+  c.el.classList.toggle('draft', !!(c.box.value.trim() || c.tags.size));
+  c.el.classList.toggle('want', !!c.want);
+  put(c.send, c.want ? 'Send change' : 'Send note');
+  if (c.chips) for (const b of c.chips.children) b.setAttribute('aria-pressed', c.tags.has(b.dataset.t));
+  try { if (c.box.value || c.tags.size || c.want) localStorage.setItem(KEY + c.slug, JSON.stringify(saved(c))); else localStorage.removeItem(KEY + c.slug); } catch (e) {}
+}
+function restore(c) {
+  let x = old[c.slug]; delete old[c.slug];
+  if (!x) try { x = JSON.parse(localStorage.getItem(KEY + c.slug)); } catch (e) {}
+  if (x) { c.box.value = str(x.t); c.tags = new Set(TOPICS.filter(t => Array.isArray(x.g) && x.g.includes(t))); c.want = x.w === 'changes' ? 'changes' : ''; }
+  keep(c); say(c);
+}
+
+function send(c, kind) {
+  if (c.job) return;
+  const typed = c.box.value, text = typed.trim(), tags = TOPICS.filter(t => c.tags.has(t)), bare = !text && !tags.length;
+  c.want = kind === 'changes' ? 'changes' : '';
+  keep(c);
+  if (bare && (kind === 'changes' || kind === 'note')) {
+    say(c, c.want ? ASK : c.chips ? 'Write a line or tap a topic first.' : 'Write a line first.', 'ask');
+    return c.box.focus();
+  }
+  if (!db) return say(c, off ? 'Notes can’t be saved in this view.' : 'Not connected yet, so this isn’t saved. Try again in a moment.', 'bad');
+  if (bare && status(c.slug, c.now.v) === kind) return say(c, 'Already saved.', 'ok');
+
+  const rec = {video: c.slug, v: c.now.v, kind, tags, text, at: Date.now()}, job = c.job = {};
+  const free = () => { if (c.job === job) { c.job = null; c.el.removeAttribute('aria-busy'); } };
+  c.el.setAttribute('aria-busy', 'true'); say(c, 'Saving…');
+  const late = setTimeout(() => { if (c.job === job) say(c, 'Still saving. Keep this page open.'); }, 8000);
+  const stuck = setTimeout(() => { if (c.job === job) { free(); say(c, 'No answer yet, so this may not be saved.' + (bare ? ' Try again.' : ' Your note is still here. Try again.'), 'bad'); } }, 45000);
+  store(c, rec).then(id => {
+    if (!given.some(f => f.id === id)) sent.set(id, {...rec, id});
+    index(); free();
+    if (c.box.value === typed) { c.box.value = ''; if (document.activeElement === c.box) c.send.focus({preventScroll: true}); }  // typed on meanwhile: leave it
+    if (String(TOPICS.filter(t => c.tags.has(t))) === String(tags)) c.tags.clear();
+    c.want = ''; keep(c);
+    say(c, DONE[kind] + (c.held ? ' That was for version ' + rec.v + '. Version ' + c.next.v + ' is ready above.' : ''), 'ok');
+  }, e => { free(); say(c, why(e) + (bare ? '' : ' Your note is still here.'), 'bad'); })
+    .finally(() => { clearTimeout(late); clearTimeout(stuck); refresh(); });
+}
+async function store(c, rec) {  // same as add(), but a second try writes the same document, never a double
+  const key = JSON.stringify([rec.v, rec.kind, rec.tags, rec.text]);
+  if (!c.last || c.last.key !== key) c.last = {key, ref: db.collection('feedback').doc()};
+  const ref = c.last.ref;
+  try { await ref.set(rec); } catch (e) {
+    if (!e || e.code !== 'unavailable') throw e;
+    await new Promise(r => setTimeout(r, 500 + Math.random() * 900));
+    await ref.set(rec);
+  }
+  c.last = null;
+  return ref.id;
+}
+function why(e) {
+  const code = e && e.code;
+  return code === 'quota_exceeded' ? 'That didn’t save: this page’s storage is full.'
+    : code === 'invalid_argument' ? 'That didn’t save. You may only be able to look in this view.'
+    : code === 'revoked' || code === 'not_granted' || code === 'capability_disabled' ? 'That didn’t save: this page lost its connection. Reload it and try again.'
+    : 'That didn’t save. Try again in a moment.';
+}
+
+/* ---------- taps, keys and playback ---------- */
+const general = {slug: 'general', el: $('gen'), box: $('note-general'), msg: $('gen').querySelector('.msg'), send: $('gen').querySelector('.send'),
+  thread: $('gen').querySelector('.thread'), now: {v: 0}, want: '', tags: new Set(), job: null, last: null, held: false,
+  hint: 'It counts for every video from here on.'};
+const owner = e => cards.get((e.target.closest('.v') || {dataset: {}}).dataset.slug) || (e.target.closest('#gen') ? general : null);
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'), c = owner(e);
+  if (!b) return;
+  if (b.dataset.f) return pick(b.dataset.f);
+  if (b.id === 'new') {
+    const first = waiting[0]; attach(); refresh();
+    if (first) first.el.scrollIntoView({block: 'start'});
+    return;
+  }
+  if (b.id === 'more') return more(!$('rules').classList.contains('all'));
+  if (!c) return;
+  if (b.dataset.k) return send(c, b.dataset.k);
+  if (b === c.send) return send(c, c.want || 'note');
+  if (b === c.newer) { settle(c, true); paint(); return c.video.focus({preventScroll: true}); }
+  if (b.dataset.t) {
+    if (!c.tags.delete(b.dataset.t)) c.tags.add(b.dataset.t);
+    keep(c); if (c.msg.dataset.tone !== 'bad') say(c);
+  }
+});
+document.addEventListener('input', e => { const c = owner(e); if (c && e.target === c.box) { keep(c); if (c.msg.dataset.tone !== 'bad') say(c); } });
+document.addEventListener('keydown', e => { const c = owner(e); if (c && e.target === c.box && e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); send(c, c.want || 'note'); } });
+function pick(f) {
+  filter = f; choose();
+  for (const c of cards.values()) settle(c, !using(c));
+  paint();
+  const bar = filters.getBoundingClientRect(), over = bar.bottom - grid.getBoundingClientRect().top;
+  if (over > 0) scrollBy({top: -over, behavior: 'instant'});
+}
+
+grid.addEventListener('play', e => { for (const c of cards.values()) if (c.video !== e.target) c.video.pause(); }, true);
+grid.addEventListener('error', e => { const c = owner(e); if (c && e.target === c.video && c.src) c.oops.hidden = false; }, true);
+grid.addEventListener('loadeddata', e => { const c = owner(e); if (c) c.oops.hidden = true; }, true);
+for (const t of ['timeupdate', 'pause', 'ended']) grid.addEventListener(t, () => { touched = Date.now(); }, true);
+for (const t of ['pointerdown', 'pointermove', 'touchmove', 'wheel', 'keydown']) addEventListener(t, () => { touched = Date.now(); if (t === 'pointerdown' || t === 'keydown') acted = true; }, {passive: true, capture: true});
+document.addEventListener('visibilitychange', () => { if (document.hidden) refresh(); });
+setInterval(() => { for (const t of document.querySelectorAll('time')) put(t, ago(num(t.dataset.at))); }, 60000);
+
+const wide = matchMedia('(min-width:900px)');
+wide.addEventListener('change', () => { if (wide.matches) $('taste').open = true; });
+const arrive = es => { for (const e of es) { const c = e.isIntersecting && cards.get(e.target.dataset.slug); if (c) { c.near = true; near.unobserve(c.el); poster(c); } } };
+let near;  // pictures load a little before their card comes into view
+try { near = new IntersectionObserver(arrive, {root: document, rootMargin: '900px 0px'}); } catch (e) { near = new IntersectionObserver(arrive); }
+
+/* ---------- start ---------- */
+const timer = setTimeout(() => { slow = true; paint(); }, 10000);
+function listen(ref, next, gone, tries = 0) {
+  ref.onSnapshot(s => { tries = 0; next(s); }, e => {
+    if (e && e.code === 'unavailable' && tries < 5) setTimeout(listen, 3000 * 2 ** tries, ref, next, gone, tries + 1); else gone();
+  });
+}
+async function connect() {
+  try { db = window.claude && window.claude.use ? await window.claude.use('db') : null; } catch (e) { db = null; }
+  if (!db) {
+    clearTimeout(timer); off = true;
+    put($('tastenone'), 'This can’t load in this view.');
+    general.box.disabled = general.send.disabled = true; say(general, 'Notes can’t be saved in this view.', 'bad');
+    return paint();
+  }
+  const gone = () => { lost = true; if (!feed) index(); refresh(); };
+  listen(db.collection('videos'), gotVideos, gone);
+  listen(db.collection('feedback'), gotFeedback, gone);
+  listen(db.doc('taste/main'), learned, () => { if ($('tastenone').textContent === 'Loading…') put($('tastenone'), 'This can’t be loaded right now.'); });
+}
+let started = false;
+function start(d) {
+  old = {...old, ...(d && d.notes)};
+  if (started) {  // handed over late: still put the unsent notes back, where nothing new has been written
+    for (const c of [general, ...cards.values()]) if (old[c.slug] && !draft(c)) restore(c);
+    return;
+  }
+  started = true;
+  if (d && d.filter in NONE) filter = d.filter;
+  restore(general); paint(); connect();
+}
+const hot = window.claude && window.claude.hot;  // carries unsent notes over when a new version of the page is published
+if (hot && hot.snapshot) hot.snapshot(() => ({filter, notes: {...old, ...Object.fromEntries([general, ...cards.values()].filter(draft).map(c => [c.slug, saved(c)]))}}));
+if (hot && hot.ready) { hot.ready(start); setTimeout(() => started || start(hot.data), 3000); } else start(hot && hot.data);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+{
+ "id": "normalize-the-process",
+ "main": [
+  {
+   "color": "#000000",
+   "dur": 0.03333333333333333
+  },
+  {
+   "src": "assets/clips/J334-taping-around-the-cooktop.mp4",
+   "in": 0.5333,
+   "out": 0.6333,
+   "fit": "cover",
+   "x": 0.85,
+   "y": 0,
+   "grade": "curves=all='0/0 0.5/0.37 1/0.90',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J016-drawing-a-vein-by-hand.mp4",
+   "in": 0.4,
+   "out": 0.5333,
+   "fit": "cover",
+   "x": 0.15,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J240-polishing-pad-on-dark-granite.mp4",
+   "in": 0.3,
+   "out": 0.4333,
+   "fit": "cover",
+   "x": 0.7,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92",
+   "zoom": 1.1
+  },
+  {
+   "src": "assets/clips/J046-rolling-a-coat-on-the-front-steps.mp4",
+   "in": 1.0,
+   "out": 1.1333,
+   "fit": "cover",
+   "x": 0.68,
+   "y": 0,
+   "grade": "curves=all='0/0 0.25/0.28 1/0.97',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J425-polishing-the-stone-border.mp4",
+   "in": 2.55,
+   "out": 2.6833,
+   "fit": "cover",
+   "x": 0.52,
+   "y": 0,
+   "grade": "curves=all='0/0 0.5/0.46 1/0.92',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J233-two-men-at-the-black-island.mp4",
+   "in": 3.2,
+   "out": 3.3333,
+   "fit": "cover",
+   "x": 0.5,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J225-rinsing-the-marble-floor.mp4",
+   "in": 6.4,
+   "out": 6.5333,
+   "fit": "cover",
+   "x": 0.5,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J442-polishing-the-white-counter.mp4",
+   "in": 2.9,
+   "out": 3.0333,
+   "fit": "cover",
+   "x": 0.08,
+   "y": 0.1,
+   "grade": "curves=all='0/0 0.5/0.47 1/0.95',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92",
+   "zoom": 1.25
+  },
+  {
+   "src": "assets/clips/J016-drawing-a-vein-by-hand.mp4",
+   "in": 1.1,
+   "out": 1.2333,
+   "fit": "cover",
+   "x": 0.15,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J334-taping-around-the-cooktop.mp4",
+   "in": 1.5333,
+   "out": 1.6666,
+   "fit": "cover",
+   "x": 0.85,
+   "y": 0,
+   "grade": "curves=all='0/0 0.5/0.37 1/0.90',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J240-polishing-pad-on-dark-granite.mp4",
+   "in": 2.4,
+   "out": 2.5333,
+   "fit": "cover",
+   "x": 0.7,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92",
+   "zoom": 1.1
+  },
+  {
+   "src": "assets/clips/J046-rolling-a-coat-on-the-front-steps.mp4",
+   "in": 0.5,
+   "out": 0.6333,
+   "fit": "cover",
+   "x": 0.68,
+   "y": 0,
+   "grade": "curves=all='0/0 0.25/0.28 1/0.97',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J425-polishing-the-stone-border.mp4",
+   "in": 1.5,
+   "out": 1.6333,
+   "fit": "cover",
+   "x": 0.52,
+   "y": 0,
+   "grade": "curves=all='0/0 0.5/0.46 1/0.92',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J233-two-men-at-the-black-island.mp4",
+   "in": 0.2,
+   "out": 1.8,
+   "fit": "cover",
+   "x": 0.5,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J225-rinsing-the-marble-floor.mp4",
+   "in": 1.6,
+   "out": 2.5333,
+   "fit": "cover",
+   "x": 0.5,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J442-polishing-the-white-counter.mp4",
+   "in": 0.6,
+   "out": 1.3667,
+   "fit": "cover",
+   "x": 0.08,
+   "y": 0.1,
+   "grade": "curves=all='0/0 0.5/0.47 1/0.95',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92",
+   "zoom": 1.25
+  },
+  {
+   "src": "assets/clips/J240-polishing-pad-on-dark-granite.mp4",
+   "in": 1.0,
+   "out": 1.7667,
+   "fit": "cover",
+   "x": 0.7,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92",
+   "zoom": 1.1
+  },
+  {
+   "src": "assets/clips/J046-rolling-a-coat-on-the-front-steps.mp4",
+   "in": 0.03,
+   "out": 1.43,
+   "fit": "cover",
+   "x": 0.68,
+   "y": 0,
+   "grade": "curves=all='0/0 0.25/0.28 1/0.97',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J016-drawing-a-vein-by-hand.mp4",
+   "in": 1.6,
+   "out": 3.0,
+   "fit": "cover",
+   "x": 0.15,
+   "y": 0,
+   "grade": "huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J334-taping-around-the-cooktop.mp4",
+   "in": 0.8667,
+   "out": 1.5,
+   "fit": "cover",
+   "x": 0.85,
+   "y": 0,
+   "grade": "curves=all='0/0 0.5/0.37 1/0.90',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  },
+  {
+   "src": "assets/clips/J425-polishing-the-stone-border.mp4",
+   "in": 1.85,
+   "out": 2.6167,
+   "fit": "cover",
+   "x": 0.52,
+   "y": 0,
+   "grade": "curves=all='0/0 0.5/0.46 1/0.92',huesaturation=colors=b+c:saturation=-.4:strength=2,curves=r='0/0.02 0.5/0.48 1/1':g='0/0.015 0.5/0.425 1/0.94':b='0/0.01 0.5/0.29 1/0.73',eq=saturation=.92"
+  }
+ ],
+ "clip_sound": false,
+ "texts": [
+  {
+   "text": "Normalize\nposting\nthe\nprocess",
+   "keep_lines": false,
+   "html": "<style>@font-face{font-family:'AmiriWords';src:url(data:font/woff2;base64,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) format('woff2')}</style>Normalize<br>posting<br>the<br>process",
+   "at": 0,
+   "to": 10.0,
+   "style": "plain",
+   "size": 37,
+   "top": 874.5,
+   "css": "font-family:'AmiriWords';font-weight:400;font-size:37.1px;line-height:65.3px;"
+  }
+ ],
+ "sound": [
+  {
+   "src": "assets/audio/original-152-sound-with-two-extra-bars.wav",
+   "at": 0,
+   "in": 0,
+   "out": 12.3
+  }
+ ],
+ "end": {
+  "dur": 2.3
+ },
+ "lufs": -14
+}

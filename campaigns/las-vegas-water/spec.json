@@ -1,0 +1,18 @@
+{
+  "id": "las-vegas-water",
+  "fps": 30,
+  "main": [
+    {"src": "assets/clips/wiping-r1-take1.mp4", "in": 0.3, "out": 4.1, "sound": true, "gain_db": 7, "sound_fade_out": 0.02},
+    {"src": "assets/clips/film-clip.mp4", "in": 0, "out": 4.9, "sound": false, "sharpen": false}
+  ],
+  "texts": [
+    {"text": "Wiping the marble 20\ntimes a day so I don’t\nget water spots", "at": 0, "to": 3.8, "style": "outline", "font": "tiktok-sans", "weight": 800, "size": 78, "stroke": 7, "lh": 1.18, "spacing": -0.5, "keep_lines": false, "top": 958, "left": 60, "width": 960},
+    {"text": "Las Vegas water", "at": 3.8, "to": 8.7, "style": "plain", "font": "tiktok-sans", "weight": 800, "size": 110, "spacing": -1, "mid": 537, "left": 60, "width": 960}
+  ],
+  "sound": [
+    {"src": "assets/audio/film-sound.wav", "in": 0, "out": 4.9, "at": 3.8, "gain_db": 0, "fade_out": 0.03},
+    {"src": "assets/audio/drips.wav", "in": 0, "out": 1.6, "at": 8.95, "gain_db": 0}
+  ],
+  "end": {"dur": 2.0},
+  "lufs": -14
+}
