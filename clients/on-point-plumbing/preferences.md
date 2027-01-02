@@ -2,6 +2,17 @@
 
 Newest first. Before each month's scripts, read this file and pull new feedback from the review page (see CLAUDE.md, step 1).
 
+## 2027-01: owner's first request, and the agency's new idea
+
+- The owner: "Are you able to do a video where it's me in a tight crawl space under a house crawling military style through the dirt and the rocks while I'm changing the plumbing? Or in an attic in the middle of summer, crawling through all the loose insulation, trying to change out water lines? i'm thinking that way people can really see what a lot of the stuff plumbers go through".
+  Made as `what-plumbers-go-through`, with both places.
+- The agency: he is a solo business owner, "he doesn't have another person". New story for the reel: he and the homeowner bump into each other in the garage, mix up their earbuds, and he hears her murder podcast while she hears his pop song. First version had over-ear headphones: "No needs to be airpods". The agency adds the music itself.
+
+Rules from this:
+- He likes content that shows the hard side of the job: tight, dirty, hot places, and real effort.
+- He works alone. Never show or mention a helper, crew or second plumber.
+- Earbuds, not over-ear headphones.
+
 ## 2027-01: agency feedback on round 1 of the six reels
 
 Changed, in the agency's words:

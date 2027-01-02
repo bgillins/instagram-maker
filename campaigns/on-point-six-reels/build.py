@@ -18,6 +18,7 @@ STYLE = {
     'illegal': "body{background:linear-gradient(transparent 38%,rgba(0,0,0,.5) 52%,rgba(0,0,0,.5) 80%,transparent)}p{position:absolute;top:885px;left:40px;right:40px;font:500 84px/1.03 BC;color:#fff;text-shadow:3px 4px 3px rgba(0,0,0,.85),0 0 14px rgba(0,0,0,.5)}",
     'goat': "p{position:absolute;top:160px;left:20px;right:20px;font:500 68px/1.12 BC;color:#fff;-webkit-text-stroke:9px #111;paint-order:stroke fill;stroke-linejoin:round}",
     'stress': "body{display:flex;align-items:center;justify-content:center}p{font:700 53.6px/76px PP;color:#fff;-webkit-text-stroke:11px #0b0b0b;paint-order:stroke fill;stroke-linejoin:round}",
+    'hard': "body{background:linear-gradient(transparent 58%,rgba(0,0,0,.5) 70%,rgba(0,0,0,.5) 84%,transparent)}p{position:absolute;top:1290px;left:50px;right:50px;font:700 66px/1.25 PP;color:#fff;text-shadow:0 3px 8px rgba(0,0,0,.8),0 0 24px rgba(0,0,0,.5)}",
     'caught': "p{position:absolute;top:984px;left:0;right:0;font:800 73px/108px FT;letter-spacing:2px;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.6),0 0 26px rgba(0,0,0,.5)}",
 }
 b = S['brand']

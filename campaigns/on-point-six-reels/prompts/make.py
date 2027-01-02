@@ -445,6 +445,137 @@ Rules. Only live sound, as the homeowner's phone records it, without music: her 
 PLATE['caught'] = '7a9b13aa-57ea-400c-af26-9b934f1672d6'
 PLATE |= json.loads((H / 'plates-approved.json').read_text())
 
+# ---- "What nobody sees" (owner's idea): crawl space, then attic in summer. One shot per clip, built on checked stills.
+GEAR = (f"The man is <<<{EL}>>>, the man in @Image1. His face is the most important thing in the picture and it stays exactly the same from first frame to last: take his face, his completely shaved head, his ears, his short trimmed brown beard, his dark brown eyes and his broad build. Leave behind the gray studio, the clean clothes, the poses and the three-panel layout. "
+        "His clothes, gloves, headlamp, dirt and sweat are exactly those of @Image2.")
+def hard(key, plate, sec, opening, cam, act, take, sound):
+    PLATE[key] = plate
+    P[key] = (sec, True, f"""A single continuous shot of {sec} seconds with no cuts, one unbroken take, from an honest documentary about working plumbers: {opening}
+
+Every attached image is a reference only. @Image1 is the man. @Image2 is the real place: copy its space, its height, its dirt, its wood, its pipes, his position and the framing exactly as they are there. Do not copy its clean, over-polished finish.
+
+{NOTEXT}
+
+The look: a real phone video that a co-worker shot on the job, in there with him. Nothing staged, never glossy, never like an advertisement. Skin keeps its pores, its redness and its sweat. Real noise in the dark corners, slightly imperfect exposure, dust in every beam of light.
+
+Light: only what is really there, as in @Image2: his headlamp, which swings with his head, and the little daylight that gets in. His eyes can always be read.
+
+Lens and camera: a normal phone lens held by a co-worker who is in the same cramped space. {cam}
+
+Eyes: on the work and on where he is going. Never on us.
+
+Acting: no acting. Real physical effort, real weight, no mugging and no smile. {act}
+
+{GEAR}
+
+The take: {take}
+
+Rules. Only live sound, as the phone records it, without music: {sound} Nobody speaks and his lips do not form words. He is the only person. {TRUE} Any water line in the picture is one continuous length and stays as it is in @Image2. {END}""")
+
+hard('crawl', 'dde9633e-c8c4-421a-9893-c3fcbb1400b8', 6,
+ "a plumber crawls military style on his stomach through a tight crawl space under a house, over dirt and rocks.",
+ "It lies just above the dirt and backs away slowly ahead of him, bumping once on a rock. His face stays in the upper half of the picture.",
+ "Every half metre costs him. Jaw set, breath short, a wince when a rock digs into his forearm.",
+ "from the first frame he is already crawling toward us, flat on his belly, military style: left elbow forward, right knee drags up, right elbow forward, left knee drags up, four slow heavy pulls. His back scrapes along under the floor joists. Small stones roll away under his forearms and dust rises into the beam of his headlamp. At four seconds he stops, lowers his forehead almost to the dirt, blows out one breath that lifts a puff of dust, looks up and pulls himself on.",
+ "gravel grinding under elbows, cloth dragging over dirt, his short breath, a knock of his headlamp against wood.")
+hard('crawlwork', '1cc7ec2d-d072-425a-9995-c2ded9224bb7', 5,
+ "a plumber lies on his back in the dirt of a crawl space, his face a hand's length from the floor above, and fastens a new water line to a joist.",
+ "Low beside his shoulder, almost still, easing a hand's width closer to his face, which stays in the upper half of the picture.",
+ "Arms tired from being held up. He blinks dust out of his eyes and keeps going.",
+ "both hands are already up at the joist. He pushes the plastic clip over the blue line with his thumb until it clicks flat against the wood. Dust trickles down onto his face, he squeezes his eyes shut, turns his head aside and blows it off his lips. He opens his eyes, gives the line one short tug to test it, and it holds. The line, the clips and the joist do not change.",
+ "one click of plastic, grit falling, his breath close to the microphone, a footstep creaking on the floor above.")
+hard('attic', 'a783aaf8-bc85-4512-84ec-a7b184c2aea0', 6,
+ "a plumber crawls on hands and knees through a low, brutally hot attic in the middle of summer, past deep loose insulation.",
+ "It backs away slowly ahead of him at his eye level. His face stays in the upper half of the picture.",
+ "The heat is the enemy. Mouth open, slow blinks, sweat running into his eyes.",
+ "from the first frame he is already crawling toward us along the narrow board, one hand, one knee, the next hand, the next knee, slow and careful to stay on the board. His forearm sweeps through the loose insulation and tufts float up into the sunbeams and stick to his wet skin. He ducks his head under a truss. At four seconds he stops, sweat drips from his nose and chin, he blinks hard, breathes out through his mouth and crawls on.",
+ "knees knocking on plywood, soft rustle of insulation, heavy open-mouthed breath, wood ticking in the heat.")
+hard('atticwork', 'acdaeb96-9041-4d31-a7cd-ff55928e0a71', 5,
+ "a plumber kneels soaked in sweat in a summer attic beside the new water lines he has just run.",
+ "Close, at his eye level, breathing, easing slowly closer. His face stays in the upper half of the picture.",
+ "Worn out, but he checks his work anyway.",
+ "one gloved hand rests on the two water lines on the truss. He drags his other forearm slowly across his forehead and leaves a smear of dust and insulation on it. Sweat drips from his chin. He runs his gloved hand along the red line, looks along it into the dark of the attic, takes one deep breath and nods once to himself. The lines and clips do not move.",
+ "his heavy breath, a drop of sweat landing on plywood, insulation rustling, wood ticking in the heat.")
+hard('out', 'f65b6d7a-3166-4ce1-a8d9-d015e1bed70a', 4,
+ "a plumber sits in the sun beside the crawl space opening he has just climbed out of, covered in dirt from head to foot.",
+ "At his eye level, three steps away, almost still, easing slowly closer. His face stays in the upper half of the picture.",
+ "Exhausted and quietly satisfied. It shows in the long breath and the dropped shoulders.",
+ "he sits against the wall, chest rising and falling. He slaps his gloves once against his thigh and a big cloud of pale dust rises into the sunlight. He squints, lets his head sink back against the wall, closes his eyes and breathes out slowly.",
+ "one slap of gloves, birds, a light wind, one long breath out.")
+
+# ---- "Wrong headphones" (agency's idea): references are only him, the customer and the empty garage.
+CUST, GARAGE = 'f8485521-83d7-4eaf-96fb-2a38f36f5ebe', '0de73b7b-a22c-4f8d-937f-030f9f7f8e12'
+WOMAN = ("The woman is the woman in @Image2, the homeowner. Take her face exactly: wide-set round pale green eyes, the small mole above the left corner of her mouth, the gap between her front teeth, her straight silver-blonde hair, and her clothes: butter-yellow knitted cardigan, white blouse, blue jeans, white canvas sneakers. Leave behind the studio, its light, the poses and the three-panel layout.")
+ROOM = ("The place is the garage of @Image3: gray concrete floor with cracks, white scuffed walls, the white door into the house standing open at the back, shelf and bicycle on the left, workbench on the right, one bulb, and soft warm daylight coming in low from the open garage door. The water heater is the one of @Image3: one brand-new full-size gray tank, chest-high to him and heavy, strapped upright to the red two-wheel dolly. There is only one heater, and it stays strapped and whole.")
+PHONES = "Each of them wears exactly one small glossy white wireless earbud, the common kind with a short white stem that hangs down from the ear: his sits in his right ear, hers in her left ear. The two earbuds are identical, thumb-sized, with no cable and no logo. There are exactly two earbuds in the whole scene. Nobody wears over-ear headphones, nothing goes over the top of a head, and there is no charging case."
+def duo(key, sec, form, opening, cam, eyes, act, shots, sound):
+    P[key] = (sec, True, f"""{form} from a dry, quiet American comedy about a plumber who works alone: {opening}
+
+Every attached image is a reference only. None is a first frame or a last frame.
+
+{NOTEXT}
+
+{LOOK}
+
+Light: only what is really there: low warm daylight from the open garage door on one side and a weak warm bulb above. People are filmed from the darker side, so the near cheek is in gentle readable shade and the far cheek, the nose and the brow catch the daylight. Eyes can always be read.
+
+Colour: gray concrete, white walls, his black shirt, her soft yellow cardigan, warm natural skin.
+
+Lens and camera: {cam}
+
+Eyes: {eyes}
+
+Acting: small, real, played completely straight. {act}
+
+{MAN}
+
+{WOMAN}
+
+{PHONES}
+
+{ROOM}
+
+{shots}
+
+Rules. Only live sound, as a microphone in the garage records it, without music: {sound} Nobody speaks and nobody's lips form words. No music and no voice is heard from the earbuds. Only these two people. Their faces, clothes and sizes stay the same throughout, he is a head taller than she is. The dolly, the tank and the earbuds are solid and have real weight, nothing passes through anything else. {END} Nobody looks into the lens.""")
+    TRIO[key] = [SHEET, CUST, GARAGE]
+TRIO = {}
+
+duo('hp-bump', 13, "A 13-second sequence of four shots with hard cuts,",
+ "in a home garage a plumber wheels in a new water heater with an earbud in his ear, the homeowner wanders out of the house with one in hers, they bump into each other and both earbuds fall on the floor.",
+ "a normal lens, handheld by a calm operator, breathing, each shot drifting a little.",
+ "on what they are doing, then on the floor.",
+ "Both are lost in what they are listening to. The bump is light and harmless, two polite people who did not see each other. A small startled blink, a sheepish half smile, and both bend down at once.",
+ """Shot 1, 0-4 s. Wide, from inside the garage beside the workbench. He comes in from the bright open garage door with the white earbud in his ear, leaning into the red dolly, pushing the tall gray tank tipped back on its two wheels, slow and heavy, his head nodding slightly to a beat. In the middle of the floor he sets it upright and lets go of the handles.
+Shot 2, 4-7 s. Medium, heads and shoulders, he on the left in profile facing right with his right ear and the white earbud toward us, she coming from the house door on the right, in profile facing left with her left ear and the white earbud toward us, both with eyes down, far away in their thoughts. Their shoulders bump softly. Both flinch, and the one small white earbud pops out of his ear and the one out of hers; both drop out of the bottom of the picture. Their ears are now empty. They look down.
+Shot 3, 7-10 s. Very low and very close, the lens on the concrete floor. Two identical small white earbuds land a hand's width apart with two tiny clicks, bounce, roll half a turn and lie still, large and sharp in the foreground, bright white on the gray concrete. Behind them, soft, his black work boots and her white sneakers.
+Shot 4, 10-13 s. Same low place. Two hands reach down into the picture and cross: her small hand from a yellow knitted cuff pinches one earbud between finger and thumb, his big bare hand pinches the other one. Both lift up and out of the picture at the same time. The floor is empty.""",
+ "small hard wheels rolling on concrete, his boots, her soft sneakers, the soft bump, two tiny plastic clicks, cloth rustling.")
+
+duo('hp-him', 12, "A single continuous shot of 12 seconds with no cuts, one unbroken take,",
+ "in a home garage a plumber puts in a small white earbud he has just picked up from the floor, and slowly understands that it is not his.",
+ "a normal lens close to him, his head and shoulders large in the picture, his face in the upper half, the gray water heater on its red dolly soft behind him. It creeps slowly closer until his face fills the picture.",
+ "first on nothing, then to the right edge of the picture, where the homeowner stands just outside the frame. He never looks anywhere else after that.",
+ "What causes it: a calm voice in the earbud is explaining something terrible, one step at a time. How he hides it: he stays perfectly polite and does not move. The crack: one swallow.",
+ """The take. 0-2 s: he stands in the garage turned a little to the right, his right ear toward us, and presses the small white earbud into that ear with finger and thumb, then lowers the hand, relaxed, ready to go back to work. 2-4 s: he listens, his head stops nodding, his brows pull together, he is puzzled. 4-7 s: he goes completely still. Only his eyes slide slowly to the right edge of the picture and stay there. 7-10 s: his eyes widen a little. He swallows, and we see it in his throat. 10-12 s: he keeps looking at her, tries a small, very polite smile that does not reach his eyes, and holds it. Only he is in the picture; she is never seen in this shot.""",
+ "the hum of a far-off fridge, a bird outside, his swallow.")
+
+duo('hp-her', 7, "A single continuous shot of 7 seconds with no cuts, one unbroken take,",
+ "in a home garage a sweet older homeowner puts in a small white earbud she has just picked up from the floor, hears cheerful pop music she did not expect, and likes it.",
+ "a normal lens close to her, her head and shoulders large in the picture, her face in the upper half, the open white door into the house soft behind her. It creeps slowly closer.",
+ "first down, then to the left edge of the picture, where the plumber stands just outside the frame, slightly above her.",
+ "What causes it: a loud happy pop song where she expected a calm voice. She hides nothing: surprise, then quiet delight, then a sweet, slightly too long, unblinking look at him.",
+ """The take. 0-2 s: turned a little to the left with her left ear toward us, she tucks her hair behind that ear, presses the small white earbud into it with finger and thumb and lowers the hand. 2-3 s: her brows jump up and her eyes go round. 3-5 s: her head starts to bob to a quick bright beat, tiny and prim, and a little smile shows the gap in her teeth. 5-7 s: still bobbing, she turns her eyes to the left edge of the picture and looks up at him, and the bobbing slows and stops, the smile stays, she does not blink. Only she is in the picture; he is never seen in this shot.""",
+ "a rub of knitted wool, a bird outside, a far-off fridge.")
+
+duo('hp-look', 6, "A single continuous shot of 6 seconds with no cuts, one unbroken take,",
+ "in a home garage a plumber and a sweet older homeowner, each with the other's small white earbud in the ear nearest us, stand face to face and look at each other for far too long.",
+ "a normal lens at chest height, almost still, the two of them in profile from the waist up, he on the left facing right, she on the right facing left, the gray water heater on its red dolly between and behind them, the open house door far back. Their heads are in the upper half of the picture.",
+ "his on her, hers on him, the whole time.",
+ "He is frozen and polite. She is calm and sweet. The longer it lasts the worse it gets.",
+ """The take. 0-2 s: both stand completely still the white earbud and its short stem clearly visible in the near ear of each, an arm's length apart, looking at each other. 2-4 s: she tilts her head a few degrees to one side and smiles sweetly. 4-6 s: without taking his eyes off her, he slowly lifts one hand, closes it around the handle of the red dolly beside him, and takes one very small step backward. She does not move.""",
+ "silence, a far-off fridge, the small creak of one rubber wheel.")
+
 want = sys.argv[1:] or list(P)
 req = []
 for i, k in enumerate(P):
@@ -453,6 +584,7 @@ for i, k in enumerate(P):
     if k in want:
         q = {"model": "muse_video_2_0", "duration": d, "aspect_ratio": "9:16", "prompt": t}
         refs = ([SHEET] if man else []) + ([PLATE[k]] if k in PLATE else [])
+        refs = TRIO.get(k, refs)
         if refs: q["medias"] = [{"value": r, "role": "image_references"} for r in refs]
         req.append({"index": i, "params": q})
 (H / 'requests.json').write_text(json.dumps({"requests": req}))
