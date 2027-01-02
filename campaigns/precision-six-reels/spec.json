@@ -290,6 +290,154 @@
     "join_fade": 0.02,
     "fade_out": 0.8
    }
+  },
+  {
+   "id": "not-the-right-time-ai",
+   "fps": 24,
+   "style": "red",
+   "texts": {
+    "t": "Normal people:\n“It’s not the right time yet,\nit’s a big commitment,\nmaybe next year”"
+   },
+   "scenes": [
+    {
+     "src": "ai-island-work.mp4",
+     "start": 0.5,
+     "text": "t",
+     "frames": 44
+    },
+    {
+     "src": "ai-island-work.mp4",
+     "start": 3.6,
+     "text": "t",
+     "frames": 22
+    },
+    {
+     "src": "ref-skydiver.mp4",
+     "start": 2.9,
+     "frames": 83
+    },
+    {
+     "src": "end",
+     "frames": 57
+    }
+   ],
+   "music": {
+    "src": "ref-skydiver.mp4",
+    "join_at": 7.33,
+    "join_from": 4.66,
+    "join_fade": 0.03,
+    "fade_out": 0.5
+   }
+  },
+  {
+   "id": "sounds-illegal-ai",
+   "fps": 24,
+   "style": "illegal",
+   "texts": {
+    "t": "Describe your job,\nbut make it sound illegal.\n\nMeet strangers online.\nCover their kitchen in plastic.\nRemove the biomatter.\nPolish until there’s no evidence.\nCollect payment."
+   },
+   "scenes": [
+    {
+     "src": "ai-plastic-kitchen.mp4",
+     "start": 0,
+     "text": "t",
+     "frames": 227
+    },
+    {
+     "src": "end",
+     "frames": 66
+    }
+   ],
+   "music": {
+    "src": "track-illegal.mp3",
+    "join_at": 10.1,
+    "join_from": 4.739,
+    "join_fade": 0.07,
+    "fade_out": 0.8
+   }
+  },
+  {
+   "id": "stress-list-ai",
+   "fps": 24,
+   "style": "stress",
+   "texts": {
+    "1": "Things that will stress you out\nas a small business owner",
+    "2": "Not enough work",
+    "3": "Too much work",
+    "4": "Too many small jobs",
+    "5": "Too many big jobs",
+    "6": "Under quoting a job",
+    "7": "Over quoting a job",
+    "8": "Not having a day off",
+    "9": "Having a day off"
+   },
+   "scenes": [
+    {
+     "src": "ai-stress-open.mp4",
+     "start": 0,
+     "text": "1",
+     "frames": 139
+    },
+    {
+     "src": "ai-stress-a.mp4",
+     "start": 1.6,
+     "text": "2",
+     "frames": 32
+    },
+    {
+     "src": "ai-stress-a.mp4",
+     "start": 3.1,
+     "text": "3",
+     "frames": 29
+    },
+    {
+     "src": "ai-stress-a.mp4",
+     "start": 6.8,
+     "text": "4",
+     "frames": 30
+    },
+    {
+     "src": "ai-stress-a.mp4",
+     "start": 9.8,
+     "text": "5",
+     "frames": 29
+    },
+    {
+     "src": "ai-stress-b.mp4",
+     "start": 0.8,
+     "text": "6",
+     "frames": 30
+    },
+    {
+     "src": "ai-stress-b.mp4",
+     "start": 3.8,
+     "text": "7",
+     "frames": 29
+    },
+    {
+     "src": "ai-stress-b.mp4",
+     "start": 6.8,
+     "text": "8",
+     "frames": 31
+    },
+    {
+     "src": "ai-stress-b.mp4",
+     "start": 10.5,
+     "text": "9",
+     "frames": 33
+    },
+    {
+     "src": "end",
+     "frames": 60
+    }
+   ],
+   "music": {
+    "src": "track-stress.m4a",
+    "join_at": 15.72,
+    "join_from": 9.953,
+    "join_fade": 0.02,
+    "fade_out": 0.8
+   }
   }
  ]
 }
